@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T08:06:03+01:00",
+ "fetched_at": "2026-11-28T16:05:38+01:00",
  "timezone": "Europe/Madrid",
  "method": "x.search_posts_all, official politician (government-verified) and official European/US TV-news accounts; start_time 2026-09-01T00:00:00Z (TV China/India/Morocco/Cuba from 2026-10-01T00:00:00Z); -is:retweet -is:reply; literal text only, country must appear in the post",
  "accounts": {
@@ -5729,6 +5729,30 @@
     "lang": "es",
     "role": "tv",
     "scope": "tv"
+   },
+   {
+    "id": "2126690073848750567",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-28",
+    "time": "15:50",
+    "text": "Chinese shoppers are warming up to budget puffer jackets. As concerns over wages, jobs and the economy weigh on spending, affordable coats priced under $70 are selling out fast, while brands charging hundreds of dollars face growing pressure https://t.co/RsaKl5VKfi https://t.co/02STgnSQ4K",
+    "url": "https://x.com/Reuters/status/2126690073848750567",
+    "role": "tv",
+    "lang": "en",
+    "scope": "us_eu"
+   },
+   {
+    "id": "2126627601468833855",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-11-28",
+    "time": "11:41",
+    "text": "Cierran los colegios electorales en Taiwán\n\nEl país inicia el escrutinio de unos comicios locales especialmente ajustados en Taipéi, entre denuncias por supuestas injerencias de China, que podrían adelantar indicios del futuro político del país (lgc)\n\nhttps://t.co/bWaUPUhLLy",
+    "url": "https://x.com/dw_espanol/status/2126627601468833855",
+    "role": "tv",
+    "lang": "es",
+    "scope": "us_eu"
    }
   ],
   "india": [
@@ -10555,6 +10579,174 @@
     "lang": "",
     "role": "tv",
     "scope": "tv"
+   },
+   {
+    "id": "2126680043459874888",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-28",
+    "time": "15:10",
+    "text": "Weather, supply uncertainties may accelerate India inflation, report says https://t.co/fxRhQIRkSt",
+    "url": "https://x.com/Reuters/status/2126680043459874888",
+    "role": "tv",
+    "lang": "en",
+    "scope": "us_eu"
+   },
+   {
+    "id": "2126671230275035622",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-28",
+    "time": "14:35",
+    "text": "India fumble chances as New Zealand finish day two on top in Christchurch https://t.co/txmis7pguR",
+    "url": "https://x.com/Reuters/status/2126671230275035622",
+    "role": "tv",
+    "lang": "en",
+    "scope": "us_eu"
+   },
+   {
+    "id": "2126652369978941833",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-28",
+    "time": "13:20",
+    "text": "Indian police disperse protest outside Meta offices with water cannon https://t.co/V8bgK29VRU",
+    "url": "https://x.com/Reuters/status/2126652369978941833",
+    "role": "tv",
+    "lang": "en",
+    "scope": "us_eu"
+   },
+   {
+    "id": "2126628457471766960",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-28",
+    "time": "11:45",
+    "text": "India 59 for three in reply to New Zealand's 356 at tea in second test https://t.co/TVbykjJATz",
+    "url": "https://x.com/Reuters/status/2126628457471766960",
+    "role": "tv",
+    "lang": "en",
+    "scope": "us_eu"
+   },
+   {
+    "id": "2126624683323687273",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-28",
+    "time": "11:30",
+    "text": "New Zealand bowled out for 356 in second test v India https://t.co/XWiACdKylh",
+    "url": "https://x.com/Reuters/status/2126624683323687273",
+    "role": "tv",
+    "lang": "en",
+    "scope": "us_eu"
+   },
+   {
+    "id": "2126607070438859221",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-28",
+    "time": "10:20",
+    "text": "India fumble chances as New Zealand finish day two on top in Christchurch https://t.co/0t5sKUZib0",
+    "url": "https://x.com/Reuters/status/2126607070438859221",
+    "role": "tv",
+    "lang": "en",
+    "scope": "us_eu"
+   },
+   {
+    "id": "2126604547023937657",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-28",
+    "time": "10:10",
+    "text": "Weather, supply uncertainties may accelerate India inflation, report says https://t.co/vMfU9cU1mE",
+    "url": "https://x.com/Reuters/status/2126604547023937657",
+    "role": "tv",
+    "lang": "en",
+    "scope": "us_eu"
+   },
+   {
+    "id": "2126589442764775920",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-28",
+    "time": "09:10",
+    "text": "New Zealand 330 for eight at lunch in second test v India https://t.co/93BaWHMhiE",
+    "url": "https://x.com/Reuters/status/2126589442764775920",
+    "role": "tv",
+    "lang": "en",
+    "scope": "us_eu"
+   },
+   {
+    "id": "2126645730068906275",
+    "account": "narendramodi",
+    "name": "Narendra Modi",
+    "date": "2026-11-28",
+    "time": "12:53",
+    "text": "I am very glad that Kashi Tamil Sangamam 5.0 has commenced today! \n\nA warm welcome to all those coming from Tamil Nadu and other parts to the eternal city of Kashi. \n\nThe theme of this year’s Sangamam, ‘Thirukkural Payilvom’ (Let us learn the Thirukkural), is particularly",
+    "url": "https://x.com/narendramodi/status/2126645730068906275",
+    "role": "politician",
+    "lang": "",
+    "scope": "country"
+   },
+   {
+    "id": "2126635125526200591",
+    "account": "PMOIndia",
+    "name": "PMO India",
+    "date": "2026-11-28",
+    "time": "12:11",
+    "text": "Deeply disturbed to learn about the loss of lives in a mishap in Pauri Garhwal district of Uttarakhand. I extend my condolences to those who have lost their loved ones. Praying for the speedy recovery of the injured.\n\nAn ex-gratia of Rs. 2 lakh from PMNRF would be given to the",
+    "url": "https://x.com/PMOIndia/status/2126635125526200591",
+    "role": "politician",
+    "lang": "",
+    "scope": "country"
+   },
+   {
+    "id": "2126605826446217516",
+    "account": "DrSJaishankar",
+    "name": "Dr. S. Jaishankar",
+    "date": "2026-11-28",
+    "time": "10:15",
+    "text": "Under the leadership of PM @narendramodi ji, the Union Cabinet has taken a historic step to ensure women’s reservation in Lok Sabha &amp; assemblies.\n\nIt will enhance the representation of women in politics, besides ensuring a proportionate increase in the representation of all https://t.co/gNKG8ehFEn",
+    "url": "https://x.com/DrSJaishankar/status/2126605826446217516",
+    "role": "politician",
+    "lang": "",
+    "scope": "country"
+   },
+   {
+    "id": "2126604712594276705",
+    "account": "DrSJaishankar",
+    "name": "Dr. S. Jaishankar",
+    "date": "2026-11-28",
+    "time": "10:10",
+    "text": "Today, together with FM Lars Løkke Rasmussen @larsloekke of Denmark, witnessed the exchange of MOUs on Cultural Exchange Programme; Skill Development, Vocational Education &amp; Entrepreneurship, and between India’s International Financial Services Centres Authority &amp; Danish https://t.co/fR7kzAXiDV",
+    "url": "https://x.com/DrSJaishankar/status/2126604712594276705",
+    "role": "politician",
+    "lang": "",
+    "scope": "country"
+   },
+   {
+    "id": "2126602296989765870",
+    "account": "DrSJaishankar",
+    "name": "Dr. S. Jaishankar",
+    "date": "2026-11-28",
+    "time": "10:01",
+    "text": "Co-chaired a productive Joint Commission Meeting with FM Lars Løkke Rasmussen @larsloekke of Denmark.\n\nReviewed India-Denmark Green Strategic Partnership in water, shipping and renewable energy. Also assessed our cooperation on food processing, health, education &amp; skilling, P2P, https://t.co/IeYsGbhmah",
+    "url": "https://x.com/DrSJaishankar/status/2126602296989765870",
+    "role": "politician",
+    "lang": "",
+    "scope": "country"
+   },
+   {
+    "id": "2126577667831124014",
+    "account": "narendramodi",
+    "name": "Narendra Modi",
+    "date": "2026-11-28",
+    "time": "08:23",
+    "text": "We had made a promise to our Nari Shakti and we remain committed to fulfilling it... https://t.co/ZT3TK71Psh",
+    "url": "https://x.com/narendramodi/status/2126577667831124014",
+    "role": "politician",
+    "lang": "",
+    "scope": "country"
    }
   ],
   "morocco": [
@@ -14171,6 +14363,30 @@
     "lang": "en",
     "role": "tv",
     "scope": "tv"
+   },
+   {
+    "id": "2126673531630989347",
+    "account": "DiazCanelB",
+    "name": "Miguel Díaz-Canel Bermúdez",
+    "date": "2026-11-28",
+    "time": "14:44",
+    "text": "Con emoción escuché a jóvenes del sector de la Salud recordar el 27 de noviembre de 1871 y contar sus experiencias en los días difíciles que vive la Patria. Ellos son la continuidad de aquellos dignos estudiantes de Medicina. \n\nNos sentimos muy orgullosos de los jóvenes cubanos. https://t.co/MSVSIf0MPb",
+    "url": "https://x.com/DiazCanelB/status/2126673531630989347",
+    "role": "politician",
+    "lang": "",
+    "scope": "country"
+   },
+   {
+    "id": "2126662115742343373",
+    "account": "PresidenciaCuba",
+    "name": "Presidencia Cuba 🇨🇺",
+    "date": "2026-11-28",
+    "time": "13:58",
+    "text": "🇨🇺| Los estudiantes de hoy son como los de aquel 27 de noviembre: honorables.\n\nEmotivo encuentro entre el Presidente @DiazCanelB y un grupo de jóvenes del sector de la Salud, para reflexionar en torno al 27 de noviembre de 1871.\n\n🔗| https://t.co/KuimJ1z1rK https://t.co/RbYDNjaT2l",
+    "url": "https://x.com/PresidenciaCuba/status/2126662115742343373",
+    "role": "politician",
+    "lang": "",
+    "scope": "country"
    }
   ]
  }
