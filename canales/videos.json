@@ -1,81 +1,130 @@
 {
  "china": [
   {
-   "id": "G2XQYxyY710",
-   "title": "La Comisión Europea sospecha de hackers respaldados por China en un ciberataque en curso",
-   "channel": "euronews (en español)",
-   "date": "2026-11-23",
-   "lang": "es"
-  },
-  {
-   "id": "-ruhBHtd_b8",
-   "title": "La Comisión Europea sospecha de hackers respaldados por China en un ciberataque en curso",
-   "channel": "euronews (en español)",
-   "date": "2026-11-23",
-   "lang": "es"
-  },
-  {
-   "id": "p0VkwJDpTlw",
-   "title": "'A war of unmanned machines, AI and total transparency of the battlefield' • FRANCE 24 English",
-   "channel": "FRANCE 24",
-   "date": "2026-11-23",
-   "lang": "en"
-  },
-  {
-   "id": "sx3HYeE6bLM",
-   "title": "Exclusive: China-backed hackers suspected behind ongoing EU Commission cyberattack",
-   "channel": "euronews",
-   "date": "2026-11-23",
-   "lang": "en"
-  },
-  {
-   "id": "1ftf8xyIQdg",
-   "title": "Exclusive: China-backed hackers suspected behind ongoing EU Commission cyberattack",
-   "channel": "euronews",
-   "date": "2026-11-23",
-   "lang": "en"
-  },
-  {
-   "id": "vLNU1B0oCL8",
-   "title": "How do restricted Nvidia chips make it into China?",
-   "channel": "CNN",
-   "date": "2026-11-22",
-   "lang": "en"
-  },
-  {
-   "id": "U9Vkj-H5OJQ",
-   "title": "EE. UU., China y Rusia: ¿guerra híbrida en medio de llamados de paz? • FRANCE 24 Español",
+   "id": "VAQ20ybJOBQ",
+   "title": "Taiwán vota en elecciones locales marcadas por la presión de China • FRANCE 24 Español",
    "channel": "FRANCE 24 Español",
-   "date": "2026-11-21",
+   "date": "2026-11-28",
    "lang": "es"
   },
   {
-   "id": "CL77AWeihNg",
-   "title": "Russian nuclear briefcase follows Putin to China",
-   "channel": "Reuters",
-   "date": "2026-11-19",
+   "id": "SM11qr1tptQ",
+   "title": "Taiwan holds elections to choose mayors and other local leaders as China looks on",
+   "channel": "Associated Press",
+   "date": "2026-11-28",
    "lang": "en"
   },
   {
-   "id": "rJnSZRqVcxg",
-   "title": "Trump, Putin and Xi make history with meeting in China | Reuters World News",
+   "id": "KvCNQjzmoSI",
+   "title": "Taiwan holds elections to choose mayors and other local leaders • FRANCE 24 English",
+   "channel": "FRANCE 24 English",
+   "date": "2026-11-28",
+   "lang": "en"
+  },
+  {
+   "id": "whW2lDOZvIU",
+   "title": "Taiwan awaits local election results as China watches • FRANCE 24 English",
+   "channel": "FRANCE 24 English",
+   "date": "2026-11-28",
+   "lang": "en"
+  },
+  {
+   "id": "eFhljvQvbmM",
+   "title": "This Taiwanese comedian mocked Xi Jinping. Then came the threats | DW News",
+   "channel": "DW News",
+   "date": "2026-11-28",
+   "lang": "en"
+  },
+  {
+   "id": "-3iriaqazbo",
+   "title": "Why China is watching Taiwan's elections so closely | DW News",
+   "channel": "DW News",
+   "date": "2026-11-27",
+   "lang": "en"
+  },
+  {
+   "id": "dyjWVT4g6a8",
+   "title": "Donaldt Trump on China: We spy on them, too.",
+   "channel": "euronews",
+   "date": "2026-11-27",
+   "lang": "en"
+  },
+  {
+   "id": "wctExblHCjY",
+   "title": "I followed Putin to China for a historic summit | BBC News",
+   "channel": "BBC News",
+   "date": "2026-11-27",
+   "lang": "en"
+  },
+  {
+   "id": "vYX_MnWSNoE",
+   "title": "Taiwan comedian stands up despite Beijing attack | DW News",
+   "channel": "DW News",
+   "date": "2026-11-26",
+   "lang": "en"
+  },
+  {
+   "id": "Eew4gQS6xtc",
+   "title": "EE. UU. reaviva la guerra comercial: Brasil y China, en la mira de nuevos aranceles • FRANCE 24",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-11-26",
+   "lang": "es"
+  },
+  {
+   "id": "FlM-DV10zdY",
+   "title": "Trump targets China & EU with new tariffs; will he restart the trade war?",
+   "channel": "CNN",
+   "date": "2026-11-26",
+   "lang": "en"
+  },
+  {
+   "id": "DU3ywN0mTHU",
+   "title": "Hong Kong marks one year since deadly tower fire",
    "channel": "Reuters",
-   "date": "2026-11-19",
+   "date": "2026-11-26",
    "lang": "en"
   }
  ],
  "india": [
   {
-   "id": "zuXXYar0SBc",
-   "title": "Nepal's pivot to India | DW News",
-   "channel": "DW News",
-   "date": "2026-11-23",
+   "id": "2Ytky3ey8lI",
+   "title": "Why is India so afraid of Pakistan's new Netflix series? • FRANCE 24 English",
+   "channel": "FRANCE 24 English",
+   "date": "2026-11-27",
    "lang": "en"
   },
   {
-   "id": "iy2miWp57XE",
-   "title": "'Unsafe' Bisleri bottled water sample prompts India to check all brands",
-   "channel": "Reuters",
+   "id": "t4DAGHlbn2Y",
+   "title": "Sur Netflix Inde, une série pakistanaise interdit par le gouvernement Modi • FRANCE 24",
+   "channel": "FRANCE 24",
+   "date": "2026-11-27",
+   "lang": "fr"
+  },
+  {
+   "id": "eUVFBJQyAHg",
+   "title": "The Indian wedding that had 400,000 guests",
+   "channel": "CNN",
+   "date": "2026-11-27",
+   "lang": "en"
+  },
+  {
+   "id": "cuV0wxDkVcU",
+   "title": "Amid Tensions in India, Sikhs and Hindus are building mosques for Muslims | DW News",
+   "channel": "DW News",
+   "date": "2026-11-26",
+   "lang": "en"
+  },
+  {
+   "id": "CFlD7aNekKU",
+   "title": "China, EU and India among trading partners targeted by the new US tariffs | DW News",
+   "channel": "DW News",
+   "date": "2026-11-25",
+   "lang": "en"
+  },
+  {
+   "id": "zuXXYar0SBc",
+   "title": "Nepal's pivot to India | DW News",
+   "channel": "DW News",
    "date": "2026-11-23",
    "lang": "en"
   },
@@ -99,88 +148,88 @@
    "channel": "DW Español",
    "date": "2026-11-21",
    "lang": "es"
-  },
-  {
-   "id": "ZDZoZzN-1ms",
-   "title": "What we learned from William and Kate's visit to India. #BBCNews",
-   "channel": "BBC News",
-   "date": "2026-11-19",
-   "lang": "en"
-  },
-  {
-   "id": "NljbnyhvcSo",
-   "title": "India has a rice problem: it's growing too much of the stuff",
-   "channel": "Reuters",
-   "date": "2026-11-18",
-   "lang": "en"
-  },
-  {
-   "id": "cOLounJNUgw",
-   "title": "Delhi air as harmful as smoking 20 cigarettes a day",
-   "channel": "Reuters",
-   "date": "2026-11-09",
-   "lang": "en"
   }
  ],
  "morocco": [
+  {
+   "id": "H2WY6HBVaDg",
+   "title": "Maroc : retour sur le succès du jardin Majorelle à Marrakech • FRANCE 24",
+   "channel": "FRANCE 24",
+   "date": "2026-11-27",
+   "lang": "fr"
+  },
+  {
+   "id": "tojr5Y_SGW4",
+   "title": "Senegal reinstated as AFCON champions as Morocco vows to fight on",
+   "channel": "euronews",
+   "date": "2026-11-24",
+   "lang": "en"
+  },
+  {
+   "id": "Um8Wvmb-KLs",
+   "title": "Senegal regain AFCON title on appeal at Morocco's expense • FRANCE 24 English",
+   "channel": "FRANCE 24 English",
+   "date": "2026-11-24",
+   "lang": "en"
+  },
+  {
+   "id": "cLx1A9TPNb4",
+   "title": "CAN-2025 : devant le TAS, le Sénégal récupère son titre aux dépens du Maroc • FRANCE 24",
+   "channel": "FRANCE 24",
+   "date": "2026-11-24",
+   "lang": "fr"
+  },
+  {
+   "id": "onIiprD3Zt0",
+   "title": "CAN 2025 : le TAS va trancher entre le Sénégal et le Maroc • FRANCE 24",
+   "channel": "FRANCE 24",
+   "date": "2026-11-24",
+   "lang": "fr"
+  },
+  {
+   "id": "YxPLEdnbLDU",
+   "title": "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes",
+   "channel": "euronews (en français)",
+   "date": "2026-11-22",
+   "lang": "fr"
+  },
+  {
+   "id": "WwJFHSPbmUE",
+   "title": "Marruecos: un parque de esculturas surrealistas pone el mundo del revés",
+   "channel": "euronews (en español)",
+   "date": "2026-11-22",
+   "lang": "es"
+  },
   {
    "id": "9TV7uyC3OtE",
    "title": "Classement Fifa : la France termine l'année sur le podium, le Maroc dans le top 5 • FRANCE 24",
    "channel": "FRANCE 24",
    "date": "2026-11-19",
-   "lang": "en"
-  },
-  {
-   "id": "W0SHyWsjz6g",
-   "title": "JOJ Dakar 2026 : Ghali Bougja, un jeune cavalier marocain prêt à relever le défi • FRANCE 24",
-   "channel": "FRANCE 24",
-   "date": "2026-11-12",
    "lang": "fr"
-  },
-  {
-   "id": "gY3vBkbXiIE",
-   "title": "El desalojo del puerto de Ceuta acelera los retornos a Marruecos",
-   "channel": "euronews (en español)",
-   "date": "2026-11-10",
-   "lang": "es"
-  },
-  {
-   "id": "rdANsCrKkac",
-   "title": "What Morocco's first female premier means for the Arab world | DW News",
-   "channel": "DW News",
-   "date": "2026-09-30",
-   "lang": "en"
-  },
-  {
-   "id": "ESuswUmhiSw",
-   "title": "Marruecos hace historia: Fatima Mansouri será la primera mujer en asumir como jefa de Gobierno",
-   "channel": "DW Español",
-   "date": "2026-09-30",
-   "lang": "es"
-  },
-  {
-   "id": "KkCNeygybn8",
-   "title": "Morocco's King Mohammed VI appoints Fatima Mansouri as the country's first female prime minister",
-   "channel": "euronews",
-   "date": "2026-09-30",
-   "lang": "en"
-  },
-  {
-   "id": "whr0jHBHIx4",
-   "title": "Morocco votes for a new parliament after Gen Z protests and migration crisis",
-   "channel": "Associated Press",
-   "date": "2026-09-23",
-   "lang": "en"
-  },
-  {
-   "id": "29S-0SqjHcQ",
-   "title": "¿Cuál es el panorama en Marruecos en las elecciones legislativas?",
-   "channel": "FRANCE 24 Español",
-   "date": "2026-09-23",
-   "lang": "es"
   }
  ],
  "cuba": [
+  {
+   "id": "WZKo4oyHodo",
+   "title": "Cuban government holds memorial for the 10th anniversary of the death of Fidel Castro",
+   "channel": "Associated Press",
+   "date": "2026-11-27",
+   "lang": "en"
+  },
+  {
+   "id": "mDlbPltbRFw",
+   "title": "Cuba marks 10 years since Fidel Castro's death",
+   "channel": "Reuters",
+   "date": "2026-11-27",
+   "lang": "en"
+  },
+  {
+   "id": "_-Cbf9EQEJ0",
+   "title": "La OMS ofrece ayuda a Cuba frente a la crisis de salud pública",
+   "channel": "DW Español",
+   "date": "2026-11-24",
+   "lang": "es"
+  },
   {
    "id": "jr0HsN6DyTs",
    "title": "Building collapses in Cuba create national emergency amid deepening economic crisis",

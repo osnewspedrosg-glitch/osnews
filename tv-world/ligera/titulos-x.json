@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-28T08:06:03+01:00",
+ "fetched_at": "2026-11-28T16:05:38+01:00",
  "timezone": "Europe/Madrid",
  "method": "x.search_posts_all, cuentas oficiales, desde 2026-10-01T00:00:00Z, -is:retweet -is:reply",
  "accounts": [
@@ -3220,6 +3220,24 @@
     "lang": "es",
     "role": "tv",
     "scope": "tv"
+   },
+   {
+    "id": "2126690073848750567",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-28",
+    "time": "15:50",
+    "text": "Chinese shoppers are warming up to budget puffer jackets. As concerns over wages, jobs and the economy weigh on spending, affordable coats priced under $70 are selling out fast, while brands charging hundreds of dollars face growing pressure https://t.co/RsaKl5VKfi https://t.co/02STgnSQ4K",
+    "url": "https://x.com/Reuters/status/2126690073848750567"
+   },
+   {
+    "id": "2126627601468833855",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-11-28",
+    "time": "11:41",
+    "text": "Cierran los colegios electorales en Taiwán\n\nEl país inicia el escrutinio de unos comicios locales especialmente ajustados en Taipéi, entre denuncias por supuestas injerencias de China, que podrían adelantar indicios del futuro político del país (lgc)\n\nhttps://t.co/bWaUPUhLLy",
+    "url": "https://x.com/dw_espanol/status/2126627601468833855"
    }
   ],
   "india": [
@@ -5001,6 +5019,78 @@
     "lang": "",
     "role": "tv",
     "scope": "tv"
+   },
+   {
+    "id": "2126680043459874888",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-28",
+    "time": "15:10",
+    "text": "Weather, supply uncertainties may accelerate India inflation, report says https://t.co/fxRhQIRkSt",
+    "url": "https://x.com/Reuters/status/2126680043459874888"
+   },
+   {
+    "id": "2126671230275035622",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-28",
+    "time": "14:35",
+    "text": "India fumble chances as New Zealand finish day two on top in Christchurch https://t.co/txmis7pguR",
+    "url": "https://x.com/Reuters/status/2126671230275035622"
+   },
+   {
+    "id": "2126652369978941833",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-28",
+    "time": "13:20",
+    "text": "Indian police disperse protest outside Meta offices with water cannon https://t.co/V8bgK29VRU",
+    "url": "https://x.com/Reuters/status/2126652369978941833"
+   },
+   {
+    "id": "2126628457471766960",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-28",
+    "time": "11:45",
+    "text": "India 59 for three in reply to New Zealand's 356 at tea in second test https://t.co/TVbykjJATz",
+    "url": "https://x.com/Reuters/status/2126628457471766960"
+   },
+   {
+    "id": "2126624683323687273",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-28",
+    "time": "11:30",
+    "text": "New Zealand bowled out for 356 in second test v India https://t.co/XWiACdKylh",
+    "url": "https://x.com/Reuters/status/2126624683323687273"
+   },
+   {
+    "id": "2126607070438859221",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-28",
+    "time": "10:20",
+    "text": "India fumble chances as New Zealand finish day two on top in Christchurch https://t.co/0t5sKUZib0",
+    "url": "https://x.com/Reuters/status/2126607070438859221"
+   },
+   {
+    "id": "2126604547023937657",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-28",
+    "time": "10:10",
+    "text": "Weather, supply uncertainties may accelerate India inflation, report says https://t.co/vMfU9cU1mE",
+    "url": "https://x.com/Reuters/status/2126604547023937657"
+   },
+   {
+    "id": "2126589442764775920",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-28",
+    "time": "09:10",
+    "text": "New Zealand 330 for eight at lunch in second test v India https://t.co/93BaWHMhiE",
+    "url": "https://x.com/Reuters/status/2126589442764775920"
    }
   ],
   "morocco": [
@@ -5543,6 +5633,51 @@
     "lang": "en",
     "role": "tv",
     "scope": "tv"
+   },
+   {
+    "id": "2125477274069664040",
+    "account": "France24_fr",
+    "name": "FRANCE 24 Français",
+    "date": "2026-11-25",
+    "time": "07:30",
+    "text": "Sports - CAN 2025 : le Sénégal déclaré vainqueur par le TAS, le Maroc conteste\n➡️ https://t.co/zzOAGieUCq https://t.co/d0TRFLsTqn",
+    "url": "https://x.com/France24_fr/status/2125477274069664040"
+   },
+   {
+    "id": "2125475192445014339",
+    "account": "FRANCE24",
+    "name": "FRANCE 24",
+    "date": "2026-11-25",
+    "time": "07:22",
+    "text": "Sports - 2025 AFCON: CAS gives title to Senegal as Morocco vows to challenge verdict\n➡️ https://t.co/odxRotqO0h https://t.co/kajN3gNMfq",
+    "url": "https://x.com/FRANCE24/status/2125475192445014339"
+   },
+   {
+    "id": "2125372675715428437",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-25",
+    "time": "00:35",
+    "text": "Senegal reinstated as 2025 African champions, Morocco to contest decision https://t.co/glnpi53udz",
+    "url": "https://x.com/Reuters/status/2125372675715428437"
+   },
+   {
+    "id": "2125329899460178037",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-24",
+    "time": "21:45",
+    "text": "Moroccan federation reports incident to CAS during Senegal AFCON appeal, source says https://t.co/WSmz1odGRH",
+    "url": "https://x.com/Reuters/status/2125329899460178037"
+   },
+   {
+    "id": "2125201640059764815",
+    "account": "France24_fr",
+    "name": "FRANCE 24 Français",
+    "date": "2026-11-24",
+    "time": "13:15",
+    "text": "⚽ La finale de la #CAN2025 va enfin connaître son dénouement, mardi 24 novembre.\n\nLe Tribunal arbitral du sport va rendre son verdict sur le litige opposant le #Sénégal, vainqueur sur le terrain, et le #Maroc, vainqueur sur tapis vert, et ainsi officialiser le nom du champion. https://t.co/GFOUMaOVQV",
+    "url": "https://x.com/France24_fr/status/2125201640059764815"
    }
   ],
   "cuba": [
