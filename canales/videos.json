@@ -9,7 +9,7 @@
   },
   {
    "id": "SM11qr1tptQ",
-   "title": "Taiwan holds elections to choose mayors and other local leaders as China looks on",
+   "title": "Taiwan's president votes in elections closely watched by China",
    "channel": "Associated Press",
    "date": "2026-11-28",
    "lang": "en"
@@ -36,8 +36,43 @@
    "lang": "en"
   },
   {
+   "id": "dFX4NylFRq4",
+   "title": "Élections locales à Taïwan, bataille serrée pour la mairie de Taipei • FRANCE 24",
+   "channel": "FRANCE 24",
+   "date": "2026-11-28",
+   "lang": "fr"
+  },
+  {
+   "id": "hHpJN_gpzdc",
+   "title": "Hong Kong’s high-rise fire killed 168. Their families want justice | BBC News",
+   "channel": "BBC News",
+   "date": "2026-11-28",
+   "lang": "en"
+  },
+  {
+   "id": "rF1OVMP9584",
+   "title": "What Taiwan's local election results mean for China ties | DW News",
+   "channel": "DW News",
+   "date": "2026-11-28",
+   "lang": "en"
+  },
+  {
+   "id": "81k42zVH0O4",
+   "title": "Taiwan's ruling party makes nationwide gains while opposition holds Taipei",
+   "channel": "Reuters",
+   "date": "2026-11-28",
+   "lang": "en"
+  },
+  {
+   "id": "cpZXkV5cQzc",
+   "title": "What cheap puffer jackets say about China's battered consumers",
+   "channel": "Reuters",
+   "date": "2026-11-28",
+   "lang": "en"
+  },
+  {
    "id": "-3iriaqazbo",
-   "title": "Why China is watching Taiwan's elections so closely | DW News",
+   "title": "Taiwan votes. China watches. Here's why it matters | DW News",
    "channel": "DW News",
    "date": "2026-11-27",
    "lang": "en"
@@ -47,41 +82,6 @@
    "title": "Donaldt Trump on China: We spy on them, too.",
    "channel": "euronews",
    "date": "2026-11-27",
-   "lang": "en"
-  },
-  {
-   "id": "wctExblHCjY",
-   "title": "I followed Putin to China for a historic summit | BBC News",
-   "channel": "BBC News",
-   "date": "2026-11-27",
-   "lang": "en"
-  },
-  {
-   "id": "vYX_MnWSNoE",
-   "title": "Taiwan comedian stands up despite Beijing attack | DW News",
-   "channel": "DW News",
-   "date": "2026-11-26",
-   "lang": "en"
-  },
-  {
-   "id": "Eew4gQS6xtc",
-   "title": "EE. UU. reaviva la guerra comercial: Brasil y China, en la mira de nuevos aranceles • FRANCE 24",
-   "channel": "FRANCE 24 Español",
-   "date": "2026-11-26",
-   "lang": "es"
-  },
-  {
-   "id": "FlM-DV10zdY",
-   "title": "Trump targets China & EU with new tariffs; will he restart the trade war?",
-   "channel": "CNN",
-   "date": "2026-11-26",
-   "lang": "en"
-  },
-  {
-   "id": "DU3ywN0mTHU",
-   "title": "Hong Kong marks one year since deadly tower fire",
-   "channel": "Reuters",
-   "date": "2026-11-26",
    "lang": "en"
   }
  ],
@@ -148,6 +148,20 @@
    "channel": "DW Español",
    "date": "2026-11-21",
    "lang": "es"
+  },
+  {
+   "id": "ZDZoZzN-1ms",
+   "title": "William and Kate meet Modi in New Delhi",
+   "channel": "BBC News",
+   "date": "2026-11-19",
+   "lang": "en"
+  },
+  {
+   "id": "8na7dNsPHcA",
+   "title": "Prince William and Kate play cricket with Tendulkar in India",
+   "channel": "Reuters",
+   "date": "2026-11-16",
+   "lang": "en"
   }
  ],
  "morocco": [
@@ -185,6 +199,13 @@
    "channel": "FRANCE 24",
    "date": "2026-11-24",
    "lang": "fr"
+  },
+  {
+   "id": "hYeCvxESM1k",
+   "title": "Así es el insólito parque de esculturas marroquí",
+   "channel": "euronews (en español)",
+   "date": "2026-11-23",
+   "lang": "es"
   },
   {
    "id": "YxPLEdnbLDU",

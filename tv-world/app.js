@@ -436,17 +436,17 @@
   const COUNTRY_NEWS = {
     china: [
       { id: "VAQ20ybJOBQ", title: "Taiwán vota en elecciones locales marcadas por la presión de China • FRANCE 24 Español", channel: "FRANCE 24 Español", date: "2026-11-28" },
-      { id: "SM11qr1tptQ", title: "Taiwan holds elections to choose mayors and other local leaders as China looks on", channel: "Associated Press", date: "2026-11-28" },
+      { id: "SM11qr1tptQ", title: "Taiwan's president votes in elections closely watched by China", channel: "Associated Press", date: "2026-11-28" },
       { id: "KvCNQjzmoSI", title: "Taiwan holds elections to choose mayors and other local leaders • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-11-28" },
       { id: "whW2lDOZvIU", title: "Taiwan awaits local election results as China watches • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-11-28" },
       { id: "eFhljvQvbmM", title: "This Taiwanese comedian mocked Xi Jinping. Then came the threats | DW News", channel: "DW News", date: "2026-11-28" },
-      { id: "-3iriaqazbo", title: "Why China is watching Taiwan's elections so closely | DW News", channel: "DW News", date: "2026-11-27" },
-      { id: "dyjWVT4g6a8", title: "Donaldt Trump on China: We spy on them, too.", channel: "euronews", date: "2026-11-27" },
-      { id: "wctExblHCjY", title: "I followed Putin to China for a historic summit | BBC News", channel: "BBC News", date: "2026-11-27" },
-      { id: "vYX_MnWSNoE", title: "Taiwan comedian stands up despite Beijing attack | DW News", channel: "DW News", date: "2026-11-26" },
-      { id: "Eew4gQS6xtc", title: "EE. UU. reaviva la guerra comercial: Brasil y China, en la mira de nuevos aranceles • FRANCE 24", channel: "FRANCE 24 Español", date: "2026-11-26" },
-      { id: "FlM-DV10zdY", title: "Trump targets China & EU with new tariffs; will he restart the trade war?", channel: "CNN", date: "2026-11-26" },
-      { id: "DU3ywN0mTHU", title: "Hong Kong marks one year since deadly tower fire", channel: "Reuters", date: "2026-11-26" }
+      { id: "dFX4NylFRq4", title: "Élections locales à Taïwan, bataille serrée pour la mairie de Taipei • FRANCE 24", channel: "FRANCE 24", date: "2026-11-28" },
+      { id: "hHpJN_gpzdc", title: "Hong Kong’s high-rise fire killed 168. Their families want justice | BBC News", channel: "BBC News", date: "2026-11-28" },
+      { id: "rF1OVMP9584", title: "What Taiwan's local election results mean for China ties | DW News", channel: "DW News", date: "2026-11-28" },
+      { id: "81k42zVH0O4", title: "Taiwan's ruling party makes nationwide gains while opposition holds Taipei", channel: "Reuters", date: "2026-11-28" },
+      { id: "cpZXkV5cQzc", title: "What cheap puffer jackets say about China's battered consumers", channel: "Reuters", date: "2026-11-28" },
+      { id: "-3iriaqazbo", title: "Taiwan votes. China watches. Here's why it matters | DW News", channel: "DW News", date: "2026-11-27" },
+      { id: "dyjWVT4g6a8", title: "Donaldt Trump on China: We spy on them, too.", channel: "euronews", date: "2026-11-27" }
     ],
     india: [
       { id: "2Ytky3ey8lI", title: "Why is India so afraid of Pakistan's new Netflix series? • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-11-27" },
@@ -457,7 +457,9 @@
       { id: "zuXXYar0SBc", title: "Nepal's pivot to India | DW News", channel: "DW News", date: "2026-11-23" },
       { id: "BGxVljhvdM0", title: "Protesters storm Meta office building in India", channel: "CNN", date: "2026-11-22" },
       { id: "1MQ0WnDAKls", title: "Indian man jailed for over 19 years for failed plot to kill Sikh leader | DW News", channel: "DW News", date: "2026-11-21" },
-      { id: "DOJyP7h17as", title: "Cómo India abrió su sector espacial y desató una ola de startups", channel: "DW Español", date: "2026-11-21" }
+      { id: "DOJyP7h17as", title: "Cómo India abrió su sector espacial y desató una ola de startups", channel: "DW Español", date: "2026-11-21" },
+      { id: "ZDZoZzN-1ms", title: "William and Kate meet Modi in New Delhi", channel: "BBC News", date: "2026-11-19" },
+      { id: "8na7dNsPHcA", title: "Prince William and Kate play cricket with Tendulkar in India", channel: "Reuters", date: "2026-11-16" }
     ],
     morocco: [
       { id: "H2WY6HBVaDg", title: "Maroc : retour sur le succès du jardin Majorelle à Marrakech • FRANCE 24", channel: "FRANCE 24", date: "2026-11-27" },
@@ -465,6 +467,7 @@
       { id: "Um8Wvmb-KLs", title: "Senegal regain AFCON title on appeal at Morocco's expense • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-11-24" },
       { id: "cLx1A9TPNb4", title: "CAN-2025 : devant le TAS, le Sénégal récupère son titre aux dépens du Maroc • FRANCE 24", channel: "FRANCE 24", date: "2026-11-24" },
       { id: "onIiprD3Zt0", title: "CAN 2025 : le TAS va trancher entre le Sénégal et le Maroc • FRANCE 24", channel: "FRANCE 24", date: "2026-11-24" },
+      { id: "hYeCvxESM1k", title: "Así es el insólito parque de esculturas marroquí", channel: "euronews (en español)", date: "2026-11-23" },
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" },
       { id: "WwJFHSPbmUE", title: "Marruecos: un parque de esculturas surrealistas pone el mundo del revés", channel: "euronews (en español)", date: "2026-11-22" },
       { id: "9TV7uyC3OtE", title: "Classement Fifa : la France termine l'année sur le podium, le Maroc dans le top 5 • FRANCE 24", channel: "FRANCE 24", date: "2026-11-19" }
