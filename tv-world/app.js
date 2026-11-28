@@ -435,16 +435,18 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
     china: [
+      { id: "VAQ20ybJOBQ", title: "Taiwán vota en elecciones locales marcadas por la presión de China • FRANCE 24 Español", channel: "FRANCE 24 Español", date: "2026-11-28" },
+      { id: "SM11qr1tptQ", title: "Taiwan holds elections to choose mayors and other local leaders as China looks on", channel: "Associated Press", date: "2026-11-28" },
+      { id: "KvCNQjzmoSI", title: "Taiwan holds elections to choose mayors and other local leaders • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-11-28" },
+      { id: "whW2lDOZvIU", title: "Taiwan awaits local election results as China watches • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-11-28" },
+      { id: "eFhljvQvbmM", title: "This Taiwanese comedian mocked Xi Jinping. Then came the threats | DW News", channel: "DW News", date: "2026-11-28" },
       { id: "-3iriaqazbo", title: "Why China is watching Taiwan's elections so closely | DW News", channel: "DW News", date: "2026-11-27" },
       { id: "dyjWVT4g6a8", title: "Donaldt Trump on China: We spy on them, too.", channel: "euronews", date: "2026-11-27" },
       { id: "wctExblHCjY", title: "I followed Putin to China for a historic summit | BBC News", channel: "BBC News", date: "2026-11-27" },
       { id: "vYX_MnWSNoE", title: "Taiwan comedian stands up despite Beijing attack | DW News", channel: "DW News", date: "2026-11-26" },
       { id: "Eew4gQS6xtc", title: "EE. UU. reaviva la guerra comercial: Brasil y China, en la mira de nuevos aranceles • FRANCE 24", channel: "FRANCE 24 Español", date: "2026-11-26" },
       { id: "FlM-DV10zdY", title: "Trump targets China & EU with new tariffs; will he restart the trade war?", channel: "CNN", date: "2026-11-26" },
-      { id: "DU3ywN0mTHU", title: "Hong Kong marks one year since deadly tower fire", channel: "Reuters", date: "2026-11-26" },
-      { id: "7rTBsjlsDqM", title: "China and Japan hit back at Trump's new tariff plans", channel: "Associated Press", date: "2026-11-26" },
-      { id: "Teqk1UETpDI", title: "US to hike tariffs on China, EU, APAC; Beijing condemns trade wars • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-11-26" },
-      { id: "O8m3BGTlL-U", title: "🟢 Trump golpeará a China, la UE y otros doce socios con nuevas tarifas comerciales", channel: "DW Español", date: "2026-11-25" }
+      { id: "DU3ywN0mTHU", title: "Hong Kong marks one year since deadly tower fire", channel: "Reuters", date: "2026-11-26" }
     ],
     india: [
       { id: "2Ytky3ey8lI", title: "Why is India so afraid of Pakistan's new Netflix series? • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-11-27" },
@@ -465,9 +467,10 @@
       { id: "onIiprD3Zt0", title: "CAN 2025 : le TAS va trancher entre le Sénégal et le Maroc • FRANCE 24", channel: "FRANCE 24", date: "2026-11-24" },
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" },
       { id: "WwJFHSPbmUE", title: "Marruecos: un parque de esculturas surrealistas pone el mundo del revés", channel: "euronews (en español)", date: "2026-11-22" },
-      { id: "9TV7uyC3OtE", title: "Classement Fifa : la France termine l'année sur le podium, le Maroc dans le top 5 • FRANCE 24", channel: "FRANCE 24", date: "2026-11-19" },
+      { id: "9TV7uyC3OtE", title: "Classement Fifa : la France termine l'année sur le podium, le Maroc dans le top 5 • FRANCE 24", channel: "FRANCE 24", date: "2026-11-19" }
     ],
     cuba: [
+      { id: "WZKo4oyHodo", title: "Cuban government holds memorial for the 10th anniversary of the death of Fidel Castro", channel: "Associated Press", date: "2026-11-27" },
       { id: "mDlbPltbRFw", title: "Cuba marks 10 years since Fidel Castro's death", channel: "Reuters", date: "2026-11-27" },
       { id: "_-Cbf9EQEJ0", title: "La OMS ofrece ayuda a Cuba frente a la crisis de salud pública", channel: "DW Español", date: "2026-11-24" },
       { id: "jr0HsN6DyTs", title: "Building collapses in Cuba create national emergency amid deepening economic crisis", channel: "NBC News", date: "2026-11-11" },
