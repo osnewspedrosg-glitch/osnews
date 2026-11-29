@@ -435,6 +435,10 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
     china: [
+      { id: "mWo47Xe0PdA", title: "Journalist discusses war, Trump, China, Putin & where he still sees hope", channel: "CNN", date: "2026-11-29" },
+      { id: "mi98vc_5178", title: "Why did Nvidia chips turn up in China? The discourse begins", channel: "CNN", date: "2026-11-29" },
+      { id: "bFeOG7gviCs", title: "Qué riesgos estratégicos podría suponer China para Rusia a largo plazo", channel: "DW Español", date: "2026-11-29" },
+      { id: "9zYTzE4vfgk", title: "Qué riesgos estratégicos podría suponer China para Rusia a largo plazo", channel: "DW Español", date: "2026-11-29" },
       { id: "VAQ20ybJOBQ", title: "Taiwán vota en elecciones locales marcadas por la presión de China • FRANCE 24 Español", channel: "FRANCE 24 Español", date: "2026-11-28" },
       { id: "SM11qr1tptQ", title: "Taiwan's president votes in elections closely watched by China", channel: "Associated Press", date: "2026-11-28" },
       { id: "KvCNQjzmoSI", title: "Taiwan holds elections to choose mayors and other local leaders • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-11-28" },
@@ -444,14 +448,12 @@
       { id: "hHpJN_gpzdc", title: "Hong Kong’s high-rise fire killed 168. Their families want justice | BBC News", channel: "BBC News", date: "2026-11-28" },
       { id: "rF1OVMP9584", title: "What Taiwan's local election results mean for China ties | DW News", channel: "DW News", date: "2026-11-28" },
       { id: "81k42zVH0O4", title: "Taiwan's ruling party makes nationwide gains while opposition holds Taipei", channel: "Reuters", date: "2026-11-28" },
-      { id: "cpZXkV5cQzc", title: "What cheap puffer jackets say about China's battered consumers", channel: "Reuters", date: "2026-11-28" },
-      { id: "-3iriaqazbo", title: "Taiwan votes. China watches. Here's why it matters | DW News", channel: "DW News", date: "2026-11-27" },
-      { id: "dyjWVT4g6a8", title: "Donaldt Trump on China: We spy on them, too.", channel: "euronews", date: "2026-11-27" }
+      { id: "cpZXkV5cQzc", title: "What cheap puffer jackets say about China's battered consumers", channel: "Reuters", date: "2026-11-28" }
     ],
     india: [
-      { id: "m7k_6bzysN0", title: "Why India is making trade deals with everyone | DW News", channel: "DW News", date: "2026-11-29" },
-      { id: "HJuDFRAvv0Q", title: "The world is betting on India | DW News", channel: "DW News", date: "2026-11-29" },
       { id: "zHBq-qkUBGc", title: "Why everyone wants to do business with India | The Dip Podcast", channel: "DW News", date: "2026-11-29" },
+      { id: "HJuDFRAvv0Q", title: "The world is betting on India | DW News", channel: "DW News", date: "2026-11-29" },
+      { id: "m7k_6bzysN0", title: "Why India is making trade deals with everyone | DW News", channel: "DW News", date: "2026-11-29" },
       { id: "2Ytky3ey8lI", title: "Why is India so afraid of Pakistan's new Netflix series? • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-11-27" },
       { id: "t4DAGHlbn2Y", title: "Sur Netflix Inde, une série pakistanaise interdit par le gouvernement Modi • FRANCE 24", channel: "FRANCE 24", date: "2026-11-27" },
       { id: "eUVFBJQyAHg", title: "The Indian wedding that had 400,000 guests", channel: "CNN", date: "2026-11-27" },
