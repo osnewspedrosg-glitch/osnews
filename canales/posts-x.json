@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T00:19:36+01:00",
+ "fetched_at": "2026-11-29T08:03:48+01:00",
  "timezone": "Europe/Madrid",
  "method": "x.search_posts_all, official politician (government-verified) and official European/US TV-news accounts; start_time 2026-09-01T00:00:00Z (TV China/India/Morocco/Cuba from 2026-10-01T00:00:00Z); -is:retweet -is:reply; literal text only, country must appear in the post",
  "accounts": {
@@ -270,6 +270,66 @@
  },
  "countries": {
   "china": [
+   {
+    "id": "2126916610946433121",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-29",
+    "time": "06:50",
+    "text": "Philippines challenges Chinese vessel over 'illegal' survey off northern province https://t.co/5RfrBHS83b",
+    "url": "https://x.com/Reuters/status/2126916610946433121",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2126885384869056758",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-11-29",
+    "time": "04:46",
+    "text": "#China advierte que \"reunificación\" con #Taiwán es \"inevitable\"\n\nLas declaraciones chinas se realizan tras los comicios locales en Taiwán, en los que el partido gobernante PDP ganó 10 alcaldías. (mg)\n\nLea el artículo completo haciendo clic en la imagen \nhttps://t.co/EuWYpH57I1",
+    "url": "https://x.com/dw_espanol/status/2126885384869056758",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2126855749301080117",
+    "account": "BBCWorld",
+    "name": "BBC News (World)",
+    "date": "2026-11-29",
+    "time": "02:48",
+    "text": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty https://t.co/WVOZ3Pi7tF",
+    "url": "https://x.com/BBCWorld/status/2126855749301080117",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2126829075994136961",
+    "account": "MFA_China",
+    "name": "CHINA MFA Spokesperson 中国外交部发言人",
+    "date": "2026-11-29",
+    "time": "01:02",
+    "text": "How should China and the U.S. get along? A consensus was reached during the two leaders' meeting in September, which is to  build “a constructive China-U.S. relationship of strategic stability on the basis of respect, fairness, and reciprocity.” Shifts are taking place, not just https://t.co/z4x2sg6C32",
+    "url": "https://x.com/MFA_China/status/2126829075994136961",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2126820172753514670",
+    "account": "WhiteHouse",
+    "name": "The White House",
+    "date": "2026-11-29",
+    "time": "00:26",
+    "text": "Postcards from a historic trip to the Philippines and China. 🌏\n\nSecuring trade deals, advancing peace, and putting America First on the world stage. 🇺🇸 https://t.co/w9Ud8p0ia3",
+    "url": "https://x.com/WhiteHouse/status/2126820172753514670",
+    "lang": "",
+    "role": "politician",
+    "scope": "us_eu"
+   },
    {
     "id": "2126774379233345714",
     "account": "Reuters",
@@ -5793,6 +5853,186 @@
   ],
   "india": [
    {
+    "id": "2126920705313046557",
+    "account": "PMOIndia",
+    "name": "PMO India",
+    "date": "2026-11-29",
+    "time": "07:06",
+    "text": "The iconic portraits of the Sikh Gurus were created by renowned artist Sobha Singh Ji, whose 125th birth anniversary is being celebrated today.\n\n#MannKiBaat https://t.co/hSF8dOD3zu",
+    "url": "https://x.com/PMOIndia/status/2126920705313046557",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2126919755814838537",
+    "account": "PMOIndia",
+    "name": "PMO India",
+    "date": "2026-11-29",
+    "time": "07:02",
+    "text": "The spirit of Seva!\n\nThe Indian diaspora is contributing to community service around the world. Here is an inspiring effort from Canada.\n\n#MannKiBaat https://t.co/MOTH2fHi0Y",
+    "url": "https://x.com/PMOIndia/status/2126919755814838537",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2126918322034020636",
+    "account": "PMOIndia",
+    "name": "PMO India",
+    "date": "2026-11-29",
+    "time": "06:56",
+    "text": "A sweet blend of tradition and innovation is putting Indian chocolate on the world map!\n\n#MannKiBaat https://t.co/kPhTeGmQeN",
+    "url": "https://x.com/PMOIndia/status/2126918322034020636",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2126917761553301965",
+    "account": "PMOIndia",
+    "name": "PMO India",
+    "date": "2026-11-29",
+    "time": "06:54",
+    "text": "India's traditional art is winning hearts across the world! \n\nAfter recognition at the Venice Art Biennale, India is now set to host its own India Biennale. Beginning in Delhi this December, the celebration will showcase India's rich art, architecture and heritage.\n\n#MannKiBaat https://t.co/OWvTKbFOAi",
+    "url": "https://x.com/PMOIndia/status/2126917761553301965",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2126916403223781585",
+    "account": "PMOIndia",
+    "name": "PMO India",
+    "date": "2026-11-29",
+    "time": "06:49",
+    "text": "India's museums are making headlines globally!\n\n#MannKiBaat https://t.co/M4ZAeRSVb6",
+    "url": "https://x.com/PMOIndia/status/2126916403223781585",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2126915647875813714",
+    "account": "PMOIndia",
+    "name": "PMO India",
+    "date": "2026-11-29",
+    "time": "06:46",
+    "text": "Lost your mobile phone? Here's what you MUST DO!\n\nThe Sanchar Saathi app helps users track lost or stolen mobile phones, report suspected fraud calls and make the digital space safer.\n\n#MannKiBaat https://t.co/CHF6Jf5cgg",
+    "url": "https://x.com/PMOIndia/status/2126915647875813714",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2126914217995538927",
+    "account": "PMOIndia",
+    "name": "PMO India",
+    "date": "2026-11-29",
+    "time": "06:40",
+    "text": "Learning has no age limit!\n\n#MannKiBaat https://t.co/yHz86xSsiB",
+    "url": "https://x.com/PMOIndia/status/2126914217995538927",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2126913437142044848",
+    "account": "PMOIndia",
+    "name": "PMO India",
+    "date": "2026-11-29",
+    "time": "06:37",
+    "text": "In today's #MannKiBaat, PM @narendramodi spoke to a young man who overcame drug addiction and shared his journey and struggles. https://t.co/3a9wHo1Aid",
+    "url": "https://x.com/PMOIndia/status/2126913437142044848",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2126912793463136693",
+    "account": "PMOIndia",
+    "name": "PMO India",
+    "date": "2026-11-29",
+    "time": "06:35",
+    "text": "Many young people are inspiring others by overcoming drug addiction through determination and willpower.\n\n#MannKiBaat https://t.co/uxMg72vidv",
+    "url": "https://x.com/PMOIndia/status/2126912793463136693",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2126911523947765937",
+    "account": "PMOIndia",
+    "name": "PMO India",
+    "date": "2026-11-29",
+    "time": "06:29",
+    "text": "Today's #MannKiBaat brings inspiring efforts of people making a difference across India. Do hear! https://t.co/XVWNJaKgQm",
+    "url": "https://x.com/PMOIndia/status/2126911523947765937",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2126902611127443769",
+    "account": "MEAIndia",
+    "name": "Randhir Jaiswal",
+    "date": "2026-11-29",
+    "time": "05:54",
+    "text": "How well do you know India? 🇮🇳\n\nActor Jugal Hansraj invites you to participate in the Pravasi Bharatiya Divas special, Bharat Ko Janiye Quiz.\n\nTest your knowledge of India and stand a chance to win a 10-day immersive trip to India!\n\nPlay now on the BharatVerse app or at https://t.co/6HCeEH5Pwo",
+    "url": "https://x.com/MEAIndia/status/2126902611127443769",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2126885803238568281",
+    "account": "PMOIndia",
+    "name": "PMO India",
+    "date": "2026-11-29",
+    "time": "04:47",
+    "text": "#MannKiBaat at 11 AM today.\n\nDo tune in! https://t.co/u99CeBcA2X",
+    "url": "https://x.com/PMOIndia/status/2126885803238568281",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2126876893660221846",
+    "account": "PMOIndia",
+    "name": "PMO India",
+    "date": "2026-11-29",
+    "time": "04:12",
+    "text": "Distressed to learn about the tragic mishap in the Ramgarh district of Jharkhand. My condolences to the bereaved families in this hour of grief. May the injured recover at the earliest.\n\nAn ex-gratia of Rs. 2 lakh from PMNRF would be given to the next of kin of each of those who",
+    "url": "https://x.com/PMOIndia/status/2126876893660221846",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2126876340267725048",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-29",
+    "time": "04:10",
+    "text": "New Zealand 36-1 at tea, lead India by 146 runs in second test https://t.co/hejdBjFQIP",
+    "url": "https://x.com/Reuters/status/2126876340267725048",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2126875061793734923",
+    "account": "DrSJaishankar",
+    "name": "Dr. S. Jaishankar",
+    "date": "2026-11-29",
+    "time": "04:05",
+    "text": "Warm birthday greetings to my ministerial colleague Shri @JitinPrasada ji. \n\nWishing him the best of health, happiness and continued success in his service to the nation.",
+    "url": "https://x.com/DrSJaishankar/status/2126875061793734923",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
     "id": "2126775697184010437",
     "account": "Reuters",
     "name": "Reuters",
@@ -10847,6 +11087,18 @@
   ],
   "morocco": [
    {
+    "id": "2126934422154834023",
+    "account": "France24_fr",
+    "name": "FRANCE 24 Français",
+    "date": "2026-11-29",
+    "time": "08:00",
+    "text": "🇲🇦 À #Marrakech, le jardin Majorelle porte le nom du peintre français Jacques #Majorelle, passionné par le #Maroc et la botanique. Une oasis exotique parmi les sites les plus visités de la ville.\n\nRécit de Noémie Roche dans le #JTA ➡️ https://t.co/PCgpwvTOwm https://t.co/ERKvtRBCRS",
+    "url": "https://x.com/France24_fr/status/2126934422154834023",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2126417829595623435",
     "account": "MarocDiplomatie",
     "name": "Maroc Diplomatie 🇲🇦",
@@ -12216,6 +12468,30 @@
    }
   ],
   "cuba": [
+   {
+    "id": "2126833755327549581",
+    "account": "PresidenciaCuba",
+    "name": "Presidencia Cuba 🇨🇺",
+    "date": "2026-11-29",
+    "time": "01:20",
+    "text": "🇨🇺| Silvio Rodríguez: \"Acepto este honor no por mí sino por toda la trova cubana\"\n\n🗣️| Les compartimos las palabras de Silvio al recibir la Orden José Martí de manos del Presidente @DiazCanelB.\n\n🔗| https://t.co/PIJ38ZI0bp https://t.co/AJO6cCspzi",
+    "url": "https://x.com/PresidenciaCuba/status/2126833755327549581",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2126819029591744696",
+    "account": "DiazCanelB",
+    "name": "Miguel Díaz-Canel Bermúdez",
+    "date": "2026-11-29",
+    "time": "00:22",
+    "text": "Hoy el Instituto Central de Ciencias Pedagógicas cumple 50 años. Medio siglo cultivando saberes y sentimientos, poniendo la ciencia al servicio de la educación cubana. \n\nFelicitaciones a sus fundadores, a su directora Silvia Navarro, a sus investigadores y maestros. https://t.co/VHEG3LkKZF",
+    "url": "https://x.com/DiazCanelB/status/2126819029591744696",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
    {
     "id": "2126791263160524811",
     "account": "PresidenciaCuba",
