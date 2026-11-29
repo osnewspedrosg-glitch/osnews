@@ -449,6 +449,9 @@
       { id: "dyjWVT4g6a8", title: "Donaldt Trump on China: We spy on them, too.", channel: "euronews", date: "2026-11-27" }
     ],
     india: [
+      { id: "m7k_6bzysN0", title: "Why India is making trade deals with everyone | DW News", channel: "DW News", date: "2026-11-29" },
+      { id: "HJuDFRAvv0Q", title: "The world is betting on India | DW News", channel: "DW News", date: "2026-11-29" },
+      { id: "zHBq-qkUBGc", title: "Why everyone wants to do business with India | The Dip Podcast", channel: "DW News", date: "2026-11-29" },
       { id: "2Ytky3ey8lI", title: "Why is India so afraid of Pakistan's new Netflix series? • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-11-27" },
       { id: "t4DAGHlbn2Y", title: "Sur Netflix Inde, une série pakistanaise interdit par le gouvernement Modi • FRANCE 24", channel: "FRANCE 24", date: "2026-11-27" },
       { id: "eUVFBJQyAHg", title: "The Indian wedding that had 400,000 guests", channel: "CNN", date: "2026-11-27" },
