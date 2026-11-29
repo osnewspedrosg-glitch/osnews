@@ -1,0 +1,32 @@
+{
+  "id": "08-pages-of-courage",
+  "title": "Pages of Courage and Hope",
+  "kind": "coda",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "If you have come this far and something in this story felt familiar, I want to tell you, plainly and quietly, what can take so long to say: you are not alone. It is not your fault. Psychological abuse does not always leave a bruise you can show. Sometimes it arrives dressed as love, as jealousy that looks like care, as advice about your clothes, as a doorway you are not allowed to cross. Asking for help is not a betrayal. It is a form of courage.",
+      "html": "If you have come this far and something in this story felt familiar, I want to tell you, plainly and quietly, what can take so long to say: you are not alone. It is not your fault. Psychological abuse does not always leave a bruise you can show. Sometimes it arrives dressed as love, as jealousy that looks like care, as advice about your clothes, as a doorway you are not allowed to cross. Asking for help is not a betrayal. It is a form of courage."
+    },
+    {
+      "type": "p",
+      "text": "If you are in Spain, the 016 service of the Ministry of Equality offers information, legal advice and psychosocial care, free of charge, confidentially and around the clock, to women who suffer violence and to those around them. You can call 016; write on WhatsApp to 600 000 016 (that number accepts messages only, not phone calls); or send an email to 016-online@igualdad.gob.es. There is also a chat on the website of the Government Delegation against Gender-Based Violence. Calls to 016 do not appear on the phone bill. On some phones they may still appear in the call log, from which they can be deleted; on many mobiles bought in Spain the manufacturer hides them. A WhatsApp chat does remain on the device. If you are in an emergency, call 112.",
+      "html": "If you are in Spain, the 016 service of the Ministry of Equality offers information, legal advice and psychosocial care, free of charge, confidentially and around the clock, to women who suffer violence and to those around them. You can call 016; write on WhatsApp to 600 000 016 (that number accepts messages only, not phone calls); or send an email to <a href=\"mailto:016-online@igualdad.gob.es\">016-online@igualdad.gob.es</a>. There is also a chat on the website of the Government Delegation against Gender-Based Violence. Calls to 016 do not appear on the phone bill. On some phones they may still appear in the call log, from which they can be deleted; on many mobiles bought in Spain the manufacturer hides them. A WhatsApp chat does remain on the device. If you are in an emergency, call 112."
+    },
+    {
+      "type": "p",
+      "text": "If you are in the United States, the National Domestic Violence Hotline is free, confidential and available 24 hours a day: 1-800-799-7233 (1-800-799-SAFE). You can also text START to 88788, or open the chat at thehotline.org. If you are in immediate danger, call 911.",
+      "html": "If you are in the United States, the National Domestic Violence Hotline is free, confidential and available 24 hours a day: 1-800-799-7233 (1-800-799-SAFE). You can also text START to 88788, or open the chat at <a href=\"https://www.thehotline.org/\">thehotline.org</a>. If you are in immediate danger, call 911."
+    },
+    {
+      "type": "p",
+      "text": "These pages do not take the place of someone who can walk with you. They only mean to leave you, at the end of a novel, an open door and one certainty: asking for help is courage, and hope, even when it fits in a short number, is a beginning.",
+      "html": "These pages do not take the place of someone who can walk with you. They only mean to leave you, at the end of a novel, an open door and one certainty: asking for help is courage, and hope, even when it fits in a short number, is a beginning."
+    },
+    {
+      "type": "p",
+      "text": "Figures checked in November 2026 on the official pages of Spain’s Ministry of Equality (violenciagenero.igualdad.gob.es and La Moncloa) and of The Hotline (thehotline.org).",
+      "html": "Figures checked in November 2026 on the official pages of Spain’s Ministry of Equality (<a href=\"https://violenciagenero.igualdad.gob.es/\">violenciagenero.igualdad.gob.es</a> and La Moncloa) and of The Hotline (<a href=\"https://www.thehotline.org/\">thehotline.org</a>)."
+    }
+  ]
+}

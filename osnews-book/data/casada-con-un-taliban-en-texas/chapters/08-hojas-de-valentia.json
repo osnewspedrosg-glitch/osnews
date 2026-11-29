@@ -1,0 +1,32 @@
+{
+  "id": "08-hojas-de-valentia",
+  "title": "Hojas de valentía y esperanza",
+  "kind": "coda",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Si has llegado hasta aquí y algo de esta historia te ha resultado conocido, quiero decirte, sin rodeos y con calma, lo que a veces se tarda tanto en poder decirse: no estás sola. No es culpa tuya. El maltrato psicológico no siempre deja un golpe a la vista. A veces llega vestido de amor, de celos que parecen cuidado, de consejos sobre la ropa, de un umbral que no se cruza. Pedir ayuda no es una traición. Es una forma de valentía.",
+      "html": "Si has llegado hasta aquí y algo de esta historia te ha resultado conocido, quiero decirte, sin rodeos y con calma, lo que a veces se tarda tanto en poder decirse: no estás sola. No es culpa tuya. El maltrato psicológico no siempre deja un golpe a la vista. A veces llega vestido de amor, de celos que parecen cuidado, de consejos sobre la ropa, de un umbral que no se cruza. Pedir ayuda no es una traición. Es una forma de valentía."
+    },
+    {
+      "type": "p",
+      "text": "Si estás en España, el servicio 016 del Ministerio de Igualdad ofrece información, asesoramiento jurídico y atención psicosocial, de forma gratuita, confidencial y las 24 horas, a mujeres que sufren violencia y a las personas de su entorno. Puedes llamar al 016; escribir por WhatsApp al 600 000 016 (ese número solo admite mensajes, no llamadas de teléfono); o enviar un correo a 016-online@igualdad.gob.es. Hay también un chat en la web de la Delegación del Gobierno contra la Violencia de Género. Las llamadas al 016 no aparecen en la factura. En algunos teléfonos sí pueden quedar en el registro de llamadas, de donde se pueden borrar; en muchos móviles comprados en España el fabricante las oculta. El chat de WhatsApp sí permanece en el aparato. Si estás en una emergencia, llama al 112.",
+      "html": "Si estás en España, el servicio 016 del Ministerio de Igualdad ofrece información, asesoramiento jurídico y atención psicosocial, de forma gratuita, confidencial y las 24 horas, a mujeres que sufren violencia y a las personas de su entorno. Puedes llamar al 016; escribir por WhatsApp al 600 000 016 (ese número solo admite mensajes, no llamadas de teléfono); o enviar un correo a <a href=\"mailto:016-online@igualdad.gob.es\">016-online@igualdad.gob.es</a>. Hay también un chat en la web de la Delegación del Gobierno contra la Violencia de Género. Las llamadas al 016 no aparecen en la factura. En algunos teléfonos sí pueden quedar en el registro de llamadas, de donde se pueden borrar; en muchos móviles comprados en España el fabricante las oculta. El chat de WhatsApp sí permanece en el aparato. Si estás en una emergencia, llama al 112."
+    },
+    {
+      "type": "p",
+      "text": "Si estás en Estados Unidos, la National Domestic Violence Hotline atiende de forma gratuita, confidencial y las 24 horas: 1-800-799-7233 (1-800-799-SAFE). También puedes enviar el mensaje START al 88788, o abrir el chat en thehotline.org. Si corres un peligro inmediato, llama al 911.",
+      "html": "Si estás en Estados Unidos, la National Domestic Violence Hotline atiende de forma gratuita, confidencial y las 24 horas: 1-800-799-7233 (1-800-799-SAFE). También puedes enviar el mensaje START al 88788, o abrir el chat en <a href=\"https://www.thehotline.org/\">thehotline.org</a>. Si corres un peligro inmediato, llama al 911."
+    },
+    {
+      "type": "p",
+      "text": "Estas páginas no sustituyen a quien puede acompañarte. Solo quieren dejarte, al final de una novela, una puerta abierta y una certeza: pedir ayuda es valentía, y la esperanza, aunque quepa en un número corto, es un comienzo.",
+      "html": "Estas páginas no sustituyen a quien puede acompañarte. Solo quieren dejarte, al final de una novela, una puerta abierta y una certeza: pedir ayuda es valentía, y la esperanza, aunque quepa en un número corto, es un comienzo."
+    },
+    {
+      "type": "p",
+      "text": "Datos comprobados en noviembre de 2026 en las páginas oficiales del Ministerio de Igualdad (violenciagenero.igualdad.gob.es y La Moncloa) y de The Hotline (thehotline.org).",
+      "html": "Datos comprobados en noviembre de 2026 en las páginas oficiales del Ministerio de Igualdad (<a href=\"https://violenciagenero.igualdad.gob.es/\">violenciagenero.igualdad.gob.es</a> y La Moncloa) y de The Hotline (<a href=\"https://www.thehotline.org/\">thehotline.org</a>)."
+    }
+  ]
+}

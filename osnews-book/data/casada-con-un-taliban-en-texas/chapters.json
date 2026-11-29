@@ -1,0 +1,53 @@
+{
+  "bookId": "casada-con-un-taliban-en-texas",
+  "chapters": [
+    {
+      "id": "01-capitulo-1",
+      "title": "Capítulo 1. La pedida de mano",
+      "file": "chapters/01-capitulo-1.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "02-capitulo-2",
+      "title": "Capítulo 2. El noviazgo",
+      "file": "chapters/02-capitulo-2.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "03-capitulo-3",
+      "title": "Capítulo 3. Detrás de esa sonrisa",
+      "file": "chapters/03-capitulo-3.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "04-capitulo-4",
+      "title": "Capítulo 4. Fuera de antena",
+      "file": "chapters/04-capitulo-4.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "05-capitulo-5",
+      "title": "Capítulo 5. La laguna",
+      "file": "chapters/05-capitulo-5.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "06-capitulo-6",
+      "title": "Capítulo 6. Un hombre distinto",
+      "file": "chapters/06-capitulo-6.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "07-epilogo",
+      "title": "Epílogo. Caso 1010",
+      "file": "chapters/07-epilogo.json",
+      "kind": "epilogo"
+    },
+    {
+      "id": "08-hojas-de-valentia",
+      "title": "Hojas de valentía y esperanza",
+      "file": "chapters/08-hojas-de-valentia.json",
+      "kind": "coda"
+    }
+  ]
+}
