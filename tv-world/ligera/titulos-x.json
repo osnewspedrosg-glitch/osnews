@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T00:19:36+01:00",
+ "fetched_at": "2026-11-29T08:03:48+01:00",
  "timezone": "Europe/Madrid",
  "method": "x.search_posts_all, cuentas oficiales, desde 2026-10-01T00:00:00Z, -is:retweet -is:reply",
  "accounts": [
@@ -20,6 +20,42 @@
  ],
  "countries": {
   "china": [
+   {
+    "id": "2126916610946433121",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-29",
+    "time": "06:50",
+    "text": "Philippines challenges Chinese vessel over 'illegal' survey off northern province https://t.co/5RfrBHS83b",
+    "url": "https://x.com/Reuters/status/2126916610946433121",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2126885384869056758",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-11-29",
+    "time": "04:46",
+    "text": "#China advierte que \"reunificación\" con #Taiwán es \"inevitable\"\n\nLas declaraciones chinas se realizan tras los comicios locales en Taiwán, en los que el partido gobernante PDP ganó 10 alcaldías. (mg)\n\nLea el artículo completo haciendo clic en la imagen \nhttps://t.co/EuWYpH57I1",
+    "url": "https://x.com/dw_espanol/status/2126885384869056758",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2126855749301080117",
+    "account": "BBCWorld",
+    "name": "BBC News (World)",
+    "date": "2026-11-29",
+    "time": "02:48",
+    "text": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty https://t.co/WVOZ3Pi7tF",
+    "url": "https://x.com/BBCWorld/status/2126855749301080117",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
    {
     "id": "2126774379233345714",
     "account": "Reuters",
@@ -3278,6 +3314,18 @@
   ],
   "india": [
    {
+    "id": "2126876340267725048",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-29",
+    "time": "04:10",
+    "text": "New Zealand 36-1 at tea, lead India by 146 runs in second test https://t.co/hejdBjFQIP",
+    "url": "https://x.com/Reuters/status/2126876340267725048",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2126775697184010437",
     "account": "Reuters",
     "name": "Reuters",
@@ -5179,6 +5227,18 @@
   ],
   "morocco": [
    {
+    "id": "2126934422154834023",
+    "account": "France24_fr",
+    "name": "FRANCE 24 Français",
+    "date": "2026-11-29",
+    "time": "08:00",
+    "text": "🇲🇦 À #Marrakech, le jardin Majorelle porte le nom du peintre français Jacques #Majorelle, passionné par le #Maroc et la botanique. Une oasis exotique parmi les sites les plus visités de la ville.\n\nRécit de Noémie Roche dans le #JTA ➡️ https://t.co/PCgpwvTOwm https://t.co/ERKvtRBCRS",
+    "url": "https://x.com/France24_fr/status/2126934422154834023",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2126116292931326402",
     "account": "Reuters",
     "name": "Reuters",
@@ -5761,6 +5821,30 @@
     "text": "Morocco says it will uphold Western Sahara ceasefire after UN mission ends https://t.co/9InpVcKnCv",
     "url": "https://x.com/Reuters/status/2118204186332389535",
     "lang": "",
+    "scope": "tv"
+   },
+   {
+    "id": "2118140020317913102",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-05",
+    "time": "01:35",
+    "text": "Morocco says it will uphold Western Sahara ceasefire after UN mission ends https://t.co/mBpkyiKbbN",
+    "url": "https://x.com/Reuters/status/2118140020317913102",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2117568721233527108",
+    "account": "el_pais",
+    "name": "EL PAÍS",
+    "date": "2026-11-03",
+    "time": "11:45",
+    "text": "Natalia Lartitegui (Bilbao, 26 años) lleva un año pedaleando por el continente africano en solitario, desde Marruecos hacia el sur, y ha recorrido ya 13 países. \"Este viaje es sinónimo de vivir mi vida como quiero\", cuenta https://t.co/cP4DgPSDVH",
+    "url": "https://x.com/el_pais/status/2117568721233527108",
+    "lang": "",
+    "role": "tv",
     "scope": "tv"
    }
   ],
