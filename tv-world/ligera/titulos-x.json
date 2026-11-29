@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T15:59:51+01:00",
+ "fetched_at": "2026-11-29T23:58:13+01:00",
  "timezone": "Europe/Madrid",
  "method": "x.search_posts_all, cuentas oficiales, desde 2026-10-01T00:00:00Z, -is:retweet -is:reply",
  "accounts": [
@@ -20,6 +20,78 @@
  ],
  "countries": {
   "china": [
+   {
+    "id": "2127164455024755040",
+    "account": "washingtonpost",
+    "name": "The Washington Post",
+    "date": "2026-11-29",
+    "time": "23:15",
+    "text": "Access to advanced artificial intelligence chips must be “tightened up” if it is found that China accessed them, Kevin Hassett, a top White House economic adviser, said. https://t.co/NwlxFpsA79",
+    "url": "https://x.com/washingtonpost/status/2127164455024755040",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127159932189282418",
+    "account": "CNNEE",
+    "name": "CNN en Español",
+    "date": "2026-11-29",
+    "time": "22:57",
+    "text": "¿Por qué aparecieron los chips de Nvidia en China? El debate comienza https://t.co/xzoa2rmmKG",
+    "url": "https://x.com/CNNEE/status/2127159932189282418",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127149142376104393",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-11-29",
+    "time": "22:14",
+    "text": "Qué riesgos estratégicos podría suponer China para Rusia a largo plazo\n\nXi Jinping aseguró en Shenzen que la amistad entre China y Rusia es 'tan sólida como una montaña'.  Pero, detrás de esa imagen de unidad entre ambas potencias nucleares hay una pregunta incómoda: ¿Quién https://t.co/hG57L8D7W6",
+    "url": "https://x.com/dw_espanol/status/2127149142376104393",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127124895708381581",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-11-29",
+    "time": "20:37",
+    "text": "Perú encuentra 677 tarántulas, escorpiones y ciempiés vivos en equipaje en un aeropuerto\n\nLas autoridades del aeropuerto de Lima encontraron 677 animales vivos, incluyendo tarántulas, escorpiones y ciempiés, dentro de dos maletas con destino a China. Es la segunda incautación de https://t.co/zBQDo8AAKH",
+    "url": "https://x.com/dw_espanol/status/2127124895708381581",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127123982243746025",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-11-29",
+    "time": "20:34",
+    "text": "Perú encuentra 677 tarántulas, escorpiones y ciempiés vivos en equipaje en un aeropuerto\n\nLas autoridades del aeropuerto de Lima encontraron 677 animales vivos, incluyendo tarántulas, escorpiones y ciempiés, dentro de dos maletas con destino a China. Es la segunda incautación de https://t.co/hgU87DC8qq",
+    "url": "https://x.com/dw_espanol/status/2127123982243746025",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127085457884184908",
+    "account": "CNN",
+    "name": "CNN",
+    "date": "2026-11-29",
+    "time": "18:01",
+    "text": "The incoming chairman of the House Intelligence Committee said Sunday that the investigation into how advanced Nvidia chips reached China should focus less on the company's CEO Jensen Huang, and more on Alice Huang, the woman at the center of a growing controversy around the US",
+    "url": "https://x.com/CNN/status/2127085457884184908",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
    {
     "id": "2127018518398779477",
     "account": "Reuters",
@@ -5979,6 +6051,54 @@
     "url": "https://x.com/CNNEE/status/2125912561841230088"
    },
    {
+    "id": "2125451950745440315",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-25",
+    "time": "05:50",
+    "text": "WHO chief calls on US to lift oil blockade on Cuba, citing health impact https://t.co/ftf1XAGnFc",
+    "url": "https://x.com/Reuters/status/2125451950745440315",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2125392369638055970",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-11-25",
+    "time": "01:53",
+    "text": "Cae la #esperanza de #vida en #Cuba por primera desde 1950, alerta la #OMS\n\nLa expectativa de vida al nacer pasó de 78,8 años en 2020 a 74,4 años en 2025.  (jc)\nhttps://t.co/pgw7rTx7GF",
+    "url": "https://x.com/dw_espanol/status/2125392369638055970",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2125392186871292360",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-11-25",
+    "time": "01:52",
+    "text": "Cae la #esperanza de #vida en #Cuba por primera desde 1950, alerta la #OMS\n\nLa expectativa de vida al nacer pasó de de 78,8 años en 2020 a 74,4 años en 2025.  (jc)\nhttps://t.co/pgw7rTx7GF",
+    "url": "https://x.com/dw_espanol/status/2125392186871292360",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2125390314688991261",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-25",
+    "time": "01:45",
+    "text": "WHO chief calls on US to lift oil blockade on Cuba, citing health impact https://t.co/QHQAn4MUJ9",
+    "url": "https://x.com/Reuters/status/2125390314688991261",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2125314819205046369",
     "account": "dw_espanol",
     "name": "DW Español",
@@ -5999,6 +6119,30 @@
     "text": "El director general de la OMS visita Cuba mientras el sistema de salud de la isla colapsa https://t.co/SebSQrB55H",
     "url": "https://x.com/CNNEE/status/2125270150458876265",
     "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2125099154410221955",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-11-24",
+    "time": "06:28",
+    "text": "#OMS ofrece movilizar ayuda a #Cuba ante crisis en la #salud pública\n\nDurante una visita a la isla, el director del organismo Tedros Adhanom #Ghebreyesus, reconoció que \"las necesidades son grandes\". (jc)\nhttps://t.co/UcC3fOENgP",
+    "url": "https://x.com/dw_espanol/status/2125099154410221955",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2125005464975098260",
+    "account": "euronewses",
+    "name": "euronews español",
+    "date": "2026-11-24",
+    "time": "00:15",
+    "text": "El director de la OMS visita Cuba en pleno colapso sanitario https://t.co/pjDYGn1KQ3",
+    "url": "https://x.com/euronewses/status/2125005464975098260",
+    "lang": "",
     "role": "tv",
     "scope": "tv"
    },
