@@ -1,0 +1,53 @@
+{
+  "bookId": "my-life-with-a-taliban-from-texas",
+  "chapters": [
+    {
+      "id": "01-chapter-1",
+      "title": "Chapter 1. Asking for Her Hand",
+      "file": "chapters/01-chapter-1.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "02-chapter-2",
+      "title": "Chapter 2. The Courtship",
+      "file": "chapters/02-chapter-2.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "03-chapter-3",
+      "title": "Chapter 3. Behind That Smile",
+      "file": "chapters/03-chapter-3.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "04-chapter-4",
+      "title": "Chapter 4. Off the Air",
+      "file": "chapters/04-chapter-4.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "05-chapter-5",
+      "title": "Chapter 5. The Lagoon",
+      "file": "chapters/05-chapter-5.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "06-chapter-6",
+      "title": "Chapter 6. A Different Man",
+      "file": "chapters/06-chapter-6.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "07-epilogue",
+      "title": "Epilogue. Case 1010",
+      "file": "chapters/07-epilogue.json",
+      "kind": "epilogo"
+    },
+    {
+      "id": "08-pages-of-courage",
+      "title": "Pages of Courage and Hope",
+      "file": "chapters/08-pages-of-courage.json",
+      "kind": "coda"
+    }
+  ]
+}

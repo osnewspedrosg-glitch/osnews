@@ -73,6 +73,17 @@
       "chaptersIndex": "data/el-trabajo-invento-del-diablo/chapters.json"
     },
     {
+      "id": "casada-con-un-taliban-en-texas",
+      "title": "Casada con un talibán en Texas",
+      "subtitle": "Novela",
+      "year": 2026,
+      "blurb": "Novela en primera persona: una periodista de prime time en Houston se casa con un hombre de sonrisa perfecta y mentalidad controladora. De la pedida de mano a una laguna humilde del Mar Menor, con miedo, esperanza y una puerta que, al fin, se deja abierta. Gratis, para leer en la biblioteca.",
+      "cover": "assets/covers/casada-con-un-taliban-en-texas.jpg",
+      "pdf": "assets/pdf/casada-con-un-taliban-en-texas.pdf",
+      "authors": "Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok",
+      "chaptersIndex": "data/casada-con-un-taliban-en-texas/chapters.json"
+    },
+    {
       "id": "the-daughter-of-two-worlds",
       "lang": "en",
       "title": "The Daughter of Two Worlds",
@@ -153,6 +164,18 @@
       "cover": "assets/covers/work-the-devils-invention-money.jpg",
       "authors": "Authors: Pedro Sánchez Gómez (Mar Menor) and his Grok bot",
       "chaptersIndex": "data/work-the-devils-invention-money/chapters.json"
+    },
+    {
+      "id": "my-life-with-a-taliban-from-texas",
+      "lang": "en",
+      "title": "My Life with a Taliban from Texas",
+      "subtitle": "A novel",
+      "year": 2026,
+      "blurb": "A first-person novel: a prime-time journalist in Houston marries a man of a perfect smile and a controlling mind. From the asking of her hand to a humble lagoon on the Mar Menor, with fear, hope, and a door that is, at last, left open. Free to read in the library.",
+      "cover": "assets/covers/my-life-with-a-taliban-from-texas.jpg",
+      "pdf": "assets/pdf/my-life-with-a-taliban-from-texas.pdf",
+      "authors": "Authors: Pedro Sánchez Gómez (Mar Menor) and his Grok bot",
+      "chaptersIndex": "data/my-life-with-a-taliban-from-texas/chapters.json"
     }
   ]
 }
