@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T08:03:48+01:00",
+ "fetched_at": "2026-11-29T15:59:51+01:00",
  "timezone": "Europe/Madrid",
  "method": "x.search_posts_all, cuentas oficiales, desde 2026-10-01T00:00:00Z, -is:retweet -is:reply",
  "accounts": [
@@ -20,6 +20,42 @@
  ],
  "countries": {
   "china": [
+   {
+    "id": "2127018518398779477",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-29",
+    "time": "13:35",
+    "text": "South Korea's Lee says North Korea-China summit hard to predict, though desirable https://t.co/h6FKufpt41",
+    "url": "https://x.com/Reuters/status/2127018518398779477",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2126979522985705718",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-29",
+    "time": "11:00",
+    "text": "Philippines challenges Chinese vessel over 'illegal' survey off northern province https://t.co/wNab8fstB8",
+    "url": "https://x.com/Reuters/status/2126979522985705718",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2126956884280164692",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-29",
+    "time": "09:30",
+    "text": "South Korea's Lee says North Korea-China summit hard to predict, though desirable https://t.co/neUnv8tl2n",
+    "url": "https://x.com/Reuters/status/2126956884280164692",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
    {
     "id": "2126916610946433121",
     "account": "Reuters",
@@ -3313,6 +3349,42 @@
    }
   ],
   "india": [
+   {
+    "id": "2127005938326352114",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-29",
+    "time": "12:45",
+    "text": "India says VW's claim rivals import car parts the same way is 'misleading' https://t.co/aYkEzO7FkI",
+    "url": "https://x.com/Reuters/status/2127005938326352114",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2126944294976045496",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-29",
+    "time": "08:40",
+    "text": "India says VW's claim rivals import car parts the same way is 'misleading' https://t.co/Vpv5oUlUfh",
+    "url": "https://x.com/Reuters/status/2126944294976045496",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2126939248397816145",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-29",
+    "time": "08:20",
+    "text": "New Zealand build strong lead in second test after Jurel's defiant half-century for India https://t.co/60vorrnvg5",
+    "url": "https://x.com/Reuters/status/2126939248397816145",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
    {
     "id": "2126876340267725048",
     "account": "Reuters",

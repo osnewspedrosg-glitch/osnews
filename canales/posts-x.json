@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T08:03:48+01:00",
+ "fetched_at": "2026-11-29T15:59:51+01:00",
  "timezone": "Europe/Madrid",
  "method": "x.search_posts_all, official politician (government-verified) and official European/US TV-news accounts; start_time 2026-09-01T00:00:00Z (TV China/India/Morocco/Cuba from 2026-10-01T00:00:00Z); -is:retweet -is:reply; literal text only, country must appear in the post",
  "accounts": {
@@ -270,6 +270,42 @@
  },
  "countries": {
   "china": [
+   {
+    "id": "2127018518398779477",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-29",
+    "time": "13:35",
+    "text": "South Korea's Lee says North Korea-China summit hard to predict, though desirable https://t.co/h6FKufpt41",
+    "url": "https://x.com/Reuters/status/2127018518398779477",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2126979522985705718",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-29",
+    "time": "11:00",
+    "text": "Philippines challenges Chinese vessel over 'illegal' survey off northern province https://t.co/wNab8fstB8",
+    "url": "https://x.com/Reuters/status/2126979522985705718",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2126956884280164692",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-29",
+    "time": "09:30",
+    "text": "South Korea's Lee says North Korea-China summit hard to predict, though desirable https://t.co/neUnv8tl2n",
+    "url": "https://x.com/Reuters/status/2126956884280164692",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
    {
     "id": "2126916610946433121",
     "account": "Reuters",
@@ -5853,6 +5889,186 @@
   ],
   "india": [
    {
+    "id": "2127032332813279312",
+    "account": "PMOIndia",
+    "name": "PMO India",
+    "date": "2026-11-29",
+    "time": "14:30",
+    "text": "भूपेन दा ने भारत की भावनाओं को अपनी आवाज दी है।\n\nउन्होंने भारत के सपनों को अपने गीतों में पिरोया है।\n\nऔर इसलिए ये हमारा सौभाग्य है कि उनकी इसी विरासत को भारत सरकार ने भारत रत्न के रूप में देश का सर्वोच्च सम्मान दिया है: PM @narendramodi",
+    "url": "https://x.com/PMOIndia/status/2127032332813279312",
+    "lang": "hi",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2127031845363777809",
+    "account": "PMOIndia",
+    "name": "PMO India",
+    "date": "2026-11-29",
+    "time": "14:28",
+    "text": "भूपेन दा ने केवल गीत नहीं लिखे...उन्होंने अपने गीतों में एक युग लिखा: PM @narendramodi during the closing ceremony of Dr. Bhupen Hazarika Ji's birth centenary celebrations",
+    "url": "https://x.com/PMOIndia/status/2127031845363777809",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2127029235839828088",
+    "account": "narendramodi",
+    "name": "Narendra Modi",
+    "date": "2026-11-29",
+    "time": "14:17",
+    "text": "Remembering Bhupen Hazarika Ji. A great son of Assam and an extraordinary artist whose music continues to live on in the hearts of people. https://t.co/NV4AGsEAL7",
+    "url": "https://x.com/narendramodi/status/2127029235839828088",
+    "lang": "en",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2127013024364114359",
+    "account": "narendramodi",
+    "name": "Narendra Modi",
+    "date": "2026-11-29",
+    "time": "13:13",
+    "text": "Excellent meeting with the BJP Parliamentary Party Executive Committee at 7, LKM. Had productive conversations on various subjects. https://t.co/N5zyLT7u0r",
+    "url": "https://x.com/narendramodi/status/2127013024364114359",
+    "lang": "en",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2127005938326352114",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-29",
+    "time": "12:45",
+    "text": "India says VW's claim rivals import car parts the same way is 'misleading' https://t.co/aYkEzO7FkI",
+    "url": "https://x.com/Reuters/status/2127005938326352114",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2126998539897340389",
+    "account": "narendramodi",
+    "name": "Narendra Modi",
+    "date": "2026-11-29",
+    "time": "12:15",
+    "text": "Today’s #MannKiBaat presented a great opportunity to highlight diverse issues such as:\n\nMessage of a Nasha Mukt Bharat through a telephone conversation with a young man who overcame drug addiction through sheer willpower.\n\niGOT Karmayogi platform, which focuses on capacity building and continuous learning among Government employees.\n\nSanchar Saathi and its role in recovering lost mobile phones, preventing cyber fraud and encouraging responsible digital citizenship.\n\nGrowing global recognition of India’s museums.\n\nRemarkable success of India’s Pavilion at the Venice Art Biennale and the upcoming India Biennale in Delhi.\n\nBuying made in India chocolates and the increasing popularity of camel milk products from Kutch. \n\nFit India and accomplishments in sports. \n\nInspiring examples of Seva by our Indian diaspora in Canada. \n\nRemembering the great artist Sobha Singh Ji on his 125th birth anniversary and his invaluable contribution to art.\n\nPaying tributes to Shri BN Rau Ji and recalling his historic contribution to the making of our Constitution.",
+    "url": "https://x.com/narendramodi/status/2126998539897340389",
+    "lang": "en",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2126961919051575784",
+    "account": "DrSJaishankar",
+    "name": "Dr. S. Jaishankar",
+    "date": "2026-11-29",
+    "time": "09:50",
+    "text": "In today’s 140th #MannKiBaat, PM @narendramodi highlighted the following:\n\n✳️ The contributions of Indian diaspora, mentioning the ‘Sai Dham Food Bank’, feeding around 60,000 people every month in Greater Toronto & Hamilton areas. Also, Kulwinder Sanghera ji, associated with Red FM in Canada, has transformed community radio into a medium for connecting people & carrying out service-oriented work.\n\n✳️ 'Schmitten' chocolates from Surat are making a distinct mark globally as a 'Made in India' fine chocolate brand. Organic palmyra jaggery from Erode, Tamil Nadu, has reached Europe for the first time. Amul uses the milk provided by local camel herders to produce chocolate-saffron-flavored milk and 'Rajbhog' ice cream.\n\n✳️ India’s Pavilion was voted the best at the ‘Venice Art Biennale’, with around 4.5 lakh people visiting the Indian pavilion. The ‘India Biennale’ will also commence in Delhi in December, with India’s historical monuments, museums & art galleries becoming a part of this celebration.\n\n✳️ The Bihar Museum in Patna has secured the 9th position on a list of the world’s 100 best museums, standing first in Asia. Also, the Anant Anadi Vadnagar Archaeological  Museum, has received the ‘Red Dot: Best of the Best Award’, a prestigious honour in the world of design.\n\n✳️ 🇮🇳 football team has won the SAFF Championship for a record 10th time. In badminton, Lakshya Sen secured two consecutive Super 500 titles. P.V. Sindhu added another title for India by winning the Hylo Open. Indian athletes are also geared to perform well at the 8th Khelo India Youth Games in Telangana in December 2026.\n\n✳️ The ‘Nasha Mukt Yuva Abhiyan’ and the inspiring examples where young people, through sheer willpower, have overcome addiction, breaking free after battling most difficult circumstances.\n\n✳️ Government employees learning new skills using the ‘iGOT Karmayogi’ platform which offers over 7,000 courses in 17 Indian languages, including in Artificial Intelligence.\n\n✳️ Artist Sobha Singh ji’s 125th birth anniversary today, who has made marvellous paintings of Sikh Gurus. A commemorative coin in his honour on his 125th birth anniversary has also been released.\n\n#ViksitBharat",
+    "url": "https://x.com/DrSJaishankar/status/2126961919051575784",
+    "lang": "en",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2126960307990139352",
+    "account": "narendramodi",
+    "name": "Narendra Modi",
+    "date": "2026-11-29",
+    "time": "09:43",
+    "text": "भारत की प्रगति, नारीशक्ति के सपनों की उड़ान... https://t.co/pSBPebrlEW",
+    "url": "https://x.com/narendramodi/status/2126960307990139352",
+    "lang": "hi",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2126957087368614289",
+    "account": "MEAIndia",
+    "name": "Randhir Jaiswal",
+    "date": "2026-11-29",
+    "time": "09:31",
+    "text": "Spirit of service that inspires all.\n\nPM @narendramodi highlighted inspirational stories of community service by Indian Diaspora in Canada in #MannKiBaat today. \n\nPM Modi mentioned the Sai Dham Food Bank in Canada, which is extending a helping hand to around 60,000 people every month, embodying the true spirit of Seva.\n\nPM also expressed appreciation for Kulwinder Sanghera ji of Red FM, Canada, who is using the power of radio to connect people.\n\nSuch collective actions help in building a caring and inclusive society!",
+    "url": "https://x.com/MEAIndia/status/2126957087368614289",
+    "lang": "en",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2126955704053637128",
+    "account": "DrSJaishankar",
+    "name": "Dr. S. Jaishankar",
+    "date": "2026-11-29",
+    "time": "09:25",
+    "text": "Blessed to witness the Grand International Exposition of the Sacred Piprahwa Relics associated with Bhagwan Buddha housed at the Raipithora Qila Cultural Complex.\n\nThe Government of India is committed to bringing home India’s lost treasures and reclaiming our heritage. https://t.co/lotaErxnX9",
+    "url": "https://x.com/DrSJaishankar/status/2126955704053637128",
+    "lang": "en",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2126955429611831368",
+    "account": "MEAIndia",
+    "name": "Randhir Jaiswal",
+    "date": "2026-11-29",
+    "time": "09:24",
+    "text": "Global recognition for India’s heritage and design excellence!\n\nIn today’s #MannKiBaat, PM @narendramodi highlighted the remarkable achievement of the Bihar Museum in Patna, which has been ranked 9th among the world’s 100 best museums, securing the top position in Asia.\n\nThe Anant Anadi Vadnagar Archaeological Museum in Gujarat has also become the first museum in the country to receive the prestigious ‘Red Dot: Best of the Best Award’ in Berlin.\n\nProud milestones celebrating India’s rich cultural heritage and excellence in design!",
+    "url": "https://x.com/MEAIndia/status/2126955429611831368",
+    "lang": "en",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2126944294976045496",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-29",
+    "time": "08:40",
+    "text": "India says VW's claim rivals import car parts the same way is 'misleading' https://t.co/Vpv5oUlUfh",
+    "url": "https://x.com/Reuters/status/2126944294976045496",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2126943314880643536",
+    "account": "MEAIndia",
+    "name": "Randhir Jaiswal",
+    "date": "2026-11-29",
+    "time": "08:36",
+    "text": "India winning accolades at the 'Olympics of the art world'!\n\nIn #MannKiBaat today, PM @narendramodi expressed happiness at the international recognition for India Pavilion at the Venice Art Biennale in Italy which was also voted as the best pavilion by visitors.\n\nPM Modi also mentioned about the upcoming 'India Biennale', which will begin in New Delhi in December, and showcase the richness of India's traditional art, architecture and heritage to a global audience.",
+    "url": "https://x.com/MEAIndia/status/2126943314880643536",
+    "lang": "en",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2126942664281203121",
+    "account": "MEAIndia",
+    "name": "Randhir Jaiswal",
+    "date": "2026-11-29",
+    "time": "08:33",
+    "text": "Indian jaggery sweetening the global food palate!\n\nIn #MannKiBaat, PM @narendramodi spoke about Indian jaggery finding favour across the the globe for its health benefits.\n\nPM Modi mentioned about the Organic palmyra jaggery from Erode, Tamil Nadu, which is now available in Europe.\n\nPM further talked about  how Indian chocolate is also carving out a distinct identity on the global stage, with exports of chocolate and cocoa-based products having grown by nearly 25 percent, creating new opportunities for Indian farmers and entrepreneurs.",
+    "url": "https://x.com/MEAIndia/status/2126942664281203121",
+    "lang": "en",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2126939248397816145",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-29",
+    "time": "08:20",
+    "text": "New Zealand build strong lead in second test after Jurel's defiant half-century for India https://t.co/60vorrnvg5",
+    "url": "https://x.com/Reuters/status/2126939248397816145",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2126920705313046557",
     "account": "PMOIndia",
     "name": "PMO India",
@@ -11087,6 +11303,66 @@
   ],
   "morocco": [
    {
+    "id": "2127051780244791383",
+    "account": "MarocDiplomatie",
+    "name": "Maroc Diplomatie 🇲🇦",
+    "date": "2026-11-29",
+    "time": "15:47",
+    "text": "🇲🇦-🇰🇳Le Royaume du Maroc et Saint-Christophe-et-Niévès ont signé une nouvelle feuille de route de coopération couvrant la période 2027-2029.\n🔗https://t.co/RZ8dKlssOz https://t.co/gjO3sP1BGP",
+    "url": "https://x.com/MarocDiplomatie/status/2127051780244791383",
+    "lang": "fr",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2127043164439752910",
+    "account": "MarocDiplomatie",
+    "name": "Maroc Diplomatie 🇲🇦",
+    "date": "2026-11-29",
+    "time": "15:13",
+    "text": "🇲🇦-🇰🇳Saint-Christophe-et-Niévès salue le leadership visionnaire de SM le Roi, Que Dieu L’assiste et l’engagement du Royaume du Maroc en faveur d’une coopération Sud-Sud efficace.\n🔗https://t.co/jQ9RAFbmI1 https://t.co/pN58ZLpkZH",
+    "url": "https://x.com/MarocDiplomatie/status/2127043164439752910",
+    "lang": "fr",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2127041773449162828",
+    "account": "MarocDiplomatie",
+    "name": "Maroc Diplomatie 🇲🇦",
+    "date": "2026-11-29",
+    "time": "15:07",
+    "text": "#Sahara_Marocain: Saint-Christophe-et-Niévès réitère son soutien à l’intégrité territoriale du Royaume du Maroc sur l’ensemble de son territoire, y compris la région du Sahara\n🔗https://t.co/KD78j9Qrlv https://t.co/2b9hwvmTKw",
+    "url": "https://x.com/MarocDiplomatie/status/2127041773449162828",
+    "lang": "fr",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2127030921174138909",
+    "account": "MarocDiplomatie",
+    "name": "Maroc Diplomatie 🇲🇦",
+    "date": "2026-11-29",
+    "time": "14:24",
+    "text": "🇲🇦-🇦🇬 Antigua-et-Barbuda exprime son appréciation pour le leadership visionnaire de Sa Majesté le Roi Mohammed VI, Que Dieu L'assiste, ainsi que pour l'engagement constant en faveur en faveur d'une coopération Sud-Sud efficace\n🔗https://t.co/fTpraAEpzl https://t.co/Gtk2WfDgIB",
+    "url": "https://x.com/MarocDiplomatie/status/2127030921174138909",
+    "lang": "fr",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2127024669706633317",
+    "account": "MarocDiplomatie",
+    "name": "Maroc Diplomatie 🇲🇦",
+    "date": "2026-11-29",
+    "time": "13:59",
+    "text": "#Sahara_Marocain: Antigua-et-Barbuda réitère son soutien à l’intégrité territoriale du Maroc sur son Sahara et au plan marocain d’autonomie en tant que seule solution crédible, sérieuse et réaliste.\n🔗https://t.co/0sPo2Mj8Zq https://t.co/TAXcIrdOKJ",
+    "url": "https://x.com/MarocDiplomatie/status/2127024669706633317",
+    "lang": "fr",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
     "id": "2126934422154834023",
     "account": "France24_fr",
     "name": "FRANCE 24 Français",
@@ -12468,6 +12744,30 @@
    }
   ],
   "cuba": [
+   {
+    "id": "2127047968801149432",
+    "account": "PresidenciaCuba",
+    "name": "Presidencia Cuba 🇨🇺",
+    "date": "2026-11-29",
+    "time": "15:32",
+    "text": "🇨🇺| El Presidente @DiazCanelB  participa en acto de solidaridad con #Palestina este 29 de noviembre: Día Internacional de Solidaridad con el pueblo palestino. \n\n#Cuba reafirma su invariable solidaridad con ese hermano pueblo.\n\n🇨🇺🫂🇵🇸 https://t.co/hEN8zBKchy",
+    "url": "https://x.com/PresidenciaCuba/status/2127047968801149432",
+    "lang": "es",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2127010870290968853",
+    "account": "BrunoRguezP",
+    "name": "Bruno Rodríguez P",
+    "date": "2026-11-29",
+    "time": "13:04",
+    "text": "En el Día Internacional de Solidaridad con el Pueblo Palestino, #Cuba reafirma su apoyo irrestricto al derecho inalienable del pueblo palestino a un Estado independiente y soberano, reconocido internacionalmente dentro de las fronteras anteriores a 1967 y con capital en Jerusalén Oriental.\n\nReiteramos nuestra permanente denuncia al genocidio que comete impunemente Israel contra el pueblo palestino en Gaza.\n\nUrge detener la masacre de palestinos, asegurar la entrada sin límites ni condiciones de ayuda humanitaria e implementar un verdadero plan de paz que ponga fin a ese conflicto.",
+    "url": "https://x.com/BrunoRguezP/status/2127010870290968853",
+    "lang": "es",
+    "role": "politician",
+    "scope": "country"
+   },
    {
     "id": "2126833755327549581",
     "account": "PresidenciaCuba",
