@@ -1,20 +1,20 @@
-/* Oley · Especial Inteligencia — interfaz.
-   Idea de Oley y de la recámara: Pedro Sánchez Gómez.
+/* Ol&e · Especial Inteligencia — interfaz.
+   Idea de Ol&e y de la recámara: Pedro Sánchez Gómez.
    Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok. */
 (function () {
   "use strict";
-  var CuentaAPI = window.OleyCuenta, Hab = window.OleyHab, Mem = window.OleyMem, Pred = window.OleyPred, T = window.Trina;
+  var CuentaAPI = window.OleyCuenta, Hab = window.OleyHab, Mem = window.OleyMem, Pred = window.OleyPred, Comp = window.OleyCompras, Apu = window.OleyApuestas, T = window.Trina;
   var $ = function (s) { return document.querySelector(s); };
   var $$ = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
   var NA = "No disponible";
-  var PRIV = "Tu conversación es solo entre tú y Oley: se guarda en tu dispositivo, nadie más la lee.";
-  var AVISO_BORRAR = "Este botón es opcional: Oley no borra nada por su cuenta.\n\nSi continúas, se vacía la recámara y Oley vuelve a aprender desde cero. También se borra el historial de conversaciones, lo que recuerdo de ti y los aciertos. No se borra tu cuenta, el PIN, las notas ni los recordatorios.\n\n¿Borrar el historial?";
+  var PRIV = "Tu conversación es solo entre tú y Ol&e: se guarda en tu dispositivo, nadie más la lee.";
+  var AVISO_BORRAR = "Este botón es opcional: Ol&e no borra nada por su cuenta.\n\nSi continúas, se vacía la recámara y Ol&e vuelve a aprender desde cero. También se borra el historial de conversaciones, lo que recuerdo de ti, las señales del modo compras, las marcas de apuestas y los aciertos. No se borra tu cuenta, el PIN, las notas ni los recordatorios.\n\n¿Borrar el historial?";
 
   /* ---------------- contadores: NUNCA envían el texto de la conversación ---------------- */
   var HOST_LIVE = "osnewspedrosg-glitch.github.io";
   var live = location.hostname === HOST_LIVE;
   var enviados = {};
-  /* path y title son literales fijos (oley-uso-chat / oley-uso-disparo). No se concatena lo que escribe el usuario. */
+  /* path y title son literales fijos (oley-uso-chat / oley-uso-disparo / oley-uso-compras / oley-uso-apuestas). No se concatena lo que escribe el usuario ni el nombre de un producto. */
   function gc(path, title) {
     if (!live || enviados[path]) return;
     enviados[path] = 1;
@@ -33,14 +33,18 @@
   function cargarContadores() {
     if (!live) { $("#cVisitas").textContent = NA; $("#cUsos").textContent = NA; return; }
     leerContador(location.pathname).then(function (n) { $("#cVisitas").textContent = n.toLocaleString("es-ES"); }).catch(function () { $("#cVisitas").textContent = NA; });
-    Promise.all([leerContador("oley-uso-chat").catch(function () { return null; }), leerContador("oley-uso-disparo").catch(function () { return null; })])
-      .then(function (v) { if (v[0] == null && v[1] == null) throw 0; $("#cUsos").textContent = ((v[0] || 0) + (v[1] || 0)).toLocaleString("es-ES"); })
+    Promise.all([
+      leerContador("oley-uso-chat").catch(function () { return null; }),
+      leerContador("oley-uso-disparo").catch(function () { return null; }),
+      leerContador("oley-uso-compras").catch(function () { return null; }),
+      leerContador("oley-uso-apuestas").catch(function () { return null; })
+    ]).then(function (v) { if (v[0] == null && v[1] == null && v[2] == null && v[3] == null) throw 0; $("#cUsos").textContent = ((v[0] || 0) + (v[1] || 0) + (v[2] || 0) + (v[3] || 0)).toLocaleString("es-ES"); })
       .catch(function () { $("#cUsos").textContent = NA; });
   }
   var usosLocal = 0;
   try { usosLocal = parseInt(localStorage.getItem("oley_usos"), 10) || 0; } catch (e) {}
   function uso(que) {
-    if (que !== "chat" && que !== "disparo") return;
+    if (que !== "chat" && que !== "disparo" && que !== "compras" && que !== "apuestas") return;
     usosLocal++;
     try { localStorage.setItem("oley_usos", String(usosLocal)); } catch (e) {}
     if ($("#cLocal")) $("#cLocal").textContent = String(usosLocal);
@@ -48,7 +52,7 @@
   }
 
   var gestor = new CuentaAPI.Cuenta();
-  var estado = { cuenta: null, camaras: [], pinId: null, fuente: Pred.FUENTE_NUCLEO };
+  var estado = { cuenta: null, camaras: [], pinId: null, fuente: Pred.FUENTE_NUCLEO, fuenteCompras: Comp.FUENTE_COMPRAS, fuenteApuestas: Apu.FUENTE_APUESTAS, datosApuestas: null, predApuestas: null, predCompras: null, mirando: null, comprasUso: false, apuestasUso: false };
 
   function err(id, msg) {
     var e = $(id);
@@ -234,10 +238,234 @@
     refrescarRecamara();
     pintarChat();
     pintarRecuerdo();
+    pintarCompras();
+    pintarApuestas();
     if ($("#codigo") && !$("#codigo").value) {
       $("#codigo").value = estado.fuente;
       $("#datosTrina").value = "";
     }
+  }
+
+  function etiquetaCompra(c) {
+    if (c.signo === 1) return "+1 comprará";
+    if (c.signo === -1) return "−1 no";
+    return "0 duda";
+  }
+
+  function cerrarMirada() {
+    if (!estado.mirando || !estado.cuenta) return;
+    var segs = (Date.now() - estado.mirando.desde) / 1000;
+    if (segs >= 1) Comp.sumarTiempo(estado.cuenta, estado.mirando.id, segs);
+    estado.mirando = null;
+    persistir();
+  }
+
+  function pintarCompras() {
+    if (!estado.cuenta || !$("#catalogoCompras")) return;
+    estado.predCompras = Comp.predecir(estado.cuenta, { Trina: T, fuente: estado.fuenteCompras });
+    var pred = estado.predCompras;
+    $("#txtAciertosCompras").textContent = pred.aciertos.texto;
+    var porId = {};
+    pred.items.forEach(function (it) { porId[it.id] = it; });
+    var cat = $("#catalogoCompras");
+    cat.innerHTML = "";
+    Comp.PRODUCTOS.forEach(function (p) {
+      var it = porId[p.id];
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "prod";
+      b.setAttribute("data-id", p.id);
+      var catEl = document.createElement("span"); catEl.className = "cat"; catEl.textContent = p.categoria;
+      var nm = document.createElement("strong"); nm.textContent = p.nombre;
+      var ej = document.createElement("span"); ej.className = "ej"; ej.textContent = "Datos de ejemplo · precio de ejemplo (no real)";
+      var pr = document.createElement("span"); pr.className = "pred sg s" + (it ? it.signo : 0);
+      pr.textContent = it ? (etiquetaCompra(it) + " · " + it.puntos + " pts") : "0 duda";
+      b.appendChild(catEl); b.appendChild(nm); b.appendChild(ej); b.appendChild(pr);
+      b.addEventListener("click", function () { abrirFicha(p.id); });
+      cat.appendChild(b);
+    });
+    var tamb = $("#tamborCompras");
+    tamb.innerHTML = "";
+    var eje = document.createElement("div"); eje.className = "eje"; eje.setAttribute("aria-hidden", "true");
+    tamb.appendChild(eje);
+    pred.recamara.forEach(function (c, i) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "camara s" + c.signo;
+      b.style.setProperty("--ang", (i * 60) + "deg");
+      b.title = c.nombre + " (" + etiquetaCompra(c) + ")";
+      var sg = document.createElement("b"); sg.textContent = etiquetaCompra(c);
+      var tx = document.createElement("span"); tx.className = "txt"; tx.textContent = c.nombre;
+      b.appendChild(sg); b.appendChild(tx);
+      b.addEventListener("click", function () { abrirFicha(c.id); });
+      tamb.appendChild(b);
+    });
+    tamb.classList.remove("gira"); void tamb.offsetWidth; tamb.classList.add("gira");
+    var pre = $("#precargaCompras");
+    if (pred.precargada) {
+      pre.textContent = "Precargada: " + pred.precargada.nombre + " · " + etiquetaCompra(pred.precargada) + " · " + pred.precargada.puntos + " puntos. Tócala para ver la ficha (sigue siendo un dato de ejemplo).";
+    } else pre.textContent = "";
+  }
+
+
+  function etiquetaApu(it) {
+    if (!it.confirmado) return "no confirmado";
+    if (it.signo === 1) return "+1 gana";
+    if (it.signo === -1) return "−1 pierde";
+    return "0 empate";
+  }
+
+  function pintarApuestas() {
+    if (!estado.datosApuestas || !$("#listaApuestas") || !estado.cuenta) return;
+    var pred = Apu.predecir(estado.datosApuestas, { Trina: T, fuente: estado.fuenteApuestas });
+    estado.predApuestas = pred;
+    $("#datosApuestas").textContent = "Datos a " + pred.datos_a + " (" + pred.zona + "). Consultados el 30 nov 2026.";
+    $("#modeloApuestas").textContent = pred.modelo;
+    $("#txtAciertosApuestas").textContent = Apu.resumenAciertos(estado.cuenta).texto;
+    var box = $("#listaApuestas");
+    box.innerHTML = "";
+    var marcas = Apu.estadoDe(estado.cuenta).marcas;
+    pred.equipos.forEach(function (eq) {
+      var tar = document.createElement("div");
+      tar.className = "tarjeta";
+      var h = document.createElement("h3");
+      h.textContent = eq.nombre;
+      tar.appendChild(h);
+      var fo = pred.items.filter(function (it) { return it.equipoId === eq.id; })[0];
+      if (fo) {
+        var f = document.createElement("p");
+        f.className = "nota";
+        f.textContent = "Últimos 5: " + fo.forma.v + "V " + fo.forma.e + "E " + fo.forma.d + "D · goles " + fo.forma.gf + "-" + fo.forma.ga + " (dif. " + fo.forma.gd + ").";
+        tar.appendChild(f);
+      }
+      (eq.ultimos || []).forEach(function (m) {
+        var p = document.createElement("p");
+        p.className = "tiny";
+        var a = document.createElement("a");
+        a.href = m.fuente; a.target = "_blank"; a.rel = "noopener";
+        a.textContent = m.fuente_nombre;
+        p.appendChild(document.createTextNode(m.fecha + " · " + m.local + " " + m.goles_local + "–" + m.goles_visitante + " " + m.visitante + " (" + m.competicion + "). Fuente: "));
+        p.appendChild(a);
+        p.appendChild(document.createTextNode(" · " + m.fuente));
+        tar.appendChild(p);
+      });
+      pred.items.filter(function (it) { return it.equipoId === eq.id; }).forEach(function (it) {
+        var card = document.createElement("div");
+        card.className = "tarjeta-partido";
+        card.setAttribute("data-id", it.id);
+        var tit = document.createElement("p");
+        var sg = document.createElement("span");
+        sg.className = "sg s" + (it.confirmado ? it.signo : "0");
+        sg.textContent = etiquetaApu(it) + (it.confirmado ? (" · confianza " + it.confianza) : "");
+        tit.appendChild(sg);
+        tit.appendChild(document.createTextNode(" · " + it.local + " – " + it.visitante));
+        card.appendChild(tit);
+        var det = document.createElement("p");
+        det.className = "nota";
+        var hora = it.hora === "no confirmado" ? "hora no confirmada" : (it.hora + " " + pred.zona);
+        det.textContent = it.fecha + " · " + hora + " · " + it.competicion + " · " + (it.donde === "casa" ? "casa" : "fuera") + (it.lugar ? (" · " + it.lugar) : "") + (it.hora_nota ? (" · " + it.hora_nota) : "") + (it.confirmado ? (" · puntos del modelo " + it.puntos) : "");
+        card.appendChild(det);
+        var fu = document.createElement("p");
+        fu.className = "fu";
+        var la = document.createElement("a");
+        la.href = it.fuente; la.target = "_blank"; la.rel = "noopener";
+        la.textContent = it.fuente_nombre;
+        fu.appendChild(document.createTextNode("Fuente: "));
+        fu.appendChild(la);
+        fu.appendChild(document.createTextNode(" · " + it.fuente));
+        card.appendChild(fu);
+        var acc = document.createElement("div");
+        acc.className = "acciones";
+        ["gana", "empate", "pierde"].forEach(function (r) {
+          var b = document.createElement("button");
+          b.type = "button";
+          b.className = "grande" + (marcas[it.id] && marcas[it.id].resultado === r ? " prim" : " sec");
+          b.textContent = r === "gana" ? "Ganó" : r === "empate" ? "Empató" : "Perdió";
+          b.addEventListener("click", function () {
+            Apu.marcar(estado.cuenta, it.id, r, it);
+            persistir();
+            if (!estado.apuestasUso) { estado.apuestasUso = true; uso("apuestas"); }
+            pintarApuestas();
+            publicarResultado({});
+          });
+          acc.appendChild(b);
+        });
+        card.appendChild(acc);
+        if (marcas[it.id]) {
+          var m = document.createElement("p");
+          m.className = "nota";
+          m.textContent = "Apuntaste: " + marcas[it.id].resultado + (marcas[it.id].acierto ? " · acierto" : " · no coincidió con la estimación");
+          card.appendChild(m);
+        }
+        tar.appendChild(card);
+      });
+      box.appendChild(tar);
+    });
+  }
+
+  function abrirFicha(id) {
+    cerrarMirada();
+    var p = Comp.producto(id);
+    if (!p || !estado.cuenta) return;
+    Comp.mirar(estado.cuenta, id);
+    estado.mirando = { id: id, desde: Date.now() };
+    if (!estado.comprasUso) { estado.comprasUso = true; uso("compras"); }
+    persistir();
+    pintarCompras();
+    pintarApuestas();
+    var it = null;
+    estado.predCompras.items.forEach(function (x) { if (x.id === id) it = x; });
+    var box = $("#fichaCompras");
+    box.hidden = false;
+    box.innerHTML = "";
+    function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
+    box.appendChild(el("p", "ej", "Datos de ejemplo — no es una tienda real."));
+    box.appendChild(el("p", "cat", p.categoria));
+    box.appendChild(el("h3", "", p.nombre));
+    box.appendChild(el("p", "nota", p.detalle));
+    var precio = el("p", it && it.consultasPrecio ? "" : "precio-oculto", "Precio de ejemplo (no es un precio real): " + p.precioEjemplo);
+    precio.id = "precioFicha";
+    box.appendChild(precio);
+    box.appendChild(el("p", "pred sg s" + (it ? it.signo : 0), it ? ("Predicción: " + etiquetaCompra(it) + " (" + it.puntos + " puntos)") : ""));
+    box.appendChild(el("p", "tiny", "Vistas: " + (it ? it.vistas : 0) + " · tiempo mirando: " + (it ? it.segundos : 0) + " s · en lista: " + (it && it.enLista ? "sí" : "no")));
+    var acc = el("div", "acciones");
+    function btn(txt, cls, fn) { var b = document.createElement("button"); b.type = "button"; b.className = "grande " + (cls || ""); b.textContent = txt; b.addEventListener("click", fn); acc.appendChild(b); }
+    btn(it && it.consultasPrecio ? "Precio de ejemplo ya visto" : "Consultar precio de ejemplo", "prim", function () {
+      Comp.consultarPrecio(estado.cuenta, id);
+      persistir();
+      abrirFicha(id);
+    });
+    btn(it && it.enLista ? "Quitar de la lista" : "Añadir a la lista", "", function () {
+      Comp.ponerLista(estado.cuenta, id, !(it && it.enLista));
+      persistir();
+      abrirFicha(id);
+    });
+    btn("Lo compraría (ejemplo)", "prim", function () { marcarCompra(id, true); });
+    btn("No lo compraría", "sec", function () { marcarCompra(id, false); });
+    btn("Cerrar ficha", "sec", function () { cerrarMirada(); pintarCompras(); box.hidden = true; box.innerHTML = ""; publicarResultado({}); });
+    box.appendChild(acc);
+    var marca = el("p", "nota", "");
+    if (it && it.comprado === true) marca.textContent = "Marcaste que lo comprarías (ejemplo).";
+    if (it && it.comprado === false) marca.textContent = "Marcaste que no lo comprarías.";
+    box.appendChild(marca);
+    pestana("panelCompras");
+    box.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    publicarResultado({});
+  }
+
+  function marcarCompra(id, si) {
+    cerrarMirada();
+    var pred = Comp.predecir(estado.cuenta, { Trina: T, fuente: estado.fuenteCompras });
+    var r = Comp.marcar(estado.cuenta, id, si, pred);
+    persistir();
+    abrirFicha(id);
+    var msg = document.createElement("p");
+    msg.className = "nota";
+    if (r.signo === 0) msg.textContent = "Queda apuntado. La predicción era 0 (duda), así que no cuenta ni como acierto ni como fallo.";
+    else if (r.acierto) msg.textContent = "Acierto: tu marca coincide con la predicción (" + (r.signo === 1 ? "+1 comprará" : "−1 no") + ").";
+    else msg.textContent = "No coincidió con la predicción (" + (r.signo === 1 ? "+1 comprará" : "−1 no") + "). Lo cuento con honestidad.";
+    $("#fichaCompras").appendChild(msg);
+    publicarResultado({});
   }
 
   function enviar(texto, origen) {
@@ -278,18 +506,33 @@
 
   function publicarResultado(extra) {
     extra = extra || {};
+    var prev = window.OLEY_RESULTADO || {};
+    function tomar(k) {
+      return Object.prototype.hasOwnProperty.call(extra, k) ? (extra[k] || null) : (prev[k] || null);
+    }
     var rec = {
       camaras: (estado.camaras || []).map(function (c) {
         return { texto: c.texto, intent: c.intent, puntos: c.puntos, signo: c.signo, etiqueta: c.etiqueta, respuesta: c.respuesta };
       }),
-      historialSembrado: extra.historialSembrado || null,
-      peticion: extra.peticion || null,
-      respuesta: extra.respuesta || null,
-      evaluacion: extra.evaluacion || null,
+      historialSembrado: tomar("historialSembrado"),
+      peticion: tomar("peticion"),
+      respuesta: tomar("respuesta"),
+      evaluacion: tomar("evaluacion"),
+      origen: tomar("origen"),
+      enlace: tomar("enlace"),
       aciertos: estado.cuenta ? Pred.resumenAciertos(estado.cuenta) : null,
       recuerdo: estado.cuenta ? Mem.resumen(estado.cuenta) : null,
       historial: estado.cuenta ? (estado.cuenta.historial || []).map(function (h) { return { texto: h.texto, intent: h.intent, origen: h.origen }; }) : []
     };
+    if (estado.cuenta && Comp) {
+      rec.compras = Comp.predecir(estado.cuenta, { Trina: T, fuente: estado.fuenteCompras });
+      rec.comprasSembrado = extra.comprasSembrado || null;
+      rec.comprasTexto = Comp.textoBloque(rec.compras, rec.comprasSembrado);
+    }
+    if (estado.datosApuestas && Apu) {
+      rec.apuestas = Apu.predecir(estado.datosApuestas, { Trina: T, fuente: estado.fuenteApuestas });
+      rec.apuestasTexto = Apu.textoBloque(rec.apuestas, estado.cuenta);
+    }
     rec.texto = Pred.textoPlano(rec);
     window.OLEY_RESULTADO = rec;
     var pre = $("#resultado");
@@ -298,8 +541,10 @@
   }
 
   function pestana(id) {
+    if (id !== "panelCompras") cerrarMirada();
     $$(".pestanas button").forEach(function (b) { b.setAttribute("aria-selected", b.getAttribute("data-panel") === id ? "true" : "false"); });
     $$("main .panel").forEach(function (p) { p.hidden = p.id !== id; });
+    if (id === "panelApuestas" && !estado.apuestasUso) { estado.apuestasUso = true; uso("apuestas"); }
   }
 
   /* ---------------- eventos ---------------- */
@@ -365,7 +610,7 @@
     mostrarLogin();
   });
   $("#btnBorrarTodo").addEventListener("click", function () {
-    if (!confirm("¿Borrar TODAS las cuentas de Oley en este aparato? No se puede deshacer.")) return;
+    if (!confirm("¿Borrar TODAS las cuentas de Ol&e en este aparato? No se puede deshacer.")) return;
     gestor.borrarTodas();
     estado.cuenta = null;
     mostrarLogin();
@@ -393,7 +638,9 @@
       historial: q.get("historial"),
       pide: q.get("pide"),
       formato: q.get("formato"),
-      cuenta: (q.get("cuenta") || "").trim()
+      cuenta: (q.get("cuenta") || "").trim(),
+      compras: q.get("compras"),
+      apuestas: q.get("apuestas")
     };
     return out;
   }
@@ -404,14 +651,15 @@
     var p = params();
     if (p.formato === "texto") document.body.classList.add("solo-texto");
 
-    var seguir = function (cuenta, sembrado) {
+    var seguir = function (cuenta, sembrado, comprasSembrado) {
       abrirApp(cuenta);
-      if (sembrado && sembrado.length) publicarResultado({ historialSembrado: sembrado });
       if (p.pide) enviar(p.pide, "escrito");
-      else publicarResultado({ historialSembrado: sembrado || null });
+      publicarResultado({ historialSembrado: sembrado || null, comprasSembrado: comprasSembrado || null });
+      if (p.apuestas && p.formato !== "texto") pestana("panelApuestas");
+      else if (p.compras && p.formato !== "texto") pestana("panelCompras");
     };
 
-    if (p.historial || p.pide || p.cuenta) {
+    if (p.historial || p.pide || p.cuenta || p.compras || p.apuestas) {
       var nombre = p.cuenta || "Grok";
       var lista = gestor.listar();
       var found = lista.filter(function (c) { return c.nombre.toLowerCase() === nombre.toLowerCase() && !c.tienePin; })[0];
@@ -419,7 +667,13 @@
         estado.cuenta = c;
         var semillas = p.historial ? p.historial.split("|").map(function (s) { return s.trim(); }).filter(Boolean) : [];
         sembrar(semillas);
-        seguir(gestor.cargar(c.id) || estado.cuenta, semillas);
+        var comprasSembrado = null;
+        if (p.compras) {
+          var sem = Comp.sembrar(estado.cuenta, p.compras);
+          comprasSembrado = p.compras;
+          persistir();
+        }
+        seguir(gestor.cargar(c.id) || estado.cuenta, semillas, comprasSembrado);
       };
       if (found) gestor.entrar(found.id, "").then(go).catch(function (e) { err("#errorCuenta", e.message); mostrarLogin(); });
       else gestor.crear(nombre, "").then(go).catch(function (e) {
@@ -435,7 +689,15 @@
     else mostrarLogin();
   }
 
-  fetch("nucleo/recamara.trina").then(function (r) { return r.ok ? r.text() : ""; }).then(function (src) {
-    if (src && src.indexOf("celda puntuar") >= 0) estado.fuente = src;
-  }).catch(function () {}).then(arrancar);
+  Promise.all([
+    fetch("nucleo/recamara.trina").then(function (r) { return r.ok ? r.text() : ""; }).catch(function () { return ""; }),
+    fetch("nucleo/compras.trina").then(function (r) { return r.ok ? r.text() : ""; }).catch(function () { return ""; }),
+    fetch("nucleo/apuestas.trina").then(function (r) { return r.ok ? r.text() : ""; }).catch(function () { return ""; }),
+    fetch("datos/apuestas-2026-11-30.json").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+  ]).then(function (srcs) {
+    if (srcs[0] && srcs[0].indexOf("celda puntuar") >= 0) estado.fuente = srcs[0];
+    if (srcs[1] && srcs[1].indexOf("celda puntuar") >= 0) estado.fuenteCompras = srcs[1];
+    if (srcs[2] && srcs[2].indexOf("signo_partido") >= 0) estado.fuenteApuestas = srcs[2];
+    if (srcs[3] && srcs[3].equipos) estado.datosApuestas = srcs[3];
+  }).then(arrancar);
 })();

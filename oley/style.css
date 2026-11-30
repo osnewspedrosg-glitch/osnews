@@ -72,3 +72,21 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;background:#0a1622;paddin
 body.solo-texto .cab,body.solo-texto .aviso,body.solo-texto .privacidad,body.solo-texto .pestanas,body.solo-texto main,body.solo-texto .pie,body.solo-texto .pantalla{display:none}
 @media (max-width:720px){body{font-size:17px}h1{font-size:1.15rem}.tarjeta,.chat{margin-left:8px;margin-right:8px}.camara{width:78px;height:78px;margin:-39px 0 0 -39px;transform:rotate(var(--ang)) translateY(-96px) rotate(calc(-1 * var(--ang)));font-size:.65rem}.composer{grid-template-columns:1fr;}.composer .grande{min-height:56px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.aviso-ejemplo{background:#3b2f12;border:2px solid #ffd54f;color:#fff8e1;border-radius:12px;padding:10px 14px;font-size:.95rem;margin:8px 0}
+.catalogo{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:10px 12px 24px}
+.prod{background:var(--tarj);border:1px solid var(--borde);border-radius:16px;padding:12px;text-align:left;color:var(--texto);min-height:140px;display:flex;flex-direction:column;gap:4px}
+.prod .cat{font-size:.75rem;letter-spacing:.4px;text-transform:uppercase;color:var(--suave)}
+.prod .ej{font-size:.75rem;color:#ffd54f;font-weight:700}
+.prod .pred{font-weight:700;margin-top:auto}
+.ficha .precio-oculto{filter:blur(5px);user-select:none}
+.ficha .acciones{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+@media (max-width:720px){.catalogo{grid-template-columns:1fr;margin-left:8px;margin-right:8px}}
+
+.aviso-apuestas{background:#3b1515;border:2px solid #ef9a9a;color:#ffebee;border-radius:12px;padding:10px 14px;font-size:1rem;margin:8px 0;font-weight:500}
+.aviso-apuestas a{color:#ffcdd2;font-weight:700}
+.tarjeta-partido{background:#0a1622;border:1px solid var(--borde);border-radius:14px;padding:12px;margin:8px 0}
+.tarjeta-partido .fu{font-size:.8rem;word-break:break-all}
+.tarjeta-partido a{color:#7fd1ff}
+
+.explainer-apuestas{background:#132033;border:1px solid var(--borde);border-radius:12px;padding:10px 14px;margin:8px 0;line-height:1.45}

@@ -1,4 +1,4 @@
-/* Oley — núcleo de predicción: rasgos en JS, puntuación y signo en TRINA.
+/* Ol&e — núcleo de predicción: rasgos en JS, puntuación y signo en TRINA.
    Idea de la recámara (como las balas de un revólver): Pedro Sánchez Gómez.
    Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok. */
 (function (root) {
@@ -11,7 +11,7 @@
     : (root.Trina);
 
   var FUENTE_NUCLEO = [
-    "# Núcleo predictivo de Oley (recámara de 6 disparos, TRINA)",
+    "# Núcleo predictivo de Ol&e (recámara de 6 disparos, TRINA)",
     "# Idea de la recámara (como las balas de un revólver): Pedro Sánchez Gómez.",
     "# Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok.",
     "# Pared de entrada: n, y para cada candidata uni, bi, franja, recencia, palabras.",
@@ -359,9 +359,9 @@
 
   function textoPlano(res) {
     var lineas = [];
-    lineas.push("Oley · Especial Inteligencia");
+    lineas.push("Ol&e · Especial Inteligencia");
     lineas.push("Prototipo de predicción, no una súper IA. No inventa hechos.");
-    lineas.push("Tu conversación es solo entre tú y Oley: se guarda en tu dispositivo, nadie más la lee.");
+    lineas.push("Tu conversación es solo entre tú y Ol&e: se guarda en tu dispositivo, nadie más la lee.");
     if (res.historialSembrado && res.historialSembrado.length) {
       lineas.push("Historial sembrado: " + res.historialSembrado.join(" | "));
     }
@@ -386,6 +386,14 @@
     if (res.aciertos) {
       lineas.push("");
       lineas.push(res.aciertos.texto);
+    }
+    if (res.comprasTexto) {
+      lineas.push("");
+      lineas.push(res.comprasTexto);
+    }
+    if (res.apuestasTexto) {
+      lineas.push("");
+      lineas.push(res.apuestasTexto);
     }
     lineas.push("");
     lineas.push("Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok");

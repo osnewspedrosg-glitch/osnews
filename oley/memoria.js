@@ -1,4 +1,4 @@
-/* Oley — recuerdo de conversaciones anteriores (solo esta cuenta, en este aparato).
+/* Ol&e — recuerdo de conversaciones anteriores (solo esta cuenta, en este aparato).
    Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok. */
 (function (root) {
   "use strict";

@@ -1,0 +1,362 @@
+{
+  "datos_a": "30 nov 2026",
+  "zona": "Europe/Madrid",
+  "consultado": "2026-11-30T05:20:00+01:00",
+  "aviso": "Estimación de juego, no consejo de apuestas. Si apuestas, hazlo con cabeza; ayuda: jugarbien.es",
+  "ayuda_url": "https://www.jugarbien.es",
+  "explicacion": "Repartir la apuesta en más partidos reduce la varianza (es menos probable perderlo todo de una vez), pero no aumenta la ganancia esperada: el margen de la casa se aplica en cada apuesta. Las combinadas multiplican las probabilidades, así que la probabilidad de acertar baja (p. ej. 3 pronósticos al 60 % cada uno: 0,6 × 0,6 × 0,6 = 21,6 %).",
+  "modelo": "Modelo sencillo y transparente: forma de los últimos 5 partidos oficiales (3 puntos por victoria, 1 por empate), si el próximo se juega en casa o fuera, y la diferencia de goles en esos 5. No valora la calidad del rival ni usa cuotas.",
+  "equipos": [
+    {
+      "id": "barcelona",
+      "nombre": "FC Barcelona",
+      "fuentes_generales": [
+        {
+          "nombre": "FC Barcelona, resultados (oficial)",
+          "url": "https://www.fcbarcelona.com/en/football/first-team/results"
+        },
+        {
+          "nombre": "FC Barcelona, calendario (oficial, hora de la España peninsular)",
+          "url": "https://www.fcbarcelona.com/en/football/first-team/calendar"
+        }
+      ],
+      "ultimos": [
+        {
+          "fecha": "29 nov 2026",
+          "competicion": "La Liga",
+          "local": "Deportivo de La Coruña",
+          "visitante": "FC Barcelona",
+          "goles_local": 1,
+          "goles_visitante": 5,
+          "donde": "fuera",
+          "fuente_nombre": "FC Barcelona, resultados (oficial)",
+          "fuente": "https://www.fcbarcelona.com/en/football/first-team/results"
+        },
+        {
+          "fecha": "25 nov 2026",
+          "competicion": "UEFA Champions League",
+          "local": "Sabah",
+          "visitante": "FC Barcelona",
+          "goles_local": 1,
+          "goles_visitante": 4,
+          "donde": "fuera",
+          "fuente_nombre": "FC Barcelona, resultados (oficial)",
+          "fuente": "https://www.fcbarcelona.com/en/football/first-team/results"
+        },
+        {
+          "fecha": "22 nov 2026",
+          "competicion": "La Liga",
+          "local": "FC Barcelona",
+          "visitante": "Villarreal",
+          "goles_local": 3,
+          "goles_visitante": 2,
+          "donde": "casa",
+          "fuente_nombre": "FC Barcelona, resultados (oficial)",
+          "fuente": "https://www.fcbarcelona.com/en/football/first-team/results"
+        },
+        {
+          "fecha": "8 nov 2026",
+          "competicion": "La Liga",
+          "local": "Atlético Madrid",
+          "visitante": "FC Barcelona",
+          "goles_local": 1,
+          "goles_visitante": 2,
+          "donde": "fuera",
+          "fuente_nombre": "FC Barcelona, resultados (oficial)",
+          "fuente": "https://www.fcbarcelona.com/en/football/first-team/results"
+        },
+        {
+          "fecha": "3 nov 2026",
+          "competicion": "UEFA Champions League",
+          "local": "FC Barcelona",
+          "visitante": "Aston Villa",
+          "goles_local": 3,
+          "goles_visitante": 0,
+          "donde": "casa",
+          "fuente_nombre": "FC Barcelona, resultados (oficial)",
+          "fuente": "https://www.fcbarcelona.com/en/football/first-team/results"
+        }
+      ],
+      "proximos": [
+        {
+          "id": "bar-atletico",
+          "fecha": "2 dic 2026",
+          "hora": "21:30",
+          "hora_confirmada": true,
+          "competicion": "La Liga",
+          "local": "FC Barcelona",
+          "visitante": "Atlético Madrid",
+          "donde": "casa",
+          "lugar": "Spotify Camp Nou",
+          "fuente_nombre": "FC Barcelona, calendario (oficial, hora de la España peninsular)",
+          "fuente": "https://www.fcbarcelona.com/en/football/first-team/calendar"
+        },
+        {
+          "id": "bar-celta",
+          "fecha": "5 dic 2026",
+          "hora": "21:00",
+          "hora_confirmada": true,
+          "competicion": "La Liga",
+          "local": "FC Barcelona",
+          "visitante": "Celta de Vigo",
+          "donde": "casa",
+          "lugar": "Spotify Camp Nou",
+          "fuente_nombre": "FC Barcelona, calendario (oficial, hora de la España peninsular)",
+          "fuente": "https://www.fcbarcelona.com/en/football/first-team/calendar"
+        },
+        {
+          "id": "bar-city",
+          "fecha": "8 dic 2026",
+          "hora": "21:00",
+          "hora_confirmada": true,
+          "competicion": "UEFA Champions League",
+          "local": "FC Barcelona",
+          "visitante": "Manchester City",
+          "donde": "casa",
+          "lugar": "Spotify Camp Nou",
+          "fuente_nombre": "FC Barcelona, calendario (oficial, hora de la España peninsular)",
+          "fuente": "https://www.fcbarcelona.com/en/football/first-team/calendar"
+        }
+      ]
+    },
+    {
+      "id": "liverpool",
+      "nombre": "Liverpool FC",
+      "fuentes_generales": [
+        {
+          "nombre": "Liverpool FC, resultados 2026 (oficial)",
+          "url": "https://www.liverpoolfc.com/matches/mens-team/results/2026"
+        },
+        {
+          "nombre": "Liverpool FC, cambios de horario en diciembre (oficial, horas GMT)",
+          "url": "https://www.liverpoolfc.com/news/three-premier-league-fixture-changes-confirmed-for-liverpool-in-december"
+        },
+        {
+          "nombre": "Liverpool FC, entrada Liverpool–FC Porto (oficial)",
+          "url": "https://www.liverpoolfc.com/tickets/match/liverpool-champions-league-fc-porto-202627"
+        }
+      ],
+      "ultimos": [
+        {
+          "fecha": "29 nov 2026",
+          "competicion": "Premier League",
+          "local": "Everton",
+          "visitante": "Liverpool FC",
+          "goles_local": 1,
+          "goles_visitante": 1,
+          "donde": "fuera",
+          "fuente_nombre": "Liverpool FC, crónica del derbi (oficial)",
+          "fuente": "https://www.liverpoolfc.com/news/liverpool-1-1-everton-premier-league-match-report"
+        },
+        {
+          "fecha": "25 nov 2026",
+          "competicion": "UEFA Champions League",
+          "local": "Club Brugge",
+          "visitante": "Liverpool FC",
+          "goles_local": 0,
+          "goles_visitante": 3,
+          "donde": "fuera",
+          "fuente_nombre": "Liverpool FC, resultados 2026 (oficial)",
+          "fuente": "https://www.liverpoolfc.com/matches/mens-team/results/2026"
+        },
+        {
+          "fecha": "22 nov 2026",
+          "competicion": "Premier League",
+          "local": "Liverpool FC",
+          "visitante": "Manchester United",
+          "goles_local": 4,
+          "goles_visitante": 0,
+          "donde": "casa",
+          "fuente_nombre": "Liverpool FC, resultados 2026 (oficial)",
+          "fuente": "https://www.liverpoolfc.com/matches/mens-team/results/2026"
+        },
+        {
+          "fecha": "8 nov 2026",
+          "competicion": "Premier League",
+          "local": "Crystal Palace",
+          "visitante": "Liverpool FC",
+          "goles_local": 1,
+          "goles_visitante": 3,
+          "donde": "fuera",
+          "fuente_nombre": "Liverpool FC, resultados 2026 (oficial)",
+          "fuente": "https://www.liverpoolfc.com/matches/mens-team/results/2026"
+        },
+        {
+          "fecha": "4 nov 2026",
+          "competicion": "UEFA Champions League",
+          "local": "Fenerbahçe",
+          "visitante": "Liverpool FC",
+          "goles_local": 3,
+          "goles_visitante": 2,
+          "donde": "fuera",
+          "fuente_nombre": "Liverpool FC, resultados 2026 (oficial)",
+          "fuente": "https://www.liverpoolfc.com/matches/mens-team/results/2026"
+        }
+      ],
+      "proximos": [
+        {
+          "id": "liv-sunderland",
+          "fecha": "2 dic 2026",
+          "hora": "20:30",
+          "hora_confirmada": true,
+          "hora_nota": "19:30 GMT en la fuente oficial, 20:30 Europe/Madrid",
+          "competicion": "Premier League",
+          "local": "Liverpool FC",
+          "visitante": "Sunderland",
+          "donde": "casa",
+          "lugar": "Anfield",
+          "fuente_nombre": "Liverpool FC, cambios de horario en diciembre (oficial, horas GMT)",
+          "fuente": "https://www.liverpoolfc.com/news/three-premier-league-fixture-changes-confirmed-for-liverpool-in-december"
+        },
+        {
+          "id": "liv-chelsea",
+          "fecha": "5 dic 2026",
+          "hora": "13:30",
+          "hora_confirmada": true,
+          "hora_nota": "12:30 GMT en la fuente oficial, 13:30 Europe/Madrid",
+          "competicion": "Premier League",
+          "local": "Chelsea",
+          "visitante": "Liverpool FC",
+          "donde": "fuera",
+          "lugar": "Stamford Bridge",
+          "fuente_nombre": "Liverpool FC, cambios de horario en diciembre (oficial, horas GMT)",
+          "fuente": "https://www.liverpoolfc.com/news/three-premier-league-fixture-changes-confirmed-for-liverpool-in-december"
+        },
+        {
+          "id": "liv-porto",
+          "fecha": "9 dic 2026",
+          "hora": "21:00",
+          "hora_confirmada": true,
+          "hora_nota": "20:00 hora del Reino Unido en la fuente oficial, 21:00 Europe/Madrid",
+          "competicion": "UEFA Champions League",
+          "local": "Liverpool FC",
+          "visitante": "FC Porto",
+          "donde": "casa",
+          "lugar": "Anfield",
+          "fuente_nombre": "Liverpool FC, entrada Liverpool–FC Porto (oficial)",
+          "fuente": "https://www.liverpoolfc.com/tickets/match/liverpool-champions-league-fc-porto-202627"
+        }
+      ]
+    },
+    {
+      "id": "milan",
+      "nombre": "AC Milan",
+      "fuentes_generales": [
+        {
+          "nombre": "AC Milan, calendario 2026/27 (oficial)",
+          "url": "https://www.acmilan.com/en/season/2026/schedule/all"
+        },
+        {
+          "nombre": "AC Milan, centro del partido Cagliari–Milan (oficial)",
+          "url": "https://www.acmilan.com/en/match-center/2026-27-serie-a-cagliari-calcio-ac-milan-7v1indse0cqvt4pdx8grfe3v8"
+        },
+        {
+          "nombre": "AC Milan, centro del partido Milan–Parma (oficial)",
+          "url": "https://www.acmilan.com/en/match-center/2026-27-serie-a-ac-milan-parma-calcio-1913-7zybf5vl8yomk7txslcpj14wk"
+        },
+        {
+          "nombre": "AC Milan, centro del partido Milan–Sunderland (oficial)",
+          "url": "https://www.acmilan.com/en/match-center/2026-27-uefa-europa-league-ac-milan-sunderland-afc-ehuhpaea5au1xwmjpgxouwys4"
+        }
+      ],
+      "ultimos": [
+        {
+          "fecha": "26 nov 2026",
+          "competicion": "UEFA Europa League",
+          "local": "Olympiacos",
+          "visitante": "AC Milan",
+          "goles_local": 2,
+          "goles_visitante": 4,
+          "donde": "fuera",
+          "fuente_nombre": "Sports Mole, resultados de AC Milan (consultado el 30 nov 2026)",
+          "fuente": "https://www.sportsmole.co.uk/football/ac-milan/"
+        },
+        {
+          "fecha": "22 nov 2026",
+          "competicion": "Serie A",
+          "local": "AC Milan",
+          "visitante": "Frosinone",
+          "goles_local": 5,
+          "goles_visitante": 1,
+          "donde": "casa",
+          "fuente_nombre": "Sports Mole, resultados de AC Milan (consultado el 30 nov 2026)",
+          "fuente": "https://www.sportsmole.co.uk/football/ac-milan/"
+        },
+        {
+          "fecha": "8 nov 2026",
+          "competicion": "Serie A",
+          "local": "Genoa",
+          "visitante": "AC Milan",
+          "goles_local": 1,
+          "goles_visitante": 2,
+          "donde": "fuera",
+          "fuente_nombre": "Sports Mole, resultados de AC Milan (consultado el 30 nov 2026)",
+          "fuente": "https://www.sportsmole.co.uk/football/ac-milan/"
+        },
+        {
+          "fecha": "5 nov 2026",
+          "competicion": "UEFA Europa League",
+          "local": "AC Milan",
+          "visitante": "Ferencváros",
+          "goles_local": 0,
+          "goles_visitante": 2,
+          "donde": "casa",
+          "fuente_nombre": "Sports Mole, resultados de AC Milan (consultado el 30 nov 2026)",
+          "fuente": "https://www.sportsmole.co.uk/football/ac-milan/"
+        },
+        {
+          "fecha": "31 oct 2026",
+          "competicion": "Serie A",
+          "local": "AC Milan",
+          "visitante": "Inter Milan",
+          "goles_local": 3,
+          "goles_visitante": 1,
+          "donde": "casa",
+          "fuente_nombre": "Sports Mole, resultados de AC Milan (consultado el 30 nov 2026)",
+          "fuente": "https://www.sportsmole.co.uk/football/ac-milan/"
+        }
+      ],
+      "proximos": [
+        {
+          "id": "mil-cagliari",
+          "fecha": "30 nov 2026",
+          "hora": "20:45",
+          "hora_confirmada": true,
+          "competicion": "Serie A",
+          "local": "Cagliari",
+          "visitante": "AC Milan",
+          "donde": "fuera",
+          "lugar": "Unipol Domus",
+          "fuente_nombre": "AC Milan, centro del partido Cagliari–Milan (oficial)",
+          "fuente": "https://www.acmilan.com/en/match-center/2026-27-serie-a-cagliari-calcio-ac-milan-7v1indse0cqvt4pdx8grfe3v8"
+        },
+        {
+          "id": "mil-parma",
+          "fecha": "6 dic 2026",
+          "hora": "20:45",
+          "hora_confirmada": true,
+          "competicion": "Serie A",
+          "local": "AC Milan",
+          "visitante": "Parma",
+          "donde": "casa",
+          "lugar": "San Siro",
+          "fuente_nombre": "AC Milan, centro del partido Milan–Parma (oficial)",
+          "fuente": "https://www.acmilan.com/en/match-center/2026-27-serie-a-ac-milan-parma-calcio-1913-7zybf5vl8yomk7txslcpj14wk"
+        },
+        {
+          "id": "mil-sunderland",
+          "fecha": "10 dic 2026",
+          "hora": "21:00",
+          "hora_confirmada": true,
+          "competicion": "UEFA Europa League",
+          "local": "AC Milan",
+          "visitante": "Sunderland",
+          "donde": "casa",
+          "lugar": "San Siro",
+          "fuente_nombre": "AC Milan, centro del partido Milan–Sunderland (oficial)",
+          "fuente": "https://www.acmilan.com/en/match-center/2026-27-uefa-europa-league-ac-milan-sunderland-afc-ehuhpaea5au1xwmjpgxouwys4"
+        }
+      ]
+    }
+  ]
+}

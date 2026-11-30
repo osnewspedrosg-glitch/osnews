@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Oley · Especial Inteligencia</title>
-<meta name="description" content="Oley · Especial Inteligencia, de Pedro Sánchez Gómez: un bot en TRINA que guarda en la recámara, como las balas de un revólver, lo que vas a pedir.">
+<title>Ol&amp;e · Especial Inteligencia</title>
+<meta name="description" content="Ol&amp;e · Especial Inteligencia, de Pedro Sánchez Gómez: un bot en TRINA que guarda en la recámara, como las balas de un revólver, lo que vas a pedir.">
 <meta name="theme-color" content="#0d1b2a">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
@@ -14,14 +14,14 @@
 <header class="cab">
   <img class="logo" src="icon.svg" width="56" height="56" alt="">
   <div>
-    <h1 aria-label="Oley, Especial Inteligencia">Oley · Especial Inteligencia</h1>
+    <h1 aria-label="Oley, Especial Inteligencia">Ol&amp;e · Especial Inteligencia</h1>
     <p class="fonetica">Ol&amp;e (se pronuncia oley)</p>
     <p class="sub">Un bot que guarda en la recámara, como las 6 balas de un revólver, lo que vas a pedir.</p>
   </div>
 </header>
 
 <p class="aviso" role="note">Prototipo de predicción, no una súper IA. No inventa hechos ni busca en internet.</p>
-<p class="privacidad" role="note">Tu conversación es solo entre tú y Oley: se guarda en tu dispositivo, nadie más la lee.</p>
+<p class="privacidad" role="note">Tu conversación es solo entre tú y Ol&amp;e: se guarda en tu dispositivo, nadie más la lee.</p>
 
 <section id="resultadoBox" class="tarjeta resultado" aria-live="polite">
   <h2>Resultado en texto <span class="tiny">(para copiar, o para que lo lea una IA)</span></h2>
@@ -31,8 +31,8 @@
 <section id="pantallaCuenta" class="pantalla">
   <div class="tarjeta">
     <h2>Tu cuenta en este aparato</h2>
-    <p class="nota">Oley no tiene servidor: el nombre y el PIN opcional se guardan solo en este navegador. Puedes tener varias cuentas en el mismo aparato.</p>
-    <p class="privacidad">Tu conversación es solo entre tú y Oley: se guarda en tu dispositivo, nadie más la lee.</p>
+    <p class="nota">Ol&amp;e no tiene servidor: el nombre y el PIN opcional se guardan solo en este navegador. Puedes tener varias cuentas en el mismo aparato.</p>
+    <p class="privacidad">Tu conversación es solo entre tú y Ol&amp;e: se guarda en tu dispositivo, nadie más la lee.</p>
     <div id="listaCuentas" class="lista-cuentas"></div>
     <form id="formEntrarPin" class="tarjeta-int" hidden>
       <p>PIN de <b id="nombrePin"></b></p>
@@ -63,6 +63,8 @@
 <nav id="pestanasApp" class="pestanas" role="tablist" hidden>
   <button role="tab" id="tabChat" aria-selected="true" data-panel="panelChat">💬 Chat</button>
   <button role="tab" id="tabRecamara" aria-selected="false" data-panel="panelRecamara">🔫 Recámara</button>
+  <button role="tab" id="tabCompras" aria-selected="false" data-panel="panelCompras">🛒 Compras</button>
+  <button role="tab" id="tabApuestas" aria-selected="false" data-panel="panelApuestas">⚽ Apuestas</button>
   <button role="tab" id="tabTrina" aria-selected="false" data-panel="panelTrina">📜 TRINA</button>
   <button role="tab" id="tabCuenta" aria-selected="false" data-panel="panelCuenta">👤 Cuenta</button>
   <button role="tab" id="tabAcerca" aria-selected="false" data-panel="panelAcerca">ℹ️ Acerca de</button>
@@ -97,17 +99,45 @@
   </div>
 </section>
 
+
+<section id="panelCompras" class="panel" role="tabpanel" hidden>
+  <div class="tarjeta">
+    <h2>Modo compras</h2>
+    <p class="aviso-ejemplo"><b>Datos de ejemplo.</b> Pensado para supermercados y grandes almacenes (p. ej. tipo Mercadona o El Corte Inglés); demostración sin relación con esas empresas. No hay tienda real, no usamos sus logos ni sus precios, y no se puede comprar aquí.</p>
+    <p class="privacidad">Tu conversación es solo entre tú y Ol&amp;e: se guarda en tu dispositivo, nadie más la lee. Las miradas, el tiempo, la lista y las consultas de precio también se quedan solo aquí.</p>
+    <p id="txtAciertosCompras" class="aciertos">Aciertos de compras: todavía no has marcado si lo comprarías o no.</p>
+    <p class="nota">Ol&amp;e observa lo que miras (veces, tiempo, si vuelves, si lo añades a la lista, si consultas el precio) y predice con TRINA (<code>segun signo(...)</code>): +1 comprará, 0 duda, −1 no. La recámara de abajo precarga la compra más probable.</p>
+    <h3>Recámara precargada</h3>
+    <div id="tamborCompras" class="tambor" aria-label="Recámara de compras de ejemplo"></div>
+    <p id="precargaCompras" class="nota"></p>
+  </div>
+  <div id="catalogoCompras" class="catalogo"></div>
+  <div id="fichaCompras" class="tarjeta ficha" hidden></div>
+</section>
+
+<section id="panelApuestas" class="panel" role="tabpanel" hidden>
+  <div class="tarjeta">
+    <h2>Modo apuestas</h2>
+    <p class="aviso-apuestas" role="note"><b>Estimación de juego, no consejo de apuestas.</b> Si apuestas, hazlo con cabeza; ayuda: <a href="https://www.jugarbien.es" rel="noopener" target="_blank">jugarbien.es</a>.</p>
+    <p class="nota explainer-apuestas" id="explainerApuestas">Repartir la apuesta en más partidos reduce la varianza (es menos probable perderlo todo de una vez), pero no aumenta la ganancia esperada: el margen de la casa se aplica en cada apuesta. Las combinadas multiplican las probabilidades, así que la probabilidad de acertar baja (p. ej. 3 pronósticos al 60 % cada uno: 0,6 × 0,6 × 0,6 = 21,6 %).</p>
+    <p id="datosApuestas" class="nota">Datos a 30 nov 2026 (Europe/Madrid).</p>
+    <p class="nota" id="modeloApuestas"></p>
+    <p class="privacidad">Tu conversación es solo entre tú y Ol&amp;e: se guarda en tu dispositivo, nadie más la lee. Los resultados que apuntas también se quedan solo aquí.</p>
+    <p id="txtAciertosApuestas" class="aciertos">Aciertos de apuestas: todavía no has apuntado un resultado real.</p>
+  </div>
+  <div id="listaApuestas"></div>
+</section>
 <section id="panelTrina" class="panel" role="tabpanel" hidden>
   <div class="tarjeta">
     <h2>TRINA · el lenguaje de Pedro</h2>
-    <p class="nota">Oley puntúa y etiqueta la recámara con este programa. Puedes ejecutarlo o escribir el tuyo. Su orden principal es <code>segun signo(x):</code>.</p>
+    <p class="nota">Ol&amp;e puntúa y etiqueta la recámara con este programa. Puedes ejecutarlo o escribir el tuyo. Su orden principal es <code>segun signo(x):</code>.</p>
     <label class="campo" for="codigo">Programa
       <textarea id="codigo" rows="16" wrap="off" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea></label>
     <label class="campo" for="datosTrina">Pared de entrada (números separados por espacios)
       <input id="datosTrina" type="text" inputmode="decimal" autocomplete="off">
     </label>
     <div class="botones">
-      <button type="button" id="btnCargarNucleo" class="grande">Cargar el núcleo de Oley</button>
+      <button type="button" id="btnCargarNucleo" class="grande">Cargar el núcleo de Ol&amp;e</button>
       <button type="button" id="btnTrina" class="grande prim">▶ Ejecutar TRINA</button>
     </div>
     <h3>Pared de salida</h3>
@@ -133,7 +163,7 @@
       <button type="button" id="btnSalir" class="grande sec">Salir de la cuenta</button>
     </div>
     <h3>Borrar historial</h3>
-    <p class="nota">Este botón es opcional: Oley no borra nada por su cuenta. Si lo pulsas, se vacía la recámara y Oley vuelve a aprender desde cero. También se borra el historial de conversaciones, lo que recuerdo de ti y los aciertos. No borra tu cuenta, el PIN, las notas ni los recordatorios. No se puede deshacer.</p>
+    <p class="nota">Este botón es opcional: Ol&amp;e no borra nada por su cuenta. Si lo pulsas, se vacía la recámara y Ol&amp;e vuelve a aprender desde cero. También se borra el historial de conversaciones, lo que recuerdo de ti, las señales del modo compras, las marcas de apuestas y los aciertos. No borra tu cuenta, el PIN, las notas ni los recordatorios. No se puede deshacer.</p>
     <button type="button" id="btnBorrarHistorial" class="grande peligro">Borrar historial de conversaciones</button>
     <h3>Borrar mis datos</h3>
     <p class="nota">Esto no se puede deshacer. Solo afecta a lo guardado en este navegador.</p>
@@ -147,9 +177,9 @@
 
 <section id="panelAcerca" class="panel" role="tabpanel" hidden>
   <div class="tarjeta">
-    <h2>Acerca de Oley</h2>
-    <p>Oley · Especial Inteligencia es la app de Pedro Sánchez Gómez (Los Nietos, Mar Menor). La idea es suya: una app con TRINA, el lenguaje de su chip ternario ChipTriDigital PSG0672, que se anticipa al usuario y tiene ya «en la recámara», como las balas de un revólver, lo que va a pedir.</p>
-    <p>Sería, en palabras de Pedro, «la prueba del software inteligente, lo más parecido a una súper IA», con bot y cuenta de usuario. Oley es esa prueba: un prototipo honesto, no una súper IA real.</p>
+    <h2>Acerca de Ol&amp;e</h2>
+    <p>Ol&amp;e · Especial Inteligencia es la app de Pedro Sánchez Gómez (Los Nietos, Mar Menor). La idea es suya: una app con TRINA, el lenguaje de su chip ternario ChipTriDigital PSG0672, que se anticipa al usuario y tiene ya «en la recámara», como las balas de un revólver, lo que va a pedir.</p>
+    <p>Sería, en palabras de Pedro, «la prueba del software inteligente, lo más parecido a una súper IA», con bot y cuenta de usuario. Ol&amp;e es esa prueba: un prototipo honesto, no una súper IA real.</p>
     <ul>
       <li><b>Cuenta local:</b> nombre y PIN opcional, solo en este navegador. Varias cuentas por aparato. Botón para borrar tus datos.</li>
       <li><b>Recámara de 6:</b> las 6 peticiones más probables, cada una con confianza ternaria (+1 seguro, 0 dudoso, −1 descartado) calculada en TRINA con <code>segun signo(...)</code>. Tocar una recámara la dispara; la respuesta ya está calculada.</li>
@@ -157,18 +187,24 @@
       <li><b>Lo que recuerdo de ti:</b> nombres, gustos y temas que me hayas dicho, y lo que sueles pedir. Se guarda solo en esta cuenta, en este aparato. Puedes borrar el historial sin borrar la cuenta.</li>
       <li><b>Aciertos:</b> se cuentan con honestidad: acierto si lo que pediste ya estaba en las 6 recámaras (mismo texto o misma habilidad).</li>
       <li><b>Habilidades libres:</b> hora y fecha (Europe/Madrid), calculadora, conversor de unidades (sin monedas), notas y recordatorios locales, ejecutar TRINA y el enlace a ChipTriDigital. Si no sabe, lo dice.</li>
+      <li><b>Modo compras:</b> catálogo de <b>datos de ejemplo</b> al estilo de un supermercado y un gran almacén (alimentación, hogar, moda, electrónica). Pensado para supermercados y grandes almacenes (p. ej. tipo Mercadona o El Corte Inglés); demostración sin relación con esas empresas. Sin logos, sin precios reales y sin tienda. Predice si comprarás a partir de lo que miras.</li>
+      <li><b>Modo apuestas:</b> estima los próximos 3 partidos de FC Barcelona, Liverpool y AC Milan con resultados y calendarios reales (datos a 30 nov 2026, con fecha y enlace de la fuente). Modelo sencillo en TRINA (<code>segun signo</code>: +1 gana, 0 empate, −1 pierde). Es una estimación de juego, no un consejo de apuestas; si apuestas, hazlo con cabeza (ayuda: jugarbien.es). No hay enlaces a casas de apuestas ni cuotas.</li>
     </ul>
     <h3>Para probarlo desde una dirección (IA o personas)</h3>
-    <p class="nota">Añade parámetros a la dirección y Oley siembra un historial, calcula la recámara y, si quieres, atiende una petición. El resultado aparece en «Resultado en texto» y en <code>window.OLEY_RESULTADO</code>:</p>
+    <p class="nota">Añade parámetros a la dirección y Ol&amp;e siembra un historial, calcula la recámara y, si quieres, atiende una petición. El resultado aparece en «Resultado en texto» y en <code>window.OLEY_RESULTADO</code>:</p>
     <ul class="mono">
       <li>?historial=Hola|Qué hora es|Calcula 12 * 8</li>
       <li>?historial=Hola|Qué hora es|Hola&amp;pide=Qué hora es</li>
       <li>?pide=Ayuda</li>
       <li>?historial=Hola|Qué hora es&amp;pide=Qué hora es&amp;formato=texto</li>
       <li>?cuenta=Grok (nombre de la cuenta local de prueba; se crea si no existe, sin PIN)</li>
+      <li>?compras=aceite:5:40|camisa:3:25:1|auriculares:2:15:0:2 (producto:vistas:segundos[:lista[:consultasPrecio]])</li>
+      <li>?compras=aceite:5:40|zapatillas:4:30:1&amp;formato=texto</li>
+      <li>?apuestas=1</li>
+      <li>?apuestas=1&amp;formato=texto</li>
     </ul>
     <p class="nota">Con <code>formato=texto</code> se ve solo el resultado. El historial sembrado por la dirección no cuenta como acierto: solo las peticiones de <code>pide</code> (o las que hagas tú en el chat).</p>
-    <p>Idea de Oley y de la recámara: Pedro Sánchez Gómez. El nombre Oley también es suyo.</p>
+    <p>Idea de Ol&amp;e y de la recámara: Pedro Sánchez Gómez. El nombre Ol&amp;e también es suyo.</p>
   </div>
 </section>
 </main>
@@ -178,13 +214,15 @@
   <p class="tiny">Contador anónimo de visitas y usos (GoatCounter), sin cookies ni datos personales. Solo anota que alguien abrió o usó la app, nunca el texto de la conversación. Si no se puede contar, pone «No disponible». Si la ruta aún no tiene cuentas, pone 0.</p>
   <p class="autores">Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok</p>
 </footer>
-<noscript><p class="error">Oley necesita JavaScript para predecir y hablar contigo.</p></noscript>
+<noscript><p class="error">Ol&amp;e necesita JavaScript para predecir y hablar contigo.</p></noscript>
 <script src="chip.js"></script>
 <script src="trina.js"></script>
 <script src="cuenta.js"></script>
 <script src="habilidades.js"></script>
 <script src="memoria.js"></script>
 <script src="prediccion.js"></script>
+<script src="compras.js"></script>
+<script src="apuestas.js"></script>
 <script src="app.js"></script>
 <script data-goatcounter="https://osnews-may.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>

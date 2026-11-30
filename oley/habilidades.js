@@ -1,4 +1,4 @@
-/* Oley — habilidades libres, todo en el navegador.
+/* Ol&e — habilidades libres, todo en el navegador.
    Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok. */
 (function (root) {
   "use strict";
@@ -334,7 +334,7 @@
       var sal = h.hour < 12 ? "Buenos días" : h.hour < 20 ? "Buenas tardes" : "Buenas noches";
       var nom = cuenta.nombre ? ", " + cuenta.nombre : "";
       var extra = Mem && Mem.saludoExtra ? Mem.saludoExtra(cuenta) : "";
-      r.mensaje = sal + nom + ". Soy Oley, una IA predictiva escrita en TRINA (un prototipo, no una súper IA). Arriba tienes 6 recámaras, como las balas de un revólver, con lo que creo que vas a pedir." + extra + " Tu conversación es solo entre tú y Oley: se guarda en tu dispositivo, nadie más la lee. ¿En qué te ayudo?";
+      r.mensaje = sal + nom + ". Soy Ol&e, una IA predictiva escrita en TRINA (un prototipo, no una súper IA). Arriba tienes 6 recámaras, como las balas de un revólver, con lo que creo que vas a pedir." + extra + " Tu conversación es solo entre tú y Ol&e: se guarda en tu dispositivo, nadie más la lee. ¿En qué te ayudo?";
       return r;
     }
     if (cl.intent === "hora") {
@@ -350,7 +350,7 @@
     }
     if (cl.intent === "ayuda") {
       r.mensaje = [
-        "Soy Oley, una IA predictiva escrita en TRINA, el lenguaje del chip de Pedro. Soy un prototipo, no una súper IA, y no invento hechos ni busco en internet.",
+        "Soy Ol&e, una IA predictiva escrita en TRINA, el lenguaje del chip de Pedro. Soy un prototipo, no una súper IA, y no invento hechos ni busco en internet.",
         "Lo que sí puedo hacer aquí, en tu aparato y sin coste:",
         "· Decirte la hora y la fecha (Europe/Madrid).",
         "· Calcular (por ejemplo: «Calcula 12 * 8 + 3»).",
@@ -359,7 +359,7 @@
         "· Ejecutar un programa TRINA.",
         "· Prepararte el enlace para pasar un texto por ChipTriDigital PSG0672.",
         "La recámara de 6 disparos se adelanta a lo que sueles pedir. Si acierto, lo cuento; si fallo, también.",
-        "Tu conversación es solo entre tú y Oley: se guarda en tu dispositivo, nadie más la lee.",
+        "Tu conversación es solo entre tú y Ol&e: se guarda en tu dispositivo, nadie más la lee.",
         "Puedes pedir «Qué recuerdas de mí». Borrar el historial es opcional (no lo borro yo solo): si lo haces, se vacía la recámara y vuelvo a aprender desde cero."
       ].join("\n");
       return r;
@@ -370,7 +370,7 @@
     }
     if (cl.intent === "presentacion") {
       var hecho = Mem && Mem.extraerFrase ? Mem.extraerFrase(cl.texto) : null;
-      if (hecho && hecho.tipo === "nombre") r.mensaje = "Encantado, " + hecho.valor + ". Lo apunto en «Lo que recuerdo de ti», solo en esta cuenta y en este aparato. Tu conversación es solo entre tú y Oley: se guarda en tu dispositivo, nadie más la lee.";
+      if (hecho && hecho.tipo === "nombre") r.mensaje = "Encantado, " + hecho.valor + ". Lo apunto en «Lo que recuerdo de ti», solo en esta cuenta y en este aparato. Tu conversación es solo entre tú y Ol&e: se guarda en tu dispositivo, nadie más la lee.";
       else if (hecho && hecho.tipo === "gusto") r.mensaje = "Lo apunto: te gusta " + hecho.valor + ". Queda en «Lo que recuerdo de ti», solo en este aparato.";
       else r.mensaje = "Dime «Me llamo …» o «Me gusta …» y lo guardaré solo en este aparato.";
       r.mutado = !!hecho;
