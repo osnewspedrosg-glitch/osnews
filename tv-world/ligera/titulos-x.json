@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T23:58:13+01:00",
+ "fetched_at": "2026-11-30T08:00:20+01:00",
  "timezone": "Europe/Madrid",
  "method": "x.search_posts_all, cuentas oficiales, desde 2026-10-01T00:00:00Z, -is:retweet -is:reply",
  "accounts": [
@@ -20,6 +20,138 @@
  ],
  "countries": {
   "china": [
+   {
+    "id": "2127295143250104588",
+    "account": "CNNEE",
+    "name": "CNN en Español",
+    "date": "2026-11-30",
+    "time": "07:54",
+    "text": "Kim Jong Un visitará China por invitación de Xi Jinping, según medios estatales\nhttps://t.co/bXocbqtawE",
+    "url": "https://x.com/CNNEE/status/2127295143250104588",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127291822204727424",
+    "account": "euronews",
+    "name": "euronews",
+    "date": "2026-11-30",
+    "time": "07:41",
+    "text": "China’s official Xinhua News Agency described Kim’s trip as “a state visit,” the first such level of visit since Kim took power in late 2011. His previous six trips to China have mostly been official visits. https://t.co/Zem1T2K2Kx",
+    "url": "https://x.com/euronews/status/2127291822204727424",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127289082149539852",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-30",
+    "time": "07:30",
+    "text": "North Korean leader Kim Jong Un will visit China, Xinhua reports https://t.co/yl5XOZqfVf",
+    "url": "https://x.com/Reuters/status/2127289082149539852",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127256321112072674",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-30",
+    "time": "05:20",
+    "text": "North Korean leader Kim Jong Un will soon visit China for his second meeting with President Xi Jinping this year, state media KCNA reported, as the neighbors deepen ties amid renewed speculation about a Trump-Kim meeting https://t.co/5Ie6AqyumQ",
+    "url": "https://x.com/Reuters/status/2127256321112072674",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127243795615863157",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-30",
+    "time": "04:30",
+    "text": "Taiwan's Gigabyte traces AI servers reportedly found in China to Malaysian customer https://t.co/sTE3t8LCI3",
+    "url": "https://x.com/Reuters/status/2127243795615863157",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127243735532478783",
+    "account": "CNN",
+    "name": "CNN",
+    "date": "2026-11-30",
+    "time": "04:30",
+    "text": "North Korean leader Kim Jong Un will make a state visit to China at the invitation of Chinese leader Xi Jinping, Chinese state media confirmed. https://t.co/WiEELUn2WU",
+    "url": "https://x.com/CNN/status/2127243735532478783",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127228566702379123",
+    "account": "FRANCE24",
+    "name": "FRANCE 24",
+    "date": "2026-11-30",
+    "time": "03:29",
+    "text": "North Korean leader Kim Jong Un to visit China, says state media\n➡️ https://t.co/Tx73Bko4jR https://t.co/xFPMyAbagC",
+    "url": "https://x.com/FRANCE24/status/2127228566702379123",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127226301656215745",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-11-30",
+    "time": "03:20",
+    "text": "Pekín confirma próxima visita de Kim Jong-un a China\n\nChina es el principal socio comercial de Corea del Norte y una fuente de apoyo diplomático, económico y político. (gs)\nhttps://t.co/Vu6WS0f3Kw",
+    "url": "https://x.com/dw_espanol/status/2127226301656215745",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127223093139542291",
+    "account": "BBCWorld",
+    "name": "BBC News (World)",
+    "date": "2026-11-30",
+    "time": "03:08",
+    "text": "Kim Jong Un to visit China, says state media https://t.co/j3QnV0897V",
+    "url": "https://x.com/BBCWorld/status/2127223093139542291",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127217360448725244",
+    "account": "AP",
+    "name": "The Associated Press",
+    "date": "2026-11-30",
+    "time": "02:45",
+    "text": "North Korea says leader Kim Jong Un will visit China at the invitation of President Xi Jinping. https://t.co/gTxAJ0CkND",
+    "url": "https://x.com/AP/status/2127217360448725244",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127213070783050139",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-11-30",
+    "time": "02:28",
+    "text": "Regresa astronauta paquistaní que viajó a la estación espacial china\n\nEl paquistaní Muhammad Zeeshan Ali visitó la estación espacial Tiangong con los chinos Zhang Zhiyuan y Lai Ka-ying. (gs)\nhttps://t.co/f84IgknQM2",
+    "url": "https://x.com/dw_espanol/status/2127213070783050139",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
    {
     "id": "2127164455024755040",
     "account": "washingtonpost",
@@ -3422,6 +3554,42 @@
   ],
   "india": [
    {
+    "id": "2127294091813597624",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-30",
+    "time": "07:50",
+    "text": "Indian shares advance as markets head for best month in six years https://t.co/SKfikBatP2",
+    "url": "https://x.com/Reuters/status/2127294091813597624",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127265006085357820",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-11-30",
+    "time": "05:54",
+    "text": "Sismos sacuden zonas de Alaska e India sin causar víctimas\n\nEl movimiento más fuerte fue un terremoto de magnitud 7,4 con epicentro en Islas Aleutianas, Alaska. (gs)\nhttps://t.co/Ug9E2TntU9",
+    "url": "https://x.com/dw_espanol/status/2127265006085357820",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127231170127581318",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-30",
+    "time": "03:40",
+    "text": "India says Volkswagen has made ‘misleading’ claims about the practices of rivals including Mercedes-Benz to argue they also pay lower tariffs on imports of car parts, as the government demands a record $1.2 billion in back taxes https://t.co/tDsqy87Os1",
+    "url": "https://x.com/Reuters/status/2127231170127581318",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2127005938326352114",
     "account": "Reuters",
     "name": "Reuters",
@@ -5383,6 +5551,18 @@
     "scope": "tv"
    },
    {
+    "id": "2126127484014104578",
+    "account": "France24_es",
+    "name": "FRANCE 24 Español",
+    "date": "2026-11-27",
+    "time": "02:34",
+    "text": "La inmigración es uno de los ejes principales de la campaña electoral en España, con modelos enfrentados. El Gobierno de Pedro Sánchez ha defendido medidas como la reciente regularización extraordinaria de migrantes, pero ha sido cuestionado por la gestión de la llegada masiva de personas de Marruecos a Ceuta a finales de julio\nhttps://t.co/rQfsecE32T",
+    "url": "https://x.com/France24_es/status/2126127484014104578",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2126116292931326402",
     "account": "Reuters",
     "name": "Reuters",
@@ -6095,6 +6275,18 @@
     "text": "WHO chief calls on US to lift oil blockade on Cuba, citing health impact https://t.co/QHQAn4MUJ9",
     "url": "https://x.com/Reuters/status/2125390314688991261",
     "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2125334137250721911",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-11-24",
+    "time": "22:01",
+    "text": "🟣 Colombia conmemora una década del cuestionado acuerdo con las FARC que dividió al país\n\nDiez años después de la firma del acuerdo de paz entre el gobierno del entonces presidente, Juan Manuel Santos, y el grupo guerrillero de las FARC, la sociedad colombiana continúa dividida. Los defensores de lo pactado en La Habana destacan \"avances\" en materia de seguridad, mientras detractores insisten en que lo pactado abrió la puerta a la impunidad.",
+    "url": "https://x.com/dw_espanol/status/2125334137250721911",
+    "lang": "es",
     "role": "tv",
     "scope": "tv"
    },
