@@ -75,3 +75,8 @@ body.solo-texto .cab,body.solo-texto .pestanas,body.solo-texto main,body.solo-te
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .tarjeta.resultado{margin:10px max(12px,calc((100% - 1100px) / 2 + 12px))}
 #codigo{white-space:pre;overflow-x:auto}
+.interruptor{display:flex;align-items:center;gap:10px;min-height:52px;font-weight:700;margin:6px 0}
+.interruptor input{width:28px;height:28px;accent-color:var(--prim)}
+.dudosa{text-decoration:underline wavy #ffd54f;text-underline-offset:5px}
+mark.arreglada{background:#1f6f43;color:#fff;border-radius:6px;padding:0 4px}
+.desconocida{color:#ffab91}

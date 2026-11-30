@@ -308,6 +308,7 @@
     var ys = correlar(senal, modoCA), sigma = Math.max(ruido / Math.sqrt(e), 0.05);
     R.sigma = sigma; R.recibidos = ys;
     // 7) celda de Pedro: +1 directo, 0 mantener, -1 IA logarítmica
+    var tau = 1 / (sigma * sigma); R.tau = tau; R.llr_trits = ys.map(function (y) { return llr(y, sigma); });
     var gu = 0, dec = [], ramas = { "1": 0, "0": 0, "-1": 0 }, dudosos = 0, celdas = [];
     ys.forEach(function (y, i) {
       var c = celda_pedro(y, sigma, gu); gu = c.guardado; dec.push(c.salida); ramas[c.salida]++;
@@ -327,10 +328,10 @@
     R.entrada_original = modo === "numero" ? String(R.numero) : String(op.entrada);
     return R;
   }
-  function resumen_texto(R) {
+  function resumen_texto(R, K) {
     var L = [];
     L.push("ChipTriDigital PSG0672 · resultado");
-    L.push("modo: " + R.opciones.modo + " | ruido: " + R.opciones.ruido + " | onda: " + R.opciones.modoCA + " | ascensor: " + R.opciones.ascensor + " | giro rodaja: " + (R.giro * 90) + "° | celda de entrada: " + R.opciones.celda);
+    L.push("modo: " + R.opciones.modo + " | ruido: " + R.opciones.ruido + " | onda: " + R.opciones.modoCA + " | ascensor: " + R.opciones.ascensor + " | giro rodaja: " + (R.giro * 90) + "° | celda de entrada: " + R.opciones.celda + " | corrector: " + (K ? "sí" : "no"));
     L.push("ENTRADA: " + R.entrada_original);
     L.push("CTP (" + R.trytes.length + " trytes, " + R.trytes.length * 6 + " trits): " + R.trytes.slice(0, 40).map(function (t) { return t.tryte; }).join(" ") + (R.trytes.length > 40 ? " …" : ""));
     L.push("POLOS (N=+1, 0, S=-1): " + R.trytes.slice(0, 40).map(function (t) { return t.polos; }).join(" ") + (R.trytes.length > 40 ? " …" : ""));
@@ -340,8 +341,14 @@
     L.push("CELDA DE PEDRO: +1 directo " + R.celda.ramas["1"] + ", 0 mantener " + R.celda.ramas["0"] + ", -1 IA log " + R.celda.ramas["-1"] + "; dudosos cerca del umbral " + R.celda.dudosos + "; sigma " + R.sigma.toFixed(2));
     L.push("ERRORES: " + R.errores + " de " + R.trits_enviados.length + " trits");
     L.push("SALIDA ESPERADA (sin ruido): " + R.esperado_texto);
-    L.push("SALIDA: " + R.salida);
-    L.push("IDENTICO: " + (R.identico ? "sí" : "no"));
+    L.push("SALIDA EN BRUTO: " + R.salida);
+    L.push("IDENTICO EN BRUTO: " + (R.identico ? "sí" : "no"));
+    if (K) {
+      L.push("CORRECTOR DE SALIDA (diccionario): " + K.arreglos + " palabras arregladas de " + K.palabras + (K.cambios.length ? " — " + K.cambios.map(function (c) { return c.original + " → " + c.nueva; }).join(", ") : ""));
+      L.push("SALIDA CORREGIDA: " + K.texto);
+      L.push("IDENTICO CORREGIDA: " + (K.texto === R.esperado_texto ? "sí" : "no"));
+    } else L.push("CORRECTOR DE SALIDA: apagado" + (R.opciones.modo === "numero" ? " (solo actúa con texto)" : ""));
+    L.push("SALIDA: " + (K ? K.texto : R.salida));
     return L.join("\n");
   }
 
