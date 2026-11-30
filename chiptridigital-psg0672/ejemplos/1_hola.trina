@@ -1,0 +1,5 @@
+# Hola mundo en TRINA: el texto sale por la pared de salida en Código Ternario Pedro
+sea saludo = "Hola Eva, soy Pedro de Los Nietos"
+salida(saludo)
+salida("En trytes CTP: " + trytes("Hola"))
+ascensor modo salida piso 2 palabras longitud(saludo)

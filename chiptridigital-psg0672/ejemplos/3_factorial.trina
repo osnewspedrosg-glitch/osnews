@@ -1,0 +1,14 @@
+# Factorial con una celda que se llama a sí misma, y con un bucle
+celda factorial(n):
+    segun signo(n - 1):
+        +1 -> devolver n * factorial(n - 1)
+         0 -> devolver 1
+        -1 -> devolver 1
+    fin
+fin
+
+sea n = 1
+mientras n <= 12 hacer
+    salida(texto(n) + "! = " + texto(factorial(n)) + "  en ternario " + ternario(factorial(n)))
+    n = n + 1
+fin

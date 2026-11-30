@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ChipTriDigital PSG0672</title>
+<meta name="description" content="ChipTriDigital PSG0672: simulador del chip ternario (+1, 0, −1) de Pedro Sánchez Gómez. Metes data y sale data.">
+<meta name="theme-color" content="#0d1b2a">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="cab">
+  <svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4 58 18v28L32 60 6 46V18z" fill="#14324f" stroke="#7fd1ff" stroke-width="2"/><path d="M6 18l26 14 26-14M32 32v28" stroke="#7fd1ff" stroke-width="2" fill="none"/><text x="32" y="27" font-size="11" text-anchor="middle" fill="#ff8a65" font-weight="700">+1</text><text x="19" y="46" font-size="11" text-anchor="middle" fill="#cfd8dc" font-weight="700">0</text><text x="45" y="46" font-size="11" text-anchor="middle" fill="#64b5f6" font-weight="700">−1</text></svg>
+  <div>
+    <h1>ChipTriDigital PSG0672</h1>
+    <p class="sub">El bot hace de chip: metes data y sale data, en ternario +1, 0, −1.</p>
+  </div>
+</header>
+
+<nav class="pestanas" role="tablist">
+  <button role="tab" id="tabChip" aria-selected="true" data-panel="panelChip">🧊 Chip</button>
+  <button role="tab" id="tabTrina" aria-selected="false" data-panel="panelTrina">📜 TRINA</button>
+  <button role="tab" id="tabAcerca" aria-selected="false" data-panel="panelAcerca">ℹ️ Acerca de</button>
+</nav>
+
+<section id="resultadoBox" class="tarjeta resultado" aria-live="polite">
+  <h2>Resultado en texto <span class="tiny">(para copiar, o para que lo lea una IA)</span></h2>
+  <pre id="resultado" data-estado="vacio">Aún no has metido data. Escribe algo y pulsa «Ejecutar todo».</pre>
+</section>
+
+<main>
+<section id="panelChip" class="panel" role="tabpanel">
+  <div class="tarjeta">
+    <h2>1 · Mete data</h2>
+    <div class="seg" id="segModo" role="group" aria-label="Tipo de data">
+      <button data-v="texto" class="on">Texto</button><button data-v="numero">Número</button>
+    </div>
+    <label class="campo" for="entrada"><span id="lblEntrada">Escribe un texto (con ñ, acentos y emojis)</span>
+      <textarea id="entrada" rows="2" maxlength="400" spellcheck="false">Hola Grok</textarea></label>
+    <div class="rapidos" id="rapidos">
+      <button data-m="texto" data-t="Hola Grok">Hola Grok</button>
+      <button data-m="texto" data-t="Hola Eva, soy Pedro de Los Nietos">Hola Eva…</button>
+      <button data-m="texto" data-t="¿Mañana, Pedro? ¡Sí! (Águilas 2026) 🙂">¿Mañana…? 🙂</button>
+      <button data-m="numero" data-t="2026">2026</button>
+      <button data-m="numero" data-t="-29">−29</button>
+    </div>
+    <details class="ajustes" open>
+      <summary>Ajustes del chip</summary>
+      <label class="campo">Ruido en la línea de alterna: <b id="ruidoVal">0.0</b>
+        <input type="range" id="ruido" min="0" max="2" step="0.1" value="0"></label>
+      <div class="fila"><span class="etq">Onda</span>
+        <div class="seg" id="segOnda"><button data-v="impulsos" class="on">Impulsos</button><button data-v="fase">Fase</button></div></div>
+      <div class="fila"><span class="etq">Ascensor</span>
+        <div class="seg" id="segAsc"><button data-v="entrada">Entrada</button><button data-v="salida" class="on">Salida</button><button data-v="todos">Todos</button></div></div>
+      <div class="fila"><span class="etq">Rodaja central</span>
+        <button id="btnGirar" class="peq">⟳ Girar 90°</button> <b id="giroVal">0°</b></div>
+      <label class="campo">Celda de la pared de entrada
+        <select id="celda">
+          <option value="1,1" selected>Centro (L1 lógica, pasar): la data sale igual</option>
+          <option value="0,1">Izquierda, piso lógica</option>
+          <option value="2,1">Derecha, piso lógica</option>
+          <option value="0,0">Izquierda, piso triodos</option>
+          <option value="1,0">Centro, piso triodos</option>
+          <option value="2,0">Derecha, piso triodos</option>
+          <option value="0,2">Izquierda, piso MRAM</option>
+          <option value="1,2">Centro, piso MRAM</option>
+          <option value="2,2">Derecha, piso MRAM</option>
+          <option value="repartir">Repartir: cada letra por una celda distinta</option>
+        </select></label>
+      <p class="nota" id="notaCelda">El bloque de la rodaja que toque puede pasar la data, negarla (minúscula ↔ MAYÚSCULA), o pasar a la letra siguiente o anterior.</p>
+    </details>
+    <div class="botones">
+      <button id="btnTodo" class="grande prim">▶ Ejecutar todo</button>
+      <button id="btnPaso" class="grande">⏭ Paso a paso</button>
+      <button id="btnReset" class="grande sec">↺ Reiniciar</button>
+    </div>
+    <p id="errorChip" class="error" role="alert" hidden></p>
+  </div>
+
+  <div class="tarjeta visual">
+    <h2>El chip por dentro</h2>
+    <div class="vis">
+      <figure><figcaption>Cubo 3×3×3 · pared de entrada → rodaja central → pared de salida</figcaption><svg id="svgCubo" viewBox="0 0 360 170" role="img" aria-label="Cubo del chip"></svg></figure>
+      <figure><figcaption>Ascensor entre pisos</figcaption><svg id="svgAsc" viewBox="0 0 200 170" role="img" aria-label="Ascensor"></svg></figure>
+    </div>
+    <p class="estado" id="estadoPaso">Paso 0 de 8</p>
+  </div>
+
+  <ol class="etapas" id="etapas"></ol>
+</section>
+
+<section id="panelTrina" class="panel" role="tabpanel" hidden>
+  <div class="tarjeta">
+    <h2>TRINA · el lenguaje de Pedro</h2>
+    <p class="nota">TRINA va en español. Su orden principal es <code>segun signo(x):</code>, que salta a tres caminos: +1, 0 y −1.</p>
+    <div class="rapidos" id="ejemplosTrina"></div>
+    <label class="campo" for="codigo">Programa
+      <textarea id="codigo" rows="12" wrap="off" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea></label>
+    <label class="campo" for="datosTrina">Pared de entrada (valores separados por espacios, para <code>entrada()</code>)
+      <input id="datosTrina" type="text" inputmode="decimal" autocomplete="off"></label>
+    <div class="botones">
+      <button id="btnTrina" class="grande prim">▶ Ejecutar TRINA</button>
+      <button id="btnTrinaChip" class="grande">🧊 Pasar la salida por el chip</button>
+    </div>
+    <h3>Pared de salida</h3>
+    <pre id="salidaTrina" class="consola">Elige un ejemplo y pulsa «Ejecutar TRINA».</pre>
+    <p class="nota" id="infoTrina"></p>
+  </div>
+</section>
+
+<section id="panelAcerca" class="panel" role="tabpanel" hidden>
+  <div class="tarjeta">
+    <h2>Acerca de ChipTriDigital PSG0672</h2>
+    <p>ChipTriDigital PSG0672 es el simulador del chip ternario que imaginó Pedro Sánchez Gómez en Los Nietos (Mar Menor): en lugar de 0 y 1, cada posición vale +1, 0 o −1.</p>
+    <ul>
+      <li><b>Código Ternario Pedro (CTP):</b> cada letra son 6 trits (un tryte, 729 combinaciones). Al dar la vuelta a los signos, una minúscula pasa a MAYÚSCULA y «?» pasa a «¿».</li>
+      <li><b>Polos magnéticos:</b> norte N = +1, neutro 0, sur S = −1.</li>
+      <li><b>Cubo 3×3×3:</b> pared de entrada con el piso grabado, rodaja central que gira como un cubo de Rubik y pared de salida.</li>
+      <li><b>Ascensor:</b> modos entrada, salida o todos los pisos a la vez.</li>
+      <li><b>Corriente alterna:</b> semionda positiva = +1, negativa = −1, sin impulso = 0.</li>
+      <li><b>Celda de Pedro:</b> +1 sale directo, 0 mantiene, −1 pasa por la IA logarítmica (LLR) que decide con su confianza.</li>
+      <li><b>TRINA:</b> su lenguaje de programación, con los 5 ejemplos.</li>
+    </ul>
+    <p>La idea del +1, 0 y −1 nace de la Rueda de emociones · La Huertecica, creada por Eva y Pedro.</p>
+    <p class="nota">Es un simulador didáctico que funciona en tu navegador: no es un chip real, y los ciclos y saltos son unidades del modelo. Los resultados coinciden con el simulador en Python de Pedro (3.448 comprobaciones). No hay servidor, cuentas ni claves; nada de lo que escribes sale de tu aparato.</p>
+    <h3>Para probarlo desde una dirección (IA o personas)</h3>
+    <p class="nota">Añade parámetros a la dirección y se ejecuta solo; el resultado aparece en texto en «Resultado en texto»:</p>
+    <ul class="mono">
+      <li>?entrada=Hola%20Grok&amp;modo=texto</li>
+      <li>?entrada=2026&amp;modo=numero&amp;ruido=0.8</li>
+      <li>?entrada=pedro&amp;celda=0,1&amp;giro=1&amp;ascensor=todos</li>
+      <li>?ejemplo=3 (ejemplos de TRINA del 1 al 5)</li>
+      <li>?trina=salida(%22hola%22)&amp;datos=0.9%20-0.4</li>
+      <li>Añade &amp;formato=texto para ver solo el resultado.</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="pie">
+  <p class="contadores">Visitas: <b id="cVisitas">…</b> · Usos de la app: <b id="cUsos">…</b> · En este aparato: <b id="cLocal">0</b></p>
+  <p class="tiny">Contador anónimo de visitas y usos (GoatCounter), sin cookies ni datos personales. Si no se puede contar, pone «No disponible».</p>
+  <p class="autores">Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok</p>
+</footer>
+<noscript><p class="error">Esta app necesita JavaScript para simular el chip.</p></noscript>
+<script src="chip.js"></script>
+<script src="trina.js"></script>
+<script src="ejemplos.js"></script>
+<script src="app.js"></script>
+<script data-goatcounter="https://osnews-may.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

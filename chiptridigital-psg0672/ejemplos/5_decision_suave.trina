@@ -1,0 +1,18 @@
+# Decisión suave con ruido: enviamos trits, el canal añade ruido y ia_log decide con la LLR
+sea enviados = [1, 0, -1, 1, 1, 0, -1, -1, 0, 1]
+sea aciertos = 0
+sea dudosos = 0
+para cada t en enviados hacer
+    sea recibido = ruido(t, 0.3)
+    sea r = ia_log(recibido, 0.3)
+    segun signo(r):
+        +1 -> salida("envío " + texto(t) + " -> llega " + texto(recibido) + " -> +1 (LLR " + texto(llr(r)) + ")")
+         0 -> salida("envío " + texto(t) + " -> llega " + texto(recibido) + " -> 0 (LLR " + texto(llr(r)) + ")")
+        -1 -> salida("envío " + texto(t) + " -> llega " + texto(recibido) + " -> -1 (LLR " + texto(llr(r)) + ")")
+    fin
+    segun signo(valor(r) == t):
+        +1 -> aciertos = aciertos + 1
+    fin
+fin
+salida("Aciertos: " + texto(aciertos) + " de " + texto(longitud(enviados)))
+ascensor modo todos palabras 2
