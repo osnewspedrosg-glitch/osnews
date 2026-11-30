@@ -360,6 +360,8 @@
       setModo("texto"); $("#entrada").value = t; pestana("panelChip"); todo(false);
     });
     window.addEventListener("resize", function () { if (est.repintarOnda) est.repintarOnda(); });
+    document.addEventListener("click", function (e) { var a = e.target.closest("[data-ir]"); if (!a) return; e.preventDefault(); pestana(a.getAttribute("data-ir")); try { history.replaceState(null, "", "#trina"); } catch (x) {} window.scrollTo(0, 0); });
+    if (location.hash === "#trina") pestana("panelTrina");
     cargarEjemplo(0);
     $("#cLocal").textContent = String(usosLocal);
     dibujarCubo(null); dibujarAsc(null);
