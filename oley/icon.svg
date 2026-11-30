@@ -13,5 +13,5 @@
   <circle cx="32" cy="14" r="3.2" fill="#66bb6a"/>
   <circle cx="47.6" cy="23" r="3.2" fill="#ffd54f"/>
   <circle cx="47.6" cy="41" r="3.2" fill="#64b5f6"/>
-  <text x="32" y="36" font-family="sans-serif" font-size="9" text-anchor="middle" fill="#eef3f7" font-weight="700">Oley</text>
+  <text x="32" y="36" font-family="sans-serif" font-size="9" text-anchor="middle" fill="#eef3f7" font-weight="700">Ol&amp;e</text>
 </svg>

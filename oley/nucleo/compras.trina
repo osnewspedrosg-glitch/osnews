@@ -1,0 +1,91 @@
+# Núcleo de Modo compras de Ol&e (TRINA)
+# Idea: Pedro Sánchez Gómez. Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok.
+# Productos de ejemplo, no hay tienda real.
+#
+# Pared de entrada:
+#   n
+#   y, para cada producto: vistas, segundos, repeticiones, lista, precio
+#     (cada rasgo de 0 a 10)
+# Pared de salida, por cada producto:
+#   indice, puntuacion, signo
+#     +1 comprará / 0 duda / −1 no
+#   y al final: mejor_puntuacion, n
+# Clasificación con segun signo(...).
+
+celda puntuar(vistas, segundos, repeticiones, lista, precio):
+    # La lista y el tiempo mirando pesan más; luego repeticiones, precio y vistas.
+    sea p = (lista * 8) + (segundos * 3) + (repeticiones * 3) + (precio * 4) + (vistas * 2)
+    devolver p
+fin
+
+celda signo_compra(p, segundo):
+    sea margen = p - segundo
+    sea alto = p - 14
+    sea claro = margen - 3
+    segun signo(alto):
+        +1 ->
+            segun signo(claro):
+                +1 -> devolver 1
+                 0 -> devolver 0
+                -1 -> devolver 0
+            fin
+         0 -> devolver 0
+        -1 ->
+            segun signo(p - 5):
+                +1 -> devolver 0
+                 0 -> devolver 0
+                -1 -> devolver -1
+            fin
+    fin
+fin
+
+sea n = entrada()
+segun signo(n):
+    +1 ->
+        sea puntos = []
+        sea i = 0
+        mientras i < n hacer
+            sea vistas = entrada()
+            sea segundos = entrada()
+            sea repeticiones = entrada()
+            sea lista = entrada()
+            sea precio = entrada()
+            añadir(puntos, puntuar(vistas, segundos, repeticiones, lista, precio))
+            i = i + 1
+        fin
+        sea mejor = 0
+        sea segundo = 0
+        i = 0
+        mientras i < n hacer
+            sea p = elemento(puntos, i)
+            segun signo(p - mejor):
+                +1 ->
+                    segundo = mejor
+                    mejor = p
+                 0 ->
+                    segundo = p
+                -1 ->
+                    segun signo(p - segundo):
+                        +1 -> segundo = p
+                    fin
+            fin
+            i = i + 1
+        fin
+        i = 0
+        mientras i < n hacer
+            sea p = elemento(puntos, i)
+            sea s = signo_compra(p, segundo)
+            salida(i)
+            salida(p)
+            salida(s)
+            i = i + 1
+        fin
+        salida(mejor)
+        salida(n)
+     0 ->
+        salida(0)
+        salida(0)
+    -1 ->
+        salida(0)
+        salida(0)
+fin

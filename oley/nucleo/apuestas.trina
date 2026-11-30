@@ -1,0 +1,60 @@
+# Núcleo de Modo apuestas de Ol&e (TRINA)
+# Estimación de juego, no consejo de apuestas.
+# Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok.
+#
+# Pared de entrada:
+#   n
+#   y, para cada partido: forma (0-15), local (10 casa / 0 fuera), gol_diff (0-10), confirmado (1 o 0)
+# Pared de salida, por cada partido:
+#   indice, puntuacion, signo
+#     +1 gana / 0 empate / −1 pierde
+#   y al final: n
+# Si confirmado es 0, el signo no se usa (la app pone «no confirmado»).
+
+celda puntuar(forma, local, gol_diff):
+    sea p = (forma * 2) + local + gol_diff
+    devolver p
+fin
+
+celda signo_partido(p):
+    # Umbrales fijos y visibles: 32 o más apunta a victoria, menos de 20 a derrota.
+    sea alto = p - 32
+    segun signo(alto):
+        +1 -> devolver 1
+         0 -> devolver 0
+        -1 ->
+            segun signo(p - 20):
+                +1 -> devolver 0
+                 0 -> devolver 0
+                -1 -> devolver -1
+            fin
+    fin
+fin
+
+sea n = entrada()
+segun signo(n):
+    +1 ->
+        sea i = 0
+        mientras i < n hacer
+            sea forma = entrada()
+            sea local = entrada()
+            sea gol_diff = entrada()
+            sea confirmado = entrada()
+            sea p = puntuar(forma, local, gol_diff)
+            sea s = 0
+            segun signo(confirmado):
+                +1 -> s = signo_partido(p)
+                 0 -> s = 0
+                -1 -> s = 0
+            fin
+            salida(i)
+            salida(p)
+            salida(s)
+            i = i + 1
+        fin
+        salida(n)
+     0 ->
+        salida(0)
+    -1 ->
+        salida(0)
+fin

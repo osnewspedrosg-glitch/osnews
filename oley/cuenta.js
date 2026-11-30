@@ -1,4 +1,4 @@
-/* Oley — cuentas locales (solo este aparato).
+/* Ol&e — cuentas locales (solo este aparato).
    Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok. */
 (function (root) {
   "use strict";
@@ -86,7 +86,9 @@
       notas: [],
       recordatorios: [],
       aciertos: { peticiones: 0, aciertos: 0, aciertosTexto: 0, aciertosIntent: 0 },
-      ultimaRecamara: []
+      ultimaRecamara: [],
+      compras: { senales: {}, lista: [], aciertos: { marcados: 0, aciertos: 0, dudosos: 0 } },
+      apuestas: { marcas: {}, aciertos: { marcados: 0, aciertos: 0 } }
     };
   }
 
@@ -99,6 +101,13 @@
     c.recordatorios = c.recordatorios || [];
     c.aciertos = c.aciertos || { peticiones: 0, aciertos: 0, aciertosTexto: 0, aciertosIntent: 0 };
     c.ultimaRecamara = c.ultimaRecamara || [];
+    c.compras = c.compras || { senales: {}, lista: [], aciertos: { marcados: 0, aciertos: 0, dudosos: 0 } };
+    c.compras.senales = c.compras.senales || {};
+    c.compras.lista = c.compras.lista || [];
+    c.compras.aciertos = c.compras.aciertos || { marcados: 0, aciertos: 0, dudosos: 0 };
+    c.apuestas = c.apuestas || { marcas: {}, aciertos: { marcados: 0, aciertos: 0 } };
+    c.apuestas.marcas = c.apuestas.marcas || {};
+    c.apuestas.aciertos = c.apuestas.aciertos || { marcados: 0, aciertos: 0 };
     return c;
   }
 
@@ -267,6 +276,8 @@
     c.hechos = [];
     c.ultimaRecamara = [];
     c.aciertos = { peticiones: 0, aciertos: 0, aciertosTexto: 0, aciertosIntent: 0 };
+    c.compras = { senales: {}, lista: [], aciertos: { marcados: 0, aciertos: 0, dudosos: 0 } };
+    c.apuestas = { marcas: {}, aciertos: { marcados: 0, aciertos: 0 } };
     c.ultimo = Date.now();
     escribir(this.st, d);
     return this.copia(c);
