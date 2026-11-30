@@ -435,23 +435,22 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
     china: [
+      { id: "8O43vy44_aE", title: "Chinese spacecraft with Pakistani astronaut returns to Earth, state media says", channel: "euronews", date: "2026-11-30" },
+      { id: "_0FwjYzstFI", title: "Chinese spacecraft with Pakistani astronaut returns to Earth, state media says", channel: "euronews", date: "2026-11-30" },
+      { id: "9dulYeaoM_4", title: "Kim Jong-un inicia una visita de Estado a China invitado por Xi Jinping para reforzar su alianza", channel: "euronews (en español)", date: "2026-11-30" },
+      { id: "vyERo6Z8swg", title: "Rare access to China’s desert landing site for spacecraft", channel: "CNN", date: "2026-11-30" },
+      { id: "9iglXTyaiMc", title: "China’s Xi Jinping to host North Korea’s Kim Jong Un in state visit", channel: "Associated Press", date: "2026-11-30" },
+      { id: "xN5ydrBEoag", title: "Jensen Huang set to face lawmakers over alleged Chinese spy scandal", channel: "CBS News", date: "2026-11-30" },
       { id: "mWo47Xe0PdA", title: "Journalist discusses war, Trump, China, Putin & where he still sees hope", channel: "CNN", date: "2026-11-29" },
       { id: "mi98vc_5178", title: "Why did Nvidia chips turn up in China? The discourse begins", channel: "CNN", date: "2026-11-29" },
       { id: "bFeOG7gviCs", title: "Qué riesgos estratégicos podría suponer China para Rusia a largo plazo", channel: "DW Español", date: "2026-11-29" },
       { id: "9zYTzE4vfgk", title: "Qué riesgos estratégicos podría suponer China para Rusia a largo plazo", channel: "DW Español", date: "2026-11-29" },
-      { id: "VAQ20ybJOBQ", title: "Taiwán vota en elecciones locales marcadas por la presión de China • FRANCE 24 Español", channel: "FRANCE 24 Español", date: "2026-11-28" },
       { id: "SM11qr1tptQ", title: "Taiwan's president votes in elections closely watched by China", channel: "Associated Press", date: "2026-11-28" },
       { id: "KvCNQjzmoSI", title: "Taiwan holds elections to choose mayors and other local leaders • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-11-28" },
-      { id: "whW2lDOZvIU", title: "Taiwan awaits local election results as China watches • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-11-28" },
       { id: "eFhljvQvbmM", title: "This Taiwanese comedian mocked Xi Jinping. Then came the threats | DW News", channel: "DW News", date: "2026-11-28" },
-      { id: "dFX4NylFRq4", title: "Élections locales à Taïwan, bataille serrée pour la mairie de Taipei • FRANCE 24", channel: "FRANCE 24", date: "2026-11-28" },
-      { id: "hHpJN_gpzdc", title: "Hong Kong’s high-rise fire killed 168. Their families want justice | BBC News", channel: "BBC News", date: "2026-11-28" },
-      { id: "rF1OVMP9584", title: "What Taiwan's local election results mean for China ties | DW News", channel: "DW News", date: "2026-11-28" },
-      { id: "81k42zVH0O4", title: "Taiwan's ruling party makes nationwide gains while opposition holds Taipei", channel: "Reuters", date: "2026-11-28" },
-      { id: "cpZXkV5cQzc", title: "What cheap puffer jackets say about China's battered consumers", channel: "Reuters", date: "2026-11-28" }
+      { id: "dFX4NylFRq4", title: "Élections locales à Taïwan, bataille serrée pour la mairie de Taipei • FRANCE 24", channel: "FRANCE 24", date: "2026-11-28" }
     ],
     india: [
-      { id: "zHBq-qkUBGc", title: "Why everyone wants to do business with India | The Dip Podcast", channel: "DW News", date: "2026-11-29" },
       { id: "HJuDFRAvv0Q", title: "The world is betting on India | DW News", channel: "DW News", date: "2026-11-29" },
       { id: "m7k_6bzysN0", title: "Why India is making trade deals with everyone | DW News", channel: "DW News", date: "2026-11-29" },
       { id: "2Ytky3ey8lI", title: "Why is India so afraid of Pakistan's new Netflix series? • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-11-27" },
@@ -459,11 +458,8 @@
       { id: "eUVFBJQyAHg", title: "The Indian wedding that had 400,000 guests", channel: "CNN", date: "2026-11-27" },
       { id: "cuV0wxDkVcU", title: "Amid Tensions in India, Sikhs and Hindus are building mosques for Muslims | DW News", channel: "DW News", date: "2026-11-26" },
       { id: "CFlD7aNekKU", title: "China, EU and India among trading partners targeted by the new US tariffs | DW News", channel: "DW News", date: "2026-11-25" },
-      { id: "zuXXYar0SBc", title: "Nepal's pivot to India | DW News", channel: "DW News", date: "2026-11-23" },
       { id: "BGxVljhvdM0", title: "Protesters storm Meta office building in India", channel: "CNN", date: "2026-11-22" },
       { id: "1MQ0WnDAKls", title: "Indian man jailed for over 19 years for failed plot to kill Sikh leader | DW News", channel: "DW News", date: "2026-11-21" },
-      { id: "DOJyP7h17as", title: "Cómo India abrió su sector espacial y desató una ola de startups", channel: "DW Español", date: "2026-11-21" },
-      { id: "ZDZoZzN-1ms", title: "William and Kate meet Modi in New Delhi", channel: "BBC News", date: "2026-11-19" },
       { id: "8na7dNsPHcA", title: "Prince William and Kate play cricket with Tendulkar in India", channel: "Reuters", date: "2026-11-16" }
     ],
     morocco: [
