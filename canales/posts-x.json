@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T23:58:13+01:00",
+ "fetched_at": "2026-11-30T08:00:20+01:00",
  "timezone": "Europe/Madrid",
  "method": "x.search_posts_all, official politician (government-verified) and official European/US TV-news accounts; start_time 2026-09-01T00:00:00Z (TV China/India/Morocco/Cuba from 2026-10-01T00:00:00Z); -is:retweet -is:reply; literal text only, country must appear in the post",
  "accounts": {
@@ -17,7 +17,8 @@
    "el_pais",
    "euronews",
    "euronewses",
-   "washingtonpost"
+   "washingtonpost",
+   "FRANCE24"
   ],
   "politician": [
    "BrunoRguezP",
@@ -41,7 +42,8 @@
    "USAmbUN",
    "WhiteHouse",
    "bundeskanzler",
-   "eu_eeas"
+   "eu_eeas",
+   "EU_Commission"
   ]
  },
  "account_meta": {
@@ -276,6 +278,138 @@
  },
  "countries": {
   "china": [
+   {
+    "id": "2127295143250104588",
+    "account": "CNNEE",
+    "name": "CNN en Español",
+    "date": "2026-11-30",
+    "time": "07:54",
+    "text": "Kim Jong Un visitará China por invitación de Xi Jinping, según medios estatales\nhttps://t.co/bXocbqtawE",
+    "url": "https://x.com/CNNEE/status/2127295143250104588",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127291822204727424",
+    "account": "euronews",
+    "name": "euronews",
+    "date": "2026-11-30",
+    "time": "07:41",
+    "text": "China’s official Xinhua News Agency described Kim’s trip as “a state visit,” the first such level of visit since Kim took power in late 2011. His previous six trips to China have mostly been official visits. https://t.co/Zem1T2K2Kx",
+    "url": "https://x.com/euronews/status/2127291822204727424",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127289082149539852",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-30",
+    "time": "07:30",
+    "text": "North Korean leader Kim Jong Un will visit China, Xinhua reports https://t.co/yl5XOZqfVf",
+    "url": "https://x.com/Reuters/status/2127289082149539852",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127256321112072674",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-30",
+    "time": "05:20",
+    "text": "North Korean leader Kim Jong Un will soon visit China for his second meeting with President Xi Jinping this year, state media KCNA reported, as the neighbors deepen ties amid renewed speculation about a Trump-Kim meeting https://t.co/5Ie6AqyumQ",
+    "url": "https://x.com/Reuters/status/2127256321112072674",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127243795615863157",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-30",
+    "time": "04:30",
+    "text": "Taiwan's Gigabyte traces AI servers reportedly found in China to Malaysian customer https://t.co/sTE3t8LCI3",
+    "url": "https://x.com/Reuters/status/2127243795615863157",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127243735532478783",
+    "account": "CNN",
+    "name": "CNN",
+    "date": "2026-11-30",
+    "time": "04:30",
+    "text": "North Korean leader Kim Jong Un will make a state visit to China at the invitation of Chinese leader Xi Jinping, Chinese state media confirmed. https://t.co/WiEELUn2WU",
+    "url": "https://x.com/CNN/status/2127243735532478783",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127228566702379123",
+    "account": "FRANCE24",
+    "name": "FRANCE 24",
+    "date": "2026-11-30",
+    "time": "03:29",
+    "text": "North Korean leader Kim Jong Un to visit China, says state media\n➡️ https://t.co/Tx73Bko4jR https://t.co/xFPMyAbagC",
+    "url": "https://x.com/FRANCE24/status/2127228566702379123",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127226301656215745",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-11-30",
+    "time": "03:20",
+    "text": "Pekín confirma próxima visita de Kim Jong-un a China\n\nChina es el principal socio comercial de Corea del Norte y una fuente de apoyo diplomático, económico y político. (gs)\nhttps://t.co/Vu6WS0f3Kw",
+    "url": "https://x.com/dw_espanol/status/2127226301656215745",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127223093139542291",
+    "account": "BBCWorld",
+    "name": "BBC News (World)",
+    "date": "2026-11-30",
+    "time": "03:08",
+    "text": "Kim Jong Un to visit China, says state media https://t.co/j3QnV0897V",
+    "url": "https://x.com/BBCWorld/status/2127223093139542291",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127217360448725244",
+    "account": "AP",
+    "name": "The Associated Press",
+    "date": "2026-11-30",
+    "time": "02:45",
+    "text": "North Korea says leader Kim Jong Un will visit China at the invitation of President Xi Jinping. https://t.co/gTxAJ0CkND",
+    "url": "https://x.com/AP/status/2127217360448725244",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127213070783050139",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-11-30",
+    "time": "02:28",
+    "text": "Regresa astronauta paquistaní que viajó a la estación espacial china\n\nEl paquistaní Muhammad Zeeshan Ali visitó la estación espacial Tiangong con los chinos Zhang Zhiyuan y Lai Ka-ying. (gs)\nhttps://t.co/f84IgknQM2",
+    "url": "https://x.com/dw_espanol/status/2127213070783050139",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
    {
     "id": "2127164455024755040",
     "account": "washingtonpost",
@@ -3061,6 +3195,18 @@
     "scope": "tv"
    },
    {
+    "id": "2123855189236932946",
+    "account": "WhiteHouse",
+    "name": "The White House",
+    "date": "2026-11-20",
+    "time": "20:05",
+    "text": "Fake News won't cover it, so here's your cheat sheet on some of the wins President Trump delivered in less than two years. ⬇️\n\nFirst president in American history to achieve net deregulation\n\nEnded DEI\n\nEnded transgender insanity\n\nFully secured the border\n\nRecord deportations\n\nRecord-low crime\n\nRecord-low murder rate\n\nRecord production of American fossil fuels\n\nRecord production of American coal\n\nFirst nuclear reactors to go critical since the 1970s\n\nRebalanced global trade\n\nRebuilt the military\n\nRebuilt the entire federal law enforcement apparatus\n\nTook on drug cartels using lethal force for the first time in American history\n\nTook over Venezuela in less than an hour, doubling U.S. oil reserves\n\nReformed relationships with Russia and China\n\nStrong economy\n\nFastest wage growth\n\nDefeated inflation inherited from the Biden administration",
+    "url": "https://x.com/WhiteHouse/status/2123855189236932946",
+    "lang": "en",
+    "role": "politician",
+    "scope": "us_eu"
+   },
+   {
     "id": "2123849595339882846",
     "account": "France24_es",
     "name": "FRANCE 24 Español",
@@ -5725,6 +5871,18 @@
     "scope": "country"
    },
    {
+    "id": "2118452363174261203",
+    "account": "SecRubio",
+    "name": "Secretary Marco Rubio",
+    "date": "2026-11-05",
+    "time": "22:16",
+    "text": "The United States will not tolerate subversive communist networks in our hemisphere. \n\nThe Marxist Cuban regime relies on a web of state-owned enterprises, joint ventures, and offshore intermediaries to keep its systems running, and its foreign backers supply the military equipment that helps sustain the regime’s military forces and enables persistent threats to the American homeland. \n\nToday, I'm sanctioning eight entities and two individuals associated with the regime’s financial and shipping network, state-owned import and technical-support entities, and China-based suppliers of the regime's military forces.\nhttps://t.co/qDWCDAMtO8",
+    "url": "https://x.com/SecRubio/status/2118452363174261203",
+    "lang": "en",
+    "role": "politician",
+    "scope": "us_eu"
+   },
+   {
     "id": "2118333507730919797",
     "account": "bundeskanzler",
     "name": "Bundeskanzler Friedrich Merz",
@@ -5966,6 +6124,78 @@
    }
   ],
   "india": [
+   {
+    "id": "2127294091813597624",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-30",
+    "time": "07:50",
+    "text": "Indian shares advance as markets head for best month in six years https://t.co/SKfikBatP2",
+    "url": "https://x.com/Reuters/status/2127294091813597624",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127265006085357820",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-11-30",
+    "time": "05:54",
+    "text": "Sismos sacuden zonas de Alaska e India sin causar víctimas\n\nEl movimiento más fuerte fue un terremoto de magnitud 7,4 con epicentro en Islas Aleutianas, Alaska. (gs)\nhttps://t.co/Ug9E2TntU9",
+    "url": "https://x.com/dw_espanol/status/2127265006085357820",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127235998736380326",
+    "account": "narendramodi",
+    "name": "Narendra Modi",
+    "date": "2026-11-30",
+    "time": "03:59",
+    "text": "Empowered Nari Shakti for a Viksit Bharat!\n\nAn important sitting of Parliament commences today to ensure women get reservations in legislative bodies. \n\nThe issue has been discussed for decades. Yet, the progress made over the years has not been commensurate with the aspirations of our Nari Shakti.\n\nWomen have made invaluable contributions to every aspect of our national life, be it science and technology, education, healthcare, agriculture, entrepreneurship, sports, the armed forces or grassroots governance. Now is the time to ensure their greater participation in political leadership and legislative decision-making.\n\nParliament now has another opportunity to take this mission forward. I appeal to Members of Parliament across Party lines to participate in the deliberations, engage constructively and support the endeavour to ensure greater representation for women.\n\nThere are occasions in the history of a nation when the deliberations of its Parliament acquire a significance that must be understood in the larger sweep of its national destiny. This is one such occasion.\n\nThis Parliament sitting comes just days after we marked Constitution Day. This is an issue that was very dear to the makers of our Constitution. As we work towards building a Viksit Bharat, the participation of our Nari Shakti in shaping the nation’s future assumes even greater significance. Let us work together to fulfil this long-standing aspiration and advance the constitutional promise of women empowerment.\n\nविकसित भारत के लिए सशक्त नारीशक्ति !\n \nदेश की विधायी संस्थाओं में महिलाओं को आरक्षण देने के संकल्प के साथ आज से संसद की एक महत्वपूर्ण बैठक शुरू हो रही है।\n \nये वो विषय है, जिस पर दशकों तक चर्चा होती रही है। लेकिन अब तक इस दिशा में हुई प्रगति हमारी नारीशक्ति की आकांक्षाओं के अनुरूप नहीं रही है।\n \nमहिलाओं ने हमारे राष्ट्रीय जीवन के हर क्षेत्र में अमूल्य योगदान दिया है। साइंस और टेक्नोलॉजी से लेकर शिक्षा, स्वास्थ्य, कृषि, उद्यमिता, खेल, सशस्त्र सेनाओं और स्थानीय स्वशासन तक, देश की सेवा के हर क्षेत्र में उन्होंने अपनी महत्वपूर्ण भूमिका निभाई है। अब समय है कि राजनीतिक नेतृत्व और विधायी निर्णय की प्रक्रिया में भी उनकी अधिक से अधिक भागीदारी सुनिश्चित की जाए।\n \nआज संसद के पास इस दिशा में आगे बढ़ने का एक और अवसर है। मैं सभी राजनीतिक दलों के सांसदों से अपील करता हूं कि वे इस विषय पर होने वाली चर्चा में भाग लें, प्रभावी रूप से अपने विचार रखें और नारीशक्ति को और अधिक प्रतिनिधित्व देने के इस प्रयास का समर्थन करें।\n \nकिसी भी राष्ट्र के इतिहास में कुछ अवसर ऐसे आते हैं, जब संसद में होने वाली चर्चा देश के भाग्य और भविष्य का निर्धारण करती है। आज ऐसा ही एक अवसर है।\n \nसंसद की ये बैठक संविधान दिवस के कुछ ही दिनों बाद हो रही है और ये वो विषय है, जो हमारे संविधान निर्माताओं के हृदय के बहुत करीब था। विकसित भारत के निर्माण की दिशा में आगे बढ़ते हुए, राष्ट्र के भविष्य को आकार देने में नारीशक्ति की भागीदारी और भी महत्वपूर्ण हो जाती है। आइए, हम सब मिलकर दशकों पुराने इस अधूरे स्वप्न को साकार करें और नारी सशक्तिकरण के संवैधानिक संकल्प को पूरा करें।",
+    "url": "https://x.com/narendramodi/status/2127235998736380326",
+    "lang": "en",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2127231170127581318",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-30",
+    "time": "03:40",
+    "text": "India says Volkswagen has made ‘misleading’ claims about the practices of rivals including Mercedes-Benz to argue they also pay lower tariffs on imports of car parts, as the government demands a record $1.2 billion in back taxes https://t.co/tDsqy87Os1",
+    "url": "https://x.com/Reuters/status/2127231170127581318",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127221079445807225",
+    "account": "narendramodi",
+    "name": "Narendra Modi",
+    "date": "2026-11-30",
+    "time": "03:00",
+    "text": "स्त्रियः श्रियश्च गेहेषु \nन विशेषोऽस्ति कश्चन।\n\nतस्मात्सर्वप्रयत्नेन \nपूजनीयाः सदा स्त्रियः॥ https://t.co/szkg52U7Sb",
+    "url": "https://x.com/narendramodi/status/2127221079445807225",
+    "lang": "sa",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2127197011686588839",
+    "account": "DrSJaishankar",
+    "name": "Dr. S. Jaishankar",
+    "date": "2026-11-30",
+    "time": "01:24",
+    "text": "Felicitations to FM Christopher Peter Sinckler, the Government, and people of Barbados on their 60th Independence Day.\n\nLooking forward to enhancing 🇮🇳 🇧🇧 South-South cooperation. https://t.co/4OJgMxogrV",
+    "url": "https://x.com/DrSJaishankar/status/2127197011686588839",
+    "lang": "en",
+    "role": "politician",
+    "scope": "country"
+   },
    {
     "id": "2127032332813279312",
     "account": "PMOIndia",
@@ -6399,6 +6629,18 @@
     "scope": "us_eu"
    },
    {
+    "id": "2126680043459874888",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-28",
+    "time": "15:10",
+    "text": "Weather, supply uncertainties may accelerate India inflation, report says https://t.co/fxRhQIRkSt",
+    "url": "https://x.com/Reuters/status/2126680043459874888",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2126671230275035622",
     "account": "Reuters",
     "name": "Reuters",
@@ -6411,6 +6653,18 @@
     "scope": "us_eu"
    },
    {
+    "id": "2126671230275035622",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-28",
+    "time": "14:35",
+    "text": "India fumble chances as New Zealand finish day two on top in Christchurch https://t.co/txmis7pguR",
+    "url": "https://x.com/Reuters/status/2126671230275035622",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2126652369978941833",
     "account": "Reuters",
     "name": "Reuters",
@@ -6421,6 +6675,18 @@
     "role": "tv",
     "lang": "en",
     "scope": "us_eu"
+   },
+   {
+    "id": "2126652369978941833",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-28",
+    "time": "13:20",
+    "text": "Indian police disperse protest outside Meta offices with water cannon https://t.co/V8bgK29VRU",
+    "url": "https://x.com/Reuters/status/2126652369978941833",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
    },
    {
     "id": "2126645730068906275",
@@ -6459,6 +6725,18 @@
     "scope": "us_eu"
    },
    {
+    "id": "2126628457471766960",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-28",
+    "time": "11:45",
+    "text": "India 59 for three in reply to New Zealand's 356 at tea in second test https://t.co/TVbykjJATz",
+    "url": "https://x.com/Reuters/status/2126628457471766960",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2126624683323687273",
     "account": "Reuters",
     "name": "Reuters",
@@ -6471,6 +6749,18 @@
     "scope": "us_eu"
    },
    {
+    "id": "2126624683323687273",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-28",
+    "time": "11:30",
+    "text": "New Zealand bowled out for 356 in second test v India https://t.co/XWiACdKylh",
+    "url": "https://x.com/Reuters/status/2126624683323687273",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2126607070438859221",
     "account": "Reuters",
     "name": "Reuters",
@@ -6481,6 +6771,18 @@
     "role": "tv",
     "lang": "en",
     "scope": "us_eu"
+   },
+   {
+    "id": "2126607070438859221",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-28",
+    "time": "10:20",
+    "text": "India fumble chances as New Zealand finish day two on top in Christchurch https://t.co/0t5sKUZib0",
+    "url": "https://x.com/Reuters/status/2126607070438859221",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
    },
    {
     "id": "2126605826446217516",
@@ -6519,6 +6821,18 @@
     "scope": "country"
    },
    {
+    "id": "2126604547023937657",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-28",
+    "time": "10:10",
+    "text": "Weather, supply uncertainties may accelerate India inflation, report says https://t.co/vMfU9cU1mE",
+    "url": "https://x.com/Reuters/status/2126604547023937657",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2126602296989765870",
     "account": "DrSJaishankar",
     "name": "Dr. S. Jaishankar",
@@ -6541,6 +6855,18 @@
     "role": "tv",
     "lang": "en",
     "scope": "us_eu"
+   },
+   {
+    "id": "2126589442764775920",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-28",
+    "time": "09:10",
+    "text": "New Zealand 330 for eight at lunch in second test v India https://t.co/93BaWHMhiE",
+    "url": "https://x.com/Reuters/status/2126589442764775920",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
    },
    {
     "id": "2126577667831124014",
@@ -11163,6 +11489,18 @@
     "scope": "us_eu"
    },
    {
+    "id": "2116531972000407647",
+    "account": "SecRubio",
+    "name": "Secretary Marco Rubio",
+    "date": "2026-10-31",
+    "time": "15:05",
+    "text": "I was pleased to meet with my Quad counterparts in Atlanta and discuss the real progress we have made in turning our shared priorities into real benefits for the Indo-Pacific.\n \nAs our nations continue building reliable and open supply chains, supporting next-generation technologies, increasing maritime cooperation, and securing critical minerals, the United States, Australia, India, and Japan are delivering results for our people and the nations in the region.",
+    "url": "https://x.com/SecRubio/status/2116531972000407647",
+    "lang": "en",
+    "role": "politician",
+    "scope": "us_eu"
+   },
+   {
     "id": "2113164244015542404",
     "account": "SecRubio",
     "name": "Secretary Marco Rubio",
@@ -11355,6 +11693,18 @@
     "scope": "us_eu"
    },
    {
+    "id": "2102399936050372764",
+    "account": "eu_eeas",
+    "name": "European External Action Service - EEAS 🇪🇺",
+    "date": "2026-09-22",
+    "time": "16:09",
+    "text": "On 21 September, HR/VP @kajakallas chaired the informal Foreign Affairs Council meeting in New York.\n\nRussia’s war against Ukraine, crises in the Middle East and attacks on shipping affect our security, food supplies and economies.\n\nEU Foreign Ministers discussed increasing pressure on Russia and strengthening maritime security. As Moscow takes greater risks, we must impose greater costs.\n\nWith partners from Australia, India, Japan and South Korea, ministers also focused on closer security cooperation, reducing economic dependencies and making the UN more effective.\n\nFrom Europe to the Indo-Pacific, stronger partnerships are essential to protecting our shared security and prosperity.\n\nRead the full press remarks: https://t.co/tOF44x0lIq",
+    "url": "https://x.com/eu_eeas/status/2102399936050372764",
+    "lang": "en",
+    "role": "politician",
+    "scope": "us_eu"
+   },
+   {
     "id": "2100546993336545776",
     "account": "GiorgiaMeloni",
     "name": "Giorgia Meloni",
@@ -11380,6 +11730,30 @@
    }
   ],
   "morocco": [
+   {
+    "id": "2127115382611665213",
+    "account": "MarocDiplomatie",
+    "name": "Maroc Diplomatie 🇲🇦",
+    "date": "2026-11-29",
+    "time": "20:00",
+    "text": "29/11/2026 : Moments forts de la rencontre, à Rabat, entre M. Nasser Bourita et son homologue de la Fédération de Saint-Christophe-et-Niévès, M. Denzil Llewellyn Douglas https://t.co/5XvicaPcPK",
+    "url": "https://x.com/MarocDiplomatie/status/2127115382611665213",
+    "lang": "fr",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2127092726680465445",
+    "account": "MarocDiplomatie",
+    "name": "Maroc Diplomatie 🇲🇦",
+    "date": "2026-11-29",
+    "time": "18:30",
+    "text": "29/11/2026 : Moments forts de la rencontre, à Rabat, entre M. Nasser Bourita et son homologue d'Antigua-et-Barbuda, M. Everly Paul Chet Greene https://t.co/hy2CWjm6k7",
+    "url": "https://x.com/MarocDiplomatie/status/2127092726680465445",
+    "lang": "fr",
+    "role": "politician",
+    "scope": "country"
+   },
    {
     "id": "2127051780244791383",
     "account": "MarocDiplomatie",
@@ -11573,6 +11947,18 @@
     "scope": "country"
    },
    {
+    "id": "2126127484014104578",
+    "account": "France24_es",
+    "name": "FRANCE 24 Español",
+    "date": "2026-11-27",
+    "time": "02:34",
+    "text": "La inmigración es uno de los ejes principales de la campaña electoral en España, con modelos enfrentados. El Gobierno de Pedro Sánchez ha defendido medidas como la reciente regularización extraordinaria de migrantes, pero ha sido cuestionado por la gestión de la llegada masiva de personas de Marruecos a Ceuta a finales de julio\nhttps://t.co/rQfsecE32T",
+    "url": "https://x.com/France24_es/status/2126127484014104578",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2126116292931326402",
     "account": "Reuters",
     "name": "Reuters",
@@ -11729,6 +12115,18 @@
     "scope": "us_eu"
    },
    {
+    "id": "2125477274069664040",
+    "account": "France24_fr",
+    "name": "FRANCE 24 Français",
+    "date": "2026-11-25",
+    "time": "07:30",
+    "text": "Sports - CAN 2025 : le Sénégal déclaré vainqueur par le TAS, le Maroc conteste\n➡️ https://t.co/zzOAGieUCq https://t.co/d0TRFLsTqn",
+    "url": "https://x.com/France24_fr/status/2125477274069664040",
+    "lang": "fr",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2125475192445014339",
     "account": "FRANCE24",
     "name": "FRANCE24",
@@ -11739,6 +12137,18 @@
     "role": "tv",
     "lang": "",
     "scope": "us_eu"
+   },
+   {
+    "id": "2125475192445014339",
+    "account": "FRANCE24",
+    "name": "FRANCE 24",
+    "date": "2026-11-25",
+    "time": "07:22",
+    "text": "Sports - 2025 AFCON: CAS gives title to Senegal as Morocco vows to challenge verdict\n➡️ https://t.co/odxRotqO0h https://t.co/kajN3gNMfq",
+    "url": "https://x.com/FRANCE24/status/2125475192445014339",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
    },
    {
     "id": "2125372675715428437",
@@ -11753,6 +12163,18 @@
     "scope": "us_eu"
    },
    {
+    "id": "2125372675715428437",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-25",
+    "time": "00:35",
+    "text": "Senegal reinstated as 2025 African champions, Morocco to contest decision https://t.co/glnpi53udz",
+    "url": "https://x.com/Reuters/status/2125372675715428437",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2125329899460178037",
     "account": "Reuters",
     "name": "Reuters",
@@ -11763,6 +12185,18 @@
     "role": "tv",
     "lang": "",
     "scope": "us_eu"
+   },
+   {
+    "id": "2125329899460178037",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-24",
+    "time": "21:45",
+    "text": "Moroccan federation reports incident to CAS during Senegal AFCON appeal, source says https://t.co/WSmz1odGRH",
+    "url": "https://x.com/Reuters/status/2125329899460178037",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
    },
    {
     "id": "2125306791852675279",
@@ -11931,6 +12365,18 @@
     "role": "tv",
     "lang": "",
     "scope": "us_eu"
+   },
+   {
+    "id": "2125201640059764815",
+    "account": "France24_fr",
+    "name": "FRANCE 24 Français",
+    "date": "2026-11-24",
+    "time": "13:15",
+    "text": "⚽ La finale de la #CAN2025 va enfin connaître son dénouement, mardi 24 novembre.\n\nLe Tribunal arbitral du sport va rendre son verdict sur le litige opposant le #Sénégal, vainqueur sur le terrain, et le #Maroc, vainqueur sur tapis vert, et ainsi officialiser le nom du champion.\n\n🔴 Suivez notre direct, alors que l'Afrique retient son souffle : https://t.co/2ZpmcWBpOn",
+    "url": "https://x.com/France24_fr/status/2125201640059764815",
+    "lang": "fr",
+    "role": "tv",
+    "scope": "tv"
    },
    {
     "id": "2125198082841497883",
@@ -12823,6 +13269,66 @@
   ],
   "cuba": [
    {
+    "id": "2127197798516887858",
+    "account": "BrunoRguezP",
+    "name": "Bruno Rodríguez P",
+    "date": "2026-11-30",
+    "time": "01:27",
+    "text": "Participé en el Acto Central por el Día Internacional de Solidaridad con el Pueblo Palestino en el ICAP.\n\nConstituyó una nueva muestra del invariable compromiso de #Cuba con el noble pueblo de Palestina.\n\nContinuaremos abogando por su derecho inalienable a un Estado independiente y soberano, reconocido internacionalmente dentro de las fronteras anteriores a 1967 y con capital en Jerusalén Oriental, y que se permita el retorno de los refugiados.\n#FreePalestine",
+    "url": "https://x.com/BrunoRguezP/status/2127197798516887858",
+    "lang": "es",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2127197371532722202",
+    "account": "BrunoRguezP",
+    "name": "Bruno Rodríguez P",
+    "date": "2026-11-30",
+    "time": "01:25",
+    "text": "Asistí a la Sesión Ordinaria de la Asamblea Municipal de 10 de Octubre.\n\nRendí cuentas de mi gestión como Diputado por el municipio.\n\nChequeamos el estado de los principales servicios que se le brindan a la población, las inquietudes recibidas y atendidas y el proceso de aplicación en el territorio de las 176 transformaciones socioeconómicas.",
+    "url": "https://x.com/BrunoRguezP/status/2127197371532722202",
+    "lang": "es",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2127067846463328311",
+    "account": "DiazCanelB",
+    "name": "Miguel Díaz-Canel Bermúdez",
+    "date": "2026-11-29",
+    "time": "16:51",
+    "text": "En el Día Internacional de Solidaridad con el Pueblo Palestino, reafirmamos el invariable apoyo de #Cuba a #Palestina y la más firme condena al genocidio que, como dijo #Fidel, es el crimen más grande de nuestra época. \n\n¡Viva Palestina libre! https://t.co/nEmvcuZKjz",
+    "url": "https://x.com/DiazCanelB/status/2127067846463328311",
+    "lang": "es",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2127063225371857116",
+    "account": "DiazCanelB",
+    "name": "Miguel Díaz-Canel Bermúdez",
+    "date": "2026-11-29",
+    "time": "16:32",
+    "text": "\"Sólo el amor engendra la maravilla\". Premiarlo es nuestro humilde privilegio.\n\nFeliz cumpleaños, trovador amigo. https://t.co/vqxIGcJJBH",
+    "url": "https://x.com/DiazCanelB/status/2127063225371857116",
+    "lang": "es",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2127062389317152849",
+    "account": "BrunoRguezP",
+    "name": "Bruno Rodríguez P",
+    "date": "2026-11-29",
+    "time": "16:29",
+    "text": "Felicidades Silvio en sus luminosos 80.\n\n\"Un poco con amor\nUn poco con verdad\nCon su cuerno de añil\nPescaba una canción\nSaberla compartir\nEra su vocación\nMi unicornio azul\nAyer se me perdió\nY puede parecer\nAcaso una obsesión\nPero no tengo más\nQue un unicornio azul\nY aunque tuviera dos\nYo solo quiero aquel\".",
+    "url": "https://x.com/BrunoRguezP/status/2127062389317152849",
+    "lang": "es",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
     "id": "2127047968801149432",
     "account": "PresidenciaCuba",
     "name": "Presidencia Cuba 🇨🇺",
@@ -13279,6 +13785,18 @@
     "scope": "us_eu"
    },
    {
+    "id": "2125912561841230088",
+    "account": "CNNEE",
+    "name": "CNN en Español",
+    "date": "2026-11-26",
+    "time": "12:20",
+    "text": "El fiasco de Trump en las elecciones intermedias no ha disminuido sus planes sobre Cuba. Ni los del \"presidente\" Rubio\nhttps://t.co/kcfupThS7n",
+    "url": "https://x.com/CNNEE/status/2125912561841230088",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2125780180174319681",
     "account": "BrunoRguezP",
     "name": "Bruno Rodríguez P",
@@ -13411,6 +13929,18 @@
     "scope": "us_eu"
    },
    {
+    "id": "2125451950745440315",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-25",
+    "time": "05:50",
+    "text": "WHO chief calls on US to lift oil blockade on Cuba, citing health impact https://t.co/ftf1XAGnFc",
+    "url": "https://x.com/Reuters/status/2125451950745440315",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2125392369638055970",
     "account": "dw_espanol",
     "name": "DW Español",
@@ -13421,6 +13951,18 @@
     "role": "tv",
     "lang": "es",
     "scope": "us_eu"
+   },
+   {
+    "id": "2125392369638055970",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-11-25",
+    "time": "01:53",
+    "text": "Cae la #esperanza de #vida en #Cuba por primera desde 1950, alerta la #OMS\n\nLa expectativa de vida al nacer pasó de 78,8 años en 2020 a 74,4 años en 2025.  (jc)\nhttps://t.co/pgw7rTx7GF",
+    "url": "https://x.com/dw_espanol/status/2125392369638055970",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
    },
    {
     "id": "2125392186871292360",
@@ -13435,6 +13977,18 @@
     "scope": "us_eu"
    },
    {
+    "id": "2125392186871292360",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-11-25",
+    "time": "01:52",
+    "text": "Cae la #esperanza de #vida en #Cuba por primera desde 1950, alerta la #OMS\n\nLa expectativa de vida al nacer pasó de de 78,8 años en 2020 a 74,4 años en 2025.  (jc)\nhttps://t.co/pgw7rTx7GF",
+    "url": "https://x.com/dw_espanol/status/2125392186871292360",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2125390314688991261",
     "account": "Reuters",
     "name": "Reuters",
@@ -13445,6 +13999,30 @@
     "role": "tv",
     "lang": "en",
     "scope": "us_eu"
+   },
+   {
+    "id": "2125390314688991261",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-25",
+    "time": "01:45",
+    "text": "WHO chief calls on US to lift oil blockade on Cuba, citing health impact https://t.co/QHQAn4MUJ9",
+    "url": "https://x.com/Reuters/status/2125390314688991261",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2125334137250721911",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-11-24",
+    "time": "22:01",
+    "text": "🟣 Colombia conmemora una década del cuestionado acuerdo con las FARC que dividió al país\n\nDiez años después de la firma del acuerdo de paz entre el gobierno del entonces presidente, Juan Manuel Santos, y el grupo guerrillero de las FARC, la sociedad colombiana continúa dividida. Los defensores de lo pactado en La Habana destacan \"avances\" en materia de seguridad, mientras detractores insisten en que lo pactado abrió la puerta a la impunidad.",
+    "url": "https://x.com/dw_espanol/status/2125334137250721911",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
    },
    {
     "id": "2125314819205046369",
@@ -13579,6 +14157,18 @@
     "scope": "us_eu"
    },
    {
+    "id": "2125099154410221955",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-11-24",
+    "time": "06:28",
+    "text": "#OMS ofrece movilizar ayuda a #Cuba ante crisis en la #salud pública\n\nDurante una visita a la isla, el director del organismo Tedros Adhanom #Ghebreyesus, reconoció que \"las necesidades son grandes\". (jc)\nhttps://t.co/UcC3fOENgP",
+    "url": "https://x.com/dw_espanol/status/2125099154410221955",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2125066831446896738",
     "account": "DiazCanelB",
     "name": "Miguel Díaz-Canel Bermúdez",
@@ -13601,6 +14191,18 @@
     "role": "tv",
     "lang": "es",
     "scope": "us_eu"
+   },
+   {
+    "id": "2125005464975098260",
+    "account": "euronewses",
+    "name": "euronews español",
+    "date": "2026-11-24",
+    "time": "00:15",
+    "text": "El director de la OMS visita Cuba en pleno colapso sanitario https://t.co/pjDYGn1KQ3",
+    "url": "https://x.com/euronewses/status/2125005464975098260",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
    },
    {
     "id": "2124953247957852423",
