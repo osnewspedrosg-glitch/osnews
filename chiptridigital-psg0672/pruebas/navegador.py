@@ -88,6 +88,10 @@ with sync_playwright() as p:
         pg.screenshot(path=f"{OUT}/{nombre}-6-trina.png", full_page=False)
         pg.click("#tabAcerca"); pg.wait_for_timeout(100)
         ok(nombre + ": Cambios 30 nov 2026 en Acerca de", "30 nov 2026 · Corrector de la pared de salida" in pg.inner_text("#panelAcerca") and "Idea del corrector de salida: Pedro Sánchez Gómez" in pg.inner_text("#panelAcerca"))
+        ok(nombre + ": párrafo de TRINA en Cambios", "TRINA, el lenguaje del chip" in pg.inner_text("#panelAcerca") and "segun signo(x):" in pg.inner_text("#panelAcerca"))
+        pg.click("a[data-ir=panelTrina]"); pg.wait_for_timeout(150)
+        ok(nombre + ": enlace lleva a la pestaña TRINA", pg.is_visible("#panelTrina") and not pg.is_visible("#panelAcerca"))
+        pg.click("#tabAcerca"); pg.wait_for_timeout(100)
         ok(nombre + ": línea de la Rueda en Acerca de", "La idea del +1, 0 y −1 nace de la Rueda de emociones · La Huertecica, creada por Eva y Pedro." in pg.inner_text("#panelAcerca"))
         ok(nombre + ": contadores ('No disponible' en local, número en la web pública)", (pg.inner_text("#cVisitas") == "No disponible") if "github.io" not in BASE else pg.inner_text("#cVisitas").replace(".", "").isdigit(), pg.inner_text("#cVisitas") + " / " + pg.inner_text("#cUsos"))
         if movil:
