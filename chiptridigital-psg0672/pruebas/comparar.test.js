@@ -1,6 +1,7 @@
 /* node chip-ternario/pruebas/comparar.test.js — compara chip.js y trina.js con referencia.json (Python). */
 "use strict";
-const C = require("../chip.js"), T = require("../trina.js"), ref = require("./referencia.json");
+const C = require("../chip.js"), T = require("../trina.js"), K = require("../corrector.js"), ref = require("./referencia.json");
+K.prepararDiccionario(require("../diccionario.js"));
 let ok = 0, fallos = 0;
 function eq(nombre, a, b) {
   const A = JSON.stringify(a), B = JSON.stringify(b);
@@ -58,6 +59,27 @@ g("Chip de punta a punta = demo_chip_ctp de Python", () => {
   const N = C.procesar({ entrada: "2026", modo: "numero" }); eq("numero 2026", N.salida, "2026");
   const E = C.procesar({ entrada: "¿Mañana, Pedro? ¡Sí! (Águilas 2026) 🙂" }); eq("emoji ida y vuelta", E.salida, "¿Mañana, Pedro? ¡Sí! (Águilas 2026) 🙂");
   const G = C.procesar({ entrada: "pedro", celda: "0,1" }); eq("bloque negar = mayúsculas", G.salida, "PEDRO");
+});
+g("Corrector de la pared de salida", () => {
+  const frases = ["Hola Eva, soy Pedro de Los Nietos", "El chip ternario funciona con tres estados", "Mañana vamos a la playa del Mar Menor",
+    "La memoria guarda los datos en polos magnéticos", "Hoy hace un día muy bonito en Cartagena", "Quiero que el ordenador piense mejor que antes"];
+  const R8 = C.procesar({ entrada: frases[0], ruido: 0.8 }), K8 = K.corregir(R8);
+  eq("frase de Pedro a ruido 0.8: bruto", R8.salida, "aola Hva, s?y Ped?o de Los Nieto?");
+  eq("frase de Pedro a ruido 0.8: corregida", [K8.texto, K8.arreglos], [frases[0], 5]);
+  eq("solo diccionario también la recupera", K.corregir(R8, { usarEntrada: false }).texto, frases[0]);
+  frases.forEach(f => { const R = C.procesar({ entrada: f }); eq("sin ruido no toca nada: " + f, [K.corregir(R).arreglos, K.corregir(R).texto], [0, f]); });
+  eq("con la rodaja transformando y sin ruido no toca nada", K.corregir(C.procesar({ entrada: "pedro", celda: "2,1" })).arreglos, 0);
+  const stats = {};
+  [0.5, 0.8, 1.0].forEach(ruido => [true, false].forEach(usar => { let tot = 0, bruto = 0, cor = 0, rompe = 0, malas = 0;
+    frases.forEach(f => { for (let s = 1; s <= 20; s++) { const R = C.procesar({ entrada: f, ruido, semilla: s }), k = K.corregir(R, { usarEntrada: usar });
+      const a = f.split(" "), b = R.salida.split(" "), c = k.texto.split(" ");
+      a.forEach((w, i) => { tot++; if (b[i] === w) bruto++; if (c[i] === w) cor++; if (b[i] === w && c[i] !== w) rompe++; if (b[i] !== c[i] && c[i] !== w) malas++; }); } });
+    stats[ruido + (usar ? " dicc+entrada" : " solo dicc")] = { palabras: tot, bien_en_bruto: bruto, bien_corregidas: cor, cambios_a_palabra_equivocada: malas, buenas_estropeadas: rompe };
+    if (ruido >= 0.8) eq("ruido " + ruido + (usar ? "" : " solo dicc") + ": el corrector recupera más palabras", cor > bruto, true);
+    else eq("ruido " + ruido + ": nada que arreglar, nada se estropea", cor, bruto);
+    eq("ruido " + ruido + ": no estropea palabras buenas", rompe, 0); }));
+  require("fs").writeFileSync(__dirname + "/corrector-estadisticas.json", JSON.stringify(stats, null, 1));
+  console.log("  estadísticas del corrector:", JSON.stringify(stats));
 });
 g("MT19937 = random.Random de Python", () => { const m = new C.MT(29); cerca("rnd", m.random(), 0.5481190538116991, 0); cerca("gauss", m.gauss(0, 1), -1.0934188782422416, 1e-15); });
 Object.keys(grupos).forEach(k => console.log((grupos[k].fallos ? "✗ " : "✓ ") + k + ": " + grupos[k].ok + " comprobaciones correctas" + (grupos[k].fallos ? ", " + grupos[k].fallos + " fallos" : "")));

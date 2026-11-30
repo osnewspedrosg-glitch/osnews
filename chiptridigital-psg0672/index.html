@@ -69,6 +69,7 @@
           <option value="2,2">Derecha, piso MRAM</option>
           <option value="repartir">Repartir: cada letra por una celda distinta</option>
         </select></label>
+      <label class="interruptor"><input type="checkbox" id="corrector" checked> <span>Corrector de la pared de salida (diccionario)</span></label>
       <p class="nota" id="notaCelda">El bloque de la rodaja que toque puede pasar la data, negarla (minúscula ↔ MAYÚSCULA), o pasar a la letra siguiente o anterior.</p>
     </details>
     <div class="botones">
@@ -85,7 +86,7 @@
       <figure><figcaption>Cubo 3×3×3 · pared de entrada → rodaja central → pared de salida</figcaption><svg id="svgCubo" viewBox="0 0 360 170" role="img" aria-label="Cubo del chip"></svg></figure>
       <figure><figcaption>Ascensor entre pisos</figcaption><svg id="svgAsc" viewBox="0 0 200 170" role="img" aria-label="Ascensor"></svg></figure>
     </div>
-    <p class="estado" id="estadoPaso">Paso 0 de 8</p>
+    <p class="estado" id="estadoPaso">Paso 0 de 9</p>
   </div>
 
   <ol class="etapas" id="etapas"></ol>
@@ -121,10 +122,15 @@
       <li><b>Ascensor:</b> modos entrada, salida o todos los pisos a la vez.</li>
       <li><b>Corriente alterna:</b> semionda positiva = +1, negativa = −1, sin impulso = 0.</li>
       <li><b>Celda de Pedro:</b> +1 sale directo, 0 mantiene, −1 pasa por la IA logarítmica (LLR) que decide con su confianza.</li>
+      <li><b>Corrector de la pared de salida:</b> arregla las palabras que el ruido ha estropeado (ver «Cambios»).</li>
       <li><b>TRINA:</b> su lenguaje de programación, con los 5 ejemplos.</li>
     </ul>
     <p>La idea del +1, 0 y −1 nace de la Rueda de emociones · La Huertecica, creada por Eva y Pedro.</p>
-    <p class="nota">Es un simulador didáctico que funciona en tu navegador: no es un chip real, y los ciclos y saltos son unidades del modelo. Los resultados coinciden con el simulador en Python de Pedro (3.448 comprobaciones). No hay servidor, cuentas ni claves; nada de lo que escribes sale de tu aparato.</p>
+    <p class="nota">Es un simulador didáctico que funciona en tu navegador: no es un chip real, y los ciclos y saltos son unidades del modelo. Los resultados coinciden con el simulador en Python de Pedro (3.470 comprobaciones). No hay servidor, cuentas ni claves; nada de lo que escribes sale de tu aparato.</p>
+    <h3>Cambios</h3>
+    <p><b>30 nov 2026 · Corrector de la pared de salida.</b> Idea del corrector de salida: Pedro Sánchez Gómez.</p>
+    <p>Cómo funciona: cuando sale la data, cada palabra se compara con un diccionario (unas 30.000 palabras en español, 6.000 en inglés y nombres como Pedro, Eva o Los Nietos), y también con las palabras que tú metiste. Si una palabra no existe, el corrector busca la palabra válida más cercana: cuenta cuántos trits habría que cambiar, y cambiar un trit dudoso (el que llegó cerca del umbral de la celda de Pedro) cuesta poco, y uno seguro cuesta mucho. Primero prueba cambiando solo las letras dudosas; si no basta, prueba con las demás.</p>
+    <p class="nota">Es un corrector de diccionario: puede elegir una palabra que existe pero que no es la que se envió. Se puede apagar en «Ajustes del chip» o con &amp;corrector=0 en la dirección. Diccionario libre: FrequencyWords (Hermit Dave, licencia MIT).</p>
     <h3>Para probarlo desde una dirección (IA o personas)</h3>
     <p class="nota">Añade parámetros a la dirección y se ejecuta solo; el resultado aparece en texto en «Resultado en texto»:</p>
     <ul class="mono">
@@ -133,7 +139,8 @@
       <li>?entrada=pedro&amp;celda=0,1&amp;giro=1&amp;ascensor=todos</li>
       <li>?ejemplo=3 (ejemplos de TRINA del 1 al 5)</li>
       <li>?trina=salida(%22hola%22)&amp;datos=0.9%20-0.4</li>
-      <li>Añade &amp;formato=texto para ver solo el resultado.</li>
+      <li>?entrada=Hola%20Eva,%20soy%20Pedro%20de%20Los%20Nietos&amp;ruido=0.8 (con el corrector)</li>
+      <li>Añade &amp;corrector=0 para apagar el corrector, o &amp;formato=texto para ver solo el resultado.</li>
     </ul>
   </div>
 </section>
@@ -148,6 +155,8 @@
 <script src="chip.js"></script>
 <script src="trina.js"></script>
 <script src="ejemplos.js"></script>
+<script src="diccionario.js"></script>
+<script src="corrector.js"></script>
 <script src="app.js"></script>
 <script data-goatcounter="https://osnews-may.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>

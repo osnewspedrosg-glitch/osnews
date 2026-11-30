@@ -9,6 +9,10 @@ y piso grabado (ROM + parejas de triodos) → ascensor (entrada / salida / todos
 90° como un Rubik (pasar, negar, siguiente, anterior) → impulsos de corriente alterna con ruido opcional →
 decodificación suave con la celda de Pedro (+1 directo, 0 mantener, −1 IA logarítmica con LLR) →
 pared de salida → data de salida. Botones «Ejecutar todo» y «Paso a paso» (8 pasos).
+Corrector de la pared de salida (30 nov 2026, idea de Pedro Sánchez Gómez): compara cada palabra con un diccionario
+(`diccionario.js`: 30.000 palabras en español y 6.000 en inglés de FrequencyWords, Hermit Dave, licencia MIT, más nombres)
+y con las palabras de la entrada; si no existe, la cambia por la válida más cercana en trits, pesando la duda (LLR) de cada trit,
+primero solo letras dudosas. Puede elegir una palabra válida pero equivocada. Se apaga con la casilla o `&corrector=0`.
 Pestaña TRINA: el lenguaje de Pedro, con sus 5 ejemplos.
 
 ## Archivos
@@ -21,6 +25,7 @@ Pestaña TRINA: el lenguaje de Pedro, con sus 5 ejemplos.
 ## Probar desde una dirección (para Grok u otra IA)
 Los parámetros ejecutan el chip solo y dejan el resultado en texto en «Resultado en texto» (`#resultado`, y `window.CHIP_RESULTADO`):
 - `?entrada=Hola%20Grok&modo=texto`
+- `?entrada=Hola%20Eva,%20soy%20Pedro%20de%20Los%20Nietos&ruido=0.8` (bruto y corregida; `&corrector=0` lo apaga)
 - `?entrada=2026&modo=numero&ruido=0.8`
 - `?entrada=pedro&celda=0,1&giro=1&ascensor=todos&onda=fase`
 - `?ejemplo=3` (TRINA, ejemplos 1 a 5)

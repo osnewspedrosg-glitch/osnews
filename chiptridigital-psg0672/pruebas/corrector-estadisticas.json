@@ -1,0 +1,44 @@
+{
+ "0.5 dicc+entrada": {
+  "palabras": 920,
+  "bien_en_bruto": 920,
+  "bien_corregidas": 920,
+  "cambios_a_palabra_equivocada": 0,
+  "buenas_estropeadas": 0
+ },
+ "0.5 solo dicc": {
+  "palabras": 920,
+  "bien_en_bruto": 920,
+  "bien_corregidas": 920,
+  "cambios_a_palabra_equivocada": 0,
+  "buenas_estropeadas": 0
+ },
+ "0.8 dicc+entrada": {
+  "palabras": 920,
+  "bien_en_bruto": 536,
+  "bien_corregidas": 684,
+  "cambios_a_palabra_equivocada": 30,
+  "buenas_estropeadas": 0
+ },
+ "0.8 solo dicc": {
+  "palabras": 920,
+  "bien_en_bruto": 536,
+  "bien_corregidas": 674,
+  "cambios_a_palabra_equivocada": 25,
+  "buenas_estropeadas": 0
+ },
+ "1 dicc+entrada": {
+  "palabras": 920,
+  "bien_en_bruto": 138,
+  "bien_corregidas": 307,
+  "cambios_a_palabra_equivocada": 165,
+  "buenas_estropeadas": 0
+ },
+ "1 solo dicc": {
+  "palabras": 920,
+  "bien_en_bruto": 138,
+  "bien_corregidas": 298,
+  "cambios_a_palabra_equivocada": 150,
+  "buenas_estropeadas": 0
+ }
+}

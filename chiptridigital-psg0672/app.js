@@ -1,11 +1,11 @@
 /* ChipTriDigital PSG0672 — interfaz. Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok. */
 (function () {
   "use strict";
-  var C = window.Chip, T = window.Trina;
+  var C = window.Chip, T = window.Trina, K = window.Corrector;
   var $ = function (s) { return document.querySelector(s); };
   var NS = "http://www.w3.org/2000/svg";
-  var est = { modo: "texto", onda: "impulsos", asc: "salida", giro: 0, R: null, paso: 0, firma: "", ondaDesde: 0, timer: null };
-  var TOTAL = 8;
+  var est = { corrector: true, K: null, modo: "texto", onda: "impulsos", asc: "salida", giro: 0, R: null, paso: 0, firma: "", ondaDesde: 0, timer: null };
+  var TOTAL = 9;
   var NA = "No disponible";
 
   /* ---------------- contadores (GoatCounter osnews-may) ---------------- */
@@ -219,22 +219,44 @@
       var lista = R.trytes_salida.map(function (t, i) { var c = C.TABLA[t.valor]; return { valor: t.valor, tryte: t.tryte, polos: t.polos, etiqueta: R.opciones.modo === "numero" ? "" : (c === undefined ? (t.valor === C.ESCAPE ? "esc" : "?") : c) }; });
       f.appendChild(filaTrytes(lista, 48, function (i) { return C.a_trits(lista[i].valor, 6).join() !== esp[i]; }));
       return f; }],
+    ["Corrector de la pared de salida", function (R) {
+      var f = document.createDocumentFragment(), Kr = est.K;
+      f.appendChild(p("Idea del corrector de salida: Pedro Sánchez Gómez (30 nov 2026).", "nota"));
+      f.appendChild(p("Cómo funciona: cada palabra que sale se compara con un diccionario de unas 36.000 palabras (español, inglés y nombres), más las palabras que tú metiste. Si la palabra no existe, se cambia por la palabra válida más cercana. Primero se prueba cambiando solo las letras con trits dudosos (los que llegaron cerca del umbral de la celda); si así no se arregla, se prueba con las demás, que cuesta más."));
+      f.appendChild(p("Ojo: es un corrector de diccionario. Puede elegir una palabra que existe pero no es la que se envió. Un chip real usaría además un código corrector de errores.", "nota"));
+      if (R.opciones.modo !== "texto") { f.appendChild(p("El corrector solo actúa con texto, no con números.")); return f; }
+      if (!Kr) { f.appendChild(p("El corrector está apagado. Actívalo en «Ajustes del chip».")); return f; }
+      f.appendChild(p("En bruto (subrayadas las letras con trits dudosos):", "nota"));
+      var bruto = el("div", { class: "salidaGrande bruto" }), lr = K.leerSalida(R);
+      lr.forEach(function (ch) { var sp = el("span", ch.dudoso ? { class: "dudosa" } : null, ch.c); bruto.appendChild(sp); });
+      f.appendChild(bruto);
+      f.appendChild(p("Corregida (en verde las palabras arregladas):", "nota"));
+      var cor = el("div", { class: "salidaGrande", id: "salidaCorregida" });
+      Kr.piezas.forEach(function (pz) { if (pz.corregida) { var m = el("mark", { class: "arreglada", title: "antes: " + pz.original }, pz.texto); cor.appendChild(m); } else cor.appendChild(el("span", pz.desconocida ? { class: "desconocida" } : null, pz.texto)); });
+      f.appendChild(cor);
+      f.appendChild(p(Kr.arreglos + " palabra" + (Kr.arreglos === 1 ? "" : "s") + " arreglada" + (Kr.arreglos === 1 ? "" : "s") + " de " + Kr.palabras + ".", Kr.arreglos ? "ok" : "nota"));
+      if (Kr.cambios.length) { var ul = el("ul"); Kr.cambios.forEach(function (c) { ul.appendChild(el("li", null, "«" + c.original + "» → «" + c.nueva + "» (" + c.letras + " letra" + (c.letras === 1 ? "" : "s") + ", coste " + c.coste + ", " + (c.pasada === 1 ? "solo letras dudosas" : "también letras seguras") + ")")); }); f.appendChild(ul); }
+      return f; }],
     ["Sale data", function (R) {
-      var f = document.createDocumentFragment();
+      var f = document.createDocumentFragment(), Kr = est.K;
       f.appendChild(p("Entró:", "nota")); f.appendChild(el("div", { class: "salidaGrande" }, R.entrada_original));
-      f.appendChild(p("Sale:", "nota")); f.appendChild(el("div", { class: "salidaGrande" }, R.salida));
-      f.appendChild(p(R.identico ? "✓ Sale exactamente lo que el chip tenía que dar" + (R.esperado_texto !== R.entrada_original ? " (la rodaja la ha transformado)." : ".") : "✗ El ruido ha cambiado " + R.errores + " trits. Sin ruido saldría: «" + R.esperado_texto + "». Un chip real necesitaría corrección de errores.", R.identico ? "ok" : "mal"));
+      f.appendChild(p(Kr ? "Sale en bruto:" : "Sale:", "nota")); f.appendChild(el("div", { class: "salidaGrande" }, R.salida));
+      f.appendChild(p(R.identico ? "✓ En bruto sale exactamente lo que el chip tenía que dar" + (R.esperado_texto !== R.entrada_original ? " (la rodaja la ha transformado)." : ".") : "✗ El ruido ha cambiado " + R.errores + " trits. Sin ruido saldría: «" + R.esperado_texto + "».", R.identico ? "ok" : "mal"));
+      if (Kr) {
+        f.appendChild(p("Sale con el corrector:", "nota")); f.appendChild(el("div", { class: "salidaGrande" }, Kr.texto));
+        f.appendChild(p(Kr.texto === R.esperado_texto ? "✓ El corrector ha recuperado la data" + (Kr.arreglos ? " (" + Kr.arreglos + " arreglos)." : ".") : "El corrector ha hecho " + Kr.arreglos + " arreglos, pero no ha podido recuperarlo todo.", Kr.texto === R.esperado_texto ? "ok" : "mal"));
+      }
       return f; }]
   ];
 
   /* ---------------- control del chip ---------------- */
   function opciones() {
-    return { entrada: $("#entrada").value, modo: est.modo, ruido: parseFloat($("#ruido").value), modoCA: est.onda, ascensor: est.asc, giro: est.giro, celda: $("#celda").value };
+    return { corrector: est.corrector, entrada: $("#entrada").value, modo: est.modo, ruido: parseFloat($("#ruido").value), modoCA: est.onda, ascensor: est.asc, giro: est.giro, celda: $("#celda").value };
   }
   function firma(o) { return JSON.stringify(o); }
   function calcular() {
     var o = opciones(), e = $("#errorChip");
-    try { est.R = C.procesar(o); e.hidden = true; est.firma = firma(o); return true; }
+    try { est.R = C.procesar(o); est.K = (o.corrector && est.R.opciones.modo === "texto") ? K.corregir(est.R) : null; e.hidden = true; est.firma = firma(o); return true; }
     catch (x) { est.R = null; e.textContent = x.message; e.hidden = false; return false; }
   }
   function limpiar() {
@@ -254,9 +276,11 @@
     return li;
   }
   function publicar(R) {
-    var t = C.resumen_texto(R), pre = $("#resultado");
+    var t = C.resumen_texto(R, est.K), pre = $("#resultado");
     pre.textContent = t; pre.setAttribute("data-estado", "listo");
-    window.CHIP_RESULTADO = { entrada: R.entrada_original, salida: R.salida, identico: R.identico, errores: R.errores, trytes: R.trytes.map(function (x) { return x.tryte; }), texto: t };
+    var Kr = est.K;
+    window.CHIP_RESULTADO = { entrada: R.entrada_original, salida: Kr ? Kr.texto : R.salida, salida_bruta: R.salida, salida_corregida: Kr ? Kr.texto : null,
+      corrector: Kr ? { activo: true, arreglos: Kr.arreglos, palabras: Kr.palabras, cambios: Kr.cambios } : { activo: false }, esperada: R.esperado_texto, identico: R.identico, errores: R.errores, trytes: R.trytes.map(function (x) { return x.tryte; }), texto: t };
   }
   function paso() {
     if (!est.R || est.firma !== firma(opciones()) || est.paso >= TOTAL) { limpiar(); if (!calcular()) return; if (est.paso === 0) uso("chip"); }
@@ -317,6 +341,7 @@
     seg("#segModo", function (v) { setModo(v); limpiar(); });
     seg("#segOnda", function (v) { est.onda = v; });
     seg("#segAsc", function (v) { est.asc = v; });
+    $("#corrector").addEventListener("change", function () { est.corrector = this.checked; });
     $("#ruido").addEventListener("input", function () { $("#ruidoVal").textContent = parseFloat(this.value).toFixed(1); });
     $("#btnGirar").addEventListener("click", function () { est.giro = (est.giro + 1) % 4; $("#giroVal").textContent = est.giro * 90 + "°"; var sl = document.querySelector("#svgCubo .slice");
       function redibuja() { dibujarCubo(est.paso ? est.R : null, est.paso ? est.paso : null); }
@@ -359,6 +384,7 @@
     if (["entrada", "salida", "todos"].indexOf(q.get("ascensor")) >= 0) { est.asc = q.get("ascensor"); poner("#segAsc", est.asc); }
     if (q.get("giro") != null) { var g = parseInt(q.get("giro"), 10) || 0; if (Math.abs(g) >= 90) g = Math.round(g / 90); est.giro = ((g % 4) + 4) % 4; $("#giroVal").textContent = est.giro * 90 + "°"; }
     if (q.get("celda") != null) { var c = q.get("celda").replace(/\s/g, ""); if ($("#celda option[value='" + c + "']")) $("#celda").value = c; }
+    if (q.get("corrector") != null) { est.corrector = !/^(0|no|false|off)$/i.test(q.get("corrector")); $("#corrector").checked = est.corrector; }
     if (algo) { todo(true); return true; }
     return false;
   }
