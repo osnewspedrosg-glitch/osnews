@@ -1,0 +1,14 @@
+#! entrada: 0.95 0.2 -0.85 -0.3 0.05 0.6
+# La celda de Pedro, tal como la dibujó: +1 sale directo, 0 mantiene, -1 va a la IA logarítmica
+celda celda_pedro(dato):
+    segun signo(ia_log(dato, 0.3)):
+        +1 -> salida("+1 directo: " + texto(dato))
+         0 -> mantener()
+        -1 -> salida("-1 por ia_log: " + texto(ia_log(dato, 0.3)))
+    fin
+fin
+
+mientras hay_entrada() hacer
+    celda_pedro(entrada())
+fin
+salida("Veces que la celda mantuvo (rama 0): " + texto(mantenidos()))

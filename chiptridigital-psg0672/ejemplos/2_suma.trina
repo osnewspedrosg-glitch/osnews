@@ -1,0 +1,10 @@
+# Suma en ternario equilibrado: los números se pueden escribir con + 0 -
+sea a = '+0+-'          # 29
+sea b = '++-'           # 11
+salida("a = " + texto(a) + " (" + ternario(a) + ")")
+salida("b = " + texto(b) + " (" + ternario(b) + ")")
+salida("a + b = " + texto(a + b) + " (" + ternario(a + b) + ")")
+salida("a - b = " + texto(a - b) + " (" + ternario(a - b) + ")")
+salida("-a    = " + texto(-a) + " (" + ternario(-a) + ")   negar es invertir cada trit")
+salida("a > b da " + texto(a > b) + ";  a < b da " + texto(a < b))
+salida("Lógica de Kleene: verdadero y desconocido = " + texto(verdadero y desconocido) + ", verdadero o desconocido = " + texto(verdadero o desconocido) + ", no desconocido = " + texto(no desconocido))
