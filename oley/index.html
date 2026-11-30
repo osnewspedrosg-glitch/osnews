@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Oley · Especial Inteligencia</title>
+<meta name="description" content="Oley · Especial Inteligencia, de Pedro Sánchez Gómez: un bot en TRINA que guarda en la recámara, como las balas de un revólver, lo que vas a pedir.">
+<meta name="theme-color" content="#0d1b2a">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="cab">
+  <img class="logo" src="icon.svg" width="56" height="56" alt="">
+  <div>
+    <h1 aria-label="Oley, Especial Inteligencia">Oley · Especial Inteligencia</h1>
+    <p class="fonetica">Ol&amp;e (se pronuncia oley)</p>
+    <p class="sub">Un bot que guarda en la recámara, como las 6 balas de un revólver, lo que vas a pedir.</p>
+  </div>
+</header>
+
+<p class="aviso" role="note">Prototipo de predicción, no una súper IA. No inventa hechos ni busca en internet.</p>
+<p class="privacidad" role="note">Tu conversación es solo entre tú y Oley: se guarda en tu dispositivo, nadie más la lee.</p>
+
+<section id="resultadoBox" class="tarjeta resultado" aria-live="polite">
+  <h2>Resultado en texto <span class="tiny">(para copiar, o para que lo lea una IA)</span></h2>
+  <pre id="resultado" data-estado="vacio">Aún no hay recámara. Entra en una cuenta o usa los parámetros de la dirección.</pre>
+</section>
+
+<section id="pantallaCuenta" class="pantalla">
+  <div class="tarjeta">
+    <h2>Tu cuenta en este aparato</h2>
+    <p class="nota">Oley no tiene servidor: el nombre y el PIN opcional se guardan solo en este navegador. Puedes tener varias cuentas en el mismo aparato.</p>
+    <p class="privacidad">Tu conversación es solo entre tú y Oley: se guarda en tu dispositivo, nadie más la lee.</p>
+    <div id="listaCuentas" class="lista-cuentas"></div>
+    <form id="formEntrarPin" class="tarjeta-int" hidden>
+      <p>PIN de <b id="nombrePin"></b></p>
+      <label class="campo" for="pinEntrar">PIN
+        <input id="pinEntrar" type="password" autocomplete="current-password" maxlength="40">
+      </label>
+      <div class="botones">
+        <button type="submit" class="grande prim">Entrar</button>
+        <button type="button" id="btnCancelarPin" class="grande sec">Cancelar</button>
+      </div>
+    </form>
+    <form id="formCrear" class="tarjeta-int">
+      <h3>Crear cuenta</h3>
+      <label class="campo" for="nuevoNombre">Nombre
+        <input id="nuevoNombre" type="text" maxlength="40" autocomplete="username" required>
+      </label>
+      <label class="campo" for="nuevoPin">PIN opcional (mínimo 4 caracteres)
+        <input id="nuevoPin" type="password" maxlength="40" autocomplete="new-password">
+      </label>
+      <div class="botones">
+        <button type="submit" class="grande prim">Crear y entrar</button>
+      </div>
+    </form>
+    <p id="errorCuenta" class="error" role="alert" hidden></p>
+  </div>
+</section>
+
+<nav id="pestanasApp" class="pestanas" role="tablist" hidden>
+  <button role="tab" id="tabChat" aria-selected="true" data-panel="panelChat">💬 Chat</button>
+  <button role="tab" id="tabRecamara" aria-selected="false" data-panel="panelRecamara">🔫 Recámara</button>
+  <button role="tab" id="tabTrina" aria-selected="false" data-panel="panelTrina">📜 TRINA</button>
+  <button role="tab" id="tabCuenta" aria-selected="false" data-panel="panelCuenta">👤 Cuenta</button>
+  <button role="tab" id="tabAcerca" aria-selected="false" data-panel="panelAcerca">ℹ️ Acerca de</button>
+</nav>
+
+<main id="app" hidden>
+<section id="panelChat" class="panel" role="tabpanel">
+  <div class="tarjeta tambor-caja">
+    <div class="fila-aciertos">
+      <p id="txtAciertos" class="aciertos">Aciertos: todavía ninguna petición que contar.</p>
+      <p class="tiny">Toca una recámara para disparar (la respuesta ya está calculada).</p>
+    </div>
+    <div id="tambor" class="tambor" aria-label="Recámara de 6 disparos"></div>
+  </div>
+  <details id="cajaRecuerdo" class="tarjeta recuerdo" open>
+    <summary>Lo que recuerdo de ti</summary>
+    <div id="loQueRecuerdo">Todavía no tengo conversaciones anteriores en esta cuenta. Lo que hablemos se quedará en este aparato para la próxima vez.</div>
+  </details>
+  <div id="chat" class="chat" aria-live="polite"></div>
+  <form id="formChat" class="composer">
+    <label class="sr" for="pide">Tu petición</label>
+    <textarea id="pide" rows="2" maxlength="500" placeholder="Escríbeme o dispara una recámara"></textarea>
+    <button type="submit" class="grande prim" id="btnEnviar">Enviar</button>
+  </form>
+</section>
+
+<section id="panelRecamara" class="panel" role="tabpanel" hidden>
+  <div class="tarjeta">
+    <h2>Las 6 recámaras</h2>
+    <p class="nota">El núcleo está escrito en TRINA y clasifica cada disparo con <code>segun signo(...)</code>: +1 seguro, 0 dudoso, −1 descartado. Idea de Pedro Sánchez Gómez: anticiparse al usuario y tener en la recámara, como las balas de un revólver, lo que va a pedir.</p>
+    <ol id="listaCamaras" class="lista-camaras"></ol>
+  </div>
+</section>
+
+<section id="panelTrina" class="panel" role="tabpanel" hidden>
+  <div class="tarjeta">
+    <h2>TRINA · el lenguaje de Pedro</h2>
+    <p class="nota">Oley puntúa y etiqueta la recámara con este programa. Puedes ejecutarlo o escribir el tuyo. Su orden principal es <code>segun signo(x):</code>.</p>
+    <label class="campo" for="codigo">Programa
+      <textarea id="codigo" rows="16" wrap="off" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea></label>
+    <label class="campo" for="datosTrina">Pared de entrada (números separados por espacios)
+      <input id="datosTrina" type="text" inputmode="decimal" autocomplete="off">
+    </label>
+    <div class="botones">
+      <button type="button" id="btnCargarNucleo" class="grande">Cargar el núcleo de Oley</button>
+      <button type="button" id="btnTrina" class="grande prim">▶ Ejecutar TRINA</button>
+    </div>
+    <h3>Pared de salida</h3>
+    <pre id="salidaTrina" class="consola">Carga el núcleo o escribe un programa y pulsa «Ejecutar TRINA».</pre>
+  </div>
+</section>
+
+<section id="panelCuenta" class="panel" role="tabpanel" hidden>
+  <div class="tarjeta">
+    <h2>Cuenta de <span id="nombreActivo">…</span></h2>
+    <p class="nota">Los datos no salen de este aparato. No hay servidor ni claves en la red.</p>
+    <label class="campo" for="editarNombre">Cambiar nombre
+      <input id="editarNombre" type="text" maxlength="40" autocomplete="username">
+    </label>
+    <button type="button" id="btnNombre" class="grande">Guardar nombre</button>
+    <h3>PIN</h3>
+    <label class="campo" for="pinActual">PIN actual (si ya tenías)
+      <input id="pinActual" type="password" maxlength="40" autocomplete="current-password"></label>
+    <label class="campo" for="pinNuevo">PIN nuevo (en blanco = quitar el PIN)
+      <input id="pinNuevo" type="password" maxlength="40" autocomplete="new-password"></label>
+    <button type="button" id="btnPin" class="grande">Guardar PIN</button>
+    <div class="botones">
+      <button type="button" id="btnSalir" class="grande sec">Salir de la cuenta</button>
+    </div>
+    <h3>Borrar historial</h3>
+    <p class="nota">Este botón es opcional: Oley no borra nada por su cuenta. Si lo pulsas, se vacía la recámara y Oley vuelve a aprender desde cero. También se borra el historial de conversaciones, lo que recuerdo de ti y los aciertos. No borra tu cuenta, el PIN, las notas ni los recordatorios. No se puede deshacer.</p>
+    <button type="button" id="btnBorrarHistorial" class="grande peligro">Borrar historial de conversaciones</button>
+    <h3>Borrar mis datos</h3>
+    <p class="nota">Esto no se puede deshacer. Solo afecta a lo guardado en este navegador.</p>
+    <div class="botones">
+      <button type="button" id="btnBorrarCuenta" class="grande peligro">Borrar esta cuenta</button>
+      <button type="button" id="btnBorrarTodo" class="grande peligro">Borrar todas las cuentas de este aparato</button>
+    </div>
+    <p id="errorAjuste" class="error" role="alert" hidden></p>
+  </div>
+</section>
+
+<section id="panelAcerca" class="panel" role="tabpanel" hidden>
+  <div class="tarjeta">
+    <h2>Acerca de Oley</h2>
+    <p>Oley · Especial Inteligencia es la app de Pedro Sánchez Gómez (Los Nietos, Mar Menor). La idea es suya: una app con TRINA, el lenguaje de su chip ternario ChipTriDigital PSG0672, que se anticipa al usuario y tiene ya «en la recámara», como las balas de un revólver, lo que va a pedir.</p>
+    <p>Sería, en palabras de Pedro, «la prueba del software inteligente, lo más parecido a una súper IA», con bot y cuenta de usuario. Oley es esa prueba: un prototipo honesto, no una súper IA real.</p>
+    <ul>
+      <li><b>Cuenta local:</b> nombre y PIN opcional, solo en este navegador. Varias cuentas por aparato. Botón para borrar tus datos.</li>
+      <li><b>Recámara de 6:</b> las 6 peticiones más probables, cada una con confianza ternaria (+1 seguro, 0 dudoso, −1 descartado) calculada en TRINA con <code>segun signo(...)</code>. Tocar una recámara la dispara; la respuesta ya está calculada.</li>
+      <li><b>Cómo predice:</b> aprende de tu historial de conversaciones en esta cuenta (también de sesiones anteriores: qué sueles pedir, qué sueles pedir después de qué, la franja horaria y lo reciente que es). No usa un modelo enorme ni internet.</li>
+      <li><b>Lo que recuerdo de ti:</b> nombres, gustos y temas que me hayas dicho, y lo que sueles pedir. Se guarda solo en esta cuenta, en este aparato. Puedes borrar el historial sin borrar la cuenta.</li>
+      <li><b>Aciertos:</b> se cuentan con honestidad: acierto si lo que pediste ya estaba en las 6 recámaras (mismo texto o misma habilidad).</li>
+      <li><b>Habilidades libres:</b> hora y fecha (Europe/Madrid), calculadora, conversor de unidades (sin monedas), notas y recordatorios locales, ejecutar TRINA y el enlace a ChipTriDigital. Si no sabe, lo dice.</li>
+    </ul>
+    <h3>Para probarlo desde una dirección (IA o personas)</h3>
+    <p class="nota">Añade parámetros a la dirección y Oley siembra un historial, calcula la recámara y, si quieres, atiende una petición. El resultado aparece en «Resultado en texto» y en <code>window.OLEY_RESULTADO</code>:</p>
+    <ul class="mono">
+      <li>?historial=Hola|Qué hora es|Calcula 12 * 8</li>
+      <li>?historial=Hola|Qué hora es|Hola&amp;pide=Qué hora es</li>
+      <li>?pide=Ayuda</li>
+      <li>?historial=Hola|Qué hora es&amp;pide=Qué hora es&amp;formato=texto</li>
+      <li>?cuenta=Grok (nombre de la cuenta local de prueba; se crea si no existe, sin PIN)</li>
+    </ul>
+    <p class="nota">Con <code>formato=texto</code> se ve solo el resultado. El historial sembrado por la dirección no cuenta como acierto: solo las peticiones de <code>pide</code> (o las que hagas tú en el chat).</p>
+    <p>Idea de Oley y de la recámara: Pedro Sánchez Gómez. El nombre Oley también es suyo.</p>
+  </div>
+</section>
+</main>
+
+<footer class="pie">
+  <p class="contadores">Visitas: <b id="cVisitas">…</b> · Usos de la app: <b id="cUsos">…</b> · En este aparato: <b id="cLocal">0</b></p>
+  <p class="tiny">Contador anónimo de visitas y usos (GoatCounter), sin cookies ni datos personales. Solo anota que alguien abrió o usó la app, nunca el texto de la conversación. Si no se puede contar, pone «No disponible». Si la ruta aún no tiene cuentas, pone 0.</p>
+  <p class="autores">Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok</p>
+</footer>
+<noscript><p class="error">Oley necesita JavaScript para predecir y hablar contigo.</p></noscript>
+<script src="chip.js"></script>
+<script src="trina.js"></script>
+<script src="cuenta.js"></script>
+<script src="habilidades.js"></script>
+<script src="memoria.js"></script>
+<script src="prediccion.js"></script>
+<script src="app.js"></script>
+<script data-goatcounter="https://osnews-may.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

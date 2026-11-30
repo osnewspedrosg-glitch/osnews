@@ -1,0 +1,104 @@
+# Núcleo predictivo de Oley (recámara de 6 disparos, TRINA)
+# Idea de la recámara (como las balas de un revólver): Pedro Sánchez Gómez.
+# Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok.
+#
+# Pared de entrada (números enteros):
+#   n
+#   y, para cada candidata: uni, bi, franja, recencia, palabras
+#     uni      = veces que se pidió (como mucho 10)
+#     bi       = veces que siguió a la petición anterior (como mucho 10)
+#     franja   = veces en la misma franja horaria (como mucho 10)
+#     recencia = 10 si fue la última, 9 la anterior… 0 si nunca
+#     palabras = solape de palabras con la petición anterior (0 a 10)
+#
+# Pared de salida, por cada candidata:
+#   indice, puntuacion, signo
+#     signo +1 seguro / 0 dudoso / −1 descartado
+#   y al final: mejor_puntuacion, n
+#
+# La clasificación ternaria va con segun signo(...), el salto de tres
+# caminos de TRINA, igual que la celda de Pedro.
+
+celda puntuar(uni, bi, franja, recencia, palabras):
+    # El bigrama (lo que suele pedir después) pesa más;
+    # luego recencia, misma franja horaria, unigrama y solape de palabras.
+    sea p = (bi * 5) + (recencia * 3) + (franja * 2) + (uni * 2) + palabras
+    devolver p
+fin
+
+celda signo_confianza(p, segundo):
+    # +1 solo si va claramente por delante y los puntos son altos.
+    #  0 si hay indicios, pero no es seguro.
+    # -1 si casi no hay historial que la respalde.
+    sea margen = p - segundo
+    sea alto = p - 12
+    sea claro = margen - 4
+    segun signo(alto):
+        +1 ->
+            segun signo(claro):
+                +1 -> devolver 1
+                 0 -> devolver 0
+                -1 -> devolver 0
+            fin
+         0 -> devolver 0
+        -1 ->
+            segun signo(p - 4):
+                +1 -> devolver 0
+                 0 -> devolver 0
+                -1 -> devolver -1
+            fin
+    fin
+fin
+
+sea n = entrada()
+segun signo(n):
+    +1 ->
+        sea puntos = []
+        sea i = 0
+        mientras i < n hacer
+            sea uni = entrada()
+            sea bi = entrada()
+            sea franja = entrada()
+            sea recencia = entrada()
+            sea palabras = entrada()
+            añadir(puntos, puntuar(uni, bi, franja, recencia, palabras))
+            i = i + 1
+        fin
+
+        sea mejor = 0
+        sea segundo = 0
+        i = 0
+        mientras i < n hacer
+            sea p = elemento(puntos, i)
+            segun signo(p - mejor):
+                +1 ->
+                    segundo = mejor
+                    mejor = p
+                 0 ->
+                    segundo = p
+                -1 ->
+                    segun signo(p - segundo):
+                        +1 -> segundo = p
+                    fin
+            fin
+            i = i + 1
+        fin
+
+        i = 0
+        mientras i < n hacer
+            sea p = elemento(puntos, i)
+            sea s = signo_confianza(p, segundo)
+            salida(i)
+            salida(p)
+            salida(s)
+            i = i + 1
+        fin
+        salida(mejor)
+        salida(n)
+     0 ->
+        salida(0)
+        salida(0)
+    -1 ->
+        salida(0)
+        salida(0)
+fin
