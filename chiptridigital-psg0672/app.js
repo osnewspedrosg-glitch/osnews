@@ -21,7 +21,7 @@
   }
   function leerContador(path) {
     return fetch("https://osnews-may.goatcounter.com/counter/" + encodeURIComponent(path) + ".json", { cache: "no-store" })
-      .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .then(function (r) { if (r.status === 404) return { count: "0" }; if (!r.ok) throw 0; return r.json(); })   // 404 = esa ruta aún no tiene cuentas
       .then(function (j) { var n = parseInt(String(j.count).replace(/\D/g, ""), 10); if (isNaN(n)) throw 0; return n; });
   }
   function cargarContadores() {

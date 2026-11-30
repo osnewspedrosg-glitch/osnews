@@ -20,9 +20,12 @@ with sync_playwright() as p:
     b = p.chromium.launch()
     for nombre, vp, movil in (("escritorio", {"width": 1280, "height": 900}, False), ("movil", {"width": 393, "height": 851}, True), ("tablet", {"width": 800, "height": 1280}, True)):
         ctx = b.new_context(viewport=vp, device_scale_factor=2 if movil else 1, is_mobile=movil, has_touch=movil, locale="es-ES")
+        ctx.route("**/gc.zgo.at/**", lambda r: r.abort())          # las pruebas no cuentan como visitas
+        ctx.route("**/goatcounter.com/count*", lambda r: r.abort())
         pg = ctx.new_page()
         pg.on("pageerror", lambda e, n=nombre: errores.append(n + ": " + str(e)))
-        pg.on("console", lambda m, n=nombre: errores.append(n + " consola: " + m.text) if m.type == "error" and "goatcounter" not in m.text.lower() and "gc.zgo.at" not in m.text else None)
+        pg.on("console", lambda m, n=nombre: errores.append(n + " consola: " + m.text) if m.type == "error" and "Failed to load resource" not in m.text else None)
+        pg.on("response", lambda r, n=nombre: errores.append(n + " HTTP %d %s" % (r.status, r.url)) if r.status >= 400 and "goatcounter" not in r.url else None)
         pg.goto(BASE, wait_until="load")
         ok(nombre + ": título", pg.title() == "ChipTriDigital PSG0672", pg.title())
         ok(nombre + ": cabecera", pg.inner_text("h1") == "ChipTriDigital PSG0672")
@@ -76,7 +79,7 @@ with sync_playwright() as p:
         pg.screenshot(path=f"{OUT}/{nombre}-6-trina.png", full_page=False)
         pg.click("#tabAcerca"); pg.wait_for_timeout(100)
         ok(nombre + ": línea de la Rueda en Acerca de", "La idea del +1, 0 y −1 nace de la Rueda de emociones · La Huertecica, creada por Eva y Pedro." in pg.inner_text("#panelAcerca"))
-        ok(nombre + ": contadores muestran 'No disponible' fuera de la web pública", pg.inner_text("#cVisitas") in ("No disponible",) or "github.io" in BASE, pg.inner_text("#cVisitas") + " / " + pg.inner_text("#cUsos"))
+        ok(nombre + ": contadores ('No disponible' en local, número en la web pública)", (pg.inner_text("#cVisitas") == "No disponible") if "github.io" not in BASE else pg.inner_text("#cVisitas").replace(".", "").isdigit(), pg.inner_text("#cVisitas") + " / " + pg.inner_text("#cUsos"))
         if movil:
             sw = pg.evaluate("document.documentElement.scrollWidth"); ok(nombre + ": sin desbordamiento horizontal", sw <= vp["width"] + 1, str(sw))
             pg.click("#tabChip")
@@ -84,7 +87,7 @@ with sync_playwright() as p:
             ok(nombre + ": botones grandes (≥48 px)", h >= 48, str(h))
         ctx.close()
     # parámetros de dirección
-    ctx = b.new_context(viewport={"width": 1280, "height": 900}); pg = ctx.new_page()
+    ctx = b.new_context(viewport={"width": 1280, "height": 900}); ctx.route("**/gc.zgo.at/**", lambda r: r.abort()); pg = ctx.new_page()
     pg.on("pageerror", lambda e: errores.append("url: " + str(e)))
     casos = [("?entrada=Hola%20Grok&modo=texto", "SALIDA: Hola Grok"), ("?entrada=2026&modo=numero&ruido=0", "SALIDA: 2026"),
              ("?entrada=pedro&celda=0,1", "SALIDA: PEDRO"), ("?ejemplo=3", "12! = 479001600"),
