@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T08:00:20+01:00",
+ "fetched_at": "2026-11-30T16:14:39+01:00",
  "timezone": "Europe/Madrid",
  "method": "x.search_posts_all, cuentas oficiales, desde 2026-10-01T00:00:00Z, -is:retweet -is:reply",
  "accounts": [
@@ -20,6 +20,174 @@
  ],
  "countries": {
   "china": [
+   {
+    "id": "2127300063827259446",
+    "account": "euronewses",
+    "name": "euronews español",
+    "date": "2026-11-30",
+    "time": "08:13",
+    "text": "La agencia oficial china Xinhua califica este desplazamiento como una \"visita de Estado\", la primera de este rango desde que Kim llegó al poder en 2011, tras seis viajes previos considerados únicamente visitas oficiales.\n➡️ https://t.co/47UlcoX1rA https://t.co/IdPNPxnT1y",
+    "url": "https://x.com/euronewses/status/2127300063827259446",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127306680077611411",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-30",
+    "time": "08:40",
+    "text": "Vietnam-China JV launches autos factory, starts building chip, robotics plants https://t.co/VSsYZUaQT9",
+    "url": "https://x.com/Reuters/status/2127306680077611411",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127307915111420028",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-30",
+    "time": "08:45",
+    "text": "As Europe moved to tighten rules on local car production earlier this year and cap imports from China, Chinese electric vehicle maker BYD moved swiftly to lay the groundwork for its first deal to buy up a ready-made auto plant in the region https://t.co/Y46Ib4hznJ",
+    "url": "https://x.com/Reuters/status/2127307915111420028",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127316296752935387",
+    "account": "euronews",
+    "name": "euronews",
+    "date": "2026-11-30",
+    "time": "09:18",
+    "text": "Chinese factory activity shrank in November, official data showed on Monday, marking the second consecutive monthly contraction as sluggish demand outweighs tech-sector strength. https://t.co/w6PrX0thk6",
+    "url": "https://x.com/euronews/status/2127316296752935387",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127319258417795213",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-30",
+    "time": "09:30",
+    "text": "North Korea's Kim to make state visit to China as ties deepen, Trump speculation grows https://t.co/gQ6ST1YmO1",
+    "url": "https://x.com/Reuters/status/2127319258417795213",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127329320699941207",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-30",
+    "time": "10:10",
+    "text": "Chinese banks to cut rate on interbank demand deposits, sources say https://t.co/PsB09G44hW",
+    "url": "https://x.com/Reuters/status/2127329320699941207",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127350707460137401",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-30",
+    "time": "11:35",
+    "text": "North Korean leader Kim Jong Un will visit China, Xinhua reports https://t.co/wEvmXv7CDK",
+    "url": "https://x.com/Reuters/status/2127350707460137401",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127362005027651870",
+    "account": "CNNEE",
+    "name": "CNN en Español",
+    "date": "2026-11-30",
+    "time": "12:20",
+    "text": "Mientras la Estación Espacial Internacional se acerca a su retiro, la estación china recibe a su primer astronauta extranjero\nhttps://t.co/3ewEbdc7fl",
+    "url": "https://x.com/CNNEE/status/2127362005027651870",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127368329983578205",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-30",
+    "time": "12:45",
+    "text": "Vietnam-China JV launches autos factory, starts building chip, robotics plants https://t.co/XdAE4d1stW",
+    "url": "https://x.com/Reuters/status/2127368329983578205",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127375475047829964",
+    "account": "euronewses",
+    "name": "euronews español",
+    "date": "2026-11-30",
+    "time": "13:13",
+    "text": "Jensen Huang afronta el escrutinio del Congreso de EE.UU. por caso de sexo y espionaje con China https://t.co/SDPApvn3dj",
+    "url": "https://x.com/euronewses/status/2127375475047829964",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127392235859714481",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-30",
+    "time": "14:20",
+    "text": "Chinese banks to cut rate on interbank demand deposits, sources say https://t.co/wazjrNTbi0",
+    "url": "https://x.com/Reuters/status/2127392235859714481",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127398507317232067",
+    "account": "washingtonpost",
+    "name": "The Washington Post",
+    "date": "2026-11-30",
+    "time": "14:45",
+    "text": "North Korea’s leader Kim Jong Un will visit China at the invitation of Xi Jinping, both countries said Monday.\n\nNeither confirmed a date or other details. https://t.co/A29YuU5FCA",
+    "url": "https://x.com/washingtonpost/status/2127398507317232067",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127414892143489435",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-30",
+    "time": "15:50",
+    "text": "Why Beijing is starting to worry about sliding stocks https://t.co/115JzBhfZQ",
+    "url": "https://x.com/Reuters/status/2127414892143489435",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127418289055842724",
+    "account": "euronewses",
+    "name": "euronews español",
+    "date": "2026-11-30",
+    "time": "16:03",
+    "text": "El líder norcoreano, Kim Jong-un, tiene previsto viajar a China tras ser incitado por el presidente chino, Xi Jinping, según han anunciado este lunes ambos países, en un viaje que se espera que se centre en seguir ampliando su cooperación.\n#CoreadelNorte #China https://t.co/C0k2lIjChT",
+    "url": "https://x.com/euronewses/status/2127418289055842724",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
    {
     "id": "2127295143250104588",
     "account": "CNNEE",
@@ -3554,6 +3722,78 @@
   ],
   "india": [
    {
+    "id": "2127307942584107363",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-30",
+    "time": "08:45",
+    "text": "Indian rupee awaits RBI rate call as oil prices, foreign flows stay in focus https://t.co/hrubPSpH1Y",
+    "url": "https://x.com/Reuters/status/2127307942584107363",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127320512539791742",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-30",
+    "time": "09:35",
+    "text": "Magnitude 5.2 earthquake strikes India's Kashmir, GFZ says https://t.co/OK3j9LYBTE",
+    "url": "https://x.com/Reuters/status/2127320512539791742",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127336116642525198",
+    "account": "AP",
+    "name": "The Associated Press",
+    "date": "2026-11-30",
+    "time": "10:37",
+    "text": "BREAKING: A truck rammed into a passenger bus in the central Indian state of Madhya Pradesh, killing at least 26 people and injuring at least 12 others, authorities say. India has one of the highest rates of road fatalities in the world. https://t.co/fvF8cfJ55H",
+    "url": "https://x.com/AP/status/2127336116642525198",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127344661026996487",
+    "account": "BBCWorld",
+    "name": "BBC News (World)",
+    "date": "2026-11-30",
+    "time": "11:11",
+    "text": "India's Modi revives bill to increase number of seats in parliament https://t.co/HhQU52cTtg",
+    "url": "https://x.com/BBCWorld/status/2127344661026996487",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127369582901940488",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-30",
+    "time": "12:50",
+    "text": "Indian rupee awaits RBI rate call as oil prices, foreign flows stay in focus https://t.co/GSqV8yHlTg",
+    "url": "https://x.com/Reuters/status/2127369582901940488",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127382173636301188",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-30",
+    "time": "13:40",
+    "text": "Magnitude 5.2 earthquake strikes India's Kashmir, GFZ says https://t.co/QksKqQ7cHv",
+    "url": "https://x.com/Reuters/status/2127382173636301188",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2127294091813597624",
     "account": "Reuters",
     "name": "Reuters",
@@ -5538,6 +5778,18 @@
    }
   ],
   "morocco": [
+   {
+    "id": "2127344386459488388",
+    "account": "el_pais",
+    "name": "EL PAÍS",
+    "date": "2026-11-30",
+    "time": "11:10",
+    "text": "¿Qué impacto tendrá a nivel internacional la victoria del PP y Vox el 29-N? Del enfriamiento con Marruecos a la distensión con EE UU, claves del giro de España en política exterior https://t.co/KvsyXIid4z",
+    "url": "https://x.com/el_pais/status/2127344386459488388",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
    {
     "id": "2126934422154834023",
     "account": "France24_fr",
