@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-30T16:14:39+01:00",
+ "fetched_at": "2026-12-01T00:03:55+01:00",
  "timezone": "Europe/Madrid",
  "method": "x.search_posts_all, official politician (government-verified) and official European/US TV-news accounts; start_time 2026-09-01T00:00:00Z (TV China/India/Morocco/Cuba from 2026-10-01T00:00:00Z); -is:retweet -is:reply; literal text only, country must appear in the post",
  "accounts": {
@@ -6313,6 +6313,138 @@
     "url": "https://x.com/WhiteHouse/status/2103181076722323643",
     "lang": "",
     "scope": "us_eu"
+   },
+   {
+    "id": "2127533223575949417",
+    "account": "France24_fr",
+    "name": "FRANCE 24 Français",
+    "date": "2026-11-30",
+    "time": "23:40",
+    "text": "#FOCUS - 🇨🇳 La #Chine a publié de nouvelles règles pour encadrer les obsèques dans la continuité d'une politique menée depuis des décennies : imposer la crémation.\n\nMais dans les campagnes, où l'on enterre ses morts sur ses terres depuis des siècles, beaucoup de familles résistent. Alors comment cette modernisation voulue par Pékin est-elle vécue ?",
+    "url": "https://x.com/France24_fr/status/2127533223575949417",
+    "lang": "fr",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127529754773623197",
+    "account": "France24_es",
+    "name": "FRANCE 24 Español",
+    "date": "2026-11-30",
+    "time": "23:26",
+    "text": "Kim parte a China: primera visita de Estado de un líder norcoreano a Beijing en cuatro décadas\n➡️ https://t.co/uaWan8BIbV https://t.co/wdvsdk6wwI",
+    "url": "https://x.com/France24_es/status/2127529754773623197",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127528722408550594",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-11-30",
+    "time": "23:22",
+    "text": "Taiwán denuncia que China está tras el ataque a un humorista que hacía chistes sobre Xi Jinping\n\nEl comediante taiwanés Huang Yi-hao llamó idiota a Xi Jinping es uno de sus shows. Poco después, presuntamente alguien desde China pagó para que le rompieran los brazos y las piernas. DW habló con este comediante que, a pesar de todo, se niega a dejar de hacer reír a la gente.",
+    "url": "https://x.com/dw_espanol/status/2127528722408550594",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127499792314241389",
+    "account": "euronewses",
+    "name": "euronews español",
+    "date": "2026-11-30",
+    "time": "21:27",
+    "text": "Carrera de IA: La UE tiene 12-18 meses para alcanzar a EE.UU. y China https://t.co/PdCLqdUqW1",
+    "url": "https://x.com/euronewses/status/2127499792314241389",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127497572763729999",
+    "account": "euronews",
+    "name": "euronews",
+    "date": "2026-11-30",
+    "time": "21:18",
+    "text": "US lawmakers are seeking answers over the president's role in Huang’s return as CEO, as well as allegations that advanced Nvidia chips were diverted to China for military use. https://t.co/LOKVFYscE5",
+    "url": "https://x.com/euronews/status/2127497572763729999",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127495858631393345",
+    "account": "AP",
+    "name": "The Associated Press",
+    "date": "2026-11-30",
+    "time": "21:11",
+    "text": "The U.S. issued a new warning to American companies operating in China, saying that recent moves by Beijing have led to a deteriorating business environment that makes it increasingly risky for firms to comply with U.S. laws. https://t.co/1Mv89LaHWx",
+    "url": "https://x.com/AP/status/2127495858631393345",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127477866220695923",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-30",
+    "time": "20:00",
+    "text": "Why Beijing is starting to worry about sliding stocks https://t.co/OkbtnTEO6N",
+    "url": "https://x.com/Reuters/status/2127477866220695923",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127465230703686132",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-30",
+    "time": "19:10",
+    "text": "Summit's China-licensed drug rivals Keytruda in late-stage lung cancer trial https://t.co/2ALEaqV78I",
+    "url": "https://x.com/Reuters/status/2127465230703686132",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127451432806699032",
+    "account": "BBCWorld",
+    "name": "BBC News (World)",
+    "date": "2026-11-30",
+    "time": "18:15",
+    "text": "Ex-Labour adviser in alleged China spying scandal arrested for 'breaching Official Secrets Act' https://t.co/pcu9qc8PgJ",
+    "url": "https://x.com/BBCWorld/status/2127451432806699032",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127447468560576838",
+    "account": "euronewses",
+    "name": "euronews español",
+    "date": "2026-11-30",
+    "time": "17:59",
+    "text": "Pakistán y China, estrechos socios diplomáticos y estratégicos, firmaron en febrero de 2025 un acuerdo para crear un programa de formación espacial del Gobierno chino destinado a astronautas pakistaníes. https://t.co/l5HjfGoNM3",
+    "url": "https://x.com/euronewses/status/2127447468560576838",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127420451747979747",
+    "account": "euronews",
+    "name": "euronews",
+    "date": "2026-11-30",
+    "time": "16:12",
+    "text": "Pakistan and China are close diplomatic and strategic partners and signed a deal in February 2025 setting up a Chinese government training programme for Pakistani astronauts.\n➡️ https://t.co/P9GG8SX56G https://t.co/18A4sYKx27",
+    "url": "https://x.com/euronews/status/2127420451747979747",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
    }
   ],
   "india": [
@@ -12075,6 +12207,54 @@
     "lang": "it",
     "role": "politician",
     "scope": "us_eu"
+   },
+   {
+    "id": "2127482842280087736",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-30",
+    "time": "20:20",
+    "text": "India seeks to make 'glaring example' of Bisleri in unsafe water case https://t.co/fZFCJKtfch",
+    "url": "https://x.com/Reuters/status/2127482842280087736",
+    "lang": null,
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127419925002113160",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-11-30",
+    "time": "16:10",
+    "text": "India seeks to make 'glaring example' of Bisleri in unsafe water case https://t.co/QrZeTGRRSw",
+    "url": "https://x.com/Reuters/status/2127419925002113160",
+    "lang": null,
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2127442565746328001",
+    "account": "narendramodi",
+    "name": "Narendra Modi",
+    "date": "2026-11-30",
+    "time": "17:40",
+    "text": "India continues to make rapid strides in its nuclear energy journey!\n\nThe attainment of first criticality by RAPP-8 at Rawatbhata, Rajasthan, our fourth indigenous 700 MW Pressurised Heavy Water Reactor (PHWR), indicates India’s scientific and technological prowess.\n\nThis",
+    "url": "https://x.com/narendramodi/status/2127442565746328001",
+    "lang": null,
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2127437774689337589",
+    "account": "narendramodi",
+    "name": "Narendra Modi",
+    "date": "2026-11-30",
+    "time": "17:21",
+    "text": "India continues to make rapid strides in its nuclear energy journey!\n\nThe attainment of first criticality by RAPP-8 at Rawatbhata, Rajasthan, our fourth indigenous 700 MW Pressurised Heavy Water Reactor (PHWR), indicates India’s scientific and technological prowess.\n\nThis",
+    "url": "https://x.com/narendramodi/status/2127437774689337589",
+    "lang": null,
+    "role": "politician",
+    "scope": "country"
    }
   ],
   "morocco": [
@@ -16219,6 +16399,30 @@
     "lang": "",
     "role": "tv",
     "scope": "tv"
+   },
+   {
+    "id": "2127471696948998212",
+    "account": "PresidenciaCuba",
+    "name": "Presidencia Cuba 🇨🇺",
+    "date": "2026-11-30",
+    "time": "19:35",
+    "text": "🇨🇺| Avanza la implementación de las transformaciones en #Cuba, aún con desafíos pendientes.\n\nEn reunión del Consejo de Ministros, el Primer Ministro @MMarreroCruz informó sobre la marcha del importante proceso económico y social que vive el país.\n\n🔗| https://t.co/CgTyUOgyDx https://t.co/oReXnp6wif",
+    "url": "https://x.com/PresidenciaCuba/status/2127471696948998212",
+    "lang": null,
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2127434113808584865",
+    "account": "PresidenciaCuba",
+    "name": "Presidencia Cuba 🇨🇺",
+    "date": "2026-11-30",
+    "time": "17:06",
+    "text": "🇨🇺| Santiago de #Cuba y su indómita rebeldía.\n\n🔗| Les compartimos nuestra crónica de la hazaña del 30 de noviembre de 1956, cuando un puñado de jóvenes valientes hicieron que la ciudad se alzara en armas.\n\nhttps://t.co/0L4oYotLSO https://t.co/gB875OBjUT",
+    "url": "https://x.com/PresidenciaCuba/status/2127434113808584865",
+    "lang": null,
+    "role": "politician",
+    "scope": "country"
    }
   ]
  }
