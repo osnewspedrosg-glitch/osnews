@@ -1,6 +1,6 @@
 Verificación curl de enlaces del Bot Universitario Técnico OSNews
-Fecha (Europe/Madrid): 2026-12-01 01:19 CET
-Total: 96. HTTP 200: 96. Fallos: 0 (se añadió después la URL de prueba de ChipTriDigital, también 200)
+Fecha (Europe/Madrid): 2026-12-01 02:09 CET
+Total: 142. HTTP 200: 142. Fallos: 0
 
 200  200 https://ocw.mit.edu/  << https://ocw.mit.edu/
 200  200 https://moodle.upm.es/en-abierto/course/  << https://moodle.upm.es/en-abierto/course/
@@ -9,6 +9,9 @@ Total: 96. HTTP 200: 96. Fallos: 0 (se añadió después la URL de prueba de Chi
 200  200 https://iedra.uned.es/  << https://iedra.uned.es/
 200  200 https://ocw.tudelft.nl/  << https://ocw.tudelft.nl/
 200  200 https://csed.acm.org/final-report/  << https://csed.acm.org/final-report/
+200  200 https://www.genome.gov/about-genomics/fact-sheets  << https://www.genome.gov/about-genomics/fact-sheets
+200  200 https://www.genome.gov/genetics-glossary  << https://www.genome.gov/genetics-glossary
+200  200 https://medlineplus.gov/genetics/  << https://medlineplus.gov/genetics/
 200  200 https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/  << https://ocw.mit.edu/courses/6-0001-introduction-to-computer-science-and-programming-in-python-fall-2016/
 200  200 https://ocw.mit.edu/courses/6-0002-introduction-to-computational-thinking-and-data-science-fall-2016/  << https://ocw.mit.edu/courses/6-0002-introduction-to-computational-thinking-and-data-science-fall-2016/
 200  200 https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/  << https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/
@@ -94,7 +97,50 @@ Total: 96. HTTP 200: 96. Fallos: 0 (se añadió después la URL de prueba de Chi
 200  200 https://ocw.mit.edu/courses/res-6-012-introduction-to-probability-spring-2018/  << https://ocw.mit.edu/courses/res-6-012-introduction-to-probability-spring-2018/
 200  200 https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/  << https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/
 200  200 https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/  << https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/
+200  200 https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet  << https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet
+200  200 https://medlineplus.gov/genetics/understanding/basics/dna/  << https://medlineplus.gov/genetics/understanding/basics/dna/
+200  200 https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/  << https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/
+200  200 https://iedra.uned.es/courses/course-v1:Cursos_Cero+CursoCeroBio_008+2026/about  << https://iedra.uned.es/courses/course-v1:Cursos_Cero+CursoCeroBio_008+2026/about
+200  200 https://medlineplus.gov/genetics/understanding/basics/gene/  << https://medlineplus.gov/genetics/understanding/basics/gene/
+200  200 https://medlineplus.gov/genetics/understanding/howgeneswork/makingprotein/  << https://medlineplus.gov/genetics/understanding/howgeneswork/makingprotein/
+200  200 https://ocw.mit.edu/courses/res-7-008-7-28x-molecular-biology/  << https://ocw.mit.edu/courses/res-7-008-7-28x-molecular-biology/
+200  200 https://www.genome.gov/genetics-glossary/Mendelian-Inheritance  << https://www.genome.gov/genetics-glossary/Mendelian-Inheritance
+200  200 https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/  << https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/
+200  200 https://ocw.mit.edu/courses/res-7-006-7-03x-genetics/  << https://ocw.mit.edu/courses/res-7-006-7-03x-genetics/
+200  200 https://ocw.mit.edu/courses/7-03-genetics-fall-2004/  << https://ocw.mit.edu/courses/7-03-genetics-fall-2004/
+200  200 https://www.genome.gov/genetics-glossary/Chromosome  << https://www.genome.gov/genetics-glossary/Chromosome
+200  200 https://www.genome.gov/about-genomics/fact-sheets/Chromosome-Abnormalities-Fact-Sheet  << https://www.genome.gov/about-genomics/fact-sheets/Chromosome-Abnormalities-Fact-Sheet
+200  200 https://www.genome.gov/about-genomics/fact-sheets/A-Brief-Guide-to-Genomics  << https://www.genome.gov/about-genomics/fact-sheets/A-Brief-Guide-to-Genomics
+200  200 https://www.genome.gov/genetics-glossary/Mutation  << https://www.genome.gov/genetics-glossary/Mutation
+200  200 https://medlineplus.gov/genetics/understanding/mutationsanddisorders/genemutation/  << https://medlineplus.gov/genetics/understanding/mutationsanddisorders/genemutation/
+200  200 https://www.genome.gov/about-genomics/fact-sheets/Polymerase-Chain-Reaction-Fact-Sheet  << https://www.genome.gov/about-genomics/fact-sheets/Polymerase-Chain-Reaction-Fact-Sheet
+200  200 https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/  << https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/
+200  200 https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Fact-Sheet  << https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Fact-Sheet
+200  200 https://medlineplus.gov/genetics/understanding/testing/sequencing/  << https://medlineplus.gov/genetics/understanding/testing/sequencing/
+200  200 https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genome-project  << https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genome-project
+200  200 https://www.genome.gov/Funded-Programs-Projects/ELSI-Research-Program-ethical-legal-social-implications  << https://www.genome.gov/Funded-Programs-Projects/ELSI-Research-Program-ethical-legal-social-implications
+200  200 https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works  << https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works
+200  200 https://www.genome.gov/genetics-glossary/CRISPR  << https://www.genome.gov/genetics-glossary/CRISPR
+200  200 https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/  << https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/
+200  200 https://www.genome.gov/genetics-glossary/Gene-Therapy  << https://www.genome.gov/genetics-glossary/Gene-Therapy
+200  200 https://medlineplus.gov/genetics/understanding/therapy/genetherapy/  << https://medlineplus.gov/genetics/understanding/therapy/genetherapy/
+200  200 https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/what-gene-therapy  << https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/what-gene-therapy
+200  200 https://www.genome.gov/about-genomics/fact-sheets/Epigenomics-Fact-Sheet  << https://www.genome.gov/about-genomics/fact-sheets/Epigenomics-Fact-Sheet
+200  200 https://www.genome.gov/genetics-glossary/Epigenetics  << https://www.genome.gov/genetics-glossary/Epigenetics
+200  200 https://medlineplus.gov/genetics/understanding/howgeneswork/epigenome/  << https://medlineplus.gov/genetics/understanding/howgeneswork/epigenome/
+200  200 https://www.genome.gov/genetics-glossary/Bioinformatics  << https://www.genome.gov/genetics-glossary/Bioinformatics
+200  200 https://ocw.mit.edu/courses/6-047-computational-biology-fall-2015/  << https://ocw.mit.edu/courses/6-047-computational-biology-fall-2015/
+200  200 https://ocw.mit.edu/courses/7-91j-foundations-of-computational-and-systems-biology-spring-2014/  << https://ocw.mit.edu/courses/7-91j-foundations-of-computational-and-systems-biology-spring-2014/
+200  200 https://www.genome.gov/genetics-glossary/Gene-Pool  << https://www.genome.gov/genetics-glossary/Gene-Pool
+200  200 https://www.genome.gov/genetics-glossary/Allele  << https://www.genome.gov/genetics-glossary/Allele
+200  200 https://www.genome.gov/genetics-glossary/Genetic-Drift  << https://www.genome.gov/genetics-glossary/Genetic-Drift
+200  200 https://medlineplus.gov/genetics/understanding/therapy/ethics/  << https://medlineplus.gov/genetics/understanding/therapy/ethics/
+200  200 https://www.genome.gov/genetics-glossary/Recombinant-DNA-Technology  << https://www.genome.gov/genetics-glossary/Recombinant-DNA-Technology
+200  200 https://www.genome.gov/about-genomics/fact-sheets/Cloning-Fact-Sheet  << https://www.genome.gov/about-genomics/fact-sheets/Cloning-Fact-Sheet
+200  200 https://ocw.tudelft.nl/courses/industrial-biotechnology/  << https://ocw.tudelft.nl/courses/industrial-biotechnology/
+200  200 https://ocw.tudelft.nl/courses/technology-for-biobased-products/  << https://ocw.tudelft.nl/courses/technology-for-biobased-products/
+200  200 https://moodle.upm.es/en-abierto/course/view.php?id=118  << https://moodle.upm.es/en-abierto/course/view.php?id=118
 200  200 https://osnewspedrosg-glitch.github.io/osnews/chiptridigital-psg0672/  << https://osnewspedrosg-glitch.github.io/osnews/chiptridigital-psg0672/
+200  200 https://osnewspedrosg-glitch.github.io/osnews/chiptridigital-psg0672/?entrada=Hola%20Grok&modo=texto  << https://osnewspedrosg-glitch.github.io/osnews/chiptridigital-psg0672/?entrada=Hola%20Grok&modo=texto
 200  200 https://osnewspedrosg-glitch.github.io/osnews/oley/  << https://osnewspedrosg-glitch.github.io/osnews/oley/
 200  200 https://osnewspedrosg-glitch.github.io/osnews/oley/?apuestas=1  << https://osnewspedrosg-glitch.github.io/osnews/oley/?apuestas=1
-200  200 https://osnewspedrosg-glitch.github.io/osnews/chiptridigital-psg0672/?entrada=Hola%20Grok&modo=texto  << https://osnewspedrosg-glitch.github.io/osnews/chiptridigital-psg0672/?entrada=Hola%20Grok&modo=texto

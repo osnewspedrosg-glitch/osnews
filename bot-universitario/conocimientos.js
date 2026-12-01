@@ -14,7 +14,9 @@
     { id: "diseno", nombre: "Diseño", emoji: "✏️",
       resumen: "Diseño de producto, gráfico, ergonómico y de ingeniería, con cursos abiertos de universidades." },
     { id: "ia", nombre: "Inteligencia artificial", emoji: "🧠",
-      resumen: "IA, aprendizaje automático y datos, con cursos abiertos de universidades." }
+      resumen: "IA, aprendizaje automático y datos, con cursos abiertos de universidades." },
+    { id: "biogenetica", nombre: "Biogenética", emoji: "🧬",
+      resumen: "Biotecnología y genética: ADN, CRISPR, PCR, secuenciación y bioética, con materiales abiertos de universidades e instituciones públicas." }
   ];
 
   var PORTALES = [
@@ -24,7 +26,10 @@
     { titulo: "UNED Abierta", organizacion: "Universidad Nacional de Educación a Distancia", url: "https://unedabierta.uned.es/" },
     { titulo: "ÍEDRA (recursos educativos abiertos de la UNED)", organizacion: "Universidad Nacional de Educación a Distancia", url: "https://iedra.uned.es/" },
     { titulo: "TU Delft OpenCourseWare", organizacion: "Delft University of Technology", url: "https://ocw.tudelft.nl/" },
-    { titulo: "Computer Science Curricula 2023 (informe final)", organizacion: "ACM / IEEE-CS / AAAI", url: "https://csed.acm.org/final-report/" }
+    { titulo: "Computer Science Curricula 2023 (informe final)", organizacion: "ACM / IEEE-CS / AAAI", url: "https://csed.acm.org/final-report/" },
+    { titulo: "Fact sheets about Genomics (NHGRI)", organizacion: "National Human Genome Research Institute (NIH)", url: "https://www.genome.gov/about-genomics/fact-sheets" },
+    { titulo: "Talking Glossary of Genetic Terms (NHGRI)", organizacion: "National Human Genome Research Institute (NIH)", url: "https://www.genome.gov/genetics-glossary" },
+    { titulo: "MedlinePlus Genetics", organizacion: "U.S. National Library of Medicine (NIH)", url: "https://medlineplus.gov/genetics/" }
   ];
 
   function f(titulo, organizacion, url) {
@@ -35,6 +40,10 @@
   var TUD = "TU Delft OpenCourseWare";
   var ACM = "ACM / IEEE-CS / AAAI";
   var UPM_PLAN = "Universidad Politécnica de Madrid (plan de estudios oficial)";
+  var NHGRI = "National Human Genome Research Institute (NIH)";
+  var MEDLINE = "MedlinePlus Genetics, U.S. National Library of Medicine (NIH)";
+  var FDA = "U.S. Food and Drug Administration (FDA)";
+  var UNED = "Universidad Nacional de Educación a Distancia (UNED Abierta / ÍEDRA)";
 
   var TEMAS = [
 
@@ -615,6 +624,211 @@
       palabras: "curriculum cs2023 plan estudios acm ieee ia area conocimiento grado",
       explicacion: "El informe Computer Science Curricula 2023 (ACM, IEEE-CS y AAAI) describe las áreas de conocimiento que un grado de informática debería cubrir, incluida la inteligencia artificial. No es un tutorial: es el documento oficial del plan. El informe final está en la web del proyecto.",
       fuentes: [f("CS2023 – The Final Report", ACM, "https://csed.acm.org/final-report/")]
+    },
+
+
+    /* ---------- Biogenética (material universitario o de instituciones públicas; solo informativo) ---------- */
+    {
+      id: "bio-adn", profesion: "biogenetica",
+      titulo: "El ADN: estructura y función",
+      palabras: "adn dna desoxirribonucleico acido nucleico doble helice bases adenina timina citosina guanina nucleotido genoma molecula hereditaria instrucciones",
+      explicacion: "El ADN (ácido desoxirribonucleico) es la molécula que guarda las instrucciones hereditarias de un organismo. Está formado por nucleótidos con cuatro bases (A, T, C y G) que se emparejan en una doble hélice: A con T y C con G. En las células con núcleo, el ADN está empaquetado en cromosomas; el conjunto de ese ADN nuclear es el genoma. Esta ficha resume el tema de forma general. El detalle está en las fichas educativas del NHGRI y de MedlinePlus Genetics, y en el curso 7.01SC Fundamentals of Biology del MIT OpenCourseWare. El Curso cero de Fundamentos de Biología para Psicólogos de UNED Abierta (ÍEDRA) incluye, en su tema de biomoléculas, nucleótidos y ácidos nucleicos: no es un curso de genética, se cita solo por ese apartado básico.",
+      fuentes: [
+        f("Deoxyribonucleic Acid (DNA) Fact Sheet", NHGRI, "https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet"),
+        f("What is DNA?", MEDLINE, "https://medlineplus.gov/genetics/understanding/basics/dna/"),
+        f("7.01SC Fundamentals of Biology (Fall 2011)", MIT, "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/"),
+        f("Curso cero de Fundamentos de Biología para Psicólogos (8ed. 2026)", UNED, "https://iedra.uned.es/courses/course-v1:Cursos_Cero+CursoCeroBio_008+2026/about")
+      ]
+    },
+    {
+      id: "bio-genes", profesion: "biogenetica",
+      titulo: "Genes, transcripción y traducción",
+      palabras: "gen genes expresion genomica transcripcion traduccion arn mensajero proteinas aminoacidos codigo genetico dogma central regulacion",
+      explicacion: "Un gen es un tramo de ADN que contiene instrucciones, a menudo para fabricar una proteína. En la expresión génica esas instrucciones se transcriben a un ARN mensajero y luego se traducen a una cadena de aminoácidos: es el flujo clásico de la información genética (a veces llamado «dogma central»). No todo el ADN es gen: gran parte interviene en regular cuándo y cuánto se expresa un gen. El detalle está en MedlinePlus Genetics (qué es un gen y cómo dirige la producción de proteínas) y en el curso 7.28x Molecular Biology del MIT OpenCourseWare, que cubre transcripción, traducción y regulación.",
+      fuentes: [
+        f("What is a gene?", MEDLINE, "https://medlineplus.gov/genetics/understanding/basics/gene/"),
+        f("How do genes direct the production of proteins?", MEDLINE, "https://medlineplus.gov/genetics/understanding/howgeneswork/makingprotein/"),
+        f("7.28x Molecular Biology (Spring 2023)", MIT, "https://ocw.mit.edu/courses/res-7-008-7-28x-molecular-biology/")
+      ]
+    },
+    {
+      id: "bio-mendel", profesion: "biogenetica",
+      titulo: "Genética mendeliana y patrones de herencia",
+      palabras: "mendel mendeliana herencia hereditario alelo dominante recesivo guisantes cruzamiento ligamiento cromosoma x mitocondrial genotipo fenotipo",
+      explicacion: "La genética mendeliana describe patrones clásicos de herencia, a partir de los cruces de Mendel con guisantes: hay variantes (alelos) que pueden comportarse como dominantes o recesivas, y el rasgo se reparte de forma predecible en la descendencia. En humanos, no todos los caracteres siguen un solo gen: hay herencia ligada al X, mitocondrial, codominancia y rasgos influidos por muchos genes y por el ambiente. Esta ficha es general, no un diagnóstico de enfermedades hereditarias. Los patrones se explican en el glosario del NHGRI y en MedlinePlus Genetics; los principios y su uso en el laboratorio se estudian en 7.03x Genetics y en 7.03 Genetics (Fall 2004) del MIT OpenCourseWare.",
+      fuentes: [
+        f("Mendelian Inheritance (Talking Glossary)", NHGRI, "https://www.genome.gov/genetics-glossary/Mendelian-Inheritance"),
+        f("What are the different ways a genetic condition can be inherited?", MEDLINE, "https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/"),
+        f("7.03x Genetics (Spring 2023)", MIT, "https://ocw.mit.edu/courses/res-7-006-7-03x-genetics/"),
+        f("7.03 Genetics (Fall 2004)", MIT, "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/")
+      ]
+    },
+    {
+      id: "bio-cromosomas", profesion: "biogenetica",
+      titulo: "Cromosomas y organización del genoma",
+      palabras: "cromosoma cromosomas cromatina meiosis mitosis autosomas sexuales pares cariotipo genoma empaquetado nucleosoma",
+      explicacion: "Un cromosoma es ADN empaquetado con proteínas. En la especie humana hay, de forma típica, 23 pares: 22 pares de autosomas y un par de cromosomas sexuales. Antes de dividirse, la célula copia su ADN; en la meiosis se reducen los cromosomas para formar gametos. A veces cambia el número o la estructura de los cromosomas; el NHGRI publica una ficha educativa sobre anomalías cromosómicas, que es informativa, no un consejo clínico. El glosario del NHGRI, su Brief Guide to Genomics y el curso 7.03x Genetics del MIT OpenCourseWare cubren estructura y función de cromosomas y genomas.",
+      fuentes: [
+        f("Chromosome (Talking Glossary)", NHGRI, "https://www.genome.gov/genetics-glossary/Chromosome"),
+        f("Chromosome Abnormalities Fact Sheet", NHGRI, "https://www.genome.gov/about-genomics/fact-sheets/Chromosome-Abnormalities-Fact-Sheet"),
+        f("A Brief Guide to Genomics", NHGRI, "https://www.genome.gov/about-genomics/fact-sheets/A-Brief-Guide-to-Genomics"),
+        f("7.03x Genetics (Spring 2023)", MIT, "https://ocw.mit.edu/courses/res-7-006-7-03x-genetics/")
+      ]
+    },
+    {
+      id: "bio-mutaciones", profesion: "biogenetica",
+      titulo: "Mutaciones y variación genética",
+      palabras: "mutacion mutaciones variante variantes polimorfismo snp insercion delecion germinal somatica variacion genetica cambio secuencia",
+      explicacion: "Una mutación o variante génica es un cambio en la secuencia del ADN. Puede ser un solo nucleótido, una inserción, una deleción o un reordenamiento mayor. Algunas variantes no tienen un efecto claro; otras alteran una proteína o su regulación. Las variantes de la línea germinal pueden heredarse; las somáticas no se transmiten a los hijos. Esta ficha no interpreta un análisis genético personal. El NHGRI y MedlinePlus Genetics explican el concepto; 7.03x Genetics del MIT OpenCourseWare trata la variación biológica por mutación, recombinación y selección.",
+      fuentes: [
+        f("Mutation (Talking Glossary)", NHGRI, "https://www.genome.gov/genetics-glossary/Mutation"),
+        f("What is a gene variant and how do variants occur?", MEDLINE, "https://medlineplus.gov/genetics/understanding/mutationsanddisorders/genemutation/"),
+        f("7.03x Genetics (Spring 2023)", MIT, "https://ocw.mit.edu/courses/res-7-006-7-03x-genetics/")
+      ]
+    },
+    {
+      id: "bio-pcr", profesion: "biogenetica",
+      titulo: "PCR, la reacción en cadena de la polimerasa",
+      palabras: "pcr reaccion cadena polimerasa amplificar copiar cebador primer taq termociclador desnaturalizar molecular photocopying",
+      explicacion: "La PCR (reacción en cadena de la polimerasa) sirve para copiar, una y otra vez, un trozo concreto de ADN. El tubo se calienta para separar las dos hebras, se unen cebadores (primers) al fragmento buscado y una polimerasa (clásicamente Taq) sintetiza las hebras nuevas; el ciclo se repite y la cantidad de ese fragmento crece de forma exponencial. Se usa en investigación, identificación y muchas pruebas de laboratorio. El NHGRI publica una ficha sobre PCR. El curso 7.002 Fundamentals of Experimental Molecular Biology del MIT OpenCourseWare enseña técnicas de laboratorio de biología molecular (incluido el trabajo con ADN), con materiales abiertos.",
+      fuentes: [
+        f("Polymerase Chain Reaction (PCR) Fact Sheet", NHGRI, "https://www.genome.gov/about-genomics/fact-sheets/Polymerase-Chain-Reaction-Fact-Sheet"),
+        f("7.002 Fundamentals of Experimental Molecular Biology (Spring 2025)", MIT, "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/")
+      ]
+    },
+    {
+      id: "bio-secuenciacion", profesion: "biogenetica",
+      titulo: "Secuenciación de ADN",
+      palabras: "secuenciacion secuenciar sanger illumina ngs exoma genoma completo bases lectura orden nucleotidos next generation",
+      explicacion: "Secuenciar ADN es leer el orden de las bases A, T, C y G de un fragmento o de un genoma entero. Los métodos clásicos (como Sanger) y los de nueva generación permiten comparar genomas, localizar genes y estudiar variación. Hoy también se habla de secuenciación del exoma (la parte que suele codificar proteínas) o del genoma completo; interpretar cada variante no es automático. Esta ficha no sustituye un informe clínico. El NHGRI explica la secuenciación; MedlinePlus Genetics describe exoma y genoma completo; el contexto histórico está en la ficha del Proyecto Genoma Humano del NHGRI.",
+      fuentes: [
+        f("DNA Sequencing Fact Sheet", NHGRI, "https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Fact-Sheet"),
+        f("What are whole exome sequencing and whole genome sequencing?", MEDLINE, "https://medlineplus.gov/genetics/understanding/testing/sequencing/"),
+        f("Human Genome Project Fact Sheet", NHGRI, "https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genome-project")
+      ]
+    },
+    {
+      id: "bio-genoma-humano", profesion: "biogenetica",
+      titulo: "El Proyecto Genoma Humano",
+      palabras: "proyecto genoma humano hgp 1990 2003 secuencia referencia bermudas elsi compartir datos internacional nhgri",
+      explicacion: "El Proyecto Genoma Humano (1990-2003) fue un esfuerzo internacional para obtener la primera secuencia de referencia del genoma humano (en 2003, con la tecnología de entonces, cubría más del 90 %). Impulsó la cultura de compartir datos de secuencia con rapidez y reservó parte del presupuesto a estudiar implicaciones éticas, legales y sociales (programa ELSI del NHGRI). No es lo mismo que un test genético personal de hoy. La ficha educativa del NHGRI y su Brief Guide to Genomics resumen el proyecto y qué es un genoma.",
+      fuentes: [
+        f("Human Genome Project Fact Sheet", NHGRI, "https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genome-project"),
+        f("A Brief Guide to Genomics", NHGRI, "https://www.genome.gov/about-genomics/fact-sheets/A-Brief-Guide-to-Genomics"),
+        f("Ethical, Legal and Social Implications Research Program", NHGRI, "https://www.genome.gov/Funded-Programs-Projects/ELSI-Research-Program-ethical-legal-social-implications")
+      ]
+    },
+    {
+      id: "bio-crispr", profesion: "biogenetica",
+      titulo: "CRISPR y la edición genómica",
+      palabras: "crispr cas cas9 edicion genomica genoma guia arn cortar nucleasa zfn talen bacteria virus herramienta laboratorio",
+      explicacion: "CRISPR-Cas es un sistema que las bacterias usan para defenderse de virus, adaptado en el laboratorio como herramienta de edición genómica. Una guía de ARN dirige la proteína Cas (a menudo Cas9) a una secuencia concreta del ADN y allí se produce un corte; la célula repara ese corte y, según el diseño, se puede inactivar un gen o insertar un cambio. Es más fácil de programar que herramientas anteriores como ZFN o TALEN, pero no es una «cirugía mágica»: hay que valorar especificidad, efectos no deseados y límites éticos. Esta ficha es educativa, no un tratamiento. El NHGRI explica cómo funciona la edición genómica y define CRISPR; el curso 7.016 Introductory Biology del MIT OpenCourseWare incluye ADN recombinante, clonación y edición.",
+      fuentes: [
+        f("How Does Genome Editing Work?", NHGRI, "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/How-genome-editing-works"),
+        f("CRISPR (Talking Glossary)", NHGRI, "https://www.genome.gov/genetics-glossary/CRISPR"),
+        f("7.016 Introductory Biology (Fall 2018)", MIT, "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/")
+      ]
+    },
+    {
+      id: "bio-terapia", profesion: "biogenetica",
+      titulo: "Terapia génica (solo informativo)",
+      palabras: "terapia genica geneterapia tratamiento enfermedad somatica germinal vector virus células paciente clinico",
+      explicacion: "La terapia génica es un conjunto de técnicas de investigación y de clínica que buscan tratar o prevenir una enfermedad usando genes: por ejemplo, añadir una copia funcional o, en algunos enfoques, editar un gen en células del paciente. Suele distinguirse entre cambios en células somáticas (no se heredan) y cambios en la línea germinal (sí podrían heredarse), con un debate ético distinto. Hay terapias autorizadas para algunas enfermedades concretas y muchas aún en estudio; no es un remedio general. Esta ficha no es un consejo médico ni indica si una terapia es adecuada para alguien. Las definiciones están en el glosario del NHGRI, en MedlinePlus Genetics y en la página educativa de la FDA «What is Gene Therapy?».",
+      fuentes: [
+        f("Gene Therapy (Talking Glossary)", NHGRI, "https://www.genome.gov/genetics-glossary/Gene-Therapy"),
+        f("What is gene therapy?", MEDLINE, "https://medlineplus.gov/genetics/understanding/therapy/genetherapy/"),
+        f("What is Gene Therapy?", FDA, "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/what-gene-therapy")
+      ]
+    },
+    {
+      id: "bio-epigenetica", profesion: "biogenetica",
+      titulo: "Epigenética y epigenoma",
+      palabras: "epigenetica epigenoma metilacion histonas marcas quimicas silenciar regular expresion ambiente desarrollo cromatina",
+      explicacion: "La epigenética estudia marcas químicas que, sin cambiar la secuencia del ADN, influyen en si un gen se usa o se silencia. Las más conocidas son la metilación del ADN y las modificaciones de las histonas, las proteínas alrededor de las cuales se enrolla el ADN. Estas marcas participan en el desarrollo y pueden responder al ambiente; algunas se heredan al dividirse la célula. «Epigenoma» es el conjunto de esas marcas. Esta ficha no interpreta un estilo de vida ni un análisis clínico. El NHGRI publica una ficha de epigenómica y una entrada de glosario; MedlinePlus Genetics explica el concepto.",
+      fuentes: [
+        f("Epigenomics Fact Sheet", NHGRI, "https://www.genome.gov/about-genomics/fact-sheets/Epigenomics-Fact-Sheet"),
+        f("Epigenetics (Talking Glossary)", NHGRI, "https://www.genome.gov/genetics-glossary/Epigenetics"),
+        f("What is epigenetics?", MEDLINE, "https://medlineplus.gov/genetics/understanding/howgeneswork/epigenome/")
+      ]
+    },
+    {
+      id: "bio-bioinformatica", profesion: "biogenetica",
+      titulo: "Bioinformática y biología computacional",
+      palabras: "bioinformatica biologia computacional algoritmos alinear secuencias datos genomica sistemas machine learning 6.047 7.91",
+      explicacion: "La bioinformática aplica informática y estadística a datos biológicos: alinear secuencias, comparar genomas, predecir genes o analizar expresión. Hoy los conjuntos de datos son enormes, así que el trabajo combina algoritmos clásicos y aprendizaje automático. No sustituye el experimento: lo organiza y lo hace interpretable. El glosario del NHGRI define el campo. El curso 6.047 Computational Biology del MIT OpenCourseWare trata fundamentos algorítmicos y de aprendizaje automático; 7.91J Foundations of Computational and Systems Biology profundiza en biología computacional y de sistemas, con materiales abiertos.",
+      fuentes: [
+        f("Bioinformatics (Talking Glossary)", NHGRI, "https://www.genome.gov/genetics-glossary/Bioinformatics"),
+        f("6.047 Computational Biology (Fall 2015)", MIT, "https://ocw.mit.edu/courses/6-047-computational-biology-fall-2015/"),
+        f("7.91J Foundations of Computational and Systems Biology (Spring 2014)", MIT, "https://ocw.mit.edu/courses/7-91j-foundations-of-computational-and-systems-biology-spring-2014/")
+      ]
+    },
+    {
+      id: "bio-poblaciones", profesion: "biogenetica",
+      titulo: "Genética de poblaciones",
+      palabras: "poblaciones poblacion frecuencias alelo acervo genico gene pool deriva genetica seleccion migracion hardy weinberg evolucion",
+      explicacion: "La genética de poblaciones estudia cómo cambian, en un grupo de individuos, las frecuencias de las variantes genéticas (alelos) de una generación a otra. Intervienen la mutación, la selección, la deriva genética, la migración y el tamaño de la población. El acervo génico (gene pool) es el conjunto de alelos de esa población. Esta ficha no clasifica «razas» humanas ni hace afirmaciones médicas sobre un grupo. El curso 7.03x Genetics del MIT OpenCourseWare incluye genética de poblaciones (también 7.03 Genetics, Fall 2004). El NHGRI define en su glosario acervo génico, alelo y deriva genética.",
+      fuentes: [
+        f("7.03x Genetics (Spring 2023)", MIT, "https://ocw.mit.edu/courses/res-7-006-7-03x-genetics/"),
+        f("7.03 Genetics (Fall 2004)", MIT, "https://ocw.mit.edu/courses/7-03-genetics-fall-2004/"),
+        f("Gene Pool (Talking Glossary)", NHGRI, "https://www.genome.gov/genetics-glossary/Gene-Pool"),
+        f("Allele (Talking Glossary)", NHGRI, "https://www.genome.gov/genetics-glossary/Allele"),
+        f("Genetic Drift (Talking Glossary)", NHGRI, "https://www.genome.gov/genetics-glossary/Genetic-Drift")
+      ]
+    },
+    {
+      id: "bio-etica", profesion: "biogenetica",
+      titulo: "Bioética de la genómica",
+      palabras: "bioetica etica elsi legal social privacidad consentimiento equidad edicion germinal seguros empleo implicaciones debate",
+      explicacion: "La genómica plantea preguntas que no se resuelven solo en el laboratorio: privacidad de los datos genéticos, usos en seguros o empleo, consentimiento, equidad en el acceso, y los límites de editar el genoma, sobre todo si el cambio podría heredarse. El NHGRI creó en 1990 el programa ELSI (implicaciones éticas, legales y sociales) precisamente para investigar esas cuestiones; el Proyecto Genoma Humano destinó parte de su presupuesto a ello. MedlinePlus Genetics resume debates éticos en torno a la terapia génica. Esta ficha informa del debate; no da un veredicto moral ni un consejo legal o médico.",
+      fuentes: [
+        f("Ethical, Legal and Social Implications Research Program", NHGRI, "https://www.genome.gov/Funded-Programs-Projects/ELSI-Research-Program-ethical-legal-social-implications"),
+        f("What are the ethical issues surrounding gene therapy?", MEDLINE, "https://medlineplus.gov/genetics/understanding/therapy/ethics/"),
+        f("Human Genome Project Fact Sheet", NHGRI, "https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genome-project")
+      ]
+    },
+    {
+      id: "bio-recombinante", profesion: "biogenetica",
+      titulo: "ADN recombinante e ingeniería genética",
+      palabras: "recombinante ingenieria genetica plasmido clonar clonacion molecular vector transgenico cortar ligar restriccion",
+      explicacion: "El ADN recombinante se obtiene al cortar y unir fragmentos de ADN, a menudo de orígenes distintos, y colocarlos en un vehículo (por ejemplo un plásmido) para que una célula los copie o exprese. Es la base clásica de la ingeniería genética: clonar un gen, producir una proteína o construir herramientas de laboratorio. No es lo mismo que clonar un organismo entero; el NHGRI distingue estos usos en sus fichas. El glosario del NHGRI define la tecnología de ADN recombinante; el curso 7.002 del MIT OpenCourseWare incluye clonación molecular y técnicas afines; 7.016 Introductory Biology trata ADN recombinante, clonación y edición. La ficha de clonación del NHGRI explica ambos sentidos de la palabra «clonar».",
+      fuentes: [
+        f("Recombinant DNA Technology (Talking Glossary)", NHGRI, "https://www.genome.gov/genetics-glossary/Recombinant-DNA-Technology"),
+        f("Cloning Fact Sheet", NHGRI, "https://www.genome.gov/about-genomics/fact-sheets/Cloning-Fact-Sheet"),
+        f("7.002 Fundamentals of Experimental Molecular Biology (Spring 2025)", MIT, "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/"),
+        f("7.016 Introductory Biology (Fall 2018)", MIT, "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/")
+      ]
+    },
+    {
+      id: "bio-biotecnologia", profesion: "biogenetica",
+      titulo: "Biotecnología industrial y alimentaria",
+      palabras: "biotecnologia industrial fermentacion bioproceso alimentos transgenicos microorganismos biobased combustible enzimatica upm delft",
+      explicacion: "La biotecnología usa organismos, células o sus partes para obtener un producto o un proceso útil: desde fermentaciones clásicas hasta el diseño de bioprocesos industriales. No todo es ingeniería genética. El curso Industrial Biotechnology de TU Delft OpenCourseWare enseña las bases para diseñar procesos de fermentación sostenibles (combustibles, químicos, alimentos); Technology for Biobased Products cubre un enfoque similar de productos de base biológica. En la UPM, el material abierto Biotecnología Alimentaria (OCW EN ABIERTO) trata, entre otros temas, microorganismos en la industria alimentaria e ingeniería genética aplicada a alimentos genéticamente modificados. Esta ficha describe cursos reales; no evalúa un alimento concreto ni da consejo dietético o médico.",
+      fuentes: [
+        f("Industrial Biotechnology", TUD, "https://ocw.tudelft.nl/courses/industrial-biotechnology/"),
+        f("Technology for Biobased Products", TUD, "https://ocw.tudelft.nl/courses/technology-for-biobased-products/"),
+        f("Biotecnología Alimentaria (OCW EN ABIERTO)", UPM, "https://moodle.upm.es/en-abierto/course/view.php?id=118")
+      ]
+    },
+    {
+      id: "bio-laboratorio", profesion: "biogenetica",
+      titulo: "Técnicas de laboratorio de biología molecular",
+      palabras: "laboratorio experimental tecnicas clonacion electroforesis western blot transformar bacterias proteinas aislamiento adn mutagenes protocol",
+      explicacion: "En un laboratorio de biología molecular se combinan técnicas como aislar ADN, cortar y unir fragmentos, transformar bacterias, expresar proteínas, separar moléculas en un gel o hacer un western blot. El curso 7.002 Fundamentals of Experimental Molecular Biology (Spring 2025) del MIT OpenCourseWare es una asignatura de laboratorio que enseña esas técnicas esenciales con un ejemplo concreto (la ATPasa ClpX de E. coli), más diseño experimental y análisis de datos. La PCR, descrita en la ficha del NHGRI, es una de las herramientas habituales de este tipo de trabajo. Esta ficha no es un protocolo para repetir en casa.",
+      fuentes: [
+        f("7.002 Fundamentals of Experimental Molecular Biology (Spring 2025)", MIT, "https://ocw.mit.edu/courses/7-002-fundamentals-of-experimental-molecular-biology-spring-2025/"),
+        f("Polymerase Chain Reaction (PCR) Fact Sheet", NHGRI, "https://www.genome.gov/about-genomics/fact-sheets/Polymerase-Chain-Reaction-Fact-Sheet")
+      ]
+    },
+    {
+      id: "bio-fundamentos", profesion: "biogenetica",
+      titulo: "Fundamentos de biología para acercarse a la genética",
+      palabras: "fundamentos biologia introduccion bioquimica celular 7.01sc 7.016 uned curso cero principiantes base",
+      explicacion: "Antes de entrar en técnica genética conviene tener los fundamentos: biomoléculas, célula, flujo de la información y un primer contacto con genética y ADN recombinante. El curso 7.01SC Fundamentals of Biology del MIT OpenCourseWare cubre principios de bioquímica, biología molecular, genética y ADN recombinante, pensado para estudio independiente, con vídeos y problemas. 7.016 Introductory Biology (Fall 2018) es otra introducción de grado del MIT (bioquímica, molecular, genética y célula). En español, UNED Abierta publica en ÍEDRA el Curso cero de Fundamentos de Biología para Psicólogos: es un refuerzo de biología básica (biomoléculas, célula, metabolismo) para quien va a cursar psicobiología, no un curso de genética ni de biotecnología.",
+      fuentes: [
+        f("7.01SC Fundamentals of Biology (Fall 2011)", MIT, "https://ocw.mit.edu/courses/7-01sc-fundamentals-of-biology-fall-2011/"),
+        f("7.016 Introductory Biology (Fall 2018)", MIT, "https://ocw.mit.edu/courses/7-016-introductory-biology-fall-2018/"),
+        f("Curso cero de Fundamentos de Biología para Psicólogos (8ed. 2026)", UNED, "https://iedra.uned.es/courses/course-v1:Cursos_Cero+CursoCeroBio_008+2026/about")
+      ]
     },
 
     /* ---------- Proyectos de Pedro / OSNews (no son material universitario) ---------- */

@@ -1,18 +1,20 @@
 # Bot Universitario Técnico OSNews
 
-Prototipo web gratuito: eliges una profesión (Programación, Electrónica, Diseño o Inteligencia artificial), preguntas, y el bot responde con una explicación breve original y el enlace real al material universitario abierto. Si no encaja ningún tema, lo dice y sugiere lo más cercano.
+Prototipo web gratuito: eliges una profesión (Programación, Electrónica, Diseño, Inteligencia artificial o Biogenética), preguntas, y el bot responde con una explicación breve original y el enlace real al material universitario abierto. Si no encaja ningún tema, lo dice y sugiere lo más cercano.
 
 App estática (sin servidor, sin claves, sin coste). Todo se calcula en el navegador.
 
 ## Profesiones y temas
 
-Además de las tres profesiones que pidió Pedro (Programación, Electrónica y Diseño), el prototipo incluye Inteligencia artificial para poder situar Ol&e y el texto sobre el tope de la electrónica.
+Además de las tres profesiones que pidió Pedro al inicio (Programación, Electrónica y Diseño), el prototipo incluye Inteligencia artificial (para situar Ol&e y el texto sobre el tope de la electrónica) y Biogenética (biotecnología y genética), que Pedro pidió después.
 
-En la base hay solo material comprobado (curl, HTTP 200), de MIT OpenCourseWare, OCW de la UPM (EN ABIERTO), TU Delft OCW, el informe CS2023 de ACM/IEEE-CS/AAAI, el plan oficial de Ingeniería Electrónica de Comunicaciones de la UPM, y los portales UPV OCW, UNED Abierta e ÍEDRA.
+En la base hay solo material comprobado (curl, HTTP 200), de MIT OpenCourseWare, OCW de la UPM (EN ABIERTO), TU Delft OCW, el informe CS2023 de ACM/IEEE-CS/AAAI, el plan oficial de Ingeniería Electrónica de Comunicaciones de la UPM, los portales UPV OCW, UNED Abierta e ÍEDRA, y fichas educativas de instituciones públicas de EE. UU. (NHGRI, MedlinePlus Genetics de la NLM/NIH y, en terapia génica, una página educativa de la FDA).
 
 OpenLearn (The Open University) se dejó fuera: al comprobar las URLs, el servidor respondía 403 (Cloudflare), no 200.
 
 No se inventan asignaturas concretas de la UPV o de la UNED cuando no se ha podido abrir una ficha de curso con HTTP 200.
+
+La sección de Biogenética es solo informativa: no es un consejo médico ni un diagnóstico. El aviso aparece al elegir esa profesión y también en cada respuesta. Hay 18 temas universitarios (ADN, genética mendeliana, CRISPR, PCR, secuenciación, bioinformática, genética de poblaciones, epigenética, terapia génica, bioética, y otros afines). El Curso cero de Fundamentos de Biología para Psicólogos de UNED Abierta se cita solo como refuerzo de biología básica (incluye nucleótidos y ácidos nucleicos), no como un curso de genética.
 
 ## Proyectos de Pedro (aparte, no son material universitario)
 
@@ -34,6 +36,7 @@ GoatCounter `osnews-may`: visita automática al cargar; evento `bot-universitari
 - `?profesion=electronica&q=chip%203D`
 - `?profesion=ia&q=tope%20de%20la%20electronica`
 - `?profesion=diseno&q=ergonomia`
+- `?profesion=biogenetica&q=CRISPR`
 
 El resultado queda también en `window.BOT_UNI_RESULTADO`.
 

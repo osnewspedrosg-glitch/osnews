@@ -70,8 +70,22 @@ with sync_playwright() as p:
         txt = pg.inner_text("#respuesta")
         ok(nombre + ": cita el tope de la electrónica", "ha llegado a su tope" in txt and "inteligencia del software" in txt)
         pg.screenshot(path=os.path.join(OUT, nombre + "-tope.png"), full_page=True)
+        # Biogenética + aviso médico
+        pg.locator("#profesiones button").filter(has_text="Biogenética").click()
+        ok(nombre + ": muestra el aviso de no consejo médico al elegir Biogenética",
+           pg.locator("#avisoBio").is_visible() and "no es un consejo médico" in pg.inner_text("#avisoBio").lower())
+        pg.fill("#pregunta", "¿Qué es CRISPR?")
+        pg.click("#btnPreguntar")
+        pg.wait_for_selector("article.ficha")
+        txt = pg.inner_text("#respuesta")
+        hrefs = " ".join(pg.eval_on_selector_all("#respuesta a", "els => els.map(e => e.href)"))
+        ok(nombre + ": responde CRISPR con aviso y fuente real",
+           "CRISPR" in txt and "no es un consejo médico" in txt.lower() and ("genome.gov" in hrefs or "ocw.mit.edu" in hrefs),
+           txt[:180] + " | " + hrefs[:220])
+        pg.screenshot(path=os.path.join(OUT, nombre + "-crispr.png"), full_page=True)
         # Sin encaje
         pg.locator("#profesiones button").filter(has_text="Diseño").click()
+        ok(nombre + ": oculta el aviso de Biogenética al cambiar de profesión", pg.locator("#avisoBio").is_hidden())
         pg.fill("#pregunta", "cómo se hace una paella del Mar Menor")
         pg.click("#btnPreguntar")
         pg.wait_for_function("() => document.querySelector('#respuesta').innerText.includes('No he encontrado')")

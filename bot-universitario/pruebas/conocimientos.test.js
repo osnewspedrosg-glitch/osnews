@@ -9,7 +9,7 @@ function ok(nombre, cond, extra) {
 }
 
 var cuentas = B.contarPorProfesion();
-["programacion", "electronica", "diseno", "ia"].forEach(function (p) {
+["programacion", "electronica", "diseno", "ia", "biogenetica"].forEach(function (p) {
   ok(p + " tiene entre 15 y 25 temas universitarios", cuentas[p].universidad >= 15 && cuentas[p].universidad <= 25, String(cuentas[p].universidad));
 });
 ok("programación tiene el destacado TRINA", cuentas.programacion.osnews >= 1);
@@ -52,6 +52,21 @@ ok("Python encaja con el curso del MIT", py.ok && py.resultados[0].tema.id === "
 var miss = B.buscar("diseno", "cómo se hace una paella del Mar Menor");
 ok("una pregunta sin encaje se declara sin match", miss.ok === false);
 ok("aún así sugiere cursos cercanos", miss.cercanos && miss.cercanos.length >= 1);
+
+
+var crispr = B.buscar("biogenetica", "qué es CRISPR Cas9 edición genómica");
+ok("CRISPR encaja en Biogenética", crispr.ok && crispr.resultados[0].tema.id === "bio-crispr", crispr.ok ? crispr.resultados[0].tema.id : "sin match");
+var pcr = B.buscar("biogenetica", "qué es la PCR reacción en cadena de la polimerasa");
+ok("PCR encaja en Biogenética", pcr.ok && pcr.resultados[0].tema.id === "bio-pcr", pcr.ok ? pcr.resultados[0].tema.id : "sin match");
+var adn = B.buscar("biogenetica", "qué es el ADN y la doble hélice");
+ok("ADN encaja en Biogenética", adn.ok && adn.resultados[0].tema.id === "bio-adn", adn.ok ? adn.resultados[0].tema.id : "sin match");
+var missb = B.buscar("biogenetica", "cómo se hace una paella del Mar Menor");
+ok("una pregunta sin encaje también se declara en Biogenética", missb.ok === false);
+
+var html = require("fs").readFileSync(__dirname + "/../index.html", "utf8");
+var appjs = require("fs").readFileSync(__dirname + "/../app.js", "utf8");
+ok("la página avisa que Biogenética no es un consejo médico", /no es un consejo médico/i.test(html) && /avisoBio/.test(html));
+ok("la respuesta de Biogenética incluye el aviso de no consejo médico", /biogenetica/.test(appjs) && /no es un consejo médico/i.test(appjs));
 
 var app = require("fs").readFileSync(__dirname + "/../app.js", "utf8");
 ok("el recuento de usos no envía el texto de la pregunta a goatcounter", !/goatcounter\.count\([^)]*pregunta/.test(app) && !/gc\([^)]*pregunta/.test(app));
