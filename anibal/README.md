@@ -22,3 +22,5 @@ Página de inicio ligera de OSNews, en [https://osnewspedrosg-glitch.github.io/o
 Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok.
 
 También enlaza a [Canales OSNews](../canales/). El código del navegador Android está en [anibal-android](../anibal-android/).
+
+- Tesela «Aníbal web · navegador con MAY» (8 idiomas) que enlaza a [Aníbal web](../anibal-web/).
