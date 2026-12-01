@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Huerto Ternario">
+  <rect width="64" height="64" rx="14" fill="#0c2a28"/>
+  <circle cx="32" cy="38" r="18" fill="#143835" stroke="#26a69a" stroke-width="2"/>
+  <path d="M32 44c0-12 8-20 16-22-2 10-8 18-16 22z" fill="#2e7d6b"/>
+  <path d="M32 44c0-12-8-20-16-22 2 10 8 18 16 22z" fill="#3d9b7a"/>
+  <path d="M32 44v-16" stroke="#1b5c56" stroke-width="2" fill="none"/>
+  <text x="14" y="16" font-size="9" font-family="system-ui,sans-serif" font-weight="700" fill="#ff8a65">+1</text>
+  <text x="28" y="16" font-size="9" font-family="system-ui,sans-serif" font-weight="700" fill="#b0bec5">0</text>
+  <text x="42" y="16" font-size="9" font-family="system-ui,sans-serif" font-weight="700" fill="#64b5f6">−1</text>
+</svg>
