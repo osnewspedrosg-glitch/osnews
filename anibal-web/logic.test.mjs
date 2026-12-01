@@ -103,13 +103,13 @@ test('every text key used by app.js exists', () => {
   for (const k of keys) assert.notEqual(L.t('es', k), k, k);
 });
 
-test('page: OG tags, GoatCounter, credit, APK 1.3 link', () => {
+test('page: OG tags, GoatCounter, credit, APK 2.0 link', () => {
   const html = fs.readFileSync(new URL('./index.html', import.meta.url), 'utf8');
   assert.match(html, /og:image" content="https:\/\/osnewspedrosg-glitch\.github\.io\/osnews\/anibal-web\/og-anibal-web\.png"/);
   assert.match(html, /twitter:card" content="summary_large_image"/);
   assert.match(html, /data-goatcounter="https:\/\/osnews-may\.goatcounter\.com\/count"/);
   assert.match(html, /contador-osnews\.js" data-uso="\/osnews\/anibal-web\/uso"/);
   assert.match(html, /Autores: Pedro Sánchez Gómez \(Mar Menor\) y su bot de Grok/);
-  assert.match(html, /anibal-v1\.3\/Anibal-OSNews-v1\.3\.apk/);
+  assert.match(html, /anibal-v2\.0\/Anibal-OSNews-v2\.0\.apk/);
   assert.ok(fs.existsSync(new URL('./og-anibal-web.png', import.meta.url)));
 });
