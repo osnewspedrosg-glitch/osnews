@@ -25,6 +25,7 @@ Van etiquetados con claridad:
 - **Diseño físico del chip 3D ternario**: sándwich de pisos, dibujo original de la celda, versión limpia y esquema del cubo 3×3×3. Las imágenes están en `img/` y salen de `/workspace/osnews/chip-ternario/`.
 - **El tope de la electrónica y la inteligencia del software**: diálogo literal de Pedro y Eva del 30 de noviembre de 2026 (hora de Madrid), y la frase de Pedro «Quien no tiene cerebro necesita una IA…». Enlace de prueba: `chiptridigital-psg0672/?entrada=Hola%20Grok&modo=texto`.
 - **Ol&e**, IA predictiva escrita en TRINA.
+- **Introducir un fallo genético en una higuera para producir hortalizas** (subtítulo: Higuera Multifruto OSNews – idea de Pedro Sánchez Gómez; en Biogenética): concepto imaginado de Pedro — no existe hoy. La imagen está en `img/higuera-multifruto-osnews.jpg`. Incluye el diálogo completo de Pedro y Eva del 1 de diciembre de 2026 (02:00–02:15, hora de Madrid), con las frases de Pedro tal como las escribió. El texto distingue lo real (injerto entre parientes cercanos; en un injerto el ADN no se mezcla) de la ciencia ficción, y cita pares de cromosomas solo cuando hay una fuente abierta comprobada: higuera 13 pares, 2n=26 (corregido tras verificar; no 14 pares ni un recuento de genes no comprobado); tomate 12; berenjena 12; pepino 7. En la ficha: «Síguelos en X» con las cuentas oficiales @NASA y @ETSIAUPCT (esta última, de la ETSIA de la UPCT, enlazada en agronomos.upct.es).
 
 ## Contadores
 
@@ -37,6 +38,7 @@ GoatCounter `osnews-may`: visita automática al cargar; evento `bot-universitari
 - `?profesion=ia&q=tope%20de%20la%20electronica`
 - `?profesion=diseno&q=ergonomia`
 - `?profesion=biogenetica&q=CRISPR`
+- `?profesion=biogenetica&q=higuera`
 
 El resultado queda también en `window.BOT_UNI_RESULTADO`.
 

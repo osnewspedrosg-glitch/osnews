@@ -1,6 +1,6 @@
 Verificación curl de enlaces del Bot Universitario Técnico OSNews
-Fecha (Europe/Madrid): 2026-12-01 02:09 CET
-Total: 142. HTTP 200: 142. Fallos: 0
+Fecha (Europe/Madrid): 2026-12-01 02:27 CET
+Total: 152. HTTP 200: 152. Fallos: 0
 
 200  200 https://ocw.mit.edu/  << https://ocw.mit.edu/
 200  200 https://moodle.upm.es/en-abierto/course/  << https://moodle.upm.es/en-abierto/course/
@@ -144,3 +144,13 @@ Total: 142. HTTP 200: 142. Fallos: 0
 200  200 https://osnewspedrosg-glitch.github.io/osnews/chiptridigital-psg0672/?entrada=Hola%20Grok&modo=texto  << https://osnewspedrosg-glitch.github.io/osnews/chiptridigital-psg0672/?entrada=Hola%20Grok&modo=texto
 200  200 https://osnewspedrosg-glitch.github.io/osnews/oley/  << https://osnewspedrosg-glitch.github.io/osnews/oley/
 200  200 https://osnewspedrosg-glitch.github.io/osnews/oley/?apuestas=1  << https://osnewspedrosg-glitch.github.io/osnews/oley/?apuestas=1
+200  200 https://osnewspedrosg-glitch.github.io/osnews/bot-universitario/  << https://osnewspedrosg-glitch.github.io/osnews/bot-universitario/
+200  200 https://www.nature.com/articles/srep41124?error=cookies_not_supported&code=6659560d-db76-4afa-aa9f-6b9d1239fa21  << https://www.nature.com/articles/srep41124
+200  200 https://www.nature.com/articles/srep41124.pdf?error=cookies_not_supported&code=2ad81df7-3c6a-4861-a506-8284d9947e1e  << https://www.nature.com/articles/srep41124.pdf
+200  200 https://solgenomics.net/organism/Solanum_lycopersicum/genome  << https://solgenomics.net/organism/Solanum_lycopersicum/genome
+200  200 https://www.nature.com/articles/s41438-020-00391-0?error=cookies_not_supported&code=2e0f3dd5-887b-4a3e-9b24-fa6e09b739f7  << https://www.nature.com/articles/s41438-020-00391-0
+200  200 https://www.nature.com/articles/ng.475?error=cookies_not_supported&code=83be6329-b932-4d41-a5ef-91b75b62cd52  << https://www.nature.com/articles/ng.475
+200  200 https://x.com/NASA  << https://x.com/NASA
+200  200 https://www.nasa.gov/social-media/  << https://www.nasa.gov/social-media/
+200  200 https://x.com/ETSIAUPCT  << https://x.com/ETSIAUPCT
+200  200 https://agronomos.upct.es/  << https://agronomos.upct.es/

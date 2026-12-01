@@ -15,6 +15,7 @@ var cuentas = B.contarPorProfesion();
 ok("programación tiene el destacado TRINA", cuentas.programacion.osnews >= 1);
 ok("electrónica tiene destacados del chip", cuentas.electronica.osnews >= 2);
 ok("IA tiene Ol&e y el tope", cuentas.ia.osnews >= 2);
+ok("Biogenética tiene el destacado de la higuera", cuentas.biogenetica.osnews >= 1);
 
 B.TEMAS.forEach(function (t) {
   ok(t.id + " tiene título y explicación", !!(t.titulo && t.explicacion && t.explicacion.length > 40));
@@ -62,6 +63,24 @@ var adn = B.buscar("biogenetica", "qué es el ADN y la doble hélice");
 ok("ADN encaja en Biogenética", adn.ok && adn.resultados[0].tema.id === "bio-adn", adn.ok ? adn.resultados[0].tema.id : "sin match");
 var missb = B.buscar("biogenetica", "cómo se hace una paella del Mar Menor");
 ok("una pregunta sin encaje también se declara en Biogenética", missb.ok === false);
+
+
+var hig = B.buscar("biogenetica", "higuera injerto multifruto quimera");
+ok("la higuera aparece al preguntar por injerto y multifruto", hig.ok && hig.resultados.some(function (r) { return r.tema.id === "osnews-higuera"; }));
+var ht = B.TEMAS.filter(function (x) { return x.id === "osnews-higuera"; })[0];
+ok("el título de la higuera es el pedido por Pedro", ht.titulo === "Introducir un fallo genético en una higuera para producir hortalizas");
+ok("el subtítulo Higuera Multifruto queda en el texto", ht.explicacion.indexOf("Higuera Multifruto OSNews – idea de Pedro Sánchez Gómez") !== -1);
+ok("la higuera está etiquetada como concepto imaginado", ht.explicacion.indexOf("Concepto imaginado – no existe hoy") !== -1);
+ok("la higuera cita 13 pares y 2n=26 de Ficus carica", ht.explicacion.indexOf("13 pares") !== -1 && ht.explicacion.indexOf("2n = 2x = 26") !== -1);
+ok("corrige los 14 pares y los ~25.000 genes tras verificar", ht.explicacion.indexOf("(corregido tras verificar)") !== -1 && ht.explicacion.indexOf("14 pares") !== -1 && ht.explicacion.indexOf("25.000") !== -1 && ht.explicacion.indexOf("No se afirma un número de genes") !== -1);
+ok("marca la secuencia como inventada y la compatibilidad como ciencia ficción", ht.explicacion.indexOf("Secuencia de ejemplo inventada, no real") !== -1 && ht.explicacion.indexOf("ciencia ficción") !== -1);
+ok("incluye el diálogo completo de Pedro, en orden y en sus palabras", ht.explicacion.indexOf("Eva ahora biogenetica") !== -1 && ht.explicacion.indexOf("injertos d euan naranjo") !== -1 && ht.explicacion.indexOf("cuincidiria mpara modifica rel adn del -1") !== -1 && ht.explicacion.indexOf("Prepara como seria la higuera modificada como te he dicho digitalmente") !== -1 && ht.explicacion.indexOf("Como seria el ADN") !== -1 && ht.explicacion.indexOf("Como seria la cadena ADN en la higuera y su modificacion") !== -1 && ht.explicacion.indexOf("Eva ahora biogenetica") < ht.explicacion.indexOf("injertos d euan naranjo") && ht.explicacion.indexOf("injertos d euan naranjo") < ht.explicacion.indexOf("Prepara como seria la higuera") && ht.explicacion.indexOf("Como seria el ADN") < ht.explicacion.indexOf("Como seria la cadena ADN en la higuera y su modificacion"));
+ok("el diálogo queda datado el 1 de diciembre de 2026, 02:00-02:15 hora de Madrid", ht.explicacion.indexOf("1 de diciembre de 2026") !== -1 && ht.explicacion.indexOf("02:00") !== -1 && ht.explicacion.indexOf("02:15") !== -1 && /hora de Madrid/.test(ht.explicacion));
+ok("incluye Síguelos en X con @NASA y @ETSIAUPCT", ht.explicacion.indexOf("Síguelos en X") !== -1 && ht.explicacion.indexOf("@NASA") !== -1 && ht.explicacion.indexOf("@ETSIAUPCT") !== -1 && ht.fuentes.some(function (f) { return f.url === "https://x.com/NASA" && /Síguelos en X: @NASA/.test(f.titulo); }) && ht.fuentes.some(function (f) { return f.url === "https://x.com/ETSIAUPCT" && /Síguelos en X: @ETSIAUPCT/.test(f.titulo); }));
+ok("incluye el crédito de autores y la imagen", ht.explicacion.indexOf("Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok") !== -1 && ht.imagenes && ht.imagenes[0].src.indexOf("higuera-multifruto-osnews.jpg") !== -1);
+["higuera", "injerto", "injertos", "multifruto", "quimera", "fallo genético", "hortalizas"].forEach(function (w) {
+  ok("la palabra «" + w + "» dispara la higuera", B.buscar("biogenetica", w).ok && B.buscar("biogenetica", w).resultados.some(function (r) { return r.tema.id === "osnews-higuera"; }));
+});
 
 var html = require("fs").readFileSync(__dirname + "/../index.html", "utf8");
 var appjs = require("fs").readFileSync(__dirname + "/../app.js", "utf8");
