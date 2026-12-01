@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bot Universitario Técnico OSNews</title>
+<meta name="description" content="Bot Universitario Técnico OSNews: responde preguntas de Programación, Electrónica, Diseño e Inteligencia artificial con materiales universitarios abiertos y enlaces reales. Incluye, aparte, proyectos de Pedro Sánchez Gómez.">
+<meta name="theme-color" content="#0d1b2a">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="cab">
+  <img class="logo" src="icon.svg" width="56" height="56" alt="">
+  <div>
+    <h1>Bot Universitario Técnico OSNews</h1>
+    <p class="sub">Elige una profesión, pregunta, y el bot te responde con materiales universitarios abiertos y su enlace real.</p>
+  </div>
+</header>
+
+<p class="aviso" role="note">Este prototipo <b>no está afiliado</b> a las universidades que cita. Usa solo materiales que ellas publican en abierto (OpenCourseWare, repositorios abiertos y planes de estudio oficiales). Las explicaciones son originales de OSNews; el detalle del curso está en el enlace de la fuente. Si no hay un tema que encaje, lo dice y te sugiere lo más cercano.</p>
+<p class="aviso osnews" role="note">Los proyectos de Pedro Sánchez Gómez (chip 3D ternario, TRINA, Ol&amp;e, el tope de la electrónica) van <b>aparte, claramente etiquetados</b>: son trabajo de OSNews, no son material universitario.</p>
+
+<section class="tarjeta" id="eligeProf">
+  <h2>1 · Elige una profesión</h2>
+  <div class="profesiones" id="profesiones" role="group" aria-label="Profesión"></div>
+</section>
+
+<section class="tarjeta" id="cajaPregunta">
+  <h2>2 · Pregunta</h2>
+  <p class="nota" id="hintProf">Primero elige una profesión. Luego escribe tu pregunta o pulsa un tema.</p>
+  <div id="destacados" class="destacados" hidden></div>
+  <div id="chips" class="chips" hidden></div>
+  <form id="formPregunta">
+    <label class="campo" for="pregunta">Tu pregunta
+      <textarea id="pregunta" rows="3" maxlength="400" required placeholder="Ejemplo: ¿Qué es un algoritmo?"></textarea>
+    </label>
+    <div class="botones">
+      <button type="submit" class="grande prim" id="btnPreguntar">Preguntar</button>
+      <button type="button" class="grande sec" id="btnLimpiar">Limpiar</button>
+    </div>
+  </form>
+  <p id="errorBox" class="error" role="alert" hidden></p>
+</section>
+
+<section id="respuestaBox" class="tarjeta resultado" aria-live="polite">
+  <h2>Respuesta <span class="tiny">(para leer o copiar)</span></h2>
+  <div id="respuesta" data-estado="vacio"><p>Aún no hay pregunta. Elige una profesión y escribe algo.</p></div>
+</section>
+
+<section class="tarjeta" id="acerca">
+  <h2>De dónde salen las fuentes</h2>
+  <p>Solo se enlazan páginas que se comprobaron con <code>curl</code> y devolvieron HTTP 200. No se usa ninguna API de pago ni hay claves en el código. OpenLearn de The Open University se dejó fuera de este prototipo porque, al comprobarla, el servidor respondía 403 (protección Cloudflare), no 200.</p>
+  <ul id="listaPortales" class="fuentes"></ul>
+  <p class="nota">La Universitat Politècnica de València y la UNED aparecen como portales oficiales de material abierto (UPV OCW, UNED Abierta e ÍEDRA). No se inventan asignaturas concretas de esas universidades cuando no se ha podido abrir una ficha de curso con HTTP 200.</p>
+</section>
+
+<footer class="pie">
+  <p class="contadores">Visitas: <b id="cVisitas">…</b> · Usos de la app: <b id="cUsos">…</b> · En este aparato: <b id="cLocal">0</b></p>
+  <p class="tiny">Contador anónimo de visitas y usos (GoatCounter), sin cookies ni datos personales. Solo anota que alguien abrió o usó la app, nunca el texto de la pregunta. Si no se puede contar, pone «No disponible». Si la ruta aún no tiene cuentas, pone 0.</p>
+  <p class="autores">Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok</p>
+</footer>
+<noscript><p class="error">Este bot necesita JavaScript para buscar en su base de conocimiento y mostrarte la respuesta.</p></noscript>
+<script src="conocimientos.js"></script>
+<script src="app.js"></script>
+<script data-goatcounter="https://osnews-may.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

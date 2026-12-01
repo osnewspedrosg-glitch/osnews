@@ -1,0 +1,58 @@
+:root{--fondo:#0d1b2a;--tarj:#13263a;--borde:#24415f;--texto:#eef3f7;--suave:#a9bccd;--prim:#26a69a;--err:#ef5350;--cobre:#d4a373;--osnews:#d4a373}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--fondo);color:var(--texto);font:18px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:0 0 env(safe-area-inset-bottom)}
+.cab{display:flex;gap:12px;align-items:center;padding:14px 16px 6px;max-width:1100px;margin:0 auto}
+.logo{width:56px;height:56px;flex:none;border-radius:12px}
+h1{font-size:1.35rem;margin:0;letter-spacing:.3px}
+.sub{margin:2px 0 0;color:var(--suave);font-size:.95rem}
+h2{font-size:1.15rem;margin:0 0 10px}
+main,.tarjeta,.pie,.aviso{max-width:1100px;margin-left:auto;margin-right:auto}
+.aviso{margin:8px 12px;padding:10px 14px;border-radius:12px;font-size:1rem;background:#1b3450;border:1px solid var(--borde);color:var(--suave)}
+.aviso.osnews{background:#3b2f12;border:2px solid var(--cobre);color:#fff8e1}
+.tarjeta{background:var(--tarj);border:1px solid var(--borde);border-radius:16px;padding:14px;margin:10px 12px}
+button{font:inherit;cursor:pointer;touch-action:manipulation}
+.campo{display:block;margin:8px 0}
+textarea,input[type=text]{width:100%;font:inherit;color:var(--texto);background:#0a1622;border:1px solid var(--borde);border-radius:12px;padding:10px;margin-top:4px;min-height:60px;resize:vertical}
+.botones{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:12px}
+.grande{min-height:60px;font-size:1.05rem;font-weight:700;border-radius:14px;border:0;background:#2b5279;color:#fff;width:100%;margin-top:8px}
+.grande.prim{background:var(--prim)}
+.grande.sec{background:#37474f}
+.grande:active{transform:scale(.98)}
+.error{color:#fff;background:#7f1d1d;border-radius:10px;padding:10px;margin-top:10px}
+.nota,.tiny{color:var(--suave);font-size:.9rem}
+.tiny{font-size:.8rem}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;background:#0a1622;padding:1px 5px;border-radius:6px}
+.pie{padding:10px 16px 30px;text-align:center}
+.contadores{font-size:1rem}
+.autores{font-weight:700}
+.profesiones{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:8px}
+.profesiones button{min-height:72px;text-align:left;padding:12px 14px;border-radius:14px;border:2px solid var(--borde);background:#0a1622;color:var(--texto)}
+.profesiones button b{display:block;font-size:1.05rem}
+.profesiones button span{display:block;font-size:.85rem;color:var(--suave);margin-top:2px}
+.profesiones button[aria-pressed=true],.profesiones button.on{background:var(--prim);border-color:var(--prim);color:#fff}
+.profesiones button[aria-pressed=true] span,.profesiones button.on span{color:#e8fff6}
+.chips,.destacados{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px}
+.chips button,.destacados button{min-height:48px;padding:8px 12px;border-radius:12px;border:1px solid var(--borde);background:#1b3450;color:var(--texto);font-size:.95rem}
+.destacados button{border-color:var(--cobre);background:#3b2f12;color:#fff8e1}
+.ficha{background:#0a1622;border:1px solid var(--borde);border-radius:14px;padding:12px;margin:10px 0}
+.ficha.osnews{border:2px solid var(--cobre)}
+.etiqueta{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.3px;text-transform:uppercase;background:#3b2f12;color:var(--cobre);border-radius:8px;padding:3px 8px;margin-bottom:8px}
+.ficha h3{margin:0 0 8px;font-size:1.05rem}
+.ficha .cuerpo{white-space:pre-wrap;word-break:break-word}
+.fuentes{list-style:none;padding:0;margin:8px 0 0}
+.fuentes li{margin:6px 0;word-break:break-word}
+.fuentes a{color:#7fd1ff}
+.galeria{display:grid;gap:12px;margin:12px 0}
+.galeria figure{margin:0}
+.galeria img{width:100%;height:auto;border-radius:12px;background:#fff;display:block}
+.galeria figcaption{color:var(--suave);font-size:.85rem;margin-top:6px}
+.sin-encaje{background:#3b2f12;border:1px solid var(--cobre);border-radius:12px;padding:10px 14px}
+@media (max-width:720px){
+  body{font-size:17px}
+  h1{font-size:1.15rem}
+  .tarjeta,.aviso{margin-left:8px;margin-right:8px}
+  .profesiones{grid-template-columns:1fr}
+  .botones{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
