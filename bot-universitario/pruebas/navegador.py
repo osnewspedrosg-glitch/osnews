@@ -40,6 +40,7 @@ with sync_playwright() as p:
         pg.wait_for_selector("#profesiones button")
         cuerpo = pg.inner_text("body")
         ok(nombre + ": título y créditos", "Bot Universitario Técnico OSNews" in cuerpo and CREDITOS in cuerpo)
+        ok(nombre + ": menciona la cuenta de Pedro en X", "@awy6969awy" in cuerpo and "https://x.com/awy6969awy" in " ".join(pg.eval_on_selector_all("a", "els => els.map(e => e.href)")))
         ok(nombre + ": aviso de no afiliación", "no está afiliado" in cuerpo.lower() or "no está afiliado" in cuerpo)
         ok(nombre + ": proyectos de Pedro van aparte", "no son material universitario" in cuerpo.lower() or "no es material universitario" in cuerpo.lower())
         ok(nombre + ": contadores en local dicen No disponible", "No disponible" in pg.inner_text("#cVisitas") and "No disponible" in pg.inner_text("#cUsos"), pg.inner_text("#cVisitas") + " / " + pg.inner_text("#cUsos"))

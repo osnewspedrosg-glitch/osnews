@@ -43,4 +43,6 @@ El resultado queda también en `window.BOT_UNI_RESULTADO`.
 - `python3 pruebas/verificar-enlaces.py`
 - `/workspace/.pwvenv/bin/python pruebas/navegador.py` (Chromium sin pantalla; hay que servir la carpeta del repo).
 
+En el pie: «Sígueme en X: [@awy6969awy](https://x.com/awy6969awy)».
+
 Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok

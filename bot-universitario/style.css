@@ -26,6 +26,7 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;background:#0a1622;paddin
 .pie{padding:10px 16px 30px;text-align:center}
 .contadores{font-size:1rem}
 .autores{font-weight:700}
+.cuenta-x a{color:#7fd1ff;font-weight:700}
 .profesiones{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:8px}
 .profesiones button{min-height:72px;text-align:left;padding:12px 14px;border-radius:14px;border:2px solid var(--borde);background:#0a1622;color:var(--texto)}
 .profesiones button b{display:block;font-size:1.05rem}
