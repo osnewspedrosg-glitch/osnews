@@ -1,10 +1,11 @@
 /* Aníbal · OSNews — local cache only, same origin. Visit/usage counter is GoatCounter (third-party). */
-const C = 'anibal-v7';
+const C = 'anibal-v8';
 const CORE = [
   './',
   './index.html',
   './styles.css',
   './app.js',
+  './v2.js',
   './ime.js',
   './palabra.js',
   '../contador-osnews.js',

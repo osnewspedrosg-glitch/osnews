@@ -1,12 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
   <string name="app_name">Aníbal</string>
-  <string name="url_hint">Dirección o búsqueda</string>
+  <string name="url_hint">Escribe una dirección o busca</string>
   <string name="go">Ir</string>
   <string name="back">Atrás</string>
   <string name="forward">Adelante</string>
   <string name="reload">Recargar</string>
+  <string name="stop">Detener</string>
   <string name="home">Inicio</string>
+  <string name="tabs">Pestañas</string>
+  <string name="menu">Menú</string>
+  <string name="voice_search">Búsqueda por voz</string>
   <string name="download_started">Descarga iniciada</string>
   <string name="download_failed">No se ha podido iniciar la descarga</string>
   <string name="cannot_open">No hay una aplicación para abrir este enlace</string>
@@ -17,12 +21,14 @@
   <string name="history">Historial</string>
   <string name="theme">Tema</string>
   <string name="grok">Grok</string>
-  <string name="bookmark_added">Marcador guardado en este móvil</string>
+  <string name="bot">🤖 Bot</string>
+  <string name="summary_short">Resumir</string>
+  <string name="bookmark_added">Marcador guardado en este dispositivo</string>
   <string name="bookmark_removed">Marcador quitado</string>
   <string name="bookmarks_title">Marcadores (mantén pulsado para quitar)</string>
   <string name="bookmarks_empty">Aún no hay marcadores. Pulsa «☆ Marcar» en una página.</string>
   <string name="bookmark_remove_q">¿Quitar este marcador?</string>
-  <string name="history_title">Historial (solo en este móvil)</string>
+  <string name="history_title">Historial (solo en este dispositivo)</string>
   <string name="history_empty">El historial está vacío.</string>
   <string name="history_clear">Borrar historial</string>
   <string name="history_clear_q">¿Borrar todo el historial de Aníbal? No se puede deshacer.</string>
@@ -30,9 +36,21 @@
   <string name="remove">Quitar</string>
   <string name="cancel">Cancelar</string>
   <string name="close">Cerrar</string>
+  <string name="ok">Aceptar</string>
   <string name="theme_title">Tema de Aníbal</string>
   <string name="theme_system">Según el sistema</string>
   <string name="theme_light">Claro</string>
   <string name="theme_dark">Oscuro</string>
   <string name="share_x_web">Abriendo X en Aníbal: publica tú si quieres</string>
+  <string name="find_hint">Buscar en la página</string>
+  <string name="find_prev">Anterior</string>
+  <string name="find_next">Siguiente</string>
+  <string name="bot_title">MAY · tu bot</string>
+  <string name="bot_account">Cuenta</string>
+  <string name="bot_voice">Voz del bot</string>
+  <string name="bot_hint">Escribe o habla: «abre EFE», «resume»…</string>
+  <string name="send">Enviar</string>
+  <string name="incognito_on">Pestaña de incógnito: no se guarda historial ni caché de esta pestaña</string>
+  <string name="no_voice">Este dispositivo no tiene reconocimiento de voz instalado</string>
+  <string name="credit">Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok</string>
 </resources>

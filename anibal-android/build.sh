@@ -10,18 +10,21 @@ export JAVA_HOME="${JAVA_HOME:-$T/jdk-17.0.21+9}"
 export PATH="$JAVA_HOME/bin:$PATH"
 BT="${ANDROID_BUILD_TOOLS:-$T/sdk/build-tools/34.0.0}"
 AJ="${ANDROID_JAR:-$T/sdk/platforms/android-34/android.jar}"
-APK_NAME="${APK_NAME:-Anibal-OSNews-v1.3.apk}"
+APK_NAME="${APK_NAME:-Anibal-OSNews-v2.0.apk}"
 
 # Plain JVM unit checks for the Android-free logic (share-to-X URL, shared links, history, bookmarks, theme).
 rm -rf out/test && mkdir -p out/test
-javac -nowarn -d out/test src/com/osnews/anibal/AnibalLogic.java test/AnibalLogicTest.java
+PURE="AnibalLogic Smart BotBrain Agenda Deals Focus Guardian Help News I18n I18nText1 I18nText2 I18nText3 I18nText4 I18nText5"
+SRCS=""; for c in $PURE; do SRCS="$SRCS src/com/osnews/anibal/$c.java"; done
+javac -encoding UTF-8 -nowarn -d out/test $SRCS test/*.java
 java -cp out/test com.osnews.anibal.AnibalLogicTest
+java -cp out/test com.osnews.anibal.SmartFeaturesTest
 if [ "${1:-}" = "test" ]; then exit 0; fi
 
 mkdir -p out/c out/gen out/dex
 "$BT/aapt2" compile --dir res -o out/res.zip
-"$BT/aapt2" link -I "$AJ" --manifest AndroidManifest.xml -o out/base.apk --java out/gen out/res.zip --auto-add-overlay
-javac -source 8 -target 8 -nowarn -classpath "$AJ" -d out/c $(find src out/gen -name '*.java')
+"$BT/aapt2" link -I "$AJ" --manifest AndroidManifest.xml -o out/base.apk --java out/gen out/res.zip --auto-add-overlay -A assets
+javac -encoding UTF-8 -source 8 -target 8 -nowarn -classpath "$AJ" -d out/c $(find src out/gen -name '*.java')
 "$BT/d8" --min-api 24 --lib "$AJ" --output out/dex $(find out/c -name '*.class')
 cp out/base.apk out/u.apk
 python3 -c "import zipfile; zipfile.ZipFile('out/u.apk','a').write('out/dex/classes.dex','classes.dex')"

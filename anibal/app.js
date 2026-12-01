@@ -63,7 +63,7 @@
       install: 'Instalar Aníbal',
       installed: 'Aníbal instalado',
       installHelp: 'En Chrome, abre el menú ⋮ y elige Instalar aplicación o Añadir a la pantalla de inicio. En iPhone, abre esta página en Safari, pulsa Compartir y elige Añadir a pantalla de inicio.',
-      legal: 'Aníbal es una página de inicio y un navegador ligero para Android. No sustituye a Chrome ni a Firefox. El único recuento es un contador anónimo de visitas y de uso (GoatCounter, cuenta osnews-may), sin cookies ni datos personales.',
+      legal: 'Aníbal es una página de inicio y un navegador completo para Android, con pestañas, buscador a elegir y el bot MAY, que funciona en tu dispositivo. El único recuento es un contador anónimo de visitas y de uso (GoatCounter, cuenta osnews-may), sin cookies ni datos personales.',
       xosnews: 'X OSNews',
       xosnewsS: '@Osnewsmaygrok: boletines de MAY cada hora',
       grok: 'Grok',
@@ -162,7 +162,7 @@
       install: 'Install Aníbal',
       installed: 'Aníbal installed',
       installHelp: 'In Chrome, open the ⋮ menu and choose Install app or Add to Home screen. On iPhone, open this page in Safari, tap Share, then Add to Home Screen.',
-      legal: 'Aníbal is a start page and a lightweight Android browser. It does not replace Chrome or Firefox. The only count is an anonymous visit and app-usage counter (GoatCounter, account osnews-may), with no cookies and no personal data.',
+      legal: 'Aníbal is a start page and a full Android browser, with tabs, your choice of search engine and the MAY bot, which runs on your device. The only count is an anonymous visit and app-usage counter (GoatCounter, account osnews-may), with no cookies and no personal data.',
       xosnews: 'X OSNews',
       xosnewsS: '@Osnewsmaygrok: MAY bulletins every hour',
       grok: 'Grok',
@@ -262,7 +262,7 @@
       install: 'Installer Aníbal',
       installed: 'Aníbal installé',
       installHelp: 'Dans Chrome, ouvrez le menu ⋮ et choisissez Installer l’application ou Ajouter à l’écran d’accueil. Sur iPhone, ouvrez cette page dans Safari, touchez Partager, puis Ajouter à l’écran d’accueil.',
-      legal: 'Aníbal est une page d’accueil et un navigateur léger pour Android. Il ne remplace pas Chrome ni Firefox. Le seul comptage est un compteur anonyme de visites et d’usage (GoatCounter, compte osnews-may), sans cookies ni données personnelles.',
+      legal: 'Aníbal est une page d’accueil et un navigateur complet pour Android, avec onglets, moteur au choix et le bot MAY, qui fonctionne sur votre appareil. Le seul comptage est un compteur anonyme de visites et d’usage (GoatCounter, compte osnews-may), sans cookies ni données personnelles.',
       authors: 'Auteurs : Pedro Sánchez Gómez (Mar Menor) et son bot de Grok.'
     },
     de: {
@@ -316,7 +316,7 @@
       install: 'Aníbal installieren',
       installed: 'Aníbal installiert',
       installHelp: 'Öffne in Chrome das Menü ⋮ und wähle App installieren oder Zum Startbildschirm hinzufügen. Auf dem iPhone öffne diese Seite in Safari, tippe auf Teilen und dann auf Zum Home-Bildschirm.',
-      legal: 'Aníbal ist eine Startseite und ein schlanker Android-Browser. Er ersetzt weder Chrome noch Firefox. Die einzige Zählung ist ein anonymer Besuchs- und Nutzungszähler (GoatCounter, Konto osnews-may), ohne Cookies und ohne personenbezogene Daten.',
+      legal: 'Aníbal ist eine Startseite und ein vollständiger Android-Browser mit Tabs, frei wählbarer Suchmaschine und dem Bot MAY, der auf deinem Gerät läuft. Die einzige Zählung ist ein anonymer Besuchs- und Nutzungszähler (GoatCounter, Konto osnews-may), ohne Cookies und ohne personenbezogene Daten.',
       authors: 'Autoren: Pedro Sánchez Gómez (Mar Menor) und sein Grok-Bot.'
     },
     pt: {
@@ -370,7 +370,7 @@
       install: 'Instalar Aníbal',
       installed: 'Aníbal instalado',
       installHelp: 'No Chrome, abra o menu ⋮ e escolha Instalar aplicação ou Adicionar ao ecrã principal. No iPhone, abra esta página no Safari, toque em Partilhar e escolha Adicionar ao ecrã principal.',
-      legal: 'Aníbal é uma página inicial e um navegador leve para Android. Não substitui o Chrome nem o Firefox. O único cômputo é um contador anónimo de visitas e de uso (GoatCounter, conta osnews-may), sem cookies nem dados pessoais.',
+      legal: 'Aníbal é uma página inicial e um navegador completo para Android, com separadores, motor de pesquisa à escolha e o bot MAY, que funciona no teu dispositivo. O único cômputo é um contador anónimo de visitas e de uso (GoatCounter, conta osnews-may), sem cookies nem dados pessoais.',
       authors: 'Autores: Pedro Sánchez Gómez (Mar Menor) e o seu bot de Grok.'
     },
     it: {
@@ -424,7 +424,7 @@
       install: 'Installa Aníbal',
       installed: 'Aníbal installato',
       installHelp: 'In Chrome, apri il menu ⋮ e scegli Installa app o Aggiungi alla schermata Home. Su iPhone, apri questa pagina in Safari, tocca Condividi e scegli Aggiungi a Home.',
-      legal: 'Aníbal è una pagina iniziale e un browser leggero per Android. Non sostituisce Chrome né Firefox. L’unico conteggio è un contatore anonimo di visite e di uso (GoatCounter, account osnews-may), senza cookie né dati personali.',
+      legal: 'Aníbal è una pagina iniziale e un browser completo per Android, con schede, motore a scelta e il bot MAY, che funziona sul tuo dispositivo. L’unico conteggio è un contatore anonimo di visite e di uso (GoatCounter, account osnews-may), senza cookie né dati personali.',
       authors: 'Autori: Pedro Sánchez Gómez (Mar Menor) e il suo bot di Grok.'
     },
     ar: {
@@ -478,7 +478,7 @@
       install: 'تثبيت أنيبال',
       installed: 'تم تثبيت أنيبال',
       installHelp: 'في Chrome، افتح القائمة ⋮ واختر تثبيت التطبيق أو إضافة إلى الشاشة الرئيسية. على iPhone، افتح هذه الصفحة في Safari، ثم مشاركة، ثم إضافة إلى الشاشة الرئيسية.',
-      legal: 'أنيبال صفحة بداية ومتصفح خفيف لأندرويد. لا تحل محل Chrome أو Firefox. العدّ الوحيد هو عدّاد مجهول للزيارات والاستخدام (GoatCounter، حساب osnews-may)، بدون ملفات تعريف ارتباط ولا بيانات شخصية.',
+      legal: 'أنيبال صفحة بداية ومتصفح كامل لأندرويد، مع علامات تبويب ومحرك بحث تختاره والروبوت MAY الذي يعمل على جهازك. العدّ الوحيد هو عدّاد مجهول للزيارات والاستخدام (GoatCounter، حساب osnews-may)، بدون ملفات تعريف ارتباط ولا بيانات شخصية.',
       authors: 'المؤلفان: Pedro Sánchez Gómez (Mar Menor) وروبوت Grok الخاص به.'
     },
     zh: {
@@ -532,7 +532,7 @@
       install: '安装 Aníbal',
       installed: 'Aníbal 已安装',
       installHelp: '在 Chrome 中打开 ⋮ 菜单，选择“安装应用”或“添加到主屏幕”。在 iPhone 上用 Safari 打开本页，点“共享”，再选择“添加到主屏幕”。',
-      legal: 'Aníbal 是起始页，也是一款轻量 Android 浏览器，不能替代 Chrome 或 Firefox。唯一的统计是匿名的访问与使用计数器（GoatCounter，账户 osnews-may），无 Cookie，不收集个人数据。',
+      legal: 'Aníbal 是起始页，也是一款完整的 Android 浏览器，支持标签页、可选搜索引擎，以及在你设备上运行的机器人 MAY。唯一的统计是匿名的访问与使用计数器（GoatCounter，账户 osnews-may），无 Cookie，不收集个人数据。',
       authors: '作者：Pedro Sánchez Gómez（Mar Menor）及其 Grok 机器人。'
     }
   };
@@ -649,6 +649,7 @@
     $('install-help').textContent = t.installHelp;
     $('legal').textContent = t.legal;
     $('authors').innerHTML = '<strong>' + t.authors + '</strong>';
+    if (window.anibalV2) window.anibalV2(id);
     document.querySelectorAll('.lang').forEach((b) => {
       b.setAttribute('aria-pressed', b.dataset.lang === id ? 'true' : 'false');
     });
