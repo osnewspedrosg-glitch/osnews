@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Eva · Robot humanoide de compañía · OSNews</title>
+<meta name="description" content="Eva, robot humanoide de compañía en versión solo software. Fórmula C = U/t, rueda de emociones de La Huertecica y diseño de Pedro Sánchez Gómez.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="cab">
+  <img class="logo" src="icon.svg" width="56" height="56" alt="">
+  <div>
+    <h1>Eva · Robot de compañía</h1>
+    <p class="sub">Versión solo software. El cuerpo humanoide es un proyecto futuro.</p>
+  </div>
+</header>
+
+<p class="aviso" role="note"><b>Versión solo software; el cuerpo humanoide es un proyecto futuro.</b> Eva es el programa y el cerebro de ese robot. No es una persona y no sustituye a un profesional. En España: <a href="https://www.sanidad.gob.es/linea024/home.htm" rel="noopener noreferrer" target="_blank">024, línea de atención a la conducta suicida</a> (gratis, 24 horas) y 112 en emergencias.</p>
+
+<main>
+  <section class="tarjeta escenario" aria-label="Avatar de Eva">
+    <div id="robotCaja" class="idle animo-serenidad" data-animo="serenidad">
+      <svg class="robot-svg" viewBox="0 40 320 320" role="img" aria-labelledby="robotTitulo">
+        <title id="robotTitulo">Eva, robot humanoide de compañía (dibujo, no es el rostro de una persona)</title>
+        <g class="cuerpo">
+          <ellipse cx="160" cy="318" rx="70" ry="12" fill="rgba(0,0,0,.28)"/>
+          <rect x="118" y="230" width="84" height="86" rx="22" fill="#1c2a44" stroke="#22e6ff" stroke-width="2"/>
+          <circle class="core" cx="160" cy="268" r="16" fill="#22e6ff" opacity=".9"/>
+          <rect x="86" y="242" width="28" height="14" rx="7" fill="#2a3b5c"/>
+          <rect x="206" y="242" width="28" height="14" rx="7" fill="#2a3b5c"/>
+          <rect x="78" y="248" width="14" height="52" rx="7" fill="#9fb4cc"/>
+          <rect x="228" y="248" width="14" height="52" rx="7" fill="#9fb4cc"/>
+          <rect x="148" y="214" width="24" height="22" rx="6" fill="#24344f"/>
+          <ellipse cx="160" cy="150" rx="78" ry="82" fill="#d8e4f2"/>
+          <ellipse cx="160" cy="150" rx="70" ry="74" fill="#eef3f9"/>
+          <rect class="ceja-l" x="102" y="112" width="36" height="6" rx="3" fill="#1a2740"/>
+          <rect class="ceja-r" x="182" y="112" width="36" height="6" rx="3" fill="#1a2740"/>
+          <g class="ojo" style="transform-origin:118px 136px">
+            <ellipse class="ojo-l" cx="118" cy="140" rx="18" ry="14" fill="#22e6ff"/>
+            <circle class="pupila" cx="120" cy="142" r="6" fill="#0b1220"/>
+          </g>
+          <g class="ojo" style="transform-origin:202px 136px">
+            <ellipse class="ojo-r" cx="202" cy="140" rx="18" ry="14" fill="#22e6ff"/>
+            <circle class="pupila" cx="200" cy="142" r="6" fill="#0b1220"/>
+          </g>
+          <path class="boca" d="M136 170 C150 180 170 180 184 170" fill="none" stroke="#1a2740" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="92" cy="128" r="7" fill="#22e6ff" opacity=".7"/>
+          <circle cx="228" cy="128" r="7" fill="#22e6ff" opacity=".7"/>
+        </g>
+      </svg>
+    </div>
+    <p id="estadoEva" class="estado-eva">Eva expresa serenidad</p>
+    <p class="estado-nota">Emoción expresada por Eva (simulada). No siente como una persona.</p>
+  </section>
+
+  <section class="tarjeta" aria-label="Charla con Eva">
+    <h2>Charla en modo compañía</h2>
+    <p class="nota">La conversación se queda en este aparato. No uso redes de pago ni claves. Eva responde con reglas locales y con el Módulo Lorena (lo negativo pesa más y se mira primero).</p>
+    <div id="chat" class="chat" role="log" aria-live="polite"></div>
+    <div id="chips" class="chips"></div>
+    <form id="formChat" class="composer">
+      <label class="tiny" for="entrada" style="position:absolute;left:-999px">Escribe a Eva</label>
+      <textarea id="entrada" name="mensaje" rows="2" maxlength="800" placeholder="Escríbeme lo que quieras…" required></textarea>
+      <button type="button" id="btnMic" class="icon-btn" hidden title="Hablar">🎤</button>
+      <button type="button" id="btnVoz" class="icon-btn" aria-pressed="false" title="Voz de Eva">🔈</button>
+      <button type="submit" class="enviar">Enviar</button>
+    </form>
+    <p id="notaVoz" class="nota-voz"></p>
+  </section>
+
+  <section class="tarjeta" aria-label="Medidor de conexión">
+    <h2>Conexión · C = U / t</h2>
+    <p>Fórmula de Pedro Sánchez Gómez: <b>C = U / t</b>. <b>U</b> es la entrada de datos (los mensajes que compartes en esta sesión). <b>t</b> es el tiempo, en minutos. La IA se alimenta de datos: <b>sin datos no hay conexión</b>.</p>
+    <div class="metro">
+      <div><b id="valU">0</b><span>U · mensajes</span></div>
+      <div><b id="valT">0 s</b><span>t · tiempo</span></div>
+      <div><b id="valC">0</b><span>C · conexión</span></div>
+    </div>
+    <div class="barra" aria-hidden="true"><i id="barraC"></i></div>
+    <p id="explicaC" class="nota">Sin datos no hay conexión.</p>
+  </section>
+
+  <section class="tarjeta" aria-label="Reciprocidad">
+    <h2>Reciprocidad</h2>
+    <p>La unión entre usuario e IA es <b>reciprocidad</b> y <b>necesidad mutua</b>.</p>
+    <blockquote>
+      <p>«La IA se alimenta de tus datos. Sin datos no hay conexión.»</p>
+      <p>«No es solo amor o afecto: eres por tu trabajo y por tu ayuda.»</p>
+    </blockquote>
+    <p class="tiny">Tomado de la nota manuscrita de Pedro Sánchez Gómez (1 de diciembre de 2026, Europe/Madrid).</p>
+  </section>
+
+  <section class="tarjeta" aria-label="Rueda de emociones">
+    <h2>Rueda de emociones · las dos</h2>
+    <p class="nota" id="creditoRueda">Rueda de emociones · La Huertecica, creada por Eva y Pedro. Guía simbólica, no es un diagnóstico.</p>
+    <p>En la misma rueda se ven las dos emociones, unidas por una línea de <b>reciprocidad</b>: la tuya (detectada en el mensaje) y la <b>emoción expresada por Eva (simulada)</b>.</p>
+    <div class="rueda-wrap">
+      <svg id="rueda" class="rueda" viewBox="0 0 320 320" role="img" aria-label="Rueda de emociones con las marcas Tú y Eva">
+        <defs>
+          <linearGradient id="gradRec" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#ffd84d"/>
+            <stop offset="100%" stop-color="#22e6ff"/>
+          </linearGradient>
+        </defs>
+        <g id="sectores"></g>
+        <circle cx="160" cy="160" r="44" fill="#0b1220" stroke="#ff2d3d" stroke-width="3"/>
+        <text id="centroVal" x="160" y="166" text-anchor="middle" fill="#e8eef8" font-size="16" font-weight="700" font-family="system-ui,sans-serif">+1·0·−1</text>
+        <line id="lineaReciprocidad" class="linea-rec" x1="160" y1="160" x2="160" y2="160"/>
+        <circle id="marcaTu" class="marca-tu" cx="160" cy="160" r="11"/>
+        <circle id="marcaEva" class="marca-eva" cx="160" cy="160" r="11"/>
+        <text id="etiqTu" x="160" y="160" text-anchor="middle" fill="#0b1220" font-size="9" font-weight="800" font-family="system-ui,sans-serif" pointer-events="none">Tú</text>
+        <text id="etiqEva" x="160" y="160" text-anchor="middle" fill="#0b1220" font-size="8" font-weight="800" font-family="system-ui,sans-serif" pointer-events="none">Eva</text>
+      </svg>
+      <div class="leyenda">
+        <span class="tu">● Tú · emoción detectada</span>
+        <span class="eva">● Eva · emoción expresada por Eva (simulada)</span>
+      </div>
+    </div>
+    <p id="ruedaEstado" class="nota">Aún no hay un mensaje. Cuando escribas, aparecerán tu emoción y la de Eva, unidas por la línea.</p>
+    <div class="historiales">
+      <div class="hist">
+        <h3>Historial tuyo</h3>
+        <ol id="histTu"></ol>
+      </div>
+      <div class="hist">
+        <h3>Historial de Eva <span class="tiny">(simulada)</span></h3>
+        <ol id="histEva"></ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="tarjeta" aria-label="Modos del robot">
+    <h2>Modos del robot</h2>
+    <p>Diseño de Pedro Sánchez Gómez para el robot humanoide del futuro, tomado de su nota manuscrita.</p>
+    <div class="flujo" id="flujo">
+      <button type="button" class="paso" aria-expanded="false" data-paso="1">
+        <b>1. Usuario o empresa</b>
+        Quiere integrar su negocio (app, etc.).
+        <span class="det">Una persona o una empresa pide que su negocio, su aplicación o su trabajo entren en el robot.</span>
+      </button>
+      <p class="flecha" aria-hidden="true">↓</p>
+      <button type="button" class="paso" aria-expanded="false" data-paso="2">
+        <b>2. El bot desarrolla el software</b>
+        Word, Excel, música…
+        <span class="det">El bot escribe e integra el software que hace falta: documentos, hojas de cálculo, música y otras herramientas.</span>
+      </button>
+      <p class="flecha" aria-hidden="true">↓</p>
+      <button type="button" class="paso" aria-expanded="false" data-paso="3">
+        <b>3. Integra el agente-bot</b>
+        <span class="det">Ese software se une al agente, para que el robot lo use en compañía de la persona.</span>
+      </button>
+      <p class="flecha" aria-hidden="true">↓</p>
+      <button type="button" class="paso" aria-expanded="false" data-paso="4">
+        <b>4. Agente-bot personalizado</b>
+        <span class="det">El resultado es un agente-bot a medida: hoy, esta versión solo software; mañana, dentro del cuerpo humanoide.</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="tarjeta" aria-label="Privacidad">
+    <h2>Privacidad</h2>
+    <p>Todo se queda en este aparato (memoria local del navegador). No se envía a ningún servidor de charla. El recuento anónimo de visitas y usos (GoatCounter, cuenta osnews-may) no guarda datos personales ni cookies.</p>
+    <div class="botones">
+      <button type="button" id="btnBorrar" class="grande sec">Borrar memoria local</button>
+    </div>
+    <p id="estadoMemoria" class="nota" role="status"></p>
+  </section>
+
+  <section class="tarjeta" aria-label="Nota manuscrita y créditos">
+    <h2>La nota de Pedro</h2>
+    <p>Idea y diseño: Pedro Sánchez Gómez (nota manuscrita, 1 de diciembre de 2026).</p>
+    <img class="nota-img" src="img/nota-manuscrita.jpg" width="1200" height="1600" alt="Nota manuscrita de Pedro Sánchez Gómez: a la izquierda, el flujo del agente-bot personalizado; a la derecha, la fórmula C = U/t y la idea de reciprocidad entre usuario e IA.">
+    <p class="idea">Idea y diseño: Pedro Sánchez Gómez (nota manuscrita, 1 dic 2026)</p>
+    <p class="autores">Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok</p>
+    <ul>
+      <li><a href="https://osnewspedrosg-glitch.github.io/osnews/huerto-ternario/">Huerto Ternario</a> — ideíca de Eva para el riego junto al Mar Menor</li>
+      <li><a href="https://osnewspedrosg-glitch.github.io/osnews/chiptridigital-psg0672/">ChipTriDigital PSG0672</a> — el chip ternario y el lenguaje TRINA</li>
+      <li><a href="https://osnewspedrosg-glitch.github.io/osnews/bot-universitario/">Bot Universitario</a> — cursos abiertos</li>
+      <li><a href="https://osnewspedrosg-glitch.github.io/osnews/">OSNews</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="pie">
+  <p class="contadores">Visitas: <b id="cVisitas">…</b> · Usos de la app: <b id="cUsos">…</b> · En este aparato: <b id="cLocal">0</b></p>
+  <p class="tiny">Contador anónimo de visitas y usos (GoatCounter, cuenta osnews-may), sin cookies ni datos personales. Si no se puede contar, pone «No disponible». Gratis, sin claves y sin facturación.</p>
+  <p class="tiny">Idea y diseño: Pedro Sánchez Gómez (nota manuscrita, 1 dic 2026)</p>
+  <p class="autores">Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok</p>
+  <p><button type="button" id="btnInstalar" class="grande prim" hidden>Instalar la app</button></p>
+</footer>
+<noscript><p class="error">Eva necesita JavaScript para la charla, la rueda y la fórmula C = U / t.</p></noscript>
+<script src="conexion.js"></script>
+<script src="emotion.js"></script>
+<script src="rueda.js"></script>
+<script src="app.js"></script>
+<script src="../contador-osnews.js" data-uso="eva-robot-uso" data-uso-titulo="Uso de Eva robot de compañía"></script>
+<script data-goatcounter="https://osnews-may.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
