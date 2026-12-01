@@ -435,6 +435,12 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
     china: [
+      { id: "y1mhah7jTIA", title: "EU quotas on hybrid cars come into force following China trade deal", channel: "euronews", date: "2026-12-01" },
+      { id: "t7P3QW1GAQM", title: "Reaction to EU limit on Chinese hybrid cars: \"We don't blame China\"", channel: "euronews", date: "2026-12-01" },
+      { id: "kr9tyNqAmAo", title: "Why this Xi-Kim meeting is both ordinary and extraordinary | DW News", channel: "DW News", date: "2026-12-01" },
+      { id: "hNyy36cJEgg", title: "Kim Jong Un arrives in China for state visit | DW News", channel: "DW News", date: "2026-12-01" },
+      { id: "UGHKL4WhW1Y", title: "Kim Jong Un arrives in Beijing", channel: "euronews", date: "2026-12-01" },
+      { id: "ALxDijGrTG8", title: "Video shows Kim Jong Un's armoured train arriving in Beijing ahead of Xi talks", channel: "euronews", date: "2026-12-01" },
       { id: "6mfEoGZGr9Y", title: "Pakistan's first astronaut returns from Chinese space station | DW News", channel: "DW News", date: "2026-12-01" },
       { id: "IdIQ1kxJmcw", title: "North Korean leader Kim Jong-un to head to China on state visit", channel: "euronews", date: "2026-11-30" },
       { id: "rF1OVMP9584", title: "What Taiwan's local election results mean for China ties | DW News", channel: "DW News", date: "2026-11-28" },
