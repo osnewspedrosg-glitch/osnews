@@ -1,0 +1,125 @@
+:root{
+  --fondo:#0c2a28;
+  --tarj:#143835;
+  --borde:#1f5a54;
+  --texto:#eef6f4;
+  --suave:#a9c4be;
+  --mas:#ff8a65;
+  --cero:#b0bec5;
+  --menos:#64b5f6;
+  --prim:#26a69a;
+  --prim-osc:#1c7d74;
+  --aviso:#3a2e14;
+  --aviso-borde:#c9a227;
+  --err:#ef5350;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--fondo);
+  color:var(--texto);
+  font:18px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  padding:0 0 env(safe-area-inset-bottom);
+}
+.cab{display:flex;gap:12px;align-items:center;padding:14px 16px 6px;max-width:720px;margin:0 auto}
+.logo{width:56px;height:56px;flex:none}
+h1{font-size:1.4rem;margin:0;letter-spacing:.2px}
+.sub{margin:2px 0 0;color:var(--suave);font-size:.95rem}
+h2{font-size:1.15rem;margin:0 0 10px}
+main,.aviso,.pie{max-width:720px;margin-left:auto;margin-right:auto}
+.aviso{
+  margin:8px 12px 4px;
+  background:var(--aviso);
+  border:1px solid var(--aviso-borde);
+  color:#ffe9b0;
+  border-radius:14px;
+  padding:12px 14px;
+  font-size:.95rem;
+}
+.tarjeta{
+  background:var(--tarj);
+  border:1px solid var(--borde);
+  border-radius:16px;
+  padding:16px;
+  margin:10px 12px;
+}
+.etiqueta{margin:0 0 8px;color:var(--suave);font-weight:700;letter-spacing:.04em;text-transform:uppercase;font-size:.8rem}
+.caja-trit{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:4px;
+  min-height:160px;
+  border-radius:20px;
+  background:#071c1b;
+  border:2px solid var(--borde);
+  padding:16px;
+}
+.caja-trit.trit-mas{border-color:var(--mas);box-shadow:0 0 0 3px rgba(255,138,101,.25)}
+.caja-trit.trit-0{border-color:var(--cero);box-shadow:0 0 0 3px rgba(176,190,197,.18)}
+.caja-trit.trit-menos{border-color:var(--menos);box-shadow:0 0 0 3px rgba(100,181,246,.25)}
+.trit-grande{font-size:4.2rem;font-weight:800;line-height:1;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.trit-mas .trit-grande{color:var(--mas)}
+.trit-0 .trit-grande{color:var(--cero)}
+.trit-menos .trit-grande{color:var(--menos)}
+.accion-grande{font-size:1.45rem;font-weight:800}
+.motivo{margin:12px 0 0;color:var(--texto)}
+.campo{display:block;margin:10px 0}
+input[type=range]{width:100%;height:44px;accent-color:var(--prim)}
+input[type=number],select{
+  width:100%;
+  font:inherit;
+  color:var(--texto);
+  background:#071c1b;
+  border:1px solid var(--borde);
+  border-radius:12px;
+  padding:12px;
+  margin-top:4px;
+  min-height:52px;
+}
+button{font:inherit;cursor:pointer;touch-action:manipulation}
+.botones{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin-top:14px}
+.grande{min-height:60px;font-size:1.05rem;font-weight:700;border-radius:14px;border:0;background:#1b5c56;color:#fff}
+.grande.prim{background:var(--prim)}
+.grande.sec{background:#37474f}
+.grande:active{transform:scale(.98)}
+.nota,.tiny{color:var(--suave);font-size:.9rem}
+.tiny{font-size:.8rem}
+.historial{
+  font:1.35rem/1.5 ui-monospace,Menlo,Consolas,monospace;
+  background:#071c1b;
+  border-radius:12px;
+  padding:14px;
+  word-break:break-word;
+  min-height:3.2em;
+  letter-spacing:.04em;
+}
+.consola{
+  white-space:pre;
+  overflow-x:auto;
+  word-break:normal;
+  font:14px/1.45 ui-monospace,Menlo,Consolas,monospace;
+  background:#071c1b;
+  padding:12px;
+  border-radius:12px;
+  margin:0;
+  -webkit-overflow-scrolling:touch;
+}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;background:#071c1b;padding:1px 5px;border-radius:6px}
+a{color:#80cbc4}
+a:visited{color:#a7c7c3}
+.enlaces{padding-left:1.2em}
+.enlaces li{margin:6px 0}
+.idea,.autores{font-weight:700}
+.pie{padding:10px 16px 32px;text-align:center}
+.contadores{font-size:1rem}
+.error{color:#fff;background:#7f1d1d;border-radius:10px;padding:10px;margin:12px}
+@media (max-width:720px){
+  body{font-size:17px}
+  h1{font-size:1.25rem}
+  .trit-grande{font-size:3.6rem}
+  .tarjeta,.aviso{margin-left:8px;margin-right:8px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

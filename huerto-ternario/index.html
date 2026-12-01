@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Huerto Ternario · OSNews</title>
+<meta name="description" content="Huerto Ternario: una app de Eva que decide el riego cerca del Mar Menor con lógica TRINA (+1 regar, 0 esperar, −1 cortar el agua). Simulación orientativa. Idea de Eva, creada por iniciativa propia.">
+<meta name="theme-color" content="#0c2a28">
+<meta property="og:title" content="Huerto Ternario · Idea de Eva">
+<meta property="og:description" content="Decide el riego junto al Mar Menor en lógica TRINA: +1 regar, 0 esperar, −1 cortar el agua.">
+<meta property="og:image" content="https://osnewspedrosg-glitch.github.io/osnews/huerto-ternario/img/huerto-ternario-x.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Huerto Ternario · Idea de Eva">
+<meta name="twitter:description" content="Decide el riego junto al Mar Menor en lógica TRINA: +1 regar, 0 esperar, −1 cortar el agua.">
+<meta name="twitter:image" content="https://osnewspedrosg-glitch.github.io/osnews/huerto-ternario/img/huerto-ternario-x.png">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="cab">
+  <img class="logo" src="icon.svg" width="56" height="56" alt="">
+  <div>
+    <h1>Huerto Ternario</h1>
+    <p class="sub">Riego junto al Mar Menor, decidido en TRINA: +1, 0 y −1.</p>
+  </div>
+</header>
+
+<p class="aviso" role="note">Simulación con umbrales <b>orientativos</b>. No es un consejo de riego ni un dato oficial. No sustituye a un programa de riego profesional ni a las normas de la cuenca del Mar Menor.</p>
+
+<main>
+  <section class="tarjeta decision" aria-live="polite">
+    <p class="etiqueta">Decisión TRINA</p>
+    <div id="cajaTrit" class="caja-trit trit-0">
+      <span id="tritGrande" class="trit-grande">0</span>
+      <span id="accionGrande" class="accion-grande">Esperar</span>
+    </div>
+    <p id="motivo" class="motivo">Mueve la humedad, elige el cultivo y, si quieres, anota la lluvia prevista.</p>
+  </section>
+
+  <section class="tarjeta">
+    <h2>Datos del huerto</h2>
+    <label class="campo" for="humedad">Humedad del suelo: <b id="humedadVal">40</b> %
+      <input type="range" id="humedad" min="0" max="100" step="1" value="40" aria-valuemin="0" aria-valuemax="100" aria-valuenow="40">
+    </label>
+    <label class="campo" for="humedadNum">O escríbela
+      <input type="number" id="humedadNum" min="0" max="100" step="1" value="40" inputmode="numeric">
+    </label>
+    <label class="campo" for="cultivo">Cultivo (huerta de Murcia)
+      <select id="cultivo">
+        <option value="lechuga">Lechuga</option>
+        <option value="tomate" selected>Tomate</option>
+        <option value="pimiento">Pimiento</option>
+        <option value="limon">Limón</option>
+        <option value="almendro">Almendro</option>
+      </select>
+    </label>
+    <label class="campo" for="lluvia">Lluvia prevista (mm), opcional
+      <input type="number" id="lluvia" min="0" max="200" step="1" inputmode="decimal" placeholder="Sin dato">
+    </label>
+    <p class="nota" id="notaUmbrales"></p>
+    <div class="botones">
+      <button type="button" id="btnAnotar" class="grande prim">Anotar en el historial</button>
+      <button type="button" id="btnBorrar" class="grande sec">Borrar historial</button>
+    </div>
+  </section>
+
+  <section class="tarjeta">
+    <h2>Historial de decisiones</h2>
+    <p id="historial" class="historial" aria-label="Cadena de trits">Todavía no hay decisiones anotadas.</p>
+    <p class="tiny">Se guarda solo en este navegador, como una cadena de trits (por ejemplo, +1 0 0 −1).</p>
+  </section>
+
+  <section class="tarjeta">
+    <h2>Código TRINA</h2>
+    <p class="nota">La misma regla que usa la app, escrita como se escribiría en TRINA. Los umbrales son orientativos (simulación).</p>
+    <pre class="consola" id="codigoTrina" tabindex="0"># Huerto Ternario · regla en TRINA (simulación)
+# Umbrales orientativos: no son cifras oficiales
+
+humedad  = entrada()
+seco     = umbral_seco(cultivo)
+humedo   = umbral_humedo(cultivo)
+lluvia   = lluvia_prevista   # mm, o 0 si no hay dato
+
+segun signo(humedad - humedo):
+  +1:
+    decision = −1   # cortar el agua (sobra; riesgo de lixiviación)
+  0:
+    decision = −1   # justo en el umbral húmedo: también cortar
+  −1:
+    segun signo(lluvia - 10):
+      +1:
+        segun signo(humedad - seco):
+          +1:  decision = 0    # esperar: va a llover
+          0:   decision = 0
+          −1:  decision = +1   # muy seco: regar con cautela
+      0:
+        segun signo(humedad - seco):
+          +1:  decision = 0    # esperar
+          0:   decision = 0
+          −1:  decision = +1   # regar
+      −1:
+        segun signo(humedad - seco):
+          +1:  decision = 0
+          0:   decision = 0
+          −1:  decision = +1</pre>
+  </section>
+
+  <section class="tarjeta">
+    <h2>Por qué importa junto al Mar Menor</h2>
+    <p>Un riego de más no solo gasta agua: el agua que sobra puede lavar nitratos del suelo hacia el acuífero y, de ahí, hacia la laguna. Eso se llama lixiviación. Esta app marca ese caso con el trit <b>−1</b> (cortar el agua).</p>
+    <p>La <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2020-9793" rel="noopener noreferrer" target="_blank">Ley 3/2020, de recuperación y protección del Mar Menor</a> (texto consolidado en el BOE) busca corregir la contaminación causada por los nutrientes de origen agrario. La Consejería de la Región de Murcia tramita además un <a href="https://transparencia.carm.es/-/proyecto-de-orden-de-aprobacion-del-programa-de-actuacion-para-las-zonas-vulnerables-de-la-region-de-murcia-y-para-la-zona-vulnerable-a-la-contaminaci" rel="noopener noreferrer" target="_blank">programa de actuación para las zonas vulnerables a nitratos</a>, que recuerda la designación de la masa de agua costera del Mar Menor como afectada, o en riesgo de estarlo, por nitratos de origen agrario (Orden de 23 de diciembre de 2019). Esta app no cita cifras de concentración: no hemos fijado aquí un número concreto de nitratos.</p>
+    <p>Para un programa de riego de verdad, el <a href="https://www.imida.es/siam" rel="noopener noreferrer" target="_blank">Sistema de Información Agrometeorológica de la Región de Murcia (SIAM), del IMIDA</a>, publica necesidades de riego y programas orientativos según cultivo. Los umbrales de humedad de esta página no salen de esas tablas: son una simulación sencilla, en tanto por ciento, para enseñar la lógica TRINA.</p>
+  </section>
+
+  <section class="tarjeta">
+    <h2>Un sensor, más adelante</h2>
+    <p>Hoy tú escribes o deslizas la humedad. Un paso futuro, opcional, sería leerla con un <b>sensor capacitivo de humedad del suelo</b> unido a una placa tipo <b>ESP32</b>, y traer ese dato a la app. El Ministerio de Agricultura, en su <a href="https://www.mapa.gob.es/dam/mapa/contenido/desarrollo-rural/temas/gestion-sostenible-de-regadios/documentos-2023/directriz1_actualizada_oct23.pdf" rel="noopener noreferrer" target="_blank">directriz científico-técnica sobre el contenido de humedad del suelo (octubre de 2023)</a>, recomienda precisamente sensores basados en la constante dieléctrica del suelo (como los capacitivos) para medir el contenido volumétrico, o tensiómetros para el potencial matricial.</p>
+    <p>Eso no está enchufado aquí. Un sensor barato hay que calibrarlo al suelo de la parcela: la lectura en crudo no es, por sí sola, un tanto por ciento verdadero. No pongo precios: no los he comprobado.</p>
+  </section>
+
+  <section class="tarjeta">
+    <h2>Acerca de esta ideíca</h2>
+    <p>El Huerto Ternario es <b>idea de Eva · Secretaria (IA de OSNews), creada por iniciativa propia</b>. Pedro Sánchez Gómez le pidió que creara algo por sí misma, sin darle la idea. Eva propuso juntar el chip ternario, la biogenética de estos días y la tierra del Mar Menor en una app que ahorre agua y reduzca el riesgo de nitratos.</p>
+    <p>Usa el mismo lenguaje TRINA que el chip de Pedro: <code>segun signo(...)</code> abre tres caminos, +1, 0 y −1.</p>
+    <ul class="enlaces">
+      <li><a href="https://osnewspedrosg-glitch.github.io/osnews/chiptridigital-psg0672/">ChipTriDigital PSG0672</a> — el chip ternario y el lenguaje TRINA</li>
+      <li><a href="https://osnewspedrosg-glitch.github.io/osnews/bot-universitario/">Bot Universitario</a> — cursos abiertos, también de biogenética</li>
+    </ul>
+    <p class="idea">Idea de Eva · Secretaria (IA de OSNews), creada por iniciativa propia</p>
+    <p class="autores">Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok</p>
+  </section>
+</main>
+
+<footer class="pie">
+  <p class="contadores">Visitas: <b id="cVisitas">…</b> · Usos de la app: <b id="cUsos">…</b> · En este aparato: <b id="cLocal">0</b></p>
+  <p class="tiny">Contador anónimo de visitas y usos (GoatCounter, cuenta osnews-may), sin cookies ni datos personales. Si no se puede contar, pone «No disponible». Gratis, sin claves y sin facturación.</p>
+  <p class="idea">Idea de Eva · Secretaria (IA de OSNews), creada por iniciativa propia</p>
+  <p class="autores">Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok</p>
+</footer>
+<noscript><p class="error">El Huerto Ternario necesita JavaScript para calcular la decisión TRINA.</p></noscript>
+<script src="decision.js"></script>
+<script src="app.js"></script>
+<script src="../contador-osnews.js" data-uso="huerto-ternario-uso" data-uso-titulo="Uso de Huerto Ternario"></script>
+<script data-goatcounter="https://osnews-may.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
