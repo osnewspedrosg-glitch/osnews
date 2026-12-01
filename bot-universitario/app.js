@@ -90,6 +90,8 @@
     pintarChips(id);
     pintarDestacados(id);
     $("#errorBox").hidden = true;
+    var avisoBio = $("#avisoBio");
+    if (avisoBio) avisoBio.hidden = id !== "biogenetica";
   }
 
   function pintarDestacados(id) {
@@ -179,6 +181,10 @@
     var plano = [];
     caja.appendChild(el("p", { "class": "nota" }, "Pregunta (" + nombreProf(profesion) + "): «" + pregunta + "»"));
     plano.push("Pregunta (" + nombreProf(profesion) + "): " + pregunta);
+    if (profesion === "biogenetica") {
+      caja.appendChild(el("p", { "class": "aviso salud" }, "Aviso: esta respuesta es solo informativa y educativa. No es un consejo médico ni un diagnóstico, y no sustituye la consulta con un profesional sanitario."));
+      plano.push("Aviso: esta respuesta es solo informativa y educativa. No es un consejo médico ni un diagnóstico, y no sustituye la consulta con un profesional sanitario.");
+    }
 
     if (r.ok) {
       r.resultados.forEach(function (item) {
@@ -245,7 +251,7 @@
   var q = params.get("q") || params.get("pregunta");
   if (p) {
     var ids = B.PROFESIONES.map(function (x) { return x.id; });
-    var map = { programacion: "programacion", programación: "programacion", electronica: "electronica", electrónica: "electronica", diseno: "diseno", diseño: "diseno", ia: "ia", "inteligencia-artificial": "ia" };
+    var map = { programacion: "programacion", programación: "programacion", electronica: "electronica", electrónica: "electronica", diseno: "diseno", diseño: "diseno", ia: "ia", "inteligencia-artificial": "ia", biogenetica: "biogenetica", biogenética: "biogenetica", biotecnologia: "biogenetica", biotecnología: "biogenetica", genetica: "biogenetica", genética: "biogenetica" };
     var id = map[B.normalizar(p)] || (ids.indexOf(p) >= 0 ? p : null);
     if (id) elegir(id);
   }
