@@ -60,6 +60,8 @@
       appS: 'MAY y las apps para Android',
       apk: 'Descargar app Android',
       apkS: 'Navegador Aníbal para Android (APK)',
+      web: 'Aníbal web · navegador con MAY',
+      webS: 'Busca en toda la web y habla con MAY en tu navegador, sin instalar nada',
       install: 'Instalar Aníbal',
       installed: 'Aníbal instalado',
       installHelp: 'En Chrome, abre el menú ⋮ y elige Instalar aplicación o Añadir a la pantalla de inicio. En iPhone, abre esta página en Safari, pulsa Compartir y elige Añadir a pantalla de inicio.',
@@ -159,6 +161,8 @@
       appS: 'MAY and the Android apps',
       apk: 'Download Android app',
       apkS: 'Aníbal browser for Android (APK)',
+      web: 'Aníbal web · browser with MAY',
+      webS: 'Search the whole web and talk to MAY in your browser, nothing to install',
       install: 'Install Aníbal',
       installed: 'Aníbal installed',
       installHelp: 'In Chrome, open the ⋮ menu and choose Install app or Add to Home screen. On iPhone, open this page in Safari, tap Share, then Add to Home Screen.',
@@ -259,6 +263,8 @@
       appS: 'MAY et les applications Android',
       apk: 'Télécharger l’app Android',
       apkS: 'Navigateur Aníbal pour Android (APK)',
+      web: 'Aníbal web · navigateur avec MAY',
+      webS: 'Cherchez sur tout le web et parlez à MAY dans votre navigateur, sans installation',
       install: 'Installer Aníbal',
       installed: 'Aníbal installé',
       installHelp: 'Dans Chrome, ouvrez le menu ⋮ et choisissez Installer l’application ou Ajouter à l’écran d’accueil. Sur iPhone, ouvrez cette page dans Safari, touchez Partager, puis Ajouter à l’écran d’accueil.',
@@ -313,6 +319,8 @@
       appS: 'MAY und die Android-Apps',
       apk: 'Android-App herunterladen',
       apkS: 'Aníbal-Browser für Android (APK)',
+      web: 'Aníbal web · Browser mit MAY',
+      webS: 'Durchsuche das Web und sprich mit MAY im Browser, ohne Installation',
       install: 'Aníbal installieren',
       installed: 'Aníbal installiert',
       installHelp: 'Öffne in Chrome das Menü ⋮ und wähle App installieren oder Zum Startbildschirm hinzufügen. Auf dem iPhone öffne diese Seite in Safari, tippe auf Teilen und dann auf Zum Home-Bildschirm.',
@@ -367,6 +375,8 @@
       appS: 'MAY e as aplicações para Android',
       apk: 'Descarregar a app Android',
       apkS: 'Navegador Aníbal para Android (APK)',
+      web: 'Aníbal web · navegador com a MAY',
+      webS: 'Pesquisa em toda a web e fala com a MAY no teu navegador, sem instalar nada',
       install: 'Instalar Aníbal',
       installed: 'Aníbal instalado',
       installHelp: 'No Chrome, abra o menu ⋮ e escolha Instalar aplicação ou Adicionar ao ecrã principal. No iPhone, abra esta página no Safari, toque em Partilhar e escolha Adicionar ao ecrã principal.',
@@ -421,6 +431,8 @@
       appS: 'MAY e le app per Android',
       apk: 'Scarica l’app Android',
       apkS: 'Browser Aníbal per Android (APK)',
+      web: 'Aníbal web · browser con MAY',
+      webS: 'Cerca in tutto il web e parla con MAY nel browser, senza installare nulla',
       install: 'Installa Aníbal',
       installed: 'Aníbal installato',
       installHelp: 'In Chrome, apri il menu ⋮ e scegli Installa app o Aggiungi alla schermata Home. Su iPhone, apri questa pagina in Safari, tocca Condividi e scegli Aggiungi a Home.',
@@ -475,6 +487,8 @@
       appS: 'MAY وتطبيقات أندرويد',
       apk: 'تنزيل تطبيق أندرويد',
       apkS: 'متصفح أنيبال لأندرويد (APK)',
+      web: 'أنيبال ويب · متصفح مع MAY',
+      webS: 'ابحث في الويب كله وتحدث مع MAY في متصفحك دون تثبيت',
       install: 'تثبيت أنيبال',
       installed: 'تم تثبيت أنيبال',
       installHelp: 'في Chrome، افتح القائمة ⋮ واختر تثبيت التطبيق أو إضافة إلى الشاشة الرئيسية. على iPhone، افتح هذه الصفحة في Safari، ثم مشاركة، ثم إضافة إلى الشاشة الرئيسية.',
@@ -529,6 +543,8 @@
       appS: 'MAY 与 Android 应用',
       apk: '下载 Android 应用',
       apkS: 'Aníbal Android 浏览器（APK）',
+      web: 'Aníbal 网页版 · 带 MAY 的浏览器',
+      webS: '在浏览器中搜索整个网络并与 MAY 对话，无需安装',
       install: '安装 Aníbal',
       installed: 'Aníbal 已安装',
       installHelp: '在 Chrome 中打开 ⋮ 菜单，选择“安装应用”或“添加到主屏幕”。在 iPhone 上用 Safari 打开本页，点“共享”，再选择“添加到主屏幕”。',
@@ -643,6 +659,8 @@
     $('t-app-s').textContent = t.appS;
     textNode($('t-apk'), t.apk);
     $('t-apk-s').textContent = t.apkS;
+    textNode($('t-web'), t.web);
+    $('t-web-s').textContent = t.webS;
     $('apk-link').textContent = t.apk;
     const inst = $('install');
     inst.textContent = installed ? t.installed : t.install;

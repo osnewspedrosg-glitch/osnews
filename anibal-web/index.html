@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220">
+  <title>Aníbal web · navegador OSNews con MAY</title>
+  <meta name="description" content="Aníbal web: el navegador de OSNews en una página. Busca en DuckDuckGo, Google, Bing, Brave, Wikipedia y noticias; habla con el bot MAY por texto o voz en 8 idiomas; agenda inteligente, ofertas sin afiliados, ¿es fiable?, Grok con tu cuenta. Gratis, sin servidores ni claves. Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok.">
+  <link rel="canonical" href="https://osnewspedrosg-glitch.github.io/osnews/anibal-web/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OSNews">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:url" content="https://osnewspedrosg-glitch.github.io/osnews/anibal-web/">
+  <meta property="og:title" content="Aníbal web · el navegador de OSNews con el bot MAY">
+  <meta property="og:description" content="Busca en toda la web, habla con MAY por texto o voz en 8 idiomas, guarda tu agenda y busca ofertas sin afiliados. Gratis, sin servidores ni claves: todo se queda en tu navegador.">
+  <meta property="og:image" content="https://osnewspedrosg-glitch.github.io/osnews/anibal-web/og-anibal-web.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Aníbal web, el navegador de OSNews con el bot MAY, con el ánfora de OSNews">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@Osnewsmaygrok">
+  <meta name="twitter:title" content="Aníbal web · el navegador de OSNews con el bot MAY">
+  <meta name="twitter:description" content="Busca en toda la web, habla con MAY por texto o voz en 8 idiomas, guarda tu agenda y busca ofertas sin afiliados. Gratis, sin servidores ni claves.">
+  <meta name="twitter:image" content="https://osnewspedrosg-glitch.github.io/osnews/anibal-web/og-anibal-web.png">
+  <meta name="twitter:image:alt" content="Aníbal web, el navegador de OSNews con el bot MAY">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="./" aria-label="Aníbal web"><img src="icon-192.png" alt="" width="44" height="44"><span><b>Aníbal</b> web <small>OSNews</small></span></a>
+      <div class="top-tools">
+        <select id="lang" aria-label="Idioma"></select>
+        <button type="button" id="acct-btn" class="pill" aria-haspopup="dialog">👤 <span id="acct-name">Invitado</span></button>
+      </div>
+    </header>
+    <p class="tagline" id="tagline"></p>
+
+    <form class="bar" id="bar" autocomplete="off">
+      <input id="q" type="search" enterkeyhint="go" inputmode="search" aria-label="Buscar">
+      <button type="button" id="q-mic" class="icon" aria-label="Voz">🎤</button>
+      <button type="submit" id="q-go" class="go">Ir</button>
+    </form>
+    <div class="engines" id="engines" role="group"></div>
+    <p class="note" id="honest"></p>
+
+    <section class="panel cards" id="cards" aria-labelledby="h-cards">
+      <h2 id="h-cards"></h2>
+      <div id="cards-body"></div>
+    </section>
+
+    <section class="panel may" id="may" aria-labelledby="h-may">
+      <div class="may-head">
+        <h2 id="h-may">MAY</h2>
+        <label class="switch"><input type="checkbox" id="may-voice"> <span id="may-voice-l"></span></label>
+      </div>
+      <div class="log" id="log" aria-live="polite"></div>
+      <div class="chips" id="chips"></div>
+      <form class="bar may-bar" id="may-form" autocomplete="off">
+        <input id="may-q" type="text" enterkeyhint="send" aria-label="MAY">
+        <button type="button" id="may-mic" class="icon" aria-label="Voz">🎤</button>
+        <button type="submit" id="may-send" class="go"></button>
+      </form>
+    </section>
+
+    <section class="panel tools" aria-labelledby="h-tools">
+      <h2 id="h-tools"></h2>
+
+      <details id="d-text" open>
+        <summary id="s-text"></summary>
+        <textarea id="text" rows="6"></textarea>
+        <input id="text-q" type="text">
+        <div class="row">
+          <button type="button" id="b-sum"></button>
+          <button type="button" id="b-ask"></button>
+          <button type="button" id="b-read"></button>
+          <button type="button" id="b-easy"></button>
+          <button type="button" id="b-grok-text"></button>
+        </div>
+        <div id="text-out" class="out"></div>
+      </details>
+
+      <details id="d-topic">
+        <summary id="s-topic"></summary>
+        <input id="topic" type="text">
+        <div class="row">
+          <button type="button" id="b-fact"></button>
+          <button type="button" id="b-compare"></button>
+          <button type="button" id="b-translate"></button>
+          <button type="button" id="b-share"></button>
+          <button type="button" id="b-grok"></button>
+        </div>
+        <div id="topic-out" class="out"></div>
+      </details>
+
+      <details id="d-agenda">
+        <summary id="s-agenda"></summary>
+        <div class="row">
+          <input id="ev-title" type="text">
+          <input id="ev-date" type="date" aria-label="Fecha">
+          <label class="switch"><input type="checkbox" id="ev-yearly" checked> <span id="ev-yearly-l"></span></label>
+          <button type="button" id="b-ev-add"></button>
+        </div>
+        <ul id="ev-list" class="list"></ul>
+      </details>
+
+      <details id="d-wishes">
+        <summary id="s-wishes"></summary>
+        <div class="row">
+          <input id="wish-q" type="text">
+          <input id="wish-b" type="number" min="0" step="1" inputmode="numeric" placeholder="€">
+          <button type="button" id="b-wish-add"></button>
+        </div>
+        <p class="note" id="wish-note"></p>
+        <ul id="wish-list" class="list"></ul>
+      </details>
+
+      <details id="d-guard">
+        <summary id="s-guard"></summary>
+        <p class="note" id="guard-explain"></p>
+        <p id="guard-status"></p>
+        <div class="row">
+          <input id="guard-budget" type="number" min="0" step="1" inputmode="numeric">
+          <button type="button" id="b-guard-save"></button>
+          <input id="guard-amount" type="number" min="0" step="1" inputmode="numeric">
+          <button type="button" id="b-guard-add"></button>
+          <button type="button" id="b-guard-reset"></button>
+        </div>
+        <label class="switch"><input type="checkbox" id="guard-on" checked> <span id="guard-on-l"></span></label>
+      </details>
+
+      <details id="d-focus">
+        <summary id="s-focus"></summary>
+        <p class="note" id="focus-explain"></p>
+        <div class="row">
+          <input id="focus-sites" type="text">
+          <input id="focus-min" type="number" min="1" max="1440" value="30" inputmode="numeric">
+          <button type="button" id="b-focus-start"></button>
+          <button type="button" id="b-focus-stop"></button>
+        </div>
+        <p id="focus-status"></p>
+      </details>
+
+      <details id="d-recent">
+        <summary id="s-recent"></summary>
+        <ul id="recent" class="list"></ul>
+        <button type="button" id="b-recent-clear"></button>
+      </details>
+
+      <details id="d-grok-link">
+        <summary id="s-grok-link"></summary>
+        <p class="note" id="grok-link-note"></p>
+        <div class="row"><input id="grok-link" type="text" readonly><button type="button" id="b-grok-link"></button></div>
+      </details>
+
+      <details id="d-help">
+        <summary id="s-help"></summary>
+        <p id="help-text"></p>
+        <div class="row"><a class="btn" href="tel:024" id="a-024"></a><a class="btn" href="tel:112" id="a-112"></a></div>
+      </details>
+    </section>
+
+    <section class="panel" aria-labelledby="h-osnews">
+      <h2 id="h-osnews"></h2>
+      <div class="tiles" id="tiles"></div>
+    </section>
+
+    <footer>
+      <p id="privacy" class="note"></p>
+      <p><a id="apk" href="https://github.com/osnewspedrosg-glitch/osnews/releases/download/anibal-v1.3/Anibal-OSNews-v1.3.apk" download="Anibal-OSNews-v1.3.apk"></a> · <a id="back-anibal" href="../anibal/"></a></p>
+      <p id="credit"><strong>Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok.</strong></p>
+    </footer>
+  </div>
+
+  <dialog id="dlg">
+    <form method="dialog" id="dlg-form">
+      <h3 id="dlg-title"></h3>
+      <div id="dlg-body"></div>
+      <div class="row" id="dlg-actions"></div>
+    </form>
+  </dialog>
+
+  <div class="easy" id="easy" hidden>
+    <div class="easy-bar"><button type="button" id="easy-read"></button><button type="button" id="easy-close">✕</button></div>
+    <div id="easy-text"></div>
+  </div>
+
+  <script src="apk-data.js"></script>
+  <script src="web-i18n.js"></script>
+  <script src="logic.js"></script>
+  <script src="app.js"></script>
+  <script data-goatcounter="https://osnews-may.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <script src="../contador-osnews.js" data-uso="/osnews/anibal-web/uso" data-uso-titulo="Uso Aníbal web"></script>
+</body>
+</html>
