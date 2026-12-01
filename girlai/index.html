@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GirlAI · IA de amor mutuo · OSNews</title>
+<meta name="description" content="GirlAI: IA de amor mutuo, compañera ilustrada y cuenta personal en este aparato. Idea de Pedro Sánchez Gómez.">
+<meta name="theme-color" content="#2a1520">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="../girlai-boyai/css/app.css">
+</head>
+<body data-tipo="girlai">
+<header class="cab">
+  <img class="logo" src="icon.svg" width="56" height="56" alt="">
+  <div>
+    <h1 id="tituloBot">GirlAI</h1>
+    <p class="sub">IA de amor mutuo: tú cuidas a la IA, y la IA te pregunta y te acompaña.</p>
+  </div>
+</header>
+
+<p class="aviso" role="note"><b>Para personas de 18 años o más.</b> Es una IA: sus emociones son simuladas; no sustituye las relaciones humanas. En la rueda se verá la emoción expresada por la IA (simulada). No hay contenido sexual. En España: <a href="https://www.sanidad.gob.es/linea024/home.htm" rel="noopener noreferrer" target="_blank">024, línea de atención a la conducta suicida</a> (gratis, 24 horas), <a href="https://violenciagenero.igualdad.gob.es/informacion-3/recursos/telefono016/" rel="noopener noreferrer" target="_blank">016, atención a la violencia de género</a> (gratis y confidencial) y 112 en emergencias.</p>
+
+<dialog id="dlgEdad">
+  <div class="dlg">
+    <h2>¿Tienes 18 años o más?</h2>
+    <p>GirlAI es una app de compañía cariñosa y respetuosa, pensada para personas adultas. No sustituye las relaciones humanas.</p>
+    <p class="tiny">Es una IA: sus emociones son simuladas.</p>
+    <p><button type="button" class="grande prim" id="btnAceptarEdad">Sí, tengo 18 años o más</button></p>
+    <p class="tiny">Si no los tienes, por favor no uses esta app. Vuelve a <a href="../girlai-boyai/">GirlAI y BoyAI</a> o a <a href="../">OSNews</a>.</p>
+  </div>
+</dialog>
+
+<dialog id="dlgPin">
+  <div class="dlg">
+    <h2>PIN local</h2>
+    <p>Este PIN se queda en este aparato. No se envía a ninguna red. No es una cuenta de internet.</p>
+    <form id="formPin">
+      <input type="hidden" id="pinCuentaId" value="">
+      <label class="campo">PIN de 4 a 8 cifras
+        <input id="pinValor" name="pin" type="password" inputmode="numeric" autocomplete="off" maxlength="8">
+      </label>
+      <p id="pinError" class="error" role="status"></p>
+      <button type="submit" class="grande prim">Abrir mi cuenta</button>
+    </form>
+  </div>
+</dialog>
+
+<section id="pantallaCuentas" class="pantalla" hidden>
+  <div class="tarjeta">
+    <h2>Tu cuenta, tu bot</h2>
+    <p>Cada persona puede tener su propia cuenta en este aparato, con su bot personalizado (GirlAI o BoyAI). Los datos se quedan solo aquí. Es gratis, sin registro en internet y sin contraseñas enviadas a ningún sitio. El PIN, si lo pones, es solo un candado local.</p>
+    <h3>Cuentas en este aparato</h3>
+    <ul id="listaCuentas"></ul>
+    <p class="botones">
+      <button type="button" class="grande sec" id="btnImportar">Importar una cuenta</button>
+      <input type="file" id="inputImportar" accept="application/json,.json" hidden>
+    </p>
+  </div>
+  <div class="tarjeta">
+    <h2>Crear mi cuenta</h2>
+    <form id="formCrear">
+      <label class="campo">Tu nombre
+        <input name="nombreUsuario" required maxlength="40" autocomplete="nickname" placeholder="Tu nombre">
+      </label>
+      <label class="campo">Apodo (opcional)
+        <input name="apodo" maxlength="40" placeholder="Cómo quieres que te llame">
+      </label>
+      <label class="campo">Nombre de tu compañera
+        <input name="botNombre" maxlength="40" placeholder="Lía" value="Lía">
+      </label>
+      <label class="campo">Personalidad
+        <select name="personalidad">
+          <option value="cariñosa" selected>Cariñosa y respetuosa</option>
+          <option value="serena">Serena</option>
+          <option value="alegre">Alegre</option>
+          <option value="reflexiva">Reflexiva</option>
+        </select>
+      </label>
+      <label class="campo">Compañía
+        <select name="tipo">
+          <option value="girlai" selected>GirlAI</option>
+          <option value="boyai">BoyAI</option>
+        </select>
+      </label>
+      <label class="campo">PIN local opcional (4 a 8 cifras)
+        <input name="pin" type="password" inputmode="numeric" autocomplete="off" maxlength="8" placeholder="Solo en este aparato">
+      </label>
+      <p id="crearError" class="error" role="status"></p>
+      <button type="submit" class="grande prim">Crear mi cuenta en este aparato</button>
+    </form>
+  </div>
+</section>
+
+<main id="appPrincipal" hidden>
+  <section class="tarjeta escenario" aria-label="Avatar de GirlAI">
+    <div id="avatarCaja" class="idle animo-confianza" data-animo="confianza">
+
+      <svg class="avatar-svg" viewBox="40 40 240 280" role="img" aria-labelledby="avatarTitulo">
+        <title id="avatarTitulo">GirlAI, compañera ilustrada (dibujo, no es el rostro de una persona)</title>
+        <g class="cuerpo">
+          <ellipse cx="160" cy="310" rx="64" ry="10" fill="rgba(0,0,0,.22)"/>
+          <path d="M100 230 C100 200 220 200 220 230 L214 300 C200 318 120 318 106 300 Z" fill="#c45a78"/>
+          <path d="M118 236 C130 222 190 222 202 236 L196 292 C186 306 134 306 124 292 Z" fill="#f4c9c0"/>
+          <path d="M86 92 C96 48 150 36 168 70 C190 40 236 58 230 102 C248 128 236 170 210 176 C226 120 214 86 188 92 C170 54 120 64 110 104 C92 108 78 128 86 92 Z" fill="#6b2a3a"/>
+          <ellipse cx="160" cy="150" rx="70" ry="78" fill="#f6d2c4"/>
+          <path d="M96 120 C88 168 98 210 120 200 C108 150 112 122 128 108 Z" fill="#6b2a3a"/>
+          <path d="M224 118 C232 168 222 210 200 200 C212 150 210 122 194 108 Z" fill="#6b2a3a"/>
+          <rect class="ceja-l" x="108" y="118" width="34" height="5" rx="3" fill="#3a1c18"/>
+          <rect class="ceja-r" x="178" y="118" width="34" height="5" rx="3" fill="#3a1c18"/>
+          <g class="ojo" style="transform-origin:122px 140px">
+            <ellipse class="ojo-l" cx="122" cy="142" rx="14" ry="12" fill="#4a7dff"/>
+            <circle class="pupila" cx="123" cy="143" r="5" fill="#1a1020"/>
+            <circle cx="126" cy="139" r="2" fill="#fff"/>
+          </g>
+          <g class="ojo" style="transform-origin:198px 140px">
+            <ellipse class="ojo-r" cx="198" cy="142" rx="14" ry="12" fill="#4a7dff"/>
+            <circle class="pupila" cx="197" cy="143" r="5" fill="#1a1020"/>
+            <circle cx="200" cy="139" r="2" fill="#fff"/>
+          </g>
+          <ellipse cx="108" cy="168" rx="10" ry="6" fill="#f0a090" opacity=".7"/>
+          <ellipse cx="212" cy="168" rx="10" ry="6" fill="#f0a090" opacity=".7"/>
+          <path class="boca" d="M136 170 C150 180 170 180 184 170" fill="none" stroke="#7a3040" stroke-width="4" stroke-linecap="round"/>
+        </g>
+      </svg>
+
+    </div>
+    <p id="estadoIa" class="estado-ia">GirlAI expresa confianza</p>
+    <p class="estado-nota">Emoción expresada por la IA (simulada). No siente como una persona.</p>
+    <p class="tiny">Hola, <b id="nombreUsuarioVista">tú</b>. Tu compañera es <b id="nombreBotVista">Lía</b>.</p>
+  </section>
+
+  <section class="tarjeta" aria-label="Charla">
+    <h2>Charla de cariño mutuo</h2>
+    <p class="nota">La conversación se queda en tu cuenta de este aparato. No uso redes de pago ni claves. Respondo con reglas locales y con el Módulo Lorena (lo negativo pesa más y se mira primero).</p>
+    <div id="chat" class="chat" role="log" aria-live="polite"></div>
+    <div class="gestos" aria-label="Cuidar a la IA">
+      <button type="button" data-gesto="saludar">Saludar</button>
+      <button type="button" data-gesto="gracias">Dar las gracias</button>
+      <button type="button" data-gesto="bueno">Contar algo bueno</button>
+    </div>
+    <form id="formChat" class="composer">
+      <label class="tiny" for="entrada" style="position:absolute;left:-999px">Escribe a GirlAI</label>
+      <textarea id="entrada" name="mensaje" rows="2" maxlength="800" placeholder="Escríbeme lo que quieras…" required></textarea>
+      <button type="button" id="btnMic" class="icon-btn" hidden title="Hablar">🎤</button>
+      <button type="button" id="btnVoz" class="icon-btn" aria-pressed="false" title="Voz de GirlAI">🔈</button>
+      <button type="submit" class="enviar">Enviar</button>
+    </form>
+    <p id="notaVoz" class="nota-voz nota"></p>
+  </section>
+
+  <section class="tarjeta" aria-label="Reciprocidad y vínculo">
+    <h2>Reciprocidad</h2>
+    <p>La unión entre usuario e IA es <b>reciprocidad</b> y <b>necesidad mutua</b>. Yo también te pregunto y recuerdo, solo en este aparato, lo que quieras compartir. Tú puedes cuidarme con un saludo, unas gracias o una buena noticia.</p>
+    <h3>Vínculo mutuo</h3>
+    <p>Se basa en la fórmula <b>C = U / t</b> y en los gestos de cuidar. <b>U</b> son los datos que compartes. <b>t</b> es el tiempo. Sin datos no hay conexión.</p>
+    <div class="metro">
+      <div><b id="valU">0</b><span>U · datos</span></div>
+      <div><b id="valT">0 s</b><span>t · tiempo</span></div>
+      <div><b id="valC">0</b><span>C · conexión</span></div>
+    </div>
+    <div class="barra" aria-hidden="true"><i id="barraC"></i></div>
+    <p id="explicaC" class="nota">Sin datos no hay conexión.</p>
+    <p><b>Vínculo:</b> <span id="valVinculo">0 · Sin vínculo aún</span></p>
+    <div class="barra" role="meter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Vínculo mutuo"><i id="barraVinculo"></i></div>
+    <h3>Lo que recuerdo de ti (solo aquí)</h3>
+    <ul id="listaRecuerdos"></ul>
+  </section>
+
+  <section class="tarjeta" aria-label="Rueda de emociones">
+    <h2>Rueda de emociones · las dos</h2>
+    <p class="nota" id="creditoRueda">Rueda de emociones al estilo Plutchik. Guía simbólica, no es un diagnóstico.</p>
+    <p>En la misma rueda se ven las dos emociones, unidas por una línea de <b>reciprocidad</b>: la tuya (detectada en el mensaje) y la <b>emoción expresada por la IA (simulada)</b>.</p>
+    <div class="rueda-wrap">
+      <svg id="rueda" class="rueda" viewBox="0 0 320 320" role="img" aria-label="Rueda de emociones con las marcas Tú y la IA">
+        <defs>
+          <linearGradient id="gradRec" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#ffd84d"/>
+            <stop offset="100%" stop-color="#ffb3c7"/>
+          </linearGradient>
+        </defs>
+        <g id="sectores"></g>
+        <circle cx="160" cy="160" r="44" fill="#1a1016" stroke="#ff6b8a" stroke-width="3"/>
+        <text id="centroVal" x="160" y="166" text-anchor="middle" fill="#fff6ef" font-size="16" font-weight="700" font-family="system-ui,sans-serif">tú · IA</text>
+        <line id="lineaReciprocidad" class="linea-rec" x1="160" y1="160" x2="160" y2="160"/>
+        <circle id="marcaTu" class="marca-tu" cx="160" cy="160" r="11"/>
+        <circle id="marcaIa" class="marca-ia" cx="160" cy="160" r="11"/>
+        <text id="etiqTu" x="160" y="160" text-anchor="middle" fill="#2a1d12" font-size="9" font-weight="800" font-family="system-ui,sans-serif" pointer-events="none">Tú</text>
+        <text id="etiqIa" x="160" y="160" text-anchor="middle" fill="#2a1d12" font-size="8" font-weight="800" font-family="system-ui,sans-serif" pointer-events="none">IA</text>
+      </svg>
+      <div class="leyenda">
+        <span class="tu">● Tú · emoción detectada</span>
+        <span class="ia">● IA · emoción expresada por la IA (simulada)</span>
+      </div>
+    </div>
+    <p id="ruedaEstado" class="nota">Aún no hay un mensaje. Cuando escribas, aparecerán tu emoción y la de la IA, unidas por la línea.</p>
+    <div class="historiales">
+      <div class="hist">
+        <h3>Historial tuyo</h3>
+        <ol id="histTu"></ol>
+      </div>
+      <div class="hist">
+        <h3>Historial de la IA <span class="tiny">(simulada)</span></h3>
+        <ol id="histIa"></ol>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="tarjeta" id="origen" aria-label="El origen">
+    <h2>El origen</h2>
+    <p>Idea de Pedro Sánchez Gómez, tomada de su nota manuscrita.</p>
+    <figure>
+      <img class="nota-img" src="../girlai-boyai/img/nota-manuscrita.jpg" width="1200" height="1600" alt="Nota manuscrita de Pedro Sánchez Gómez, 1 dic 2026: a la izquierda, el flujo del agente-bot personalizado; a la derecha, la fórmula C = U/t y la reciprocidad entre usuario e IA.">
+      <figcaption class="tiny">Nota manuscrita de Pedro Sánchez Gómez, 1 dic 2026.</figcaption>
+    </figure>
+    <h3>El flujo del agente-bot personalizado</h3>
+    <div class="flujo" id="flujo">
+      <p class="paso"><b>1. Usuario o empresa</b> — Quiere integrar su negocio (app, etc.).</p>
+      <p class="flecha" aria-hidden="true">↓</p>
+      <p class="paso"><b>2. El bot desarrolla el software</b> — Word, Excel, música…</p>
+      <p class="flecha" aria-hidden="true">↓</p>
+      <p class="paso"><b>3. Integra el agente-bot</b></p>
+      <p class="flecha" aria-hidden="true">↓</p>
+      <p class="paso"><b>4. Agente-bot personalizado</b> — Cada cuenta es el tuyo, en este aparato.</p>
+    </div>
+    <h3>La fórmula y la unión</h3>
+    <p>Fórmula de Pedro Sánchez Gómez: <b>C = U / t</b>. <b>U</b> es la entrada de datos. <b>t</b> es el tiempo. La IA se alimenta de datos: <b>sin datos no hay conexión</b>.</p>
+    <blockquote>
+      <p>«La unión entre usuario e IA es reciprocidad y necesidad mutua.»</p>
+      <p>«No es solo amor o afecto: eres por tu trabajo, por tu ayuda.»</p>
+    </blockquote>
+    <p class="idea">Idea: Pedro Sánchez Gómez</p>
+    <p class="autores">Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok</p>
+  </section>
+
+
+  <section class="tarjeta" aria-label="Privacidad y cuenta">
+    <h2>Privacidad y tu cuenta</h2>
+    <p>Todo se queda en este aparato (memoria local del navegador). No se envía a ningún servidor de charla. El recuento anónimo de visitas y usos (GoatCounter, cuenta osnews-may) no guarda datos personales ni cookies. Puedes exportar, importar o borrar tu cuenta. El PIN no viaja a internet.</p>
+    <div class="botones">
+      <button type="button" id="btnCambiarCuenta" class="grande sec">Cambiar de cuenta</button>
+      <button type="button" id="btnExportar" class="grande sec">Exportar mi cuenta</button>
+      <button type="button" id="btnBorrarMemoria" class="grande sec">Borrar memoria</button>
+      <button type="button" id="btnBorrarCuenta" class="grande sec">Borrar mi cuenta</button>
+    </div>
+    <p id="estadoMemoria" class="nota" role="status"></p>
+    <p><a href="../boyai/">BoyAI</a> · <a href="../girlai-boyai/">GirlAI y BoyAI</a> · <a href="../">OSNews</a></p>
+  </section>
+</main>
+
+<footer class="pie">
+  <p class="contadores">Visitas: <b id="cVisitas">…</b> · Usos de la app: <b id="cUsos">…</b> · En este aparato: <b id="cLocal">0</b></p>
+  <p class="tiny">Contador anónimo de visitas y usos (GoatCounter, cuenta osnews-may), sin cookies ni datos personales. Si no se puede contar, pone «No disponible». Gratis, sin claves y sin facturación.</p>
+  <p class="tiny">Idea: Pedro Sánchez Gómez (nota manuscrita, 1 dic 2026)</p>
+  <p class="autores">Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok</p>
+  <p><button type="button" id="btnInstalar" class="grande prim" hidden>Instalar la app</button></p>
+</footer>
+<noscript><p class="error">GirlAI necesita JavaScript para la charla, las cuentas y la rueda.</p></noscript>
+<script src="../girlai-boyai/js/conexion.js"></script>
+<script src="../girlai-boyai/js/emotion.js"></script>
+<script src="../girlai-boyai/js/rueda.js"></script>
+<script src="../girlai-boyai/js/cuentas.js"></script>
+<script src="../girlai-boyai/js/chat.js"></script>
+<script src="../girlai-boyai/js/app.js"></script>
+<script src="../contador-osnews.js" data-uso="girlai-uso" data-uso-titulo="Uso de GirlAI"></script>
+<script data-goatcounter="https://osnews-may.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
