@@ -172,4 +172,132 @@ final class AnibalLogic {
   static boolean opensOutsideAnibal(String url) {
     return isYoutubeUrl(url) || isTikTokUrl(url) || isFacebookUrl(url) || isVpnToolUrl(url);
   }
+
+  // ---------- Aníbal 2.0: search engines, address bar, blocker, desktop mode ----------
+
+  static final String[] ENGINE_IDS = {"duckduckgo", "google", "bing", "brave"};
+  static final String[] ENGINE_NAMES = {"DuckDuckGo", "Google", "Bing", "Brave Search"};
+  static final Pattern HOST = Pattern.compile(
+      "(?i)^(?:[a-z0-9-]+\\.)+[a-z]{2,}(?::\\d+)?(?:[/?#].*)?$");
+  static final Pattern IPV4 = Pattern.compile(
+      "^(?:\\d{1,3}\\.){3}\\d{1,3}(?::\\d+)?(?:[/?#].*)?$");
+  static final Pattern LOCAL = Pattern.compile(
+      "(?i)^localhost(?::\\d+)?(?:[/?#].*)?$");
+
+  static String engineId(String id) {
+    for (String e : ENGINE_IDS) if (e.equals(id)) return e;
+    return "duckduckgo";
+  }
+
+  static String engineName(String id) {
+    String e = engineId(id);
+    for (int i = 0; i < ENGINE_IDS.length; i++) if (ENGINE_IDS[i].equals(e)) return ENGINE_NAMES[i];
+    return ENGINE_NAMES[0];
+  }
+
+  static String searchUrl(String engine, String q) {
+    String e = engineId(engine);
+    String qq;
+    try {
+      qq = URLEncoder.encode(q == null ? "" : q.trim(), "UTF-8");
+    } catch (UnsupportedEncodingException ex) {
+      qq = "";
+    }
+    if ("google".equals(e)) return "https://www.google.com/search?q=" + qq;
+    if ("bing".equals(e)) return "https://www.bing.com/search?q=" + qq;
+    if ("brave".equals(e)) return "https://search.brave.com/search?q=" + qq;
+    return "https://duckduckgo.com/?q=" + qq;
+  }
+
+  /** Query typed by the user if url is a results page of one of the supported engines; else null. */
+  static String searchQueryOf(String url) {
+    String h = hostOf(url);
+    if (h == null) return null;
+    boolean engine = h.equals("duckduckgo.com") || h.equals("google.com") || h.equals("bing.com")
+        || h.equals("search.brave.com");
+    if (!engine) return null;
+    try {
+      String query = new URI(url.trim()).getRawQuery();
+      if (query == null) return null;
+      for (String part : query.split("&")) {
+        if (part.startsWith("q=")) {
+          return java.net.URLDecoder.decode(part.substring(2), "UTF-8");
+        }
+      }
+    } catch (Exception ignored) {}
+    return null;
+  }
+
+  static boolean isBareHost(String q) {
+    if (q == null) return false;
+    q = q.trim();
+    if (q.isEmpty() || q.contains(" ") || q.contains("\\") || q.contains("\n")) return false;
+    return HOST.matcher(q).matches() || IPV4.matcher(q).matches() || LOCAL.matcher(q).matches();
+  }
+
+  /** Address bar: a web URL as is, a bare host with https://, anything else as a search. Null if empty. */
+  static String resolveInput(String q, String engine) {
+    if (q == null) return null;
+    q = q.trim();
+    if (q.isEmpty()) return null;
+    if (isWebUrl(q)) return q;
+    if (isBareHost(q)) return "https://" + q;
+    return searchUrl(engine, q);
+  }
+
+  /** True if host or one of its parent domains is in the blocklist. */
+  static boolean isBlocked(String host, java.util.Set<String> list) {
+    if (host == null || list == null || list.isEmpty()) return false;
+    String h = host.toLowerCase(Locale.US);
+    while (true) {
+      if (list.contains(h)) return true;
+      int dot = h.indexOf('.');
+      if (dot < 0 || dot == h.length() - 1) return false;
+      h = h.substring(dot + 1);
+      if (h.indexOf('.') < 0) return false;
+    }
+  }
+
+  /** Parses a blocklist: one domain per line, # comments, also accepts "0.0.0.0 domain" hosts lines. */
+  static java.util.Set<String> parseBlocklist(String text) {
+    java.util.Set<String> out = new java.util.HashSet<String>();
+    if (text == null) return out;
+    for (String line : text.split("\n")) {
+      String l = line.trim().toLowerCase(Locale.US);
+      int hash = l.indexOf('#');
+      if (hash >= 0) l = l.substring(0, hash).trim();
+      if (l.isEmpty()) continue;
+      String[] parts = l.split("\\s+");
+      String d = parts[parts.length - 1];
+      if (d.startsWith("*.")) d = d.substring(2);
+      if (d.indexOf('.') > 0 && !d.equals("localhost")) out.add(d);
+    }
+    return out;
+  }
+
+  static final String DESKTOP_FALLBACK_CHROME = "120.0.0.0";
+
+  /** Desktop Chrome user agent built from the WebView one (same Chrome version). */
+  static String desktopUa(String mobileUa) {
+    String ver = DESKTOP_FALLBACK_CHROME;
+    if (mobileUa != null) {
+      Matcher m = Pattern.compile("Chrome/([0-9.]+)").matcher(mobileUa);
+      if (m.find()) ver = m.group(1);
+    }
+    return "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/"
+        + ver + " Safari/537.36 AnibalOSNews/2.0";
+  }
+
+  /** Anonymous GoatCounter hit for app usage: only a fixed path and title, no user data. */
+  static String goatcounterUrl(String path, String title) {
+    return "https://osnews-may.goatcounter.com/count?p=" + enc(path) + "&t=" + enc(title);
+  }
+
+  /** Results page of a search engine, Wikipedia search, Google News or Google Translate (shows the engine bar). */
+  static boolean isResultsPage(String url) {
+    String h = hostOf(url);
+    if (h == null) return false;
+    return h.equals("duckduckgo.com") || h.equals("google.com") || h.equals("bing.com") || h.equals("search.brave.com")
+        || h.endsWith("wikipedia.org") || h.equals("news.google.com") || h.equals("translate.google.com");
+  }
 }

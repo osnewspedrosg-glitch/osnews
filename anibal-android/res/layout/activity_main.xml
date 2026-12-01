@@ -1,7 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/frame"
     android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+<LinearLayout
     android:id="@+id/root"
+    android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
     android:background="@color/bg">
@@ -14,78 +19,53 @@
         android:gravity="center_vertical"
         android:orientation="horizontal"
         android:paddingStart="2dp"
-        android:paddingEnd="6dp"
+        android:paddingEnd="2dp"
         android:paddingTop="4dp"
         android:paddingBottom="4dp">
 
-        <ImageButton
-            android:id="@+id/btn_back"
-            android:layout_width="44dp"
-            android:layout_height="44dp"
-            android:background="?android:attr/selectableItemBackgroundBorderless"
-            android:contentDescription="@string/back"
-            android:padding="8dp"
-            android:scaleType="fitCenter"
-            android:src="@drawable/ic_back" />
-
-        <ImageButton
-            android:id="@+id/btn_forward"
-            android:layout_width="44dp"
-            android:layout_height="44dp"
-            android:background="?android:attr/selectableItemBackgroundBorderless"
-            android:contentDescription="@string/forward"
-            android:padding="8dp"
-            android:scaleType="fitCenter"
-            android:src="@drawable/ic_forward" />
-
-        <ImageButton
-            android:id="@+id/btn_reload"
-            android:layout_width="44dp"
-            android:layout_height="44dp"
-            android:background="?android:attr/selectableItemBackgroundBorderless"
-            android:contentDescription="@string/reload"
-            android:padding="8dp"
-            android:scaleType="fitCenter"
-            android:src="@drawable/ic_reload" />
-
-        <ImageButton
-            android:id="@+id/btn_home"
-            android:layout_width="44dp"
-            android:layout_height="44dp"
-            android:background="?android:attr/selectableItemBackgroundBorderless"
-            android:contentDescription="@string/home"
-            android:padding="8dp"
-            android:scaleType="fitCenter"
-            android:src="@drawable/ic_home" />
+        <ImageButton android:id="@+id/btn_back" android:layout_width="40dp" android:layout_height="44dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless" android:contentDescription="@string/back"
+            android:padding="9dp" android:scaleType="fitCenter" android:src="@drawable/ic_back" />
+        <ImageButton android:id="@+id/btn_forward" android:layout_width="40dp" android:layout_height="44dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless" android:contentDescription="@string/forward"
+            android:padding="9dp" android:scaleType="fitCenter" android:src="@drawable/ic_forward" />
+        <ImageButton android:id="@+id/btn_reload" android:layout_width="40dp" android:layout_height="44dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless" android:contentDescription="@string/reload"
+            android:padding="9dp" android:scaleType="fitCenter" android:src="@drawable/ic_reload" />
+        <ImageButton android:id="@+id/btn_home" android:layout_width="40dp" android:layout_height="44dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless" android:contentDescription="@string/home"
+            android:padding="9dp" android:scaleType="fitCenter" android:src="@drawable/ic_home" />
 
         <EditText
             android:id="@+id/address"
             android:layout_width="0dp"
             android:layout_height="40dp"
             android:layout_weight="1"
-            android:layout_marginStart="4dp"
+            android:layout_marginStart="2dp"
             android:background="@color/field"
             android:hint="@string/url_hint"
             android:imeOptions="actionGo|flagNoExtractUi|flagNoFullscreen"
             android:inputType="textUri|textNoSuggestions"
+            android:selectAllOnFocus="true"
             android:paddingStart="10dp"
-            android:paddingEnd="10dp"
+            android:paddingEnd="6dp"
             android:singleLine="true"
             android:textColor="@color/text"
             android:textColorHint="@color/muted"
             android:textSize="14sp" />
 
-        <Button
-            android:id="@+id/btn_go"
-            android:layout_width="wrap_content"
-            android:layout_height="40dp"
-            android:layout_marginStart="4dp"
-            android:background="@color/accent"
-            android:minWidth="48dp"
-            android:text="@string/go"
-            android:textAllCaps="false"
-            android:textColor="@color/bg"
-            android:textSize="14sp" />
+        <Button android:id="@+id/btn_mic" style="?android:attr/borderlessButtonStyle"
+            android:layout_width="38dp" android:layout_height="44dp" android:minWidth="0dp" android:padding="0dp"
+            android:contentDescription="@string/voice_search" android:text="🎤" android:textSize="16sp" />
+        <Button android:id="@+id/btn_go" android:layout_width="wrap_content" android:layout_height="40dp"
+            android:background="@color/accent" android:minWidth="40dp" android:paddingStart="6dp" android:paddingEnd="6dp"
+            android:text="@string/go" android:textAllCaps="false" android:textColor="@color/bg" android:textSize="14sp" />
+        <Button android:id="@+id/btn_tabs" style="?android:attr/borderlessButtonStyle"
+            android:layout_width="42dp" android:layout_height="44dp" android:minWidth="0dp" android:padding="0dp"
+            android:contentDescription="@string/tabs" android:text="1" android:textStyle="bold" android:textSize="15sp" />
+        <Button android:id="@+id/btn_menu" style="?android:attr/borderlessButtonStyle"
+            android:layout_width="34dp" android:layout_height="44dp" android:minWidth="0dp" android:padding="0dp"
+            android:contentDescription="@string/menu" android:text="⋮" android:textStyle="bold" android:textSize="20sp" />
     </LinearLayout>
 
     <ProgressBar
@@ -98,11 +78,88 @@
         android:progressTint="@color/accent"
         android:visibility="invisible" />
 
-    <WebView
-        android:id="@+id/webview"
+    <LinearLayout
+        android:id="@+id/find_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/bar"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="6dp"
+        android:visibility="gone">
+        <EditText android:id="@+id/find_text" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1"
+            android:background="@color/field" android:hint="@string/find_hint" android:imeOptions="actionSearch|flagNoExtractUi"
+            android:inputType="text" android:paddingStart="10dp" android:singleLine="true" android:textSize="14sp" />
+        <TextView android:id="@+id/find_count" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:minWidth="44dp" android:gravity="center" android:textSize="12sp" />
+        <Button android:id="@+id/find_prev" style="?android:attr/borderlessButtonStyle" android:layout_width="40dp"
+            android:layout_height="44dp" android:minWidth="0dp" android:text="▲" android:contentDescription="@string/find_prev" />
+        <Button android:id="@+id/find_next" style="?android:attr/borderlessButtonStyle" android:layout_width="40dp"
+            android:layout_height="44dp" android:minWidth="0dp" android:text="▼" android:contentDescription="@string/find_next" />
+        <Button android:id="@+id/find_close" style="?android:attr/borderlessButtonStyle" android:layout_width="40dp"
+            android:layout_height="44dp" android:minWidth="0dp" android:text="✕" android:contentDescription="@string/close" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/content"
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:layout_weight="1" />
+        android:layout_weight="1">
+
+        <FrameLayout
+            android:id="@+id/web_container"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <LinearLayout
+            android:id="@+id/bot_panel"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_gravity="bottom"
+            android:background="@color/bar"
+            android:elevation="12dp"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center_vertical" android:orientation="horizontal" android:paddingStart="10dp">
+                <TextView android:id="@+id/bot_title" android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="@string/bot_title" android:textSize="15sp" android:textStyle="bold" />
+                <Button android:id="@+id/bot_account" style="?android:attr/borderlessButtonStyle" android:layout_width="wrap_content"
+                    android:layout_height="44dp" android:minWidth="0dp" android:text="@string/bot_account" android:textAllCaps="false" android:textSize="12sp" />
+                <Button android:id="@+id/bot_voice" style="?android:attr/borderlessButtonStyle" android:layout_width="wrap_content"
+                    android:layout_height="44dp" android:minWidth="0dp" android:text="🔇" android:contentDescription="@string/bot_voice" />
+                <Button android:id="@+id/bot_close" style="?android:attr/borderlessButtonStyle" android:layout_width="44dp"
+                    android:layout_height="44dp" android:minWidth="0dp" android:text="✕" android:contentDescription="@string/close" />
+            </LinearLayout>
+
+            <ScrollView android:id="@+id/bot_scroll" android:layout_width="match_parent" android:layout_height="0dp"
+                android:layout_weight="1" android:paddingStart="8dp" android:paddingEnd="8dp" android:fillViewport="true">
+                <LinearLayout android:id="@+id/bot_log" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:orientation="vertical" />
+            </ScrollView>
+
+            <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:scrollbars="none">
+                <LinearLayout android:id="@+id/bot_chips" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:orientation="horizontal" android:paddingStart="4dp" />
+            </HorizontalScrollView>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center_vertical" android:orientation="horizontal" android:padding="6dp">
+                <EditText android:id="@+id/bot_input" android:layout_width="0dp" android:layout_height="44dp"
+                    android:layout_weight="1" android:background="@color/field" android:hint="@string/bot_hint"
+                    android:imeOptions="actionSend|flagNoExtractUi|flagNoFullscreen" android:inputType="textCapSentences"
+                    android:paddingStart="10dp" android:singleLine="true" android:textSize="15sp" />
+                <Button android:id="@+id/bot_mic" style="?android:attr/borderlessButtonStyle" android:layout_width="44dp"
+                    android:layout_height="44dp" android:minWidth="0dp" android:text="🎤" android:contentDescription="@string/voice_search" />
+                <Button android:id="@+id/bot_send" android:layout_width="wrap_content" android:layout_height="44dp"
+                    android:background="@color/accent" android:minWidth="56dp" android:text="@string/send"
+                    android:textAllCaps="false" android:textColor="@color/bg" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+
     <LinearLayout
         android:id="@+id/bottom_bar"
         android:layout_width="match_parent"
@@ -112,89 +169,31 @@
         android:orientation="horizontal"
         android:paddingStart="2dp"
         android:paddingEnd="2dp">
-        <Button
-            android:id="@+id/btn_share_x"
-            style="?android:attr/borderlessButtonStyle"
-            android:layout_width="0dp"
-            android:layout_height="48dp"
-            android:layout_weight="1"
-            android:minWidth="0dp"
-            android:paddingStart="0dp"
-            android:paddingEnd="0dp"
-            android:maxLines="2"
-            android:text="@string/share_x"
-            android:textAllCaps="false"
-            android:textColor="@color/text"
-            android:textSize="11sp" />
-        <Button
-            android:id="@+id/btn_bookmark"
-            style="?android:attr/borderlessButtonStyle"
-            android:layout_width="0dp"
-            android:layout_height="48dp"
-            android:layout_weight="1"
-            android:minWidth="0dp"
-            android:paddingStart="0dp"
-            android:paddingEnd="0dp"
-            android:maxLines="2"
-            android:text="@string/bookmark_add"
-            android:textAllCaps="false"
-            android:textColor="@color/text"
-            android:textSize="11sp" />
-        <Button
-            android:id="@+id/btn_bookmarks"
-            style="?android:attr/borderlessButtonStyle"
-            android:layout_width="0dp"
-            android:layout_height="48dp"
-            android:layout_weight="1"
-            android:minWidth="0dp"
-            android:paddingStart="0dp"
-            android:paddingEnd="0dp"
-            android:maxLines="2"
-            android:text="@string/bookmarks"
-            android:textAllCaps="false"
-            android:textColor="@color/text"
-            android:textSize="11sp" />
-        <Button
-            android:id="@+id/btn_history"
-            style="?android:attr/borderlessButtonStyle"
-            android:layout_width="0dp"
-            android:layout_height="48dp"
-            android:layout_weight="1"
-            android:minWidth="0dp"
-            android:paddingStart="0dp"
-            android:paddingEnd="0dp"
-            android:maxLines="2"
-            android:text="@string/history"
-            android:textAllCaps="false"
-            android:textColor="@color/text"
-            android:textSize="11sp" />
-        <Button
-            android:id="@+id/btn_grok"
-            style="?android:attr/borderlessButtonStyle"
-            android:layout_width="0dp"
-            android:layout_height="48dp"
-            android:layout_weight="1"
-            android:minWidth="0dp"
-            android:paddingStart="0dp"
-            android:paddingEnd="0dp"
-            android:maxLines="2"
-            android:text="@string/grok"
-            android:textAllCaps="false"
-            android:textColor="@color/text"
-            android:textSize="11sp" />
-        <Button
-            android:id="@+id/btn_theme"
-            style="?android:attr/borderlessButtonStyle"
-            android:layout_width="0dp"
-            android:layout_height="48dp"
-            android:layout_weight="1"
-            android:minWidth="0dp"
-            android:paddingStart="0dp"
-            android:paddingEnd="0dp"
-            android:maxLines="2"
-            android:text="@string/theme"
-            android:textAllCaps="false"
-            android:textColor="@color/text"
-            android:textSize="11sp" />
+        <Button android:id="@+id/btn_bot" style="?android:attr/borderlessButtonStyle" android:layout_width="0dp"
+            android:layout_height="48dp" android:layout_weight="1" android:minWidth="0dp" android:padding="0dp"
+            android:maxLines="2" android:text="@string/bot" android:textAllCaps="false" android:textSize="11sp" android:textStyle="bold" />
+        <Button android:id="@+id/btn_summary" style="?android:attr/borderlessButtonStyle" android:layout_width="0dp"
+            android:layout_height="48dp" android:layout_weight="1" android:minWidth="0dp" android:padding="0dp"
+            android:maxLines="2" android:text="@string/summary_short" android:textAllCaps="false" android:textSize="11sp" />
+        <Button android:id="@+id/btn_grok" style="?android:attr/borderlessButtonStyle" android:layout_width="0dp"
+            android:layout_height="48dp" android:layout_weight="1" android:minWidth="0dp" android:padding="0dp"
+            android:maxLines="2" android:text="@string/grok" android:textAllCaps="false" android:textSize="11sp" />
+        <Button android:id="@+id/btn_bookmark" style="?android:attr/borderlessButtonStyle" android:layout_width="0dp"
+            android:layout_height="48dp" android:layout_weight="1" android:minWidth="0dp" android:padding="0dp"
+            android:maxLines="2" android:text="@string/bookmark_add" android:textAllCaps="false" android:textSize="11sp" />
+        <Button android:id="@+id/btn_share_x" style="?android:attr/borderlessButtonStyle" android:layout_width="0dp"
+            android:layout_height="48dp" android:layout_weight="1" android:minWidth="0dp" android:padding="0dp"
+            android:maxLines="2" android:text="@string/share_x" android:textAllCaps="false" android:textSize="11sp" />
+        <Button android:id="@+id/btn_bookmarks" style="?android:attr/borderlessButtonStyle" android:layout_width="0dp"
+            android:layout_height="48dp" android:layout_weight="1" android:minWidth="0dp" android:padding="0dp"
+            android:maxLines="2" android:text="@string/bookmarks" android:textAllCaps="false" android:textSize="11sp" />
     </LinearLayout>
 </LinearLayout>
+
+<FrameLayout
+    android:id="@+id/fullscreen"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:visibility="gone" />
+</FrameLayout>
