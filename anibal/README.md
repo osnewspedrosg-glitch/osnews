@@ -27,3 +27,4 @@ También enlaza a [Canales OSNews](../canales/). El código del navegador Androi
 
 - Sección «Aníbal 2.0 · navegador completo con MAY» (`v2.js`, 8 idiomas) y accesos nuevos: Debates, Canal Cocina (búsqueda de @Osnewsmaygrok en X), Eva Robot, GirlAI / BoyAI, Bot Universitario, Ol&e y ChipTriDigital.
 - El enlace de la APK apunta a `anibal-v2.0`; funciona cuando se publique esa versión.
+- Tesela «Aníbal web · navegador con MAY» (8 idiomas) que enlaza a [Aníbal web](../anibal-web/).
