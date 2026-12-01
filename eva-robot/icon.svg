@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Eva">
+  <rect width="64" height="64" rx="14" fill="#0b1220"/>
+  <ellipse cx="32" cy="30" rx="16" ry="18" fill="#d8e4f2"/>
+  <rect x="18" y="22" width="28" height="16" rx="8" fill="#1a2740"/>
+  <circle cx="25" cy="30" r="4" fill="#7dffc0"/>
+  <circle cx="39" cy="30" r="4" fill="#7dffc0"/>
+  <path d="M26 40c3 3 9 3 12 0" fill="none" stroke="#1a2740" stroke-width="2" stroke-linecap="round"/>
+  <rect x="24" y="48" width="16" height="8" rx="3" fill="#22e6ff"/>
+</svg>
