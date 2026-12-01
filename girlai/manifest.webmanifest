@@ -1,0 +1,13 @@
+{
+  "name": "GirlAI · IA de amor mutuo · OSNews",
+  "short_name": "GirlAI",
+  "lang": "es",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#2a1520",
+  "theme_color": "#2a1520",
+  "description": "GirlAI, compañera de cariño mutuo. Idea de Pedro Sánchez Gómez.",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "BoyAI · IA de amor mutuo · OSNews",
+  "short_name": "BoyAI",
+  "lang": "es",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#14242a",
+  "theme_color": "#14242a",
+  "description": "BoyAI, compañero de cariño mutuo. Idea de Pedro Sánchez Gómez.",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
