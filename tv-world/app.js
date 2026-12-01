@@ -435,6 +435,11 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
     china: [
+      { id: "6mfEoGZGr9Y", title: "Pakistan's first astronaut returns from Chinese space station | DW News", channel: "DW News", date: "2026-12-01" },
+      { id: "IdIQ1kxJmcw", title: "North Korean leader Kim Jong-un to head to China on state visit", channel: "euronews", date: "2026-11-30" },
+      { id: "rF1OVMP9584", title: "What Taiwan's local election results mean for China ties | DW News", channel: "DW News", date: "2026-11-28" },
+      { id: "-3iriaqazbo", title: "Taiwan votes. China watches. Here's why it matters | DW News", channel: "DW News", date: "2026-11-27" },
+      { id: "dyjWVT4g6a8", title: "Donaldt Trump on China: We spy on them, too.", channel: "euronews", date: "2026-11-27" },
       { id: "8O43vy44_aE", title: "Chinese spacecraft with Pakistani astronaut returns to Earth, state media says", channel: "euronews", date: "2026-11-30" },
       { id: "_0FwjYzstFI", title: "Chinese spacecraft with Pakistani astronaut returns to Earth, state media says", channel: "euronews", date: "2026-11-30" },
       { id: "9dulYeaoM_4", title: "Kim Jong-un inicia una visita de Estado a China invitado por Xi Jinping para reforzar su alianza", channel: "euronews (en español)", date: "2026-11-30" },
@@ -451,6 +456,8 @@
       { id: "dFX4NylFRq4", title: "Élections locales à Taïwan, bataille serrée pour la mairie de Taipei • FRANCE 24", channel: "FRANCE 24", date: "2026-11-28" }
     ],
     india: [
+      { id: "zuXXYar0SBc", title: "Nepal's pivot to India | DW News", channel: "DW News", date: "2026-11-23" },
+      { id: "fSY9sIKScTk", title: "India's EV boom has a charging problem | DW News", channel: "DW News", date: "2026-11-20" },
       { id: "HJuDFRAvv0Q", title: "The world is betting on India | DW News", channel: "DW News", date: "2026-11-29" },
       { id: "m7k_6bzysN0", title: "Why India is making trade deals with everyone | DW News", channel: "DW News", date: "2026-11-29" },
       { id: "2Ytky3ey8lI", title: "Why is India so afraid of Pakistan's new Netflix series? • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-11-27" },
@@ -463,6 +470,7 @@
       { id: "8na7dNsPHcA", title: "Prince William and Kate play cricket with Tendulkar in India", channel: "Reuters", date: "2026-11-16" }
     ],
     morocco: [
+      { id: "aBBdB-JI8vY", title: "AFCON: Ten months on, court to rule on 2025 winner • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-11-24" },
       { id: "H2WY6HBVaDg", title: "Maroc : retour sur le succès du jardin Majorelle à Marrakech • FRANCE 24", channel: "FRANCE 24", date: "2026-11-27" },
       { id: "tojr5Y_SGW4", title: "Senegal reinstated as AFCON champions as Morocco vows to fight on", channel: "euronews", date: "2026-11-24" },
       { id: "Um8Wvmb-KLs", title: "Senegal regain AFCON title on appeal at Morocco's expense • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-11-24" },
