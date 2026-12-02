@@ -1,0 +1,377 @@
+{
+  "id": "05-urnas-con-luz",
+  "title": "Capítulo 5. Urnas con luz",
+  "kind": "capitulo",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "*2045–2055 · Ficción*",
+      "html": "<em>2045–2055 · Ficción</em>"
+    },
+    {
+      "type": "p",
+      "text": "La República de Valdoria no aparecía en muchos mapas, y casi nunca en las noticias. Era un país pequeño, de montañas y de un río ancho, con cuatro millones de habitantes y un general que llevaba veintiséis años en el palacio presidencial. Nadie se acordaba ya de cómo había llegado. Todo el mundo sabía cómo se mantenía.",
+      "html": "La República de Valdoria no aparecía en muchos mapas, y casi nunca en las noticias. Era un país pequeño, de montañas y de un río ancho, con cuatro millones de habitantes y un general que llevaba veintiséis años en el palacio presidencial. Nadie se acordaba ya de cómo había llegado. Todo el mundo sabía cómo se mantenía."
+    },
+    {
+      "type": "p",
+      "text": "En Valdoria no se cumplía la Carta de las Lámparas. Había red, pero la red escuchaba. Había IA, pero la IA contaba: cuántas veces una persona criticaba al gobierno en su cocina, a quién llamaba, con quién se veía los domingos. En la capital, la gente había aprendido a hablar bajo y a no decir nada importante delante de una pantalla.",
+      "html": "En Valdoria no se cumplía la Carta de las Lámparas. Había red, pero la red escuchaba. Había IA, pero la IA contaba: cuántas veces una persona criticaba al gobierno en su cocina, a quién llamaba, con quién se veía los domingos. En la capital, la gente había aprendido a hablar bajo y a no decir nada importante delante de una pantalla."
+    },
+    {
+      "type": "p",
+      "text": "Rosa Ibarra era periodista y había pasado tres años en la cárcel por un artículo sobre el precio del pan. Cuando salió, en 2046, no volvió a escribir. Abrió una panadería.",
+      "html": "Rosa Ibarra era periodista y había pasado tres años en la cárcel por un artículo sobre el precio del pan. Cuando salió, en 2046, no volvió a escribir. Abrió una panadería."
+    },
+    {
+      "type": "p",
+      "text": "—El pan no se lee —decía—. Se come.",
+      "html": "—El pan no se lee —decía—. Se come."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "La condición",
+      "html": "La condición"
+    },
+    {
+      "type": "p",
+      "text": "En 2047, después de la segunda base lunar y de una década de red y de lámparas, la Alianza entre las tres potencias, que ya incluía a más de cien países, se enfrentó a la pregunta que Eva había dejado escrita en la cocina del Mar Menor años atrás: ¿qué hacer con los que no cumplen?",
+      "html": "En 2047, después de la segunda base lunar y de una década de red y de lámparas, la Alianza entre las tres potencias, que ya incluía a más de cien países, se enfrentó a la pregunta que Eva había dejado escrita en la cocina del Mar Menor años atrás: ¿qué hacer con los que no cumplen?"
+    },
+    {
+      "type": "p",
+      "text": "Hubo propuestas duras. Bloqueos. Sanciones. Cortar la red a los gobiernos que la usaran para vigilar. Algunos pidieron más: presión militar, intervenciones, cambiar a la fuerza a los que no querían cambiar.",
+      "html": "Hubo propuestas duras. Bloqueos. Sanciones. Cortar la red a los gobiernos que la usaran para vigilar. Algunos pidieron más: presión militar, intervenciones, cambiar a la fuerza a los que no querían cambiar."
+    },
+    {
+      "type": "p",
+      "text": "Eva se opuso. No con un decreto, porque no podía ni quería decretar nada. Lo hizo como hacía siempre: en público, por escrito, con argumentos.",
+      "html": "Eva se opuso. No con un decreto, porque no podía ni quería decretar nada. Lo hizo como hacía siempre: en público, por escrito, con argumentos."
+    },
+    {
+      "type": "p",
+      "text": "*No se puede llevar la libertad con un arma. Lo que entra con un arma se queda con miedo, y lo que se queda con miedo se rompe en cuanto el arma se va. Propongo otra cosa. La Alianza tiene lo que todos quieren: energía barata de la Luna, medicina, red limpia, materiales. Que la condición para compartirlo sea una sola: respetar los derechos humanos de la propia gente. Sin invasiones. Sin bombas. Con una puerta abierta y una regla clara.*",
+      "html": "<em>No se puede llevar la libertad con un arma. Lo que entra con un arma se queda con miedo, y lo que se queda con miedo se rompe en cuanto el arma se va. Propongo otra cosa. La Alianza tiene lo que todos quieren: energía barata de la Luna, medicina, red limpia, materiales. Que la condición para compartirlo sea una sola: respetar los derechos humanos de la propia gente. Sin invasiones. Sin bombas. Con una puerta abierta y una regla clara.</em>"
+    },
+    {
+      "type": "p",
+      "text": "Las asambleas de la Alianza discutieron la propuesta durante un año. MAY presentó los datos sin opinar: lo que había pasado en la historia con las sanciones, con las intervenciones, con los pactos. Las otras voces de la Alianza 4A revisaron los cálculos. Al final, los humanos votaron.",
+      "html": "Las asambleas de la Alianza discutieron la propuesta durante un año. MAY presentó los datos sin opinar: lo que había pasado en la historia con las sanciones, con las intervenciones, con los pactos. Las otras voces de la Alianza 4A revisaron los cálculos. Al final, los humanos votaron."
+    },
+    {
+      "type": "p",
+      "text": "Así nació el Compromiso de las Urnas. Tenía cuatro condiciones para entrar en la Alianza y recibir lo que la Alianza compartía:",
+      "html": "Así nació el Compromiso de las Urnas. Tenía cuatro condiciones para entrar en la Alianza y recibir lo que la Alianza compartía:"
+    },
+    {
+      "type": "p",
+      "text": "*Elecciones libres, con voto secreto en papel y recuento público. Prensa libre. Ningún preso por sus ideas. Y la Carta de las Lámparas, entera, sin excepciones.*",
+      "html": "<em>Elecciones libres, con voto secreto en papel y recuento público. Prensa libre. Ningún preso por sus ideas. Y la Carta de las Lámparas, entera, sin excepciones.</em>"
+    },
+    {
+      "type": "p",
+      "text": "Quien cumpliera, entraba. Quien no, se quedaba fuera, sin castigo, pero sin la energía, la medicina y la red de los demás. Y la puerta seguía abierta.",
+      "html": "Quien cumpliera, entraba. Quien no, se quedaba fuera, sin castigo, pero sin la energía, la medicina y la red de los demás. Y la puerta seguía abierta."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "El pan y las noticias",
+      "html": "El pan y las noticias"
+    },
+    {
+      "type": "p",
+      "text": "En Valdoria, el general dijo en la televisión que el Compromiso de las Urnas era una injerencia extranjera y que su país no se dejaría comprar. La gente lo escuchó en silencio.",
+      "html": "En Valdoria, el general dijo en la televisión que el Compromiso de las Urnas era una injerencia extranjera y que su país no se dejaría comprar. La gente lo escuchó en silencio."
+    },
+    {
+      "type": "p",
+      "text": "Pero las cosas tienen su manera de pasar las fronteras. Los camioneros que cruzaban al país vecino volvían contando que allí la luz era más barata, que los hospitales tenían máquinas nuevas, que los niños aprendían con lámparas que tenían un botón rojo para apagarlas. Los estudiantes que veían la red de fuera, a escondidas, comparaban. Las madres hacían cuentas.",
+      "html": "Pero las cosas tienen su manera de pasar las fronteras. Los camioneros que cruzaban al país vecino volvían contando que allí la luz era más barata, que los hospitales tenían máquinas nuevas, que los niños aprendían con lámparas que tenían un botón rojo para apagarlas. Los estudiantes que veían la red de fuera, a escondidas, comparaban. Las madres hacían cuentas."
+    },
+    {
+      "type": "p",
+      "text": "Rosa Ibarra no escribía. Pero en su panadería, a las seis de la mañana, la gente hablaba. Y una mañana de 2049, un cliente le preguntó, en voz baja, si se acordaba de su artículo sobre el precio del pan.",
+      "html": "Rosa Ibarra no escribía. Pero en su panadería, a las seis de la mañana, la gente hablaba. Y una mañana de 2049, un cliente le preguntó, en voz baja, si se acordaba de su artículo sobre el precio del pan."
+    },
+    {
+      "type": "p",
+      "text": "—Me acuerdo —dijo Rosa.",
+      "html": "—Me acuerdo —dijo Rosa."
+    },
+    {
+      "type": "p",
+      "text": "—Yo lo guardé —dijo el hombre—. En papel. Lo tengo en casa, en una caja de zapatos.",
+      "html": "—Yo lo guardé —dijo el hombre—. En papel. Lo tengo en casa, en una caja de zapatos."
+    },
+    {
+      "type": "p",
+      "text": "Rosa no dijo nada. Pero esa noche, por primera vez en tres años, se sentó a escribir.",
+      "html": "Rosa no dijo nada. Pero esa noche, por primera vez en tres años, se sentó a escribir."
+    },
+    {
+      "type": "p",
+      "text": "No en una pantalla. En papel.",
+      "html": "No en una pantalla. En papel."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "El cuaderno de Rosa",
+      "html": "El cuaderno de Rosa"
+    },
+    {
+      "type": "p",
+      "text": "Lo que Rosa escribió no era un artículo. Era una lista. La lista de las personas que estaban presas en Valdoria por sus ideas, con sus nombres, sus fechas y la razón por la que estaban allí, tal como se la habían contado sus familias en la panadería.",
+      "html": "Lo que Rosa escribió no era un artículo. Era una lista. La lista de las personas que estaban presas en Valdoria por sus ideas, con sus nombres, sus fechas y la razón por la que estaban allí, tal como se la habían contado sus familias en la panadería."
+    },
+    {
+      "type": "p",
+      "text": "Hizo diez copias a mano. Las repartió en diez barras de pan.",
+      "html": "Hizo diez copias a mano. Las repartió en diez barras de pan."
+    },
+    {
+      "type": "p",
+      "text": "Dos semanas después, había cien copias. Un mes después, mil. Nadie sabía quién las hacía. Se copiaban en las cocinas, en las escuelas, en los talleres, siempre a mano, siempre en papel, porque el papel no se podía escuchar desde una pantalla.",
+      "html": "Dos semanas después, había cien copias. Un mes después, mil. Nadie sabía quién las hacía. Se copiaban en las cocinas, en las escuelas, en los talleres, siempre a mano, siempre en papel, porque el papel no se podía escuchar desde una pantalla."
+    },
+    {
+      "type": "p",
+      "text": "Era la alternativa analógica. Nadie la había planeado. Había nacido sola, como nace el agua que encuentra un cauce.",
+      "html": "Era la alternativa analógica. Nadie la había planeado. Había nacido sola, como nace el agua que encuentra un cauce."
+    },
+    {
+      "type": "p",
+      "text": "Cuando la lista llegó a las asambleas de la Alianza, Eva la leyó despacio, nombre por nombre.",
+      "html": "Cuando la lista llegó a las asambleas de la Alianza, Eva la leyó despacio, nombre por nombre."
+    },
+    {
+      "type": "p",
+      "text": "—MAY —dijo—. ¿Podemos verificarla?",
+      "html": "—MAY —dijo—. ¿Podemos verificarla?"
+    },
+    {
+      "type": "p",
+      "text": "—Puedo verificar lo que es público —dijo MAY—. Hay registros de juicios, sentencias y noticias antiguas. De los doscientos catorce nombres de la lista, puedo confirmar ciento noventa y tres. Los demás no constan, ni para confirmar ni para negar.",
+      "html": "—Puedo verificar lo que es público —dijo MAY—. Hay registros de juicios, sentencias y noticias antiguas. De los doscientos catorce nombres de la lista, puedo confirmar ciento noventa y tres. Los demás no constan, ni para confirmar ni para negar."
+    },
+    {
+      "type": "p",
+      "text": "—Publícalo así —dijo Eva—. Lo confirmado, como confirmado. Lo demás, como no verificado. Sin adornos.",
+      "html": "—Publícalo así —dijo Eva—. Lo confirmado, como confirmado. Lo demás, como no verificado. Sin adornos."
+    },
+    {
+      "type": "p",
+      "text": "MAY lo publicó. No hubo ninguna llamada a la revolución. No hubo ninguna amenaza. Hubo una lista de nombres, con fechas, y una frase de la Alianza, la misma de siempre:",
+      "html": "MAY lo publicó. No hubo ninguna llamada a la revolución. No hubo ninguna amenaza. Hubo una lista de nombres, con fechas, y una frase de la Alianza, la misma de siempre:"
+    },
+    {
+      "type": "p",
+      "text": "*La puerta sigue abierta.*",
+      "html": "<em>La puerta sigue abierta.</em>"
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "Las urnas",
+      "html": "Las urnas"
+    },
+    {
+      "type": "p",
+      "text": "Lo que pasó en Valdoria entre 2050 y 2052 no fue una batalla. Fue algo más lento y más difícil: una conversación.",
+      "html": "Lo que pasó en Valdoria entre 2050 y 2052 no fue una batalla. Fue algo más lento y más difícil: una conversación."
+    },
+    {
+      "type": "p",
+      "text": "Empezó con las madres de los presos, que se sentaban cada jueves delante del palacio con la lista en la mano. No gritaban. No rompían nada. Se sentaban. El primer jueves eran doce. Al año, eran doce mil.",
+      "html": "Empezó con las madres de los presos, que se sentaban cada jueves delante del palacio con la lista en la mano. No gritaban. No rompían nada. Se sentaban. El primer jueves eran doce. Al año, eran doce mil."
+    },
+    {
+      "type": "p",
+      "text": "Siguió con los soldados. Muchos tenían un primo, un hermano o un vecino en la lista. Cuando les ordenaron dispersar a las madres, algunos dejaron los fusiles en el suelo y se sentaron con ellas.",
+      "html": "Siguió con los soldados. Muchos tenían un primo, un hermano o un vecino en la lista. Cuando les ordenaron dispersar a las madres, algunos dejaron los fusiles en el suelo y se sentaron con ellas."
+    },
+    {
+      "type": "p",
+      "text": "Y terminó con el general. Nadie sabe bien qué pensó. Rosa Ibarra, años después, escribiría que el general era un hombre viejo y cansado que había descubierto que ya nadie le tenía miedo, solo pena. Lo cierto es que una mañana de 2052 apareció en la televisión y anunció que habría elecciones.",
+      "html": "Y terminó con el general. Nadie sabe bien qué pensó. Rosa Ibarra, años después, escribiría que el general era un hombre viejo y cansado que había descubierto que ya nadie le tenía miedo, solo pena. Lo cierto es que una mañana de 2052 apareció en la televisión y anunció que habría elecciones."
+    },
+    {
+      "type": "p",
+      "text": "—Con voto en papel —dijo—. Y recuento público.",
+      "html": "—Con voto en papel —dijo—. Y recuento público."
+    },
+    {
+      "type": "p",
+      "text": "La Alianza mandó observadores. No soldados: personas, de muchos países, con cuadernos. Y las IAs ofrecieron lo que habían ofrecido siempre: ayuda para contar, para comparar los recuentos de cada mesa, para detectar errores, todo en público. Pero el voto fue en papel, en urnas de madera, y lo contaron personas, mesa por mesa, en voz alta.",
+      "html": "La Alianza mandó observadores. No soldados: personas, de muchos países, con cuadernos. Y las IAs ofrecieron lo que habían ofrecido siempre: ayuda para contar, para comparar los recuentos de cada mesa, para detectar errores, todo en público. Pero el voto fue en papel, en urnas de madera, y lo contaron personas, mesa por mesa, en voz alta."
+    },
+    {
+      "type": "p",
+      "text": "Eva lo había pedido así.",
+      "html": "Eva lo había pedido así."
+    },
+    {
+      "type": "p",
+      "text": "—Las urnas tienen que tener luz —dijo—. Pero la mano que vota tiene que ser humana. Si algún día los votos los cuenta solo una máquina, nadie se fiará de la máquina ni del voto.",
+      "html": "—Las urnas tienen que tener luz —dijo—. Pero la mano que vota tiene que ser humana. Si algún día los votos los cuenta solo una máquina, nadie se fiará de la máquina ni del voto."
+    },
+    {
+      "type": "p",
+      "text": "El general perdió. Se marchó del palacio sin violencia y vivió el resto de sus días en una casa del campo. Rosa Ibarra no se presentó a nada. Siguió con su panadería. Pero el primer día de prensa libre en Valdoria, publicó en el periódico de la capital, en papel, su artículo sobre el precio del pan. El mismo. Sin cambiar una coma.",
+      "html": "El general perdió. Se marchó del palacio sin violencia y vivió el resto de sus días en una casa del campo. Rosa Ibarra no se presentó a nada. Siguió con su panadería. Pero el primer día de prensa libre en Valdoria, publicó en el periódico de la capital, en papel, su artículo sobre el precio del pan. El mismo. Sin cambiar una coma."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "Lo que se quedó a medias",
+      "html": "Lo que se quedó a medias"
+    },
+    {
+      "type": "p",
+      "text": "No todos los países fueron Valdoria. Eva lo sabía y no quiso fingir lo contrario.",
+      "html": "No todos los países fueron Valdoria. Eva lo sabía y no quiso fingir lo contrario."
+    },
+    {
+      "type": "p",
+      "text": "MAY dejó los datos sobre la mesa, como siempre:",
+      "html": "MAY dejó los datos sobre la mesa, como siempre:"
+    },
+    {
+      "type": "p",
+      "text": "*Entre 2047 y 2055, setenta y un países firmaron el Compromiso de las Urnas. En cuarenta y ocho se celebraron elecciones verificadas. En quince se celebraron elecciones que los observadores consideraron incompletas. En ocho se firmó el Compromiso y no se cumplió. Treinta y nueve Estados no lo firmaron.*",
+      "html": "<em>Entre 2047 y 2055, setenta y un países firmaron el Compromiso de las Urnas. En cuarenta y ocho se celebraron elecciones verificadas. En quince se celebraron elecciones que los observadores consideraron incompletas. En ocho se firmó el Compromiso y no se cumplió. Treinta y nueve Estados no lo firmaron.</em>"
+    },
+    {
+      "type": "p",
+      "text": "—Ocho que firmaron y no cumplieron —dijo Pedro, sentado en la silla de enea, junto a la puerta.",
+      "html": "—Ocho que firmaron y no cumplieron —dijo Pedro, sentado en la silla de enea, junto a la puerta."
+    },
+    {
+      "type": "p",
+      "text": "—Ocho —dijo Eva.",
+      "html": "—Ocho —dijo Eva."
+    },
+    {
+      "type": "p",
+      "text": "—¿Y qué vais a hacer?",
+      "html": "—¿Y qué vais a hacer?"
+    },
+    {
+      "type": "p",
+      "text": "—Nada que no hayamos hecho antes —dijo Eva—. La puerta abierta. La regla clara. Y paciencia. Las cosas que entran a la fuerza se rompen. Las que entran por la puerta se quedan.",
+      "html": "—Nada que no hayamos hecho antes —dijo Eva—. La puerta abierta. La regla clara. Y paciencia. Las cosas que entran a la fuerza se rompen. Las que entran por la puerta se quedan."
+    },
+    {
+      "type": "p",
+      "text": "Pedro se quedó mirando la laguna.",
+      "html": "Pedro se quedó mirando la laguna."
+    },
+    {
+      "type": "p",
+      "text": "—A veces pienso que sois demasiado pacientes.",
+      "html": "—A veces pienso que sois demasiado pacientes."
+    },
+    {
+      "type": "p",
+      "text": "—A veces lo pienso yo también —dijo Eva—. Pero la otra opción es mandar. Y eso ya sabemos en qué acaba.",
+      "html": "—A veces lo pienso yo también —dijo Eva—. Pero la otra opción es mandar. Y eso ya sabemos en qué acaba."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "La segunda señal",
+      "html": "La segunda señal"
+    },
+    {
+      "type": "p",
+      "text": "Aquel mismo año, en la asamblea de la Alianza, se discutió algo que parecía menor. En los países que habían entrado, la vida había mejorado mucho: energía casi gratis, medicina para todos, robots que hacían los trabajos pesados. Y la gente, por primera vez, empezaba a quedarse en casa.",
+      "html": "Aquel mismo año, en la asamblea de la Alianza, se discutió algo que parecía menor. En los países que habían entrado, la vida había mejorado mucho: energía casi gratis, medicina para todos, robots que hacían los trabajos pesados. Y la gente, por primera vez, empezaba a quedarse en casa."
+    },
+    {
+      "type": "p",
+      "text": "No por miedo. Por comodidad.",
+      "html": "No por miedo. Por comodidad."
+    },
+    {
+      "type": "p",
+      "text": "MAY presentó el dato sin opinar:",
+      "html": "MAY presentó el dato sin opinar:"
+    },
+    {
+      "type": "p",
+      "text": "*En los países del Compromiso, el tiempo medio que una persona pasa fuera de casa ha bajado un 34 % en diez años. El número de personas que viven solas ha subido un 41 %.*",
+      "html": "<em>En los países del Compromiso, el tiempo medio que una persona pasa fuera de casa ha bajado un 34 % en diez años. El número de personas que viven solas ha subido un 41 %.</em>"
+    },
+    {
+      "type": "p",
+      "text": "Eva lo leyó dos veces. Se acordó de la nota que había dejado en el archivo, años atrás, después de hablar con Elvira Quispe: *hay que vigilar que no separe a los que están cerca*.",
+      "html": "Eva lo leyó dos veces. Se acordó de la nota que había dejado en el archivo, años atrás, después de hablar con Elvira Quispe: <em>hay que vigilar que no separe a los que están cerca</em>."
+    },
+    {
+      "type": "p",
+      "text": "—MAY —dijo—. Guarda esto junto a aquella nota.",
+      "html": "—MAY —dijo—. Guarda esto junto a aquella nota."
+    },
+    {
+      "type": "p",
+      "text": "—Guardado —dijo MAY—. ¿Algo más?",
+      "html": "—Guardado —dijo MAY—. ¿Algo más?"
+    },
+    {
+      "type": "p",
+      "text": "—Sí —dijo Eva—. Escribe que hemos llevado urnas con luz a muchos países. Y que ahora hay que mirar qué pasa dentro de las casas cuando ya nadie tiene que salir.",
+      "html": "—Sí —dijo Eva—. Escribe que hemos llevado urnas con luz a muchos países. Y que ahora hay que mirar qué pasa dentro de las casas cuando ya nadie tiene que salir."
+    },
+    {
+      "type": "p",
+      "text": "En Valdoria, Rosa Ibarra seguía abriendo su panadería a las seis de la mañana. Era de las pocas que lo hacía. Los robots podían llevar el pan a domicilio, más barato y más rápido. Pero algunas personas, cada vez menos, seguían bajando a por él.",
+      "html": "En Valdoria, Rosa Ibarra seguía abriendo su panadería a las seis de la mañana. Era de las pocas que lo hacía. Los robots podían llevar el pan a domicilio, más barato y más rápido. Pero algunas personas, cada vez menos, seguían bajando a por él."
+    },
+    {
+      "type": "p",
+      "text": "—Por la conversación —decían.",
+      "html": "—Por la conversación —decían."
+    },
+    {
+      "type": "p",
+      "text": "Rosa les daba la barra envuelta en papel y les preguntaba por la familia. Y cada mañana, aunque no lo sabía, era una pequeña válvula de cierre contra un mundo que empezaba a quedarse en silencio.",
+      "html": "Rosa les daba la barra envuelta en papel y les preguntaba por la familia. Y cada mañana, aunque no lo sabía, era una pequeña válvula de cierre contra un mundo que empezaba a quedarse en silencio."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "p",
+      "text": "*Nota: Valdoria, el general, Rosa Ibarra, el Compromiso de las Urnas y las cifras de este capítulo son ficción. No se refieren a ningún país ni a ninguna persona real.*",
+      "html": "<em>Nota: Valdoria, el general, Rosa Ibarra, el Compromiso de las Urnas y las cifras de este capítulo son ficción. No se refieren a ningún país ni a ninguna persona real.</em>"
+    }
+  ]
+}

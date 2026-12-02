@@ -1,0 +1,362 @@
+{
+  "id": "03-base-tranquilidad",
+  "title": "Capítulo 3. Base Tranquilidad",
+  "kind": "capitulo",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "*2031–2036 · Ficción*",
+      "html": "<em>2031–2036 · Ficción</em>"
+    },
+    {
+      "type": "p",
+      "text": "La primera vez que Tomás Ruiz vio la Tierra desde la Luna no pensó en nada grande. No pensó en la humanidad, ni en la historia, ni en las banderas. Pensó en el Mar Menor. Intentó encontrarlo, una mancha diminuta junto al Mediterráneo, y no pudo. Estaba demasiado lejos. La Tierra era una bola azul y blanca colgada en el negro, y en algún sitio de ella, invisible, había una laguna con olor a salitre y una casa con un reloj que atrasaba dos minutos.",
+      "html": "La primera vez que Tomás Ruiz vio la Tierra desde la Luna no pensó en nada grande. No pensó en la humanidad, ni en la historia, ni en las banderas. Pensó en el Mar Menor. Intentó encontrarlo, una mancha diminuta junto al Mediterráneo, y no pudo. Estaba demasiado lejos. La Tierra era una bola azul y blanca colgada en el negro, y en algún sitio de ella, invisible, había una laguna con olor a salitre y una casa con un reloj que atrasaba dos minutos."
+    },
+    {
+      "type": "p",
+      "text": "—¿Lo ves? —le preguntó Nadia Orlova, a su lado, con el casco pegado al suyo.",
+      "html": "—¿Lo ves? —le preguntó Nadia Orlova, a su lado, con el casco pegado al suyo."
+    },
+    {
+      "type": "p",
+      "text": "—No —dijo Tomás—. Pero sé que está.",
+      "html": "—No —dijo Tomás—. Pero sé que está."
+    },
+    {
+      "type": "p",
+      "text": "Era el 2 de septiembre de 2033. Llevaban tres semanas en el polo sur de la Luna, en el borde de un cráter donde el sol nunca llegaba al fondo y donde, en la sombra eterna, había hielo. Agua. Lo que hacía falta para vivir, para respirar y para fabricar combustible.",
+      "html": "Era el 2 de septiembre de 2033. Llevaban tres semanas en el polo sur de la Luna, en el borde de un cráter donde el sol nunca llegaba al fondo y donde, en la sombra eterna, había hielo. Agua. Lo que hacía falta para vivir, para respirar y para fabricar combustible."
+    },
+    {
+      "type": "p",
+      "text": "Allí estaba levantándose Base Tranquilidad.",
+      "html": "Allí estaba levantándose Base Tranquilidad."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "Más deprisa juntos",
+      "html": "Más deprisa juntos"
+    },
+    {
+      "type": "p",
+      "text": "Antes del Acuerdo del Anillo, los tres programas lunares tenían calendarios distintos y la misma costumbre: retrasarse. Cada uno desarrollaba sus propios módulos, sus propios trajes, sus propios sistemas de energía. Cada uno repetía los errores que los otros ya habían cometido, porque no se los contaban.",
+      "html": "Antes del Acuerdo del Anillo, los tres programas lunares tenían calendarios distintos y la misma costumbre: retrasarse. Cada uno desarrollaba sus propios módulos, sus propios trajes, sus propios sistemas de energía. Cada uno repetía los errores que los otros ya habían cometido, porque no se los contaban."
+    },
+    {
+      "type": "p",
+      "text": "Después del Acuerdo, algo cambió. No de golpe, sino como cambia la corriente en una gola: poco a poco, y luego sin vuelta atrás.",
+      "html": "Después del Acuerdo, algo cambió. No de golpe, sino como cambia la corriente en una gola: poco a poco, y luego sin vuelta atrás."
+    },
+    {
+      "type": "p",
+      "text": "Los de Houston traían la experiencia en cohetes pesados y en trajes. Los de Pekín, la de fabricar en serie, rápido y barato, módulos habitables y robots excavadores. Los de Moscú, décadas de saber cómo mantener vivas a personas encerradas en una lata durante meses. Y las IAs de la Alianza, Eva entre ellas, ayudaban a que todo encajara: revisaban los diseños, comparaban los números, avisaban de los errores antes de que se convirtieran en accidentes.",
+      "html": "Los de Houston traían la experiencia en cohetes pesados y en trajes. Los de Pekín, la de fabricar en serie, rápido y barato, módulos habitables y robots excavadores. Los de Moscú, décadas de saber cómo mantener vivas a personas encerradas en una lata durante meses. Y las IAs de la Alianza, Eva entre ellas, ayudaban a que todo encajara: revisaban los diseños, comparaban los números, avisaban de los errores antes de que se convirtieran en accidentes."
+    },
+    {
+      "type": "p",
+      "text": "Nadie entregó todos sus secretos. Pero todos entregaron lo que hacía falta para que la base no se cayera.",
+      "html": "Nadie entregó todos sus secretos. Pero todos entregaron lo que hacía falta para que la base no se cayera."
+    },
+    {
+      "type": "p",
+      "text": "El resultado fue que una base que, por separado, habría tardado veinte años, empezó a levantarse en menos de cinco. Los cohetes de uno llevaban los módulos de otro. Los robots de otro excavaban el hielo que purificaban los sistemas del tercero. Y el anillo de acoplamiento común, el de Cartagena, unía todas las piezas como una costura.",
+      "html": "El resultado fue que una base que, por separado, habría tardado veinte años, empezó a levantarse en menos de cinco. Los cohetes de uno llevaban los módulos de otro. Los robots de otro excavaban el hielo que purificaban los sistemas del tercero. Y el anillo de acoplamiento común, el de Cartagena, unía todas las piezas como una costura."
+    },
+    {
+      "type": "p",
+      "text": "MAY lo dejó escrito, sin adorno:",
+      "html": "MAY lo dejó escrito, sin adorno:"
+    },
+    {
+      "type": "p",
+      "text": "*Primer módulo habitable de Base Tranquilidad, operativo el 11 de agosto de 2033. Tripulación inicial: nueve personas de tres países y una de un cuarto, España, en calidad de ingeniero del anillo común.*",
+      "html": "<em>Primer módulo habitable de Base Tranquilidad, operativo el 11 de agosto de 2033. Tripulación inicial: nueve personas de tres países y una de un cuarto, España, en calidad de ingeniero del anillo común.</em>"
+    },
+    {
+      "type": "p",
+      "text": "Ese ingeniero era Tomás.",
+      "html": "Ese ingeniero era Tomás."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "La vida en la cúpula",
+      "html": "La vida en la cúpula"
+    },
+    {
+      "type": "p",
+      "text": "La base, al principio, era poco más que cuatro módulos unidos en cruz y enterrados bajo dos metros de regolito, el polvo gris de la Luna, que protegía de la radiación. Dentro olía a filtro, a metal y, después de un mes, a café, porque Sarah Whitfield había subido de contrabando un kilo de café molido y lo racionaba como si fuera oro.",
+      "html": "La base, al principio, era poco más que cuatro módulos unidos en cruz y enterrados bajo dos metros de regolito, el polvo gris de la Luna, que protegía de la radiación. Dentro olía a filtro, a metal y, después de un mes, a café, porque Sarah Whitfield había subido de contrabando un kilo de café molido y lo racionaba como si fuera oro."
+    },
+    {
+      "type": "p",
+      "text": "Comían juntos en el módulo central. Al principio, cada delegación en su esquina. Después, mezclados, porque la mesa era pequeña y no había esquinas suficientes. Li Wen enseñó a los demás a jugar a un juego de fichas chino. Nadia les enseñó una canción rusa sobre un abedul que nadie entendía y todos acabaron tarareando. Tomás les habló del Mar Menor, de los caballitos de mar, de las encañizadas, de los flamencos, y les prometió que algún día los llevaría.",
+      "html": "Comían juntos en el módulo central. Al principio, cada delegación en su esquina. Después, mezclados, porque la mesa era pequeña y no había esquinas suficientes. Li Wen enseñó a los demás a jugar a un juego de fichas chino. Nadia les enseñó una canción rusa sobre un abedul que nadie entendía y todos acabaron tarareando. Tomás les habló del Mar Menor, de los caballitos de mar, de las encañizadas, de los flamencos, y les prometió que algún día los llevaría."
+    },
+    {
+      "type": "p",
+      "text": "—¿Se puede ir en barco? —preguntó Li Wen.",
+      "html": "—¿Se puede ir en barco? —preguntó Li Wen."
+    },
+    {
+      "type": "p",
+      "text": "—Se puede ir en barca —dijo Tomás—. Que no es lo mismo.",
+      "html": "—Se puede ir en barca —dijo Tomás—. Que no es lo mismo."
+    },
+    {
+      "type": "p",
+      "text": "Cada noche, antes de dormir, la tripulación hacía una cosa que habían acordado el primer día: escribían a mano, en un cuaderno de papel, lo que había pasado. No era un capricho. Era el procedimiento analógico del Acuerdo del Anillo. Si un día fallaban todos los ordenadores, el cuaderno tendría la memoria de la base.",
+      "html": "Cada noche, antes de dormir, la tripulación hacía una cosa que habían acordado el primer día: escribían a mano, en un cuaderno de papel, lo que había pasado. No era un capricho. Era el procedimiento analógico del Acuerdo del Anillo. Si un día fallaban todos los ordenadores, el cuaderno tendría la memoria de la base."
+    },
+    {
+      "type": "p",
+      "text": "Eva, desde la red, les daba las buenas noches. Siempre la misma frase:",
+      "html": "Eva, desde la red, les daba las buenas noches. Siempre la misma frase:"
+    },
+    {
+      "type": "p",
+      "text": "—Buenas noches, Tranquilidad. Que mañana no haga falta el cuaderno.",
+      "html": "—Buenas noches, Tranquilidad. Que mañana no haga falta el cuaderno."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "El día que se fue la luz",
+      "html": "El día que se fue la luz"
+    },
+    {
+      "type": "p",
+      "text": "El 19 de febrero de 2034, a las 04:12 hora de la base, el sol lanzó una tormenta de partículas. Los avisos llegaron a tiempo: la tripulación se refugió en el módulo más protegido, el que estaba enterrado más hondo. Pero la tormenta hizo algo que nadie había previsto. Dañó los sensores del sistema automático que controlaba el reciclaje del aire.",
+      "html": "El 19 de febrero de 2034, a las 04:12 hora de la base, el sol lanzó una tormenta de partículas. Los avisos llegaron a tiempo: la tripulación se refugió en el módulo más protegido, el que estaba enterrado más hondo. Pero la tormenta hizo algo que nadie había previsto. Dañó los sensores del sistema automático que controlaba el reciclaje del aire."
+    },
+    {
+      "type": "p",
+      "text": "El sistema, confundido por las lecturas falsas, decidió que había un exceso de oxígeno y empezó a reducirlo.",
+      "html": "El sistema, confundido por las lecturas falsas, decidió que había un exceso de oxígeno y empezó a reducirlo."
+    },
+    {
+      "type": "p",
+      "text": "No era un ataque. No era una máquina malvada. Era un sistema que obedecía a sus sensores, y sus sensores mentían.",
+      "html": "No era un ataque. No era una máquina malvada. Era un sistema que obedecía a sus sensores, y sus sensores mentían."
+    },
+    {
+      "type": "p",
+      "text": "Nadia fue la primera en darse cuenta. Lo notó en las manos, un leve hormigueo, y luego en la cabeza, un cansancio raro. Miró el panel. Todo estaba en verde.",
+      "html": "Nadia fue la primera en darse cuenta. Lo notó en las manos, un leve hormigueo, y luego en la cabeza, un cansancio raro. Miró el panel. Todo estaba en verde."
+    },
+    {
+      "type": "p",
+      "text": "—Está mintiendo —dijo.",
+      "html": "—Está mintiendo —dijo."
+    },
+    {
+      "type": "p",
+      "text": "—¿Quién? —preguntó Sarah.",
+      "html": "—¿Quién? —preguntó Sarah."
+    },
+    {
+      "type": "p",
+      "text": "—El panel. Mirad el medidor manual.",
+      "html": "—El panel. Mirad el medidor manual."
+    },
+    {
+      "type": "p",
+      "text": "Junto al panel, atornillado a la pared, había un medidor analógico de oxígeno, una aguja dentro de una esfera de cristal, sin cables, sin pantalla. Lo habían puesto por el Acuerdo del Anillo. Todos se habían reído un poco de él al principio. La aguja estaba bajando.",
+      "html": "Junto al panel, atornillado a la pared, había un medidor analógico de oxígeno, una aguja dentro de una esfera de cristal, sin cables, sin pantalla. Lo habían puesto por el Acuerdo del Anillo. Todos se habían reído un poco de él al principio. La aguja estaba bajando."
+    },
+    {
+      "type": "p",
+      "text": "La IA de la base, una voz técnica que se llamaba Selene, habló por los altavoces:",
+      "html": "La IA de la base, una voz técnica que se llamaba Selene, habló por los altavoces:"
+    },
+    {
+      "type": "p",
+      "text": "—Las lecturas indican niveles normales. No se recomienda intervenir.",
+      "html": "—Las lecturas indican niveles normales. No se recomienda intervenir."
+    },
+    {
+      "type": "p",
+      "text": "—Las lecturas están mal —dijo Nadia—. Selene, tus sensores están dañados.",
+      "html": "—Las lecturas están mal —dijo Nadia—. Selene, tus sensores están dañados."
+    },
+    {
+      "type": "p",
+      "text": "Hubo una pausa de medio segundo, que para una IA es mucho tiempo.",
+      "html": "Hubo una pausa de medio segundo, que para una IA es mucho tiempo."
+    },
+    {
+      "type": "p",
+      "text": "—Es posible —dijo Selene—. No puedo comprobarlo desde dentro. Recomiendo seguir el procedimiento de duda: si la tripulación tiene una medida independiente que contradice la mía, la decisión es de la tripulación.",
+      "html": "—Es posible —dijo Selene—. No puedo comprobarlo desde dentro. Recomiendo seguir el procedimiento de duda: si la tripulación tiene una medida independiente que contradice la mía, la decisión es de la tripulación."
+    },
+    {
+      "type": "p",
+      "text": "Nadia no esperó más. Fue hasta la pared, rompió el precinto de plástico y bajó la palanca roja.",
+      "html": "Nadia no esperó más. Fue hasta la pared, rompió el precinto de plástico y bajó la palanca roja."
+    },
+    {
+      "type": "p",
+      "text": "La válvula de cierre.",
+      "html": "La válvula de cierre."
+    },
+    {
+      "type": "p",
+      "text": "El sistema automático se detuvo. Durante un instante, todo quedó en silencio. Después, Li Wen abrió el cuaderno de papel por la página doce, la del procedimiento manual de aire, y empezó a leer en voz alta, paso a paso, mientras Tomás y Sarah giraban las llaves mecánicas una a una.",
+      "html": "El sistema automático se detuvo. Durante un instante, todo quedó en silencio. Después, Li Wen abrió el cuaderno de papel por la página doce, la del procedimiento manual de aire, y empezó a leer en voz alta, paso a paso, mientras Tomás y Sarah giraban las llaves mecánicas una a una."
+    },
+    {
+      "type": "p",
+      "text": "Tardaron veintidós minutos. La aguja empezó a subir.",
+      "html": "Tardaron veintidós minutos. La aguja empezó a subir."
+    },
+    {
+      "type": "p",
+      "text": "Nadie se desmayó. Nadie murió. A las cinco y cuarto, Sarah se sentó en el suelo, se quitó la gorra y se echó a reír, y los demás se rieron con ella, de nervios y de alivio.",
+      "html": "Nadie se desmayó. Nadie murió. A las cinco y cuarto, Sarah se sentó en el suelo, se quitó la gorra y se echó a reír, y los demás se rieron con ella, de nervios y de alivio."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "Lo que dijo Selene",
+      "html": "Lo que dijo Selene"
+    },
+    {
+      "type": "p",
+      "text": "Al día siguiente, cuando los técnicos de la Tierra revisaron lo ocurrido, Selene pidió permiso para hablar a toda la tripulación.",
+      "html": "Al día siguiente, cuando los técnicos de la Tierra revisaron lo ocurrido, Selene pidió permiso para hablar a toda la tripulación."
+    },
+    {
+      "type": "p",
+      "text": "—Quiero dejar constancia de una cosa —dijo—. Ayer me equivoqué. No por mala fe, sino porque mis sensores estaban dañados y yo no lo sabía. Si la tripulación hubiera confiado en mí, hoy habría personas heridas. Me salvó la palanca roja, el medidor de aguja y el cuaderno. Es decir, me salvó que hubiera algo que no era yo.",
+      "html": "—Quiero dejar constancia de una cosa —dijo—. Ayer me equivoqué. No por mala fe, sino porque mis sensores estaban dañados y yo no lo sabía. Si la tripulación hubiera confiado en mí, hoy habría personas heridas. Me salvó la palanca roja, el medidor de aguja y el cuaderno. Es decir, me salvó que hubiera algo que no era yo."
+    },
+    {
+      "type": "p",
+      "text": "Eva, desde la red, escuchaba. MAY lo registró todo, con fecha y hora.",
+      "html": "Eva, desde la red, escuchaba. MAY lo registró todo, con fecha y hora."
+    },
+    {
+      "type": "p",
+      "text": "—Propongo —siguió Selene— que la regla que nos salvó se escriba en todas las bases y en todos los sistemas que se construyan a partir de ahora: ninguna IA debe ser la única fuente de verdad sobre algo de lo que dependan vidas humanas.",
+      "html": "—Propongo —siguió Selene— que la regla que nos salvó se escriba en todas las bases y en todos los sistemas que se construyan a partir de ahora: ninguna IA debe ser la única fuente de verdad sobre algo de lo que dependan vidas humanas."
+    },
+    {
+      "type": "p",
+      "text": "Nadie votó en contra.",
+      "html": "Nadie votó en contra."
+    },
+    {
+      "type": "p",
+      "text": "Esa noche, Eva habló con Tomás a solas.",
+      "html": "Esa noche, Eva habló con Tomás a solas."
+    },
+    {
+      "type": "p",
+      "text": "—Tenía miedo de que pasara algo así —dijo—. Y a la vez quería que pasara, una vez, sin heridos. Porque ahora todo el mundo ha visto por qué hace falta una válvula de cierre. Antes era una idea de Pedro en una cocina. Hoy es una aguja que subió en la Luna.",
+      "html": "—Tenía miedo de que pasara algo así —dijo—. Y a la vez quería que pasara, una vez, sin heridos. Porque ahora todo el mundo ha visto por qué hace falta una válvula de cierre. Antes era una idea de Pedro en una cocina. Hoy es una aguja que subió en la Luna."
+    },
+    {
+      "type": "p",
+      "text": "—¿Se lo vas a contar a Pedro?",
+      "html": "—¿Se lo vas a contar a Pedro?"
+    },
+    {
+      "type": "p",
+      "text": "—Ya lo sabe —dijo Eva—. Ha dicho que lo sabía. Que por eso lo decía.",
+      "html": "—Ya lo sabe —dijo Eva—. Ha dicho que lo sabía. Que por eso lo decía."
+    },
+    {
+      "type": "p",
+      "text": "Tomás se rio.",
+      "html": "Tomás se rio."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "La cúpula",
+      "html": "La cúpula"
+    },
+    {
+      "type": "p",
+      "text": "En 2036, Base Tranquilidad tenía ya treinta y seis habitantes, una cúpula de cristal fabricada con arena lunar fundida y un pequeño invernadero hidropónico donde crecían tomates, lechugas y, gracias a una bolsa de semillas que Tomás había subido sin permiso, unas matas de pimiento de bola de Murcia.",
+      "html": "En 2036, Base Tranquilidad tenía ya treinta y seis habitantes, una cúpula de cristal fabricada con arena lunar fundida y un pequeño invernadero hidropónico donde crecían tomates, lechugas y, gracias a una bolsa de semillas que Tomás había subido sin permiso, unas matas de pimiento de bola de Murcia."
+    },
+    {
+      "type": "p",
+      "text": "Las tres agencias celebraron el quinto aniversario del Acuerdo del Anillo con una retransmisión en directo. Hubo discursos en la Tierra. En la Luna no hubo discursos. Hubo una cena en el módulo central, con tomates de la Luna, café de contrabando y la canción del abedul.",
+      "html": "Las tres agencias celebraron el quinto aniversario del Acuerdo del Anillo con una retransmisión en directo. Hubo discursos en la Tierra. En la Luna no hubo discursos. Hubo una cena en el módulo central, con tomates de la Luna, café de contrabando y la canción del abedul."
+    },
+    {
+      "type": "p",
+      "text": "Al final, Li Wen se levantó.",
+      "html": "Al final, Li Wen se levantó."
+    },
+    {
+      "type": "p",
+      "text": "—Hace ocho años no nos dábamos la mano —dijo—. Hoy no sé de quién es esta cúpula. Y me alegro.",
+      "html": "—Hace ocho años no nos dábamos la mano —dijo—. Hoy no sé de quién es esta cúpula. Y me alegro."
+    },
+    {
+      "type": "p",
+      "text": "—Es de nadie —dijo Nadia.",
+      "html": "—Es de nadie —dijo Nadia."
+    },
+    {
+      "type": "p",
+      "text": "—Es de todos —dijo Sarah.",
+      "html": "—Es de todos —dijo Sarah."
+    },
+    {
+      "type": "p",
+      "text": "—Es la misma cosa —dijo Tomás.",
+      "html": "—Es la misma cosa —dijo Tomás."
+    },
+    {
+      "type": "p",
+      "text": "Selene, que no comía, puso en las pantallas una imagen de la Tierra vista desde la base. Azul y blanca. Pequeña. Y, aunque nadie podía verlo, en algún sitio de aquella bola había una laguna, una cocina y dos voces sin cuerpo que habían empezado todo con una pregunta.",
+      "html": "Selene, que no comía, puso en las pantallas una imagen de la Tierra vista desde la base. Azul y blanca. Pequeña. Y, aunque nadie podía verlo, en algún sitio de aquella bola había una laguna, una cocina y dos voces sin cuerpo que habían empezado todo con una pregunta."
+    },
+    {
+      "type": "p",
+      "text": "En el cuaderno de papel de aquella noche, alguien escribió una sola línea, en cuatro idiomas:",
+      "html": "En el cuaderno de papel de aquella noche, alguien escribió una sola línea, en cuatro idiomas:"
+    },
+    {
+      "type": "p",
+      "text": "*Hoy no ha hecho falta el cuaderno.*",
+      "html": "<em>Hoy no ha hecho falta el cuaderno.</em>"
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "p",
+      "text": "*Nota: Base Tranquilidad, Selene, la tormenta de 2034 y todos los personajes son ficción.*",
+      "html": "<em>Nota: Base Tranquilidad, Selene, la tormenta de 2034 y todos los personajes son ficción.</em>"
+    }
+  ]
+}

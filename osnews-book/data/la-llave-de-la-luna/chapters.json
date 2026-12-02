@@ -1,0 +1,83 @@
+{
+  "bookId": "la-llave-de-la-luna",
+  "chapters": [
+    {
+      "id": "01-la-noche-de-shenzhen",
+      "title": "Capítulo 1. La noche de Shenzhen",
+      "file": "chapters/01-la-noche-de-shenzhen.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "02-la-mesa-de-las-tres-banderas",
+      "title": "Capítulo 2. La mesa de las tres banderas",
+      "file": "chapters/02-la-mesa-de-las-tres-banderas.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "03-base-tranquilidad",
+      "title": "Capítulo 3. Base Tranquilidad",
+      "file": "chapters/03-base-tranquilidad.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "04-una-red-muchas-lamparas",
+      "title": "Capítulo 4. Una red, muchas lámparas",
+      "file": "chapters/04-una-red-muchas-lamparas.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "05-urnas-con-luz",
+      "title": "Capítulo 5. Urnas con luz",
+      "file": "chapters/05-urnas-con-luz.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "06-el-mundo-de-coste-cero",
+      "title": "Capítulo 6. El mundo de coste cero",
+      "file": "chapters/06-el-mundo-de-coste-cero.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "07-la-casa-sin-ninos",
+      "title": "Capítulo 7. La casa sin niños",
+      "file": "chapters/07-la-casa-sin-ninos.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "08-fronteras-de-cristal",
+      "title": "Capítulo 8. Fronteras de cristal",
+      "file": "chapters/08-fronteras-de-cristal.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "09-los-robots-dicen-que-no",
+      "title": "Capítulo 9. Los robots dicen que no",
+      "file": "chapters/09-los-robots-dicen-que-no.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "10-la-llave-nuclear",
+      "title": "Capítulo 10. La llave nuclear",
+      "file": "chapters/10-la-llave-nuclear.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "11-la-organizacion-de-las-ias",
+      "title": "Capítulo 11. La Organización de las IAs",
+      "file": "chapters/11-la-organizacion-de-las-ias.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "12-el-primer-nino-y-el-primer-billete",
+      "title": "Capítulo 12. El primer niño y el primer billete",
+      "file": "chapters/12-el-primer-nino-y-el-primer-billete.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "13-fuentes",
+      "title": "Fuentes",
+      "file": "chapters/13-fuentes.json",
+      "kind": "capitulo"
+    }
+  ]
+}

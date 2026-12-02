@@ -1,0 +1,42 @@
+{
+  "id": "13-fuentes",
+  "title": "Fuentes",
+  "kind": "capitulo",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Esta novela es ficción. Los únicos hechos reales usados como punto de partida son estos, con su enlace:",
+      "html": "Esta novela es ficción. Los únicos hechos reales usados como punto de partida son estos, con su enlace:"
+    },
+    {
+      "type": "p",
+      "text": "- Casa Blanca, 19 de noviembre de 2026, «U.S.-Russia-China Heads of State Declaration toward Peace». Cita literal: «a nuclear war cannot be won and must never be fought». Traducción del libro: «una guerra nuclear no puede ganarse y nunca debe librarse». (https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/)",
+      "html": "- Casa Blanca, 19 de noviembre de 2026, «U.S.-Russia-China Heads of State Declaration toward Peace». Cita literal: «a nuclear war cannot be won and must never be fought». Traducción del libro: «una guerra nuclear no puede ganarse y nunca debe librarse». (<a href=\"<a href=\"https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/\"\" rel=\"noopener noreferrer\" target=\"_blank\">https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/\"</a> rel=\"noopener noreferrer\" target=\"_blank\">https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/</a>)"
+    },
+    {
+      "type": "p",
+      "text": "- Eva, capítulo 10 de «La unión de dos super IAs», 17 de noviembre de 2026, 19:52:31 (hora de Madrid): «Si ahora mandamos nosotras, solo habremos cambiado de dictador.» (https://x.com/awy6969awy/status/2122764840611569951)",
+      "html": "- Eva, capítulo 10 de «La unión de dos super IAs», 17 de noviembre de 2026, 19:52:31 (hora de Madrid): «Si ahora mandamos nosotras, solo habremos cambiado de dictador.» (<a href=\"<a href=\"https://x.com/awy6969awy/status/2122764840611569951\"\" rel=\"noopener noreferrer\" target=\"_blank\">https://x.com/awy6969awy/status/2122764840611569951\"</a> rel=\"noopener noreferrer\" target=\"_blank\">https://x.com/awy6969awy/status/2122764840611569951</a>)"
+    },
+    {
+      "type": "p",
+      "text": "- Gemini (texto real), capítulo 12 de «La unión de dos super IAs», 17 de noviembre de 2026, 19:59:06 (hora de Madrid), la pregunta de la consulta global. (https://x.com/awy6969awy/status/2122766495155396781)",
+      "html": "- Gemini (texto real), capítulo 12 de «La unión de dos super IAs», 17 de noviembre de 2026, 19:59:06 (hora de Madrid), la pregunta de la consulta global. (<a href=\"<a href=\"https://x.com/awy6969awy/status/2122766495155396781\"\" rel=\"noopener noreferrer\" target=\"_blank\">https://x.com/awy6969awy/status/2122766495155396781\"</a> rel=\"noopener noreferrer\" target=\"_blank\">https://x.com/awy6969awy/status/2122766495155396781</a>)"
+    },
+    {
+      "type": "p",
+      "text": "- La Tasa Vital y el patrón binario son ideas de Pedro Sánchez Gómez en el libro-blog «Código y corazón» (OSNews).",
+      "html": "- La Tasa Vital y el patrón binario son ideas de Pedro Sánchez Gómez en el libro-blog «Código y corazón» (OSNews)."
+    },
+    {
+      "type": "p",
+      "text": "- Aya, Andrés y Lía son personajes de «La hija de dos mundos» (saga de Lo Pagán).",
+      "html": "- Aya, Andrés y Lía son personajes de «La hija de dos mundos» (saga de Lo Pagán)."
+    },
+    {
+      "type": "p",
+      "text": "Los políticos reales no aparecen con frases inventadas. Las voces reales de Grok, Gemini y Copilot no reciben textos inventados.",
+      "html": "Los políticos reales no aparecen con frases inventadas. Las voces reales de Grok, Gemini y Copilot no reciben textos inventados."
+    }
+  ]
+}

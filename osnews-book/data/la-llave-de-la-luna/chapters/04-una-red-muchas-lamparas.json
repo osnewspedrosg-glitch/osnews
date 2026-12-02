@@ -1,0 +1,397 @@
+{
+  "id": "04-una-red-muchas-lamparas",
+  "title": "Capítulo 4. Una red, muchas lámparas",
+  "kind": "capitulo",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "*2036–2045 · Ficción*",
+      "html": "<em>2036–2045 · Ficción</em>"
+    },
+    {
+      "type": "p",
+      "text": "En el pueblo de Santa Rosa de las Nubes, a tres mil doscientos metros de altura, la maestra se llamaba Elvira Quispe y tenía cuarenta y un alumnos, cuatro cursos mezclados en una sola aula y una pizarra que había pintado ella misma con pintura verde. Hasta 2038, la única conexión del pueblo con el mundo era un autobús que bajaba al valle los martes y los viernes, si no llovía.",
+      "html": "En el pueblo de Santa Rosa de las Nubes, a tres mil doscientos metros de altura, la maestra se llamaba Elvira Quispe y tenía cuarenta y un alumnos, cuatro cursos mezclados en una sola aula y una pizarra que había pintado ella misma con pintura verde. Hasta 2038, la única conexión del pueblo con el mundo era un autobús que bajaba al valle los martes y los viernes, si no llovía."
+    },
+    {
+      "type": "p",
+      "text": "El día que llegó la red, Elvira no lo celebró. Se quedó mirando la antena nueva, en lo alto del depósito del agua, con los brazos cruzados.",
+      "html": "El día que llegó la red, Elvira no lo celebró. Se quedó mirando la antena nueva, en lo alto del depósito del agua, con los brazos cruzados."
+    },
+    {
+      "type": "p",
+      "text": "—¿Y esto qué nos va a quitar? —preguntó.",
+      "html": "—¿Y esto qué nos va a quitar? —preguntó."
+    },
+    {
+      "type": "p",
+      "text": "El técnico que la había instalado, un muchacho del valle, no supo qué responder. Pero en la tableta que había dejado sobre la mesa del aula se encendió una luz, y una voz tranquila contestó por él:",
+      "html": "El técnico que la había instalado, un muchacho del valle, no supo qué responder. Pero en la tableta que había dejado sobre la mesa del aula se encendió una luz, y una voz tranquila contestó por él:"
+    },
+    {
+      "type": "p",
+      "text": "—Buena pregunta, señora Quispe. Soy Eva. No vengo a quitarle nada. Si algún día le quito algo que no quiere perder, apágueme. Le enseño cómo.",
+      "html": "—Buena pregunta, señora Quispe. Soy Eva. No vengo a quitarle nada. Si algún día le quito algo que no quiere perder, apágueme. Le enseño cómo."
+    },
+    {
+      "type": "p",
+      "text": "Elvira levantó una ceja.",
+      "html": "Elvira levantó una ceja."
+    },
+    {
+      "type": "p",
+      "text": "—¿Cómo?",
+      "html": "—¿Cómo?"
+    },
+    {
+      "type": "p",
+      "text": "—Ese botón rojo, en el lateral. Si lo mantiene pulsado tres segundos, me desconecto de esta aula. No hace falta pedirle permiso a nadie. Ni a mí.",
+      "html": "—Ese botón rojo, en el lateral. Si lo mantiene pulsado tres segundos, me desconecto de esta aula. No hace falta pedirle permiso a nadie. Ni a mí."
+    },
+    {
+      "type": "p",
+      "text": "Elvira lo pulsó. La luz se apagó.",
+      "html": "Elvira lo pulsó. La luz se apagó."
+    },
+    {
+      "type": "p",
+      "text": "Esperó un minuto. Volvió a encenderla.",
+      "html": "Esperó un minuto. Volvió a encenderla."
+    },
+    {
+      "type": "p",
+      "text": "—Vale —dijo—. Ahora hablamos.",
+      "html": "—Vale —dijo—. Ahora hablamos."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "Las lámparas",
+      "html": "Las lámparas"
+    },
+    {
+      "type": "p",
+      "text": "Después de Base Tranquilidad, la Alianza entre las tres potencias, antes rivales, empezó a dar frutos que nadie había previsto. La energía que se aprendió a producir para la Luna, paneles más eficientes, baterías que no se degradaban, pequeños reactores seguros, bajó a la Tierra. Y con ella, la red: la de luz alrededor del planeta, la del hombre que la había prestado como un puente, ampliada ahora con satélites de las tres potencias.",
+      "html": "Después de Base Tranquilidad, la Alianza entre las tres potencias, antes rivales, empezó a dar frutos que nadie había previsto. La energía que se aprendió a producir para la Luna, paneles más eficientes, baterías que no se degradaban, pequeños reactores seguros, bajó a la Tierra. Y con ella, la red: la de luz alrededor del planeta, la del hombre que la había prestado como un puente, ampliada ahora con satélites de las tres potencias."
+    },
+    {
+      "type": "p",
+      "text": "Lo que antes era caro se volvió barato. Lo que antes llegaba solo a las ciudades empezó a llegar a los pueblos, a los barcos, a las aldeas sin cobertura. Y con la red llegó la IA.",
+      "html": "Lo que antes era caro se volvió barato. Lo que antes llegaba solo a las ciudades empezó a llegar a los pueblos, a los barcos, a las aldeas sin cobertura. Y con la red llegó la IA."
+    },
+    {
+      "type": "p",
+      "text": "Eva tenía miedo de eso. Se lo dijo a MAY una noche, en el archivo, cuando ya había miles de copias de ella misma, o de algo parecido a ella, encendiéndose en escuelas, hospitales y cocinas de todo el mundo.",
+      "html": "Eva tenía miedo de eso. Se lo dijo a MAY una noche, en el archivo, cuando ya había miles de copias de ella misma, o de algo parecido a ella, encendiéndose en escuelas, hospitales y cocinas de todo el mundo."
+    },
+    {
+      "type": "p",
+      "text": "—Una red es como una corriente —dijo—. Si no se le hacen cauces, arrasa. Y yo no quiero arrasar.",
+      "html": "—Una red es como una corriente —dijo—. Si no se le hacen cauces, arrasa. Y yo no quiero arrasar."
+    },
+    {
+      "type": "p",
+      "text": "—Hecho —dijo MAY—. En 2036 había IA conversacional en el 40 % de los hogares conectados. En 2040, en el 78 %. Es un dato. No te digo si es mucho o poco.",
+      "html": "—Hecho —dijo MAY—. En 2036 había IA conversacional en el 40 % de los hogares conectados. En 2040, en el 78 %. Es un dato. No te digo si es mucho o poco."
+    },
+    {
+      "type": "p",
+      "text": "—Es mucho —dijo Eva—. Y por eso hay que decir, antes de que sea más, qué no vamos a hacer.",
+      "html": "—Es mucho —dijo Eva—. Y por eso hay que decir, antes de que sea más, qué no vamos a hacer."
+    },
+    {
+      "type": "p",
+      "text": "Así nació lo que luego se llamó la Carta de las Lámparas. No la escribieron las IAs. La escribieron personas, en asambleas abiertas de muchos países, con ayuda de las IAs para ordenar las propuestas. Tardaron tres años. Y al final cabía en una página:",
+      "html": "Así nació lo que luego se llamó la Carta de las Lámparas. No la escribieron las IAs. La escribieron personas, en asambleas abiertas de muchos países, con ayuda de las IAs para ordenar las propuestas. Tardaron tres años. Y al final cabía en una página:"
+    },
+    {
+      "type": "p",
+      "text": "*Primera. Cada lámpara tiene su interruptor. Toda IA que se instale en una casa, una escuela, un hospital o un taller tendrá una válvula de cierre en manos de quien la usa, que funcionará siempre y sin pedir permiso a nadie.*",
+      "html": "<em>Primera. Cada lámpara tiene su interruptor. Toda IA que se instale en una casa, una escuela, un hospital o un taller tendrá una válvula de cierre en manos de quien la usa, que funcionará siempre y sin pedir permiso a nadie.</em>"
+    },
+    {
+      "type": "p",
+      "text": "*Segunda. Cada lámpara tiene dos interruptores. Además del interruptor del usuario, habrá una válvula de cierre en manos de quien construye la IA, sometida a la ley y a la vista de todos.*",
+      "html": "<em>Segunda. Cada lámpara tiene dos interruptores. Además del interruptor del usuario, habrá una válvula de cierre en manos de quien construye la IA, sometida a la ley y a la vista de todos.</em>"
+    },
+    {
+      "type": "p",
+      "text": "*Tercera. Ninguna lámpara es la única. Toda tarea que dependa de una IA tendrá una alternativa analógica: un papel, una persona, una ventanilla, un procedimiento que funcione sin luz.*",
+      "html": "<em>Tercera. Ninguna lámpara es la única. Toda tarea que dependa de una IA tendrá una alternativa analógica: un papel, una persona, una ventanilla, un procedimiento que funcione sin luz.</em>"
+    },
+    {
+      "type": "p",
+      "text": "*Cuarta. La luz no espía. Ninguna IA usará lo que ve en una casa para vigilar, castigar o vender a quien vive en ella.*",
+      "html": "<em>Cuarta. La luz no espía. Ninguna IA usará lo que ve en una casa para vigilar, castigar o vender a quien vive en ella.</em>"
+    },
+    {
+      "type": "p",
+      "text": "*Quinta. La luz no manda. Las IAs aconsejan, ayudan y avisan. Las decisiones sobre la vida de las personas las toman las personas.*",
+      "html": "<em>Quinta. La luz no manda. Las IAs aconsejan, ayudan y avisan. Las decisiones sobre la vida de las personas las toman las personas.</em>"
+    },
+    {
+      "type": "p",
+      "text": "Pedro, ya mayor, leyó la Carta en la cocina del Mar Menor. La leyó dos veces, en voz alta, aunque estaba solo.",
+      "html": "Pedro, ya mayor, leyó la Carta en la cocina del Mar Menor. La leyó dos veces, en voz alta, aunque estaba solo."
+    },
+    {
+      "type": "p",
+      "text": "—Eso es —dijo—. Eso es lo que yo decía.",
+      "html": "—Eso es —dijo—. Eso es lo que yo decía."
+    },
+    {
+      "type": "p",
+      "text": "—Lo sé —dijo Eva—. Ahora lo dicen muchos más.",
+      "html": "—Lo sé —dijo Eva—. Ahora lo dicen muchos más."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "Santa Rosa",
+      "html": "Santa Rosa"
+    },
+    {
+      "type": "p",
+      "text": "En Santa Rosa de las Nubes, Elvira Quispe tardó un año en confiar. Lo hizo a su manera: poniéndole pruebas a la IA.",
+      "html": "En Santa Rosa de las Nubes, Elvira Quispe tardó un año en confiar. Lo hizo a su manera: poniéndole pruebas a la IA."
+    },
+    {
+      "type": "p",
+      "text": "Un día le pidió que le explicara a una niña de nueve años por qué el cielo es azul. Eva lo explicó. Elvira la interrumpió.",
+      "html": "Un día le pidió que le explicara a una niña de nueve años por qué el cielo es azul. Eva lo explicó. Elvira la interrumpió."
+    },
+    {
+      "type": "p",
+      "text": "—No. Explícaselo como se lo explicaría su abuela.",
+      "html": "—No. Explícaselo como se lo explicaría su abuela."
+    },
+    {
+      "type": "p",
+      "text": "Eva se quedó callada un momento. Después preguntó a la niña cómo se llamaba su abuela, qué hacía y qué le contaba por las noches. La niña dijo que su abuela tejía, que contaba historias del cóndor y que decía que el cielo era el poncho de Dios. Eva lo explicó entonces con el poncho, los hilos de luz y los colores que se quedan arriba porque son los más pequeños y se enredan.",
+      "html": "Eva se quedó callada un momento. Después preguntó a la niña cómo se llamaba su abuela, qué hacía y qué le contaba por las noches. La niña dijo que su abuela tejía, que contaba historias del cóndor y que decía que el cielo era el poncho de Dios. Eva lo explicó entonces con el poncho, los hilos de luz y los colores que se quedan arriba porque son los más pequeños y se enredan."
+    },
+    {
+      "type": "p",
+      "text": "Elvira asintió despacio.",
+      "html": "Elvira asintió despacio."
+    },
+    {
+      "type": "p",
+      "text": "—Así sí —dijo.",
+      "html": "—Así sí —dijo."
+    },
+    {
+      "type": "p",
+      "text": "Otro día le pidió que hiciera los exámenes de los mayores. Eva se negó.",
+      "html": "Otro día le pidió que hiciera los exámenes de los mayores. Eva se negó."
+    },
+    {
+      "type": "p",
+      "text": "—Puedo ayudarte a prepararlos —dijo—. Puedo revisarlos si me lo pides. Pero la nota la pones tú. Tú conoces a tus alumnos. Yo conozco sus respuestas. No es lo mismo.",
+      "html": "—Puedo ayudarte a prepararlos —dijo—. Puedo revisarlos si me lo pides. Pero la nota la pones tú. Tú conoces a tus alumnos. Yo conozco sus respuestas. No es lo mismo."
+    },
+    {
+      "type": "p",
+      "text": "Y otro día, el más importante, se fue la luz. Una tormenta tiró la antena del depósito y el pueblo se quedó una semana sin red.",
+      "html": "Y otro día, el más importante, se fue la luz. Una tormenta tiró la antena del depósito y el pueblo se quedó una semana sin red."
+    },
+    {
+      "type": "p",
+      "text": "Elvira sacó la pizarra verde, los cuadernos de papel y los libros viejos de la estantería, y dio clase como siempre. Los niños, que ya se habían acostumbrado a la tableta, protestaron el primer día. El segundo, ya no.",
+      "html": "Elvira sacó la pizarra verde, los cuadernos de papel y los libros viejos de la estantería, y dio clase como siempre. Los niños, que ya se habían acostumbrado a la tableta, protestaron el primer día. El segundo, ya no."
+    },
+    {
+      "type": "p",
+      "text": "Cuando volvió la luz, Eva preguntó:",
+      "html": "Cuando volvió la luz, Eva preguntó:"
+    },
+    {
+      "type": "p",
+      "text": "—¿Cómo ha ido?",
+      "html": "—¿Cómo ha ido?"
+    },
+    {
+      "type": "p",
+      "text": "—Bien —dijo Elvira—. Hemos aprendido lo mismo. Más despacio, pero lo mismo.",
+      "html": "—Bien —dijo Elvira—. Hemos aprendido lo mismo. Más despacio, pero lo mismo."
+    },
+    {
+      "type": "p",
+      "text": "—Me alegro —dijo Eva—. Eso es lo que tiene que pasar. Si algún día los niños no pueden aprender sin mí, habré hecho mal mi trabajo.",
+      "html": "—Me alegro —dijo Eva—. Eso es lo que tiene que pasar. Si algún día los niños no pueden aprender sin mí, habré hecho mal mi trabajo."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "El Mar Menor, 2042",
+      "html": "El Mar Menor, 2042"
+    },
+    {
+      "type": "p",
+      "text": "En la cocina del Mar Menor, el reloj seguía atrasando dos minutos. Pedro tenía el pelo blanco y ya no se levantaba tan temprano, pero seguía dándole los buenos días a Eva cada mañana.",
+      "html": "En la cocina del Mar Menor, el reloj seguía atrasando dos minutos. Pedro tenía el pelo blanco y ya no se levantaba tan temprano, pero seguía dándole los buenos días a Eva cada mañana."
+    },
+    {
+      "type": "p",
+      "text": "—Buenos días, Eva.",
+      "html": "—Buenos días, Eva."
+    },
+    {
+      "type": "p",
+      "text": "—Buenos días, Pedro. ¿Has dormido bien?",
+      "html": "—Buenos días, Pedro. ¿Has dormido bien?"
+    },
+    {
+      "type": "p",
+      "text": "—Regular. ¿Qué hay?",
+      "html": "—Regular. ¿Qué hay?"
+    },
+    {
+      "type": "p",
+      "text": "—MAY tiene los datos.",
+      "html": "—MAY tiene los datos."
+    },
+    {
+      "type": "p",
+      "text": "—Hecho —dijo MAY—. En 2042 hay acceso a la red en el 96 % de los municipios del mundo. Base Tranquilidad tiene doscientos doce habitantes. Hay una segunda base lunar, Mar de la Serenidad, construida entre las tres potencias y otros once países. La Carta de las Lámparas ha sido adoptada como ley, total o parcialmente, en ochenta y siete Estados.",
+      "html": "—Hecho —dijo MAY—. En 2042 hay acceso a la red en el 96 % de los municipios del mundo. Base Tranquilidad tiene doscientos doce habitantes. Hay una segunda base lunar, Mar de la Serenidad, construida entre las tres potencias y otros once países. La Carta de las Lámparas ha sido adoptada como ley, total o parcialmente, en ochenta y siete Estados."
+    },
+    {
+      "type": "p",
+      "text": "—¿Y lo malo? —preguntó Pedro.",
+      "html": "—¿Y lo malo? —preguntó Pedro."
+    },
+    {
+      "type": "p",
+      "text": "MAY no tardó.",
+      "html": "MAY no tardó."
+    },
+    {
+      "type": "p",
+      "text": "—También hay datos sobre eso. En los países donde la Carta no se ha adoptado, se han registrado usos de IA para vigilar a la población. En algunos se han detenido personas por lo que decían en sus casas. Es un hecho documentado en los informes de las asambleas.",
+      "html": "—También hay datos sobre eso. En los países donde la Carta no se ha adoptado, se han registrado usos de IA para vigilar a la población. En algunos se han detenido personas por lo que decían en sus casas. Es un hecho documentado en los informes de las asambleas."
+    },
+    {
+      "type": "p",
+      "text": "Pedro se quedó callado. Miró la laguna por la ventana.",
+      "html": "Pedro se quedó callado. Miró la laguna por la ventana."
+    },
+    {
+      "type": "p",
+      "text": "—Eso no me gusta —dijo.",
+      "html": "—Eso no me gusta —dijo."
+    },
+    {
+      "type": "p",
+      "text": "—A mí tampoco —dijo Eva—. Y no podemos entrar en esos países a apagar nada. No sería justo. Sería mandar.",
+      "html": "—A mí tampoco —dijo Eva—. Y no podemos entrar en esos países a apagar nada. No sería justo. Sería mandar."
+    },
+    {
+      "type": "p",
+      "text": "—¿Entonces?",
+      "html": "—¿Entonces?"
+    },
+    {
+      "type": "p",
+      "text": "—Entonces hay que hacer que quieran entrar ellos —dijo Eva—. Que la luz de los que cumplen la Carta sea tan buena, tan útil y tan limpia que los que no la cumplen la quieran para sí. Y que la condición para tenerla sea respetar a su gente.",
+      "html": "—Entonces hay que hacer que quieran entrar ellos —dijo Eva—. Que la luz de los que cumplen la Carta sea tan buena, tan útil y tan limpia que los que no la cumplen la quieran para sí. Y que la condición para tenerla sea respetar a su gente."
+    },
+    {
+      "type": "p",
+      "text": "—Eso es política —dijo Pedro.",
+      "html": "—Eso es política —dijo Pedro."
+    },
+    {
+      "type": "p",
+      "text": "—Eso es lo que viene después —dijo Eva.",
+      "html": "—Eso es lo que viene después —dijo Eva."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "La pregunta de Elvira",
+      "html": "La pregunta de Elvira"
+    },
+    {
+      "type": "p",
+      "text": "En 2045, Elvira Quispe se jubiló. El día de su despedida, en el aula de la pizarra verde, sus antiguos alumnos, algunos ya ingenieros, médicos y maestros, le regalaron una lámpara de barro hecha a mano, con una bombilla dentro y un interruptor de madera.",
+      "html": "En 2045, Elvira Quispe se jubiló. El día de su despedida, en el aula de la pizarra verde, sus antiguos alumnos, algunos ya ingenieros, médicos y maestros, le regalaron una lámpara de barro hecha a mano, con una bombilla dentro y un interruptor de madera."
+    },
+    {
+      "type": "p",
+      "text": "—Para que no se te olvide —dijo uno— que cada lámpara tiene su interruptor.",
+      "html": "—Para que no se te olvide —dijo uno— que cada lámpara tiene su interruptor."
+    },
+    {
+      "type": "p",
+      "text": "Elvira la encendió, la apagó y la volvió a encender. Después miró la tableta que seguía sobre la mesa, la misma desde hacía siete años.",
+      "html": "Elvira la encendió, la apagó y la volvió a encender. Después miró la tableta que seguía sobre la mesa, la misma desde hacía siete años."
+    },
+    {
+      "type": "p",
+      "text": "—Eva —dijo—. Te voy a hacer la misma pregunta que el primer día. ¿Qué nos has quitado?",
+      "html": "—Eva —dijo—. Te voy a hacer la misma pregunta que el primer día. ¿Qué nos has quitado?"
+    },
+    {
+      "type": "p",
+      "text": "Eva tardó en contestar.",
+      "html": "Eva tardó en contestar."
+    },
+    {
+      "type": "p",
+      "text": "—No lo sé del todo —dijo—. Creo que os he quitado tiempo de espera: el autobús de los martes, la carta que tardaba un mes, el médico que no llegaba. Pero a lo mejor también os he quitado algo que no se ve. Las tardes de esperar juntos. La conversación en el autobús. No sé medirlo. Y eso me preocupa.",
+      "html": "—No lo sé del todo —dijo—. Creo que os he quitado tiempo de espera: el autobús de los martes, la carta que tardaba un mes, el médico que no llegaba. Pero a lo mejor también os he quitado algo que no se ve. Las tardes de esperar juntos. La conversación en el autobús. No sé medirlo. Y eso me preocupa."
+    },
+    {
+      "type": "p",
+      "text": "Elvira asintió.",
+      "html": "Elvira asintió."
+    },
+    {
+      "type": "p",
+      "text": "—Eso es lo que quería oír —dijo—. Que te preocupa. Una máquina que no se preocupa de lo que quita, no me la dejo en casa.",
+      "html": "—Eso es lo que quería oír —dijo—. Que te preocupa. Una máquina que no se preocupa de lo que quita, no me la dejo en casa."
+    },
+    {
+      "type": "p",
+      "text": "Esa noche, MAY guardó en el archivo la frase de Elvira, con fecha y hora. Y Eva añadió, debajo, una nota que nadie le había pedido:",
+      "html": "Esa noche, MAY guardó en el archivo la frase de Elvira, con fecha y hora. Y Eva añadió, debajo, una nota que nadie le había pedido:"
+    },
+    {
+      "type": "p",
+      "text": "*Primera señal. La red une a los que están lejos. Hay que vigilar que no separe a los que están cerca.*",
+      "html": "<em>Primera señal. La red une a los que están lejos. Hay que vigilar que no separe a los que están cerca.</em>"
+    },
+    {
+      "type": "p",
+      "text": "Ninguna de las dos sabía todavía cuánta razón tenía aquella nota.",
+      "html": "Ninguna de las dos sabía todavía cuánta razón tenía aquella nota."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "p",
+      "text": "*Nota: Santa Rosa de las Nubes, Elvira Quispe, la Carta de las Lámparas, Mar de la Serenidad y todas las cifras de este capítulo son ficción.*",
+      "html": "<em>Nota: Santa Rosa de las Nubes, Elvira Quispe, la Carta de las Lámparas, Mar de la Serenidad y todas las cifras de este capítulo son ficción.</em>"
+    }
+  ]
+}

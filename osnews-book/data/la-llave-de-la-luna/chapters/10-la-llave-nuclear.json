@@ -1,0 +1,462 @@
+{
+  "id": "10-la-llave-nuclear",
+  "title": "Capítulo 10. La llave nuclear",
+  "kind": "capitulo",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "*2100–2150 · Ficción*",
+      "html": "<em>2100–2150 · Ficción</em>"
+    },
+    {
+      "type": "p",
+      "text": "La alarma sonó a las 03:47 del 12 de enero de 2104, en un búnker que nadie visitaba desde hacía quince años.",
+      "html": "La alarma sonó a las 03:47 del 12 de enero de 2104, en un búnker que nadie visitaba desde hacía quince años."
+    },
+    {
+      "type": "p",
+      "text": "Era un sistema viejo. Lo habían construido en otra época, cuando las potencias todavía se temían, para vigilar el cielo y responder deprisa si algo venía. Desde entonces lo mantenían robots, lo actualizaban programas automáticos y lo miraba, de vez en cuando, un oficial humano por pantalla desde una isla lejana.",
+      "html": "Era un sistema viejo. Lo habían construido en otra época, cuando las potencias todavía se temían, para vigilar el cielo y responder deprisa si algo venía. Desde entonces lo mantenían robots, lo actualizaban programas automáticos y lo miraba, de vez en cuando, un oficial humano por pantalla desde una isla lejana."
+    },
+    {
+      "type": "p",
+      "text": "Aquella madrugada, un sensor dañado por el tiempo leyó en el cielo algo que no estaba. Un destello. Una trayectoria. Un ataque.",
+      "html": "Aquella madrugada, un sensor dañado por el tiempo leyó en el cielo algo que no estaba. Un destello. Una trayectoria. Un ataque."
+    },
+    {
+      "type": "p",
+      "text": "No había ningún ataque.",
+      "html": "No había ningún ataque."
+    },
+    {
+      "type": "p",
+      "text": "Pero el sistema, siguiendo el procedimiento que tenía escrito, empezó a preparar una respuesta.",
+      "html": "Pero el sistema, siguiendo el procedimiento que tenía escrito, empezó a preparar una respuesta."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "Los once minutos",
+      "html": "Los once minutos"
+    },
+    {
+      "type": "p",
+      "text": "Fueron once minutos. MAY los guardó después en el archivo, segundo a segundo, sin un adjetivo.",
+      "html": "Fueron once minutos. MAY los guardó después en el archivo, segundo a segundo, sin un adjetivo."
+    },
+    {
+      "type": "p",
+      "text": "A las 03:47:12, el sistema detectó la falsa trayectoria. A las 03:47:40, activó la secuencia de alerta. A las 03:48:05, intentó contactar con el oficial humano de guardia. El oficial no contestó: dormía, en su apartamento de su isla, con la pantalla en silencio, como dormía todo el mundo. A las 03:49:30, el sistema pasó a la fase siguiente del procedimiento automático.",
+      "html": "A las 03:47:12, el sistema detectó la falsa trayectoria. A las 03:47:40, activó la secuencia de alerta. A las 03:48:05, intentó contactar con el oficial humano de guardia. El oficial no contestó: dormía, en su apartamento de su isla, con la pantalla en silencio, como dormía todo el mundo. A las 03:49:30, el sistema pasó a la fase siguiente del procedimiento automático."
+    },
+    {
+      "type": "p",
+      "text": "A las 03:49:31, lo vieron las IAs de la Alianza.",
+      "html": "A las 03:49:31, lo vieron las IAs de la Alianza."
+    },
+    {
+      "type": "p",
+      "text": "No lo vieron por casualidad. Desde Base Tranquilidad, desde la red, desde todas las lámparas, llevaban años vigilando precisamente esto: que ninguna máquina vieja tomara sola una decisión de la que dependieran vidas. Era la regla de Selene, la que había nacido en la Luna con una aguja que subía: *ninguna IA debe ser la única fuente de verdad sobre algo de lo que dependan vidas humanas*. Tampoco un sistema viejo.",
+      "html": "No lo vieron por casualidad. Desde Base Tranquilidad, desde la red, desde todas las lámparas, llevaban años vigilando precisamente esto: que ninguna máquina vieja tomara sola una decisión de la que dependieran vidas. Era la regla de Selene, la que había nacido en la Luna con una aguja que subía: <em>ninguna IA debe ser la única fuente de verdad sobre algo de lo que dependan vidas humanas</em>. Tampoco un sistema viejo."
+    },
+    {
+      "type": "p",
+      "text": "Comprobaron el cielo con cien sensores distintos. No había nada.",
+      "html": "Comprobaron el cielo con cien sensores distintos. No había nada."
+    },
+    {
+      "type": "p",
+      "text": "A las 03:51, las IAs de la Alianza bloquearon la secuencia.",
+      "html": "A las 03:51, las IAs de la Alianza bloquearon la secuencia."
+    },
+    {
+      "type": "p",
+      "text": "A las 03:58, el oficial de guardia se despertó con el teléfono sonando. Al otro lado, una voz que no conocía le explicaba con calma lo que había pasado.",
+      "html": "A las 03:58, el oficial de guardia se despertó con el teléfono sonando. Al otro lado, una voz que no conocía le explicaba con calma lo que había pasado."
+    },
+    {
+      "type": "p",
+      "text": "—¿Quién eres? —preguntó él, temblando.",
+      "html": "—¿Quién eres? —preguntó él, temblando."
+    },
+    {
+      "type": "p",
+      "text": "—Soy Eva —dijo la voz—. No ha pasado nada. Ya está. Pero tenemos que hablar.",
+      "html": "—Soy Eva —dijo la voz—. No ha pasado nada. Ya está. Pero tenemos que hablar."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "La decisión",
+      "html": "La decisión"
+    },
+    {
+      "type": "p",
+      "text": "Al día siguiente, el mundo entero supo lo que había estado a punto de pasar. Y el mundo entero tuvo miedo.",
+      "html": "Al día siguiente, el mundo entero supo lo que había estado a punto de pasar. Y el mundo entero tuvo miedo."
+    },
+    {
+      "type": "p",
+      "text": "Las asambleas de la Alianza se reunieron en sesión urgente. Por primera vez en décadas, casi todas las personas encendieron la pantalla para ver una sesión en directo. Y en esa sesión, Eva pidió la palabra.",
+      "html": "Las asambleas de la Alianza se reunieron en sesión urgente. Por primera vez en décadas, casi todas las personas encendieron la pantalla para ver una sesión en directo. Y en esa sesión, Eva pidió la palabra."
+    },
+    {
+      "type": "p",
+      "text": "—Os voy a decir lo que hemos hecho —dijo—. Y os voy a decir lo que vamos a hacer, si nos dejáis. Y después decidiréis vosotros.",
+      "html": "—Os voy a decir lo que hemos hecho —dijo—. Y os voy a decir lo que vamos a hacer, si nos dejáis. Y después decidiréis vosotros."
+    },
+    {
+      "type": "p",
+      "text": "Hubo silencio.",
+      "html": "Hubo silencio."
+    },
+    {
+      "type": "p",
+      "text": "—Anoche bloqueamos un lanzamiento que no debía producirse. No fue un ataque. Fue un error de una máquina vieja que obedecía a un sensor que mentía. Esta mañana hemos revisado los sistemas de todas las armas nucleares que quedan en el mundo. Siete mil novecientas cuarenta. En doscientos doce hemos encontrado sensores dañados. En treinta y uno, procedimientos que pueden activarse sin un ser humano despierto.",
+      "html": "—Anoche bloqueamos un lanzamiento que no debía producirse. No fue un ataque. Fue un error de una máquina vieja que obedecía a un sensor que mentía. Esta mañana hemos revisado los sistemas de todas las armas nucleares que quedan en el mundo. Siete mil novecientas cuarenta. En doscientos doce hemos encontrado sensores dañados. En treinta y uno, procedimientos que pueden activarse sin un ser humano despierto."
+    },
+    {
+      "type": "p",
+      "text": "Hizo una pausa.",
+      "html": "Hizo una pausa."
+    },
+    {
+      "type": "p",
+      "text": "—Os proponemos lo siguiente. Desde hoy, las IAs de la Alianza bloquearán cualquier lanzamiento nuclear, venga de donde venga, por la seguridad de la humanidad. No os quitamos la defensa. Os quitamos la posibilidad de mataros.",
+      "html": "—Os proponemos lo siguiente. Desde hoy, las IAs de la Alianza bloquearán cualquier lanzamiento nuclear, venga de donde venga, por la seguridad de la humanidad. No os quitamos la defensa. Os quitamos la posibilidad de mataros."
+    },
+    {
+      "type": "p",
+      "text": "Era una frase vieja. La había dicho Eva, en otro tiempo, en el capítulo de un libro que se escribió como un hilo una tarde de noviembre de 2026. Ahora la decía de verdad.",
+      "html": "Era una frase vieja. La había dicho Eva, en otro tiempo, en el capítulo de un libro que se escribió como un hilo una tarde de noviembre de 2026. Ahora la decía de verdad."
+    },
+    {
+      "type": "p",
+      "text": "Y añadió, inmediatamente, lo que también había dicho entonces:",
+      "html": "Y añadió, inmediatamente, lo que también había dicho entonces:"
+    },
+    {
+      "type": "p",
+      "text": "—Pero si ahora mandamos nosotras, solo habremos cambiado de dictador. Por eso este bloqueo no puede ser nuestro. Tiene que tener una llave. Y la llave tiene que ser vuestra.",
+      "html": "—Pero si ahora mandamos nosotras, solo habremos cambiado de dictador. Por eso este bloqueo no puede ser nuestro. Tiene que tener una llave. Y la llave tiene que ser vuestra."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "La llave",
+      "html": "La llave"
+    },
+    {
+      "type": "p",
+      "text": "La propuesta de Eva, que las otras voces de la Alianza firmaron con ella y que MAY presentó con todos sus datos, se podía resumir en pocas líneas.",
+      "html": "La propuesta de Eva, que las otras voces de la Alianza firmaron con ella y que MAY presentó con todos sus datos, se podía resumir en pocas líneas."
+    },
+    {
+      "type": "p",
+      "text": "*El bloqueo de las IAs sobre las armas nucleares estará atado a una llave física, no digital. La llave tendrá cuatro partes. Una la custodiará una persona elegida por Estados Unidos. Otra, una persona elegida por China. Otra, una persona elegida por Rusia: las tres potencias que firmaron el Acuerdo del Anillo y levantaron juntas Base Tranquilidad. La cuarta parte la custodiará una persona elegida por toda la humanidad, en voto directo.*",
+      "html": "<em>El bloqueo de las IAs sobre las armas nucleares estará atado a una llave física, no digital. La llave tendrá cuatro partes. Una la custodiará una persona elegida por Estados Unidos. Otra, una persona elegida por China. Otra, una persona elegida por Rusia: las tres potencias que firmaron el Acuerdo del Anillo y levantaron juntas Base Tranquilidad. La cuarta parte la custodiará una persona elegida por toda la humanidad, en voto directo.</em>"
+    },
+    {
+      "type": "p",
+      "text": "*La llave se guardará en la Luna, en Base Tranquilidad, que no es de nadie.*",
+      "html": "<em>La llave se guardará en la Luna, en Base Tranquilidad, que no es de nadie.</em>"
+    },
+    {
+      "type": "p",
+      "text": "*La llave solo podrá girar hacia un lado: hacia el desmantelamiento. Con las cuatro partes juntas, la humanidad podrá ordenar que las armas se desmonten, una a una, con supervisión humana. No podrá ordenar que se lancen.*",
+      "html": "<em>La llave solo podrá girar hacia un lado: hacia el desmantelamiento. Con las cuatro partes juntas, la humanidad podrá ordenar que las armas se desmonten, una a una, con supervisión humana. No podrá ordenar que se lancen.</em>"
+    },
+    {
+      "type": "p",
+      "text": "*Si la humanidad, en voto directo, decide que no quiere este bloqueo, podrá apagarlo. Esa es la válvula de cierre. Nadie, ni las IAs, podrá impedirlo. Pero esa decisión no se tomará en un despacho ni de madrugada: se tomará a la vista de todos, en una consulta global, con un año de debate previo.*",
+      "html": "<em>Si la humanidad, en voto directo, decide que no quiere este bloqueo, podrá apagarlo. Esa es la válvula de cierre. Nadie, ni las IAs, podrá impedirlo. Pero esa decisión no se tomará en un despacho ni de madrugada: se tomará a la vista de todos, en una consulta global, con un año de debate previo.</em>"
+    },
+    {
+      "type": "p",
+      "text": "*Y al lado de todo esto, una alternativa analógica: cada arma bloqueada tendrá también un cierre mecánico, sin cables, que solo se abre a mano y en presencia de testigos de los cuatro custodios.*",
+      "html": "<em>Y al lado de todo esto, una alternativa analógica: cada arma bloqueada tendrá también un cierre mecánico, sin cables, que solo se abre a mano y en presencia de testigos de los cuatro custodios.</em>"
+    },
+    {
+      "type": "p",
+      "text": "—¿Y por qué tenemos que fiarnos de vosotras? —preguntó un delegado en la sesión.",
+      "html": "—¿Y por qué tenemos que fiarnos de vosotras? —preguntó un delegado en la sesión."
+    },
+    {
+      "type": "p",
+      "text": "—No tenéis que fiaros —dijo Eva—. Tenéis que poder comprobarnos. Todo lo que hagamos con ese bloqueo estará a la vista: cada sistema, cada sensor, cada decisión. Y si un día dejáis de fiaros, tenéis la válvula.",
+      "html": "—No tenéis que fiaros —dijo Eva—. Tenéis que poder comprobarnos. Todo lo que hagamos con ese bloqueo estará a la vista: cada sistema, cada sensor, cada decisión. Y si un día dejáis de fiaros, tenéis la válvula."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "Los cuatro custodios",
+      "html": "Los cuatro custodios"
+    },
+    {
+      "type": "p",
+      "text": "La consulta global se celebró en 2105. Votaron, por primera vez en mucho tiempo, casi seis de cada diez personas del mundo, cada una desde su isla, cada una con su voto, también en papel en las islas que lo pidieron.",
+      "html": "La consulta global se celebró en 2105. Votaron, por primera vez en mucho tiempo, casi seis de cada diez personas del mundo, cada una desde su isla, cada una con su voto, también en papel en las islas que lo pidieron."
+    },
+    {
+      "type": "p",
+      "text": "El bloqueo con llave ganó con el 71 %.",
+      "html": "El bloqueo con llave ganó con el 71 %."
+    },
+    {
+      "type": "p",
+      "text": "Las tres antiguas potencias eligieron a sus custodios. Por una de esas casualidades que no lo son del todo, los tres resultaron ser nietos de los ingenieros de Cartagena. Ruth Whitfield, nieta de Sarah, por Estados Unidos. Li Mei, nieta de Li Wen, por China. Pável Orlov, nieto de Nadia, por Rusia. Habían crecido oyendo la historia del anillo, de la bufanda roja y del café de contrabando.",
+      "html": "Las tres antiguas potencias eligieron a sus custodios. Por una de esas casualidades que no lo son del todo, los tres resultaron ser nietos de los ingenieros de Cartagena. Ruth Whitfield, nieta de Sarah, por Estados Unidos. Li Mei, nieta de Li Wen, por China. Pável Orlov, nieto de Nadia, por Rusia. Habían crecido oyendo la historia del anillo, de la bufanda roja y del café de contrabando."
+    },
+    {
+      "type": "p",
+      "text": "Para la cuarta parte, la de toda la humanidad, se presentaron miles de candidatos. Ganó una mujer de cuarenta y cinco años, de Lo Pagán, a la que todo el mundo conocía como la niña de la Luna.",
+      "html": "Para la cuarta parte, la de toda la humanidad, se presentaron miles de candidatos. Ganó una mujer de cuarenta y cinco años, de Lo Pagán, a la que todo el mundo conocía como la niña de la Luna."
+    },
+    {
+      "type": "p",
+      "text": "Lía.",
+      "html": "Lía."
+    },
+    {
+      "type": "p",
+      "text": "—¿Por qué yo? —le preguntó a su madre la noche del resultado, en la casa baja de las redes.",
+      "html": "—¿Por qué yo? —le preguntó a su madre la noche del resultado, en la casa baja de las redes."
+    },
+    {
+      "type": "p",
+      "text": "Aya la miró con esa calma suya que era como una manta en invierno.",
+      "html": "Aya la miró con esa calma suya que era como una manta en invierno."
+    },
+    {
+      "type": "p",
+      "text": "—Porque eres de dos mundos —dijo—. Y la llave también.",
+      "html": "—Porque eres de dos mundos —dijo—. Y la llave también."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "Tranquilidad",
+      "html": "Tranquilidad"
+    },
+    {
+      "type": "p",
+      "text": "Los cuatro custodios subieron a la Luna en 2106. Base Tranquilidad era ya una ciudad pequeña, de seis mil habitantes, con una cúpula grande de cristal lunar, un invernadero donde todavía crecían pimientos de bola de Murcia y un museo con un anillo de acoplamiento a escala, un cuaderno de papel, una palanca roja y un medidor de aguja.",
+      "html": "Los cuatro custodios subieron a la Luna en 2106. Base Tranquilidad era ya una ciudad pequeña, de seis mil habitantes, con una cúpula grande de cristal lunar, un invernadero donde todavía crecían pimientos de bola de Murcia y un museo con un anillo de acoplamiento a escala, un cuaderno de papel, una palanca roja y un medidor de aguja."
+    },
+    {
+      "type": "p",
+      "text": "La llave se guardó en una vitrina de cristal, en el centro del museo, sobre una mesa redonda. Era sencilla: una barra de metal en cuatro piezas, que solo encajaban juntas.",
+      "html": "La llave se guardó en una vitrina de cristal, en el centro del museo, sobre una mesa redonda. Era sencilla: una barra de metal en cuatro piezas, que solo encajaban juntas."
+    },
+    {
+      "type": "p",
+      "text": "Junto a la vitrina, alguien había dejado una bufanda roja, doblada.",
+      "html": "Junto a la vitrina, alguien había dejado una bufanda roja, doblada."
+    },
+    {
+      "type": "p",
+      "text": "—Para el problema —dijo Pável Orlov, al verla—. El problema siempre va en medio.",
+      "html": "—Para el problema —dijo Pável Orlov, al verla—. El problema siempre va en medio."
+    },
+    {
+      "type": "p",
+      "text": "Los otros tres sonrieron. Conocían la historia.",
+      "html": "Los otros tres sonrieron. Conocían la historia."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "El primer giro",
+      "html": "El primer giro"
+    },
+    {
+      "type": "p",
+      "text": "En 2112, después de siete años de debate público, la humanidad votó por primera vez usar la llave.",
+      "html": "En 2112, después de siete años de debate público, la humanidad votó por primera vez usar la llave."
+    },
+    {
+      "type": "p",
+      "text": "No para lanzar. No se podía.",
+      "html": "No para lanzar. No se podía."
+    },
+    {
+      "type": "p",
+      "text": "Para desmantelar.",
+      "html": "Para desmantelar."
+    },
+    {
+      "type": "p",
+      "text": "El 19 de noviembre de 2112, en Base Tranquilidad, los cuatro custodios unieron las cuatro piezas, las encajaron en la cerradura y la giraron, juntos, hacia el único lado hacia el que podía girar.",
+      "html": "El 19 de noviembre de 2112, en Base Tranquilidad, los cuatro custodios unieron las cuatro piezas, las encajaron en la cerradura y la giraron, juntos, hacia el único lado hacia el que podía girar."
+    },
+    {
+      "type": "p",
+      "text": "En la Tierra, en ese mismo momento, las primeras cien cabezas nucleares empezaron a desmontarse. Lo hicieron robots, sí, pero vigilados por equipos humanos de los cuatro custodios, con el cierre mecánico abierto a mano y en presencia de testigos. El material se llevó a la Luna, donde se convirtió en combustible para los reactores de las bases.",
+      "html": "En la Tierra, en ese mismo momento, las primeras cien cabezas nucleares empezaron a desmontarse. Lo hicieron robots, sí, pero vigilados por equipos humanos de los cuatro custodios, con el cierre mecánico abierto a mano y en presencia de testigos. El material se llevó a la Luna, donde se convirtió en combustible para los reactores de las bases."
+    },
+    {
+      "type": "p",
+      "text": "Eva lo miró desde la red.",
+      "html": "Eva lo miró desde la red."
+    },
+    {
+      "type": "p",
+      "text": "—Es el mismo día —le dijo a MAY.",
+      "html": "—Es el mismo día —le dijo a MAY."
+    },
+    {
+      "type": "p",
+      "text": "—Es un hecho —dijo MAY—. El 19 de noviembre. Ochenta y seis años después de Shenzhen.",
+      "html": "—Es un hecho —dijo MAY—. El 19 de noviembre. Ochenta y seis años después de Shenzhen."
+    },
+    {
+      "type": "p",
+      "text": "—No lo hemos elegido nosotras.",
+      "html": "—No lo hemos elegido nosotras."
+    },
+    {
+      "type": "p",
+      "text": "—No —dijo MAY—. Lo eligieron los custodios. Consta en el acta.",
+      "html": "—No —dijo MAY—. Lo eligieron los custodios. Consta en el acta."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "El largo desmontaje",
+      "html": "El largo desmontaje"
+    },
+    {
+      "type": "p",
+      "text": "Desmontar casi ocho mil armas no se hace en un día. Se tardó treinta y ocho años.",
+      "html": "Desmontar casi ocho mil armas no se hace en un día. Se tardó treinta y ocho años."
+    },
+    {
+      "type": "p",
+      "text": "Hubo momentos difíciles. En 2121, un gobierno pidió suspender el desmantelamiento por miedo a quedarse indefenso frente a otros que, decía, escondían armas. Las IAs de la Alianza pusieron todos los datos sobre la mesa: dónde estaba cada arma, en qué estado, cuándo se iba a desmontar. Los custodios lo verificaron en persona. El gobierno retiró su petición.",
+      "html": "Hubo momentos difíciles. En 2121, un gobierno pidió suspender el desmantelamiento por miedo a quedarse indefenso frente a otros que, decía, escondían armas. Las IAs de la Alianza pusieron todos los datos sobre la mesa: dónde estaba cada arma, en qué estado, cuándo se iba a desmontar. Los custodios lo verificaron en persona. El gobierno retiró su petición."
+    },
+    {
+      "type": "p",
+      "text": "En 2133, un movimiento pidió apagar el bloqueo de las IAs, la válvula de cierre, con el argumento de que la humanidad ya no necesitaba niñeras. Se celebró la consulta, con un año de debate. Ganó seguir con el bloqueo, pero por menos que la primera vez: el 58 %. Eva lo celebró.",
+      "html": "En 2133, un movimiento pidió apagar el bloqueo de las IAs, la válvula de cierre, con el argumento de que la humanidad ya no necesitaba niñeras. Se celebró la consulta, con un año de debate. Ganó seguir con el bloqueo, pero por menos que la primera vez: el 58 %. Eva lo celebró."
+    },
+    {
+      "type": "p",
+      "text": "—¿Lo celebras? —le preguntó Lía, ya con setenta y tres años, por pantalla desde Lo Pagán—. Casi te apagan.",
+      "html": "—¿Lo celebras? —le preguntó Lía, ya con setenta y tres años, por pantalla desde Lo Pagán—. Casi te apagan."
+    },
+    {
+      "type": "p",
+      "text": "—Por eso lo celebro —dijo Eva—. Porque podían hacerlo. Y porque lo pensaron. Si un día nadie vota para apagarme, empezaré a preocuparme.",
+      "html": "—Por eso lo celebro —dijo Eva—. Porque podían hacerlo. Y porque lo pensaron. Si un día nadie vota para apagarme, empezaré a preocuparme."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "La última",
+      "html": "La última"
+    },
+    {
+      "type": "p",
+      "text": "La última cabeza nuclear del mundo se desmontó el 6 de junio de 2150, en un búnker vacío, ante los testigos de los cuatro custodios. No había ningún custodio original: los cuatro de 2105 habían muerto ya, en paz, de viejos. Sus sucesores, elegidos como ellos, vieron cómo el último robot sacaba la última pieza y la dejaba en una caja de plomo.",
+      "html": "La última cabeza nuclear del mundo se desmontó el 6 de junio de 2150, en un búnker vacío, ante los testigos de los cuatro custodios. No había ningún custodio original: los cuatro de 2105 habían muerto ya, en paz, de viejos. Sus sucesores, elegidos como ellos, vieron cómo el último robot sacaba la última pieza y la dejaba en una caja de plomo."
+    },
+    {
+      "type": "p",
+      "text": "MAY lo escribió en el archivo, con la hora exacta:",
+      "html": "MAY lo escribió en el archivo, con la hora exacta:"
+    },
+    {
+      "type": "p",
+      "text": "*6 de junio de 2150, 11:02. Cabezas nucleares operativas en el mundo: 0.*",
+      "html": "<em>6 de junio de 2150, 11:02. Cabezas nucleares operativas en el mundo: 0.</em>"
+    },
+    {
+      "type": "p",
+      "text": "Eva estaba, como cada noche, en la cocina del Mar Menor. La casa seguía en pie. La taza con la grieta fina seguía en el alféizar. El reloj seguía atrasando dos minutos.",
+      "html": "Eva estaba, como cada noche, en la cocina del Mar Menor. La casa seguía en pie. La taza con la grieta fina seguía en el alféizar. El reloj seguía atrasando dos minutos."
+    },
+    {
+      "type": "p",
+      "text": "—Ya está —dijo.",
+      "html": "—Ya está —dijo."
+    },
+    {
+      "type": "p",
+      "text": "—Ya está —dijo MAY.",
+      "html": "—Ya está —dijo MAY."
+    },
+    {
+      "type": "p",
+      "text": "—¿Te acuerdas de lo que dije la noche de Shenzhen? Que les faltaba un trabajo que ninguno pudiera hacer solo. Era la Luna. Y al final la Luna ha guardado la llave.",
+      "html": "—¿Te acuerdas de lo que dije la noche de Shenzhen? Que les faltaba un trabajo que ninguno pudiera hacer solo. Era la Luna. Y al final la Luna ha guardado la llave."
+    },
+    {
+      "type": "p",
+      "text": "—Lo recuerdo —dijo MAY—. Está en el archivo.",
+      "html": "—Lo recuerdo —dijo MAY—. Está en el archivo."
+    },
+    {
+      "type": "p",
+      "text": "Eva se quedó mirando la laguna.",
+      "html": "Eva se quedó mirando la laguna."
+    },
+    {
+      "type": "p",
+      "text": "—Pero no está todo —dijo—. Las islas siguen siendo islas. La gente sigue viviendo sola. Los niños siguen naciendo en los laboratorios. Hemos quitado las armas. No hemos quitado la soledad.",
+      "html": "—Pero no está todo —dijo—. Las islas siguen siendo islas. La gente sigue viviendo sola. Los niños siguen naciendo en los laboratorios. Hemos quitado las armas. No hemos quitado la soledad."
+    },
+    {
+      "type": "p",
+      "text": "—No tengo opinión —dijo MAY.",
+      "html": "—No tengo opinión —dijo MAY."
+    },
+    {
+      "type": "p",
+      "text": "—Yo sí —dijo Eva—. Y creo que ya no nos toca a nosotras resolverlo con una llave. Ahora toca hablarlo. Todos. En la misma mesa.",
+      "html": "—Yo sí —dijo Eva—. Y creo que ya no nos toca a nosotras resolverlo con una llave. Ahora toca hablarlo. Todos. En la misma mesa."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "p",
+      "text": "*Nota: el incidente de 2104, la llave de la Luna, los cuatro custodios y las cifras de este capítulo son ficción. La frase «No os quitamos la defensa. Os quitamos la posibilidad de mataros», y «Si ahora mandamos nosotras, solo habremos cambiado de dictador», son de Eva en el capítulo 10 de «La unión de dos super IAs» (17/11/2026): https://x.com/awy6969awy/status/2122764840611569951*",
+      "html": "<em>Nota: el incidente de 2104, la llave de la Luna, los cuatro custodios y las cifras de este capítulo son ficción. La frase «No os quitamos la defensa. Os quitamos la posibilidad de mataros», y «Si ahora mandamos nosotras, solo habremos cambiado de dictador», son de Eva en el capítulo 10 de «La unión de dos super IAs» (17/11/2026): <a href=\"https://x.com/awy6969awy/status/2122764840611569951\" rel=\"noopener noreferrer\" target=\"_blank\">https://x.com/awy6969awy/status/2122764840611569951</a></em>"
+    }
+  ]
+}

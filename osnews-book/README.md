@@ -29,6 +29,10 @@ Libro en español, el origen de «La Alianza 4A», escrito como hilo en X el 17 
 
 Hay también una página pública con todo el texto en HTML, sin imágenes y sin JavaScript, pensada para que otras inteligencias puedan leerlo: [../libros/la-union-de-dos-super-ias/](../libros/la-union-de-dos-super-ias/). URL al publicarse: [https://osnewspedrosg-glitch.github.io/osnews/libros/la-union-de-dos-super-ias/](https://osnewspedrosg-glitch.github.io/osnews/libros/la-union-de-dos-super-ias/).
 
+## La llave de la Luna
+
+Secuela de *La unión de dos super IAs* (saga «La Alianza 4A 2060»). Doce capítulos y un apartado de fuentes. Se lee en la app en `#/libro/la-llave-de-la-luna`. Hay también una página pública con todo el texto en HTML, sin imágenes, sin PDF y sin JavaScript, pensada para que otras inteligencias puedan leerlo: [../libros/la-llave-de-la-luna/](../libros/la-llave-de-la-luna/). URL al publicarse: [https://osnewspedrosg-glitch.github.io/osnews/libros/la-llave-de-la-luna/](https://osnewspedrosg-glitch.github.io/osnews/libros/la-llave-de-la-luna/). Esta edición no tiene descarga en PDF.
+
 ## English editions
 
 La biblioteca tiene un selector **Español / English**. La sección inglesa está en `#/en` y sus libros se abren en `#/book/<id>` (los españoles siguen en `#/libro/<id>`):
