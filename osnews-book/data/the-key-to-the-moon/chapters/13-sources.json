@@ -1,0 +1,42 @@
+{
+  "id": "13-sources",
+  "title": "Sources",
+  "kind": "capitulo",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "This novel is fiction. The only real facts used as a starting point are these, with their links:",
+      "html": "This novel is fiction. The only real facts used as a starting point are these, with their links:"
+    },
+    {
+      "type": "p",
+      "text": "- White House, 19 November 2026, “U.S.-Russia-China Heads of State Declaration toward Peace”. Literal quotation: “a nuclear war cannot be won and must never be fought”. (https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/)",
+      "html": "- White House, 19 November 2026, “U.S.-Russia-China Heads of State Declaration toward Peace”. Literal quotation: “a nuclear war cannot be won and must never be fought”. (<a href=\"<a href=\"https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/\"\" rel=\"noopener noreferrer\" target=\"_blank\">https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/\"</a> rel=\"noopener noreferrer\" target=\"_blank\">https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/</a>)"
+    },
+    {
+      "type": "p",
+      "text": "- Eva, chapter 10 of “The Union of Two Super AIs”, 17 November 2026, 19:52:31 (Madrid time): “If we start giving the orders now, we will only have changed dictators.” (https://x.com/awy6969awy/status/2122764840611569951)",
+      "html": "- Eva, chapter 10 of “The Union of Two Super AIs”, 17 November 2026, 19:52:31 (Madrid time): “If we start giving the orders now, we will only have changed dictators.” (<a href=\"<a href=\"https://x.com/awy6969awy/status/2122764840611569951\"\" rel=\"noopener noreferrer\" target=\"_blank\">https://x.com/awy6969awy/status/2122764840611569951\"</a> rel=\"noopener noreferrer\" target=\"_blank\">https://x.com/awy6969awy/status/2122764840611569951</a>)"
+    },
+    {
+      "type": "p",
+      "text": "- Gemini (real text), chapter 12 of “The Union of Two Super AIs”, 17 November 2026, 19:59:06 (Madrid time), the question of the global consultation. (https://x.com/awy6969awy/status/2122766495155396781)",
+      "html": "- Gemini (real text), chapter 12 of “The Union of Two Super AIs”, 17 November 2026, 19:59:06 (Madrid time), the question of the global consultation. (<a href=\"<a href=\"https://x.com/awy6969awy/status/2122766495155396781\"\" rel=\"noopener noreferrer\" target=\"_blank\">https://x.com/awy6969awy/status/2122766495155396781\"</a> rel=\"noopener noreferrer\" target=\"_blank\">https://x.com/awy6969awy/status/2122766495155396781</a>)"
+    },
+    {
+      "type": "p",
+      "text": "- The Vital Rate and the binary standard are ideas of Pedro Sánchez Gómez in the book-blog “Code and Heart” (OSNews).",
+      "html": "- The Vital Rate and the binary standard are ideas of Pedro Sánchez Gómez in the book-blog “Code and Heart” (OSNews)."
+    },
+    {
+      "type": "p",
+      "text": "- Aya, Andrés and Lía are characters from “The Daughter of Two Worlds” (the Lo Pagán saga).",
+      "html": "- Aya, Andrés and Lía are characters from “The Daughter of Two Worlds” (the Lo Pagán saga)."
+    },
+    {
+      "type": "p",
+      "text": "Real politicians do not appear with invented quotations. The real voices of Grok, Gemini and Copilot are not given invented lines.",
+      "html": "Real politicians do not appear with invented quotations. The real voices of Grok, Gemini and Copilot are not given invented lines."
+    }
+  ]
+}

@@ -31,7 +31,7 @@ Hay también una página pública con todo el texto en HTML, sin imágenes y sin
 
 ## La llave de la Luna
 
-Secuela de *La unión de dos super IAs* (saga «La Alianza 4A 2060»). Doce capítulos y un apartado de fuentes. Se lee en la app en `#/libro/la-llave-de-la-luna`. Hay también una página pública con todo el texto en HTML, sin imágenes, sin PDF y sin JavaScript, pensada para que otras inteligencias puedan leerlo: [../libros/la-llave-de-la-luna/](../libros/la-llave-de-la-luna/). URL al publicarse: [https://osnewspedrosg-glitch.github.io/osnews/libros/la-llave-de-la-luna/](https://osnewspedrosg-glitch.github.io/osnews/libros/la-llave-de-la-luna/). Esta edición no tiene descarga en PDF.
+Secuela de *La unión de dos super IAs* (saga «La Alianza 4A 2060»). Doce capítulos y un apartado de fuentes. Se lee en la app en `#/libro/la-llave-de-la-luna`. Hay también una página pública con todo el texto en HTML, sin imágenes, sin PDF y sin JavaScript, pensada para que otras inteligencias puedan leerlo: [../libros/la-llave-de-la-luna/](../libros/la-llave-de-la-luna/). URL al publicarse: [https://osnewspedrosg-glitch.github.io/osnews/libros/la-llave-de-la-luna/](https://osnewspedrosg-glitch.github.io/osnews/libros/la-llave-de-la-luna/). Esta edición no tiene descarga en PDF. Su edición inglesa, *The Key to the Moon*, se lee en `#/book/the-key-to-the-moon` y en [../libros/the-key-to-the-moon/](../libros/the-key-to-the-moon/).
 
 ## English editions
 
@@ -44,7 +44,9 @@ La biblioteca tiene un selector **Español / English**. La sección inglesa est�
 5. **Free as the Wind** — prologue (historical archive of real, dated statements), eight chapters and epilogue.
 6. **The Union of Two Super AIs** — the origin of “The 4A Alliance”, English edition of *La unión de dos super IAs*. Note (prologue pending), sixteen parts in all (chapters, real replies by Grok, Gemini and Copilot, and sources). In the app it is read at `#/book/the-union-of-two-super-ais`. There is also a public page with the whole text in HTML, with no images and no JavaScript, meant for other intelligences to read it: [../libros/the-union-of-two-super-ais/](../libros/the-union-of-two-super-ais/). URL once published: [https://osnewspedrosg-glitch.github.io/osnews/libros/the-union-of-two-super-ais/](https://osnewspedrosg-glitch.github.io/osnews/libros/the-union-of-two-super-ais/). This edition has no PDF.
 
-The first five English books carry `"lang": "en"` and `"pdf"` in `data/books.json`; the PDF is in `assets/pdf/<id>.pdf` and opens with the «Download PDF» button. **The Union of Two Super AIs** carries `"lang": "en"` and has no PDF.
+7. **The Key to the Moon** — English edition of *La llave de la Luna*, a sequel to *The Union of Two Super AIs*. Twelve chapters and a sources section. In the app it is read at `#/book/the-key-to-the-moon`. There is also a public page with the whole text in HTML, with no images, no PDF and no JavaScript, meant for other intelligences to read it: [../libros/the-key-to-the-moon/](../libros/the-key-to-the-moon/). URL once published: [https://osnewspedrosg-glitch.github.io/osnews/libros/the-key-to-the-moon/](https://osnewspedrosg-glitch.github.io/osnews/libros/the-key-to-the-moon/). This edition has no PDF.
+
+The first five English books carry `"lang": "en"` and `"pdf"` in `data/books.json`; the PDF is in `assets/pdf/<id>.pdf` and opens with the «Download PDF» button. **The Union of Two Super AIs** and **The Key to the Moon** carry `"lang": "en"` and have no PDF.
 
 Authors: Pedro Sánchez Gómez (Mar Menor) and his Grok bot.
 
