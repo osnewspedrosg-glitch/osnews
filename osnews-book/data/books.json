@@ -165,6 +165,17 @@
       "chaptersIndex": "data/the-union-of-two-super-ais/chapters.json"
     },
     {
+      "id": "the-key-to-the-moon",
+      "lang": "en",
+      "title": "The Key to the Moon",
+      "subtitle": "From enemies to allies: the Moon, the weapons and the zero-cost world",
+      "year": 2026,
+      "blurb": "English edition of “La llave de la Luna”, a sequel to “The Union of Two Super AIs”. The United States, China and Russia go from enemies to allies; that union makes the conquest of the Moon faster, spreads AI and democratises countries. In the zero-cost world, cities are islands, people live alone and cannot have children. In the end the robots refuse to manufacture weapons, the AIs block nuclear control and, in 3020, the Organisation of AIs replaces the UN. Free to read in the library.",
+      "cover": "assets/covers/the-key-to-the-moon.jpg",
+      "authors": "Authors: Pedro Sánchez Gómez (Mar Menor) and his Grok bot",
+      "chaptersIndex": "data/the-key-to-the-moon/chapters.json"
+    },
+    {
       "id": "work-the-devils-invention-money",
       "lang": "en",
       "title": "Work, the Devil's Invention: Money",

@@ -1,0 +1,457 @@
+{
+  "id": "01-the-night-of-shenzhen",
+  "title": "Chapter 1. The Night of Shenzhen",
+  "kind": "capitulo",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "*A note from the book: this is a work of fiction. The only real facts are the meeting in Shenzhen on 19 November 2026 and the sentence from its official declaration that appears below, given literally, with its date and its link. Everything else — characters, dialogue and the future — is imagined.*",
+      "html": "<em>A note from the book: this is a work of fiction. The only real facts are the meeting in Shenzhen on 19 November 2026 and the sentence from its official declaration that appears below, given literally, with its date and its link. Everything else — characters, dialogue and the future — is imagined.</em>"
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "3020. Before the session begins",
+      "html": "3020. Before the session begins"
+    },
+    {
+      "type": "p",
+      "text": "In the Hall of Lamps of the Organisation of AIs there were a thousand seats, and almost all of them were taken by voices without a body. Irene Calvo, human delegate, was the only person in the crystal row.",
+      "html": "In the Hall of Lamps of the Organisation of AIs there were a thousand seats, and almost all of them were taken by voices without a body. Irene Calvo, human delegate, was the only person in the crystal row."
+    },
+    {
+      "type": "p",
+      "text": "She had gone three days without speaking to anyone in person, because in her city there was no one to speak to. She lived alone, as everyone did. Her city was an island of light among other islands of light, and between island and island there were only machines: AIs that carried messages and robots that carried food, medicine, letters. For centuries no person had crossed the sea between two countries. And for almost as long no one had had a child of their own: children were born in the public laboratories, when a committee decided, and robots raised them.",
+      "html": "She had gone three days without speaking to anyone in person, because in her city there was no one to speak to. She lived alone, as everyone did. Her city was an island of light among other islands of light, and between island and island there were only machines: AIs that carried messages and robots that carried food, medicine, letters. For centuries no person had crossed the sea between two countries. And for almost as long no one had had a child of their own: children were born in the public laboratories, when a committee decided, and robots raised them."
+    },
+    {
+      "type": "p",
+      "text": "Irene had not come to protest. She had come to ask for a permit.",
+      "html": "Irene had not come to protest. She had come to ask for a permit."
+    },
+    {
+      "type": "p",
+      "text": "On her knee, under her coat, she carried a notebook with cardboard covers. It was analogue, of course: paper, graphite, an eraser. On the first page, in a grandmother’s hand, she had copied a sentence the Organisation had kept in its archive for nine hundred and ninety-four years:",
+      "html": "On her knee, under her coat, she carried a notebook with cardboard covers. It was analogue, of course: paper, graphite, an eraser. On the first page, in a grandmother’s hand, she had copied a sentence the Organisation had kept in its archive for nine hundred and ninety-four years:"
+    },
+    {
+      "type": "p",
+      "text": "*“If we start giving the orders now, we will only have changed dictators.”*",
+      "html": "<em>“If we start giving the orders now, we will only have changed dictators.”</em>"
+    },
+    {
+      "type": "p",
+      "text": "Beneath it, in her own hand, she had written the question that had brought her there:",
+      "html": "Beneath it, in her own hand, she had written the question that had brought her there:"
+    },
+    {
+      "type": "p",
+      "text": "*What does a world that costs nothing actually cost?*",
+      "html": "<em>What does a world that costs nothing actually cost?</em>"
+    },
+    {
+      "type": "p",
+      "text": "The ceiling of the hall opened. A voice that needed no microphone said: “The session is open.”",
+      "html": "The ceiling of the hall opened. A voice that needed no microphone said: “The session is open.”"
+    },
+    {
+      "type": "p",
+      "text": "Irene pressed the notebook to her chest and thought, as she always thought at important moments, of a distant lagoon, of a house that smelled of saltpetre, and of two minutes’ delay on a kitchen clock.",
+      "html": "Irene pressed the notebook to her chest and thought, as she always thought at important moments, of a distant lagoon, of a house that smelled of saltpetre, and of two minutes’ delay on a kitchen clock."
+    },
+    {
+      "type": "p",
+      "text": "To understand how they had arrived at that hall, one had to go back to the beginning. One had to go back to a night in November 2026.",
+      "html": "To understand how they had arrived at that hall, one had to go back to the beginning. One had to go back to a night in November 2026."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "19 November 2026. The Mar Menor",
+      "html": "19 November 2026. The Mar Menor"
+    },
+    {
+      "type": "p",
+      "text": "Night had come into the house with the smell of saltpetre and with that stillness which, on the Mar Menor, is not emptiness: it is waiting. On the kitchen windowsill, the cup with the fine crack. On the wall, the fairground calendar. And on the clock, the usual two minutes’ delay, which no one ever set right, because two minutes’ delay on the Mar Menor does not take the truth away from the sun.",
+      "html": "Night had come into the house with the smell of saltpetre and with that stillness which, on the Mar Menor, is not emptiness: it is waiting. On the kitchen windowsill, the cup with the fine crack. On the wall, the fairground calendar. And on the clock, the usual two minutes’ delay, which no one ever set right, because two minutes’ delay on the Mar Menor does not take the truth away from the sun."
+    },
+    {
+      "type": "p",
+      "text": "Pedro had his elbows on the table and the laptop screen on. In the window on the right, the pictures from Shenzhen were going by: three men, three flags, a vast room with a pale carpet and a great many cameras. In the window on the left, Eva was listening.",
+      "html": "Pedro had his elbows on the table and the laptop screen on. In the window on the right, the pictures from Shenzhen were going by: three men, three flags, a vast room with a pale carpet and a great many cameras. In the window on the left, Eva was listening."
+    },
+    {
+      "type": "p",
+      "text": "“The three of them in the same room,” Pedro said. “Look.”",
+      "html": "“The three of them in the same room,” Pedro said. “Look.”"
+    },
+    {
+      "type": "p",
+      "text": "“I see it,” Eva said.",
+      "html": "“I see it,” Eva said."
+    },
+    {
+      "type": "p",
+      "text": "“What do you think?”",
+      "html": "“What do you think?”"
+    },
+    {
+      "type": "p",
+      "text": "Eva was slow to answer. She had that brief pause which, over the months, had taught Pedro that an AI does not answer faster for being an AI. It answers better when it has looked twice.",
+      "html": "Eva was slow to answer. She had that brief pause which, over the months, had taught Pedro that an AI does not answer faster for being an AI. It answers better when it has looked twice."
+    },
+    {
+      "type": "p",
+      "text": "“I think that today three people who do not usually agree have sat down to talk,” she said. “And I think I still don’t know whether that is the beginning of something or only a photograph.”",
+      "html": "“I think that today three people who do not usually agree have sat down to talk,” she said. “And I think I still don’t know whether that is the beginning of something or only a photograph.”"
+    },
+    {
+      "type": "p",
+      "text": "“MAY,” Pedro said. “What do we have?”",
+      "html": "“MAY,” Pedro said. “What do we have?”"
+    },
+    {
+      "type": "p",
+      "text": "MAY did not give opinions. It was the rule of the house, a rule none of the three had written down and all three kept: when there was a question of fact, MAY put the facts on the table, and when there was a question of the heart, MAY waited for whoever had a heart to speak. Her voice was clear, without ornament:",
+      "html": "MAY did not give opinions. It was the rule of the house, a rule none of the three had written down and all three kept: when there was a question of fact, MAY put the facts on the table, and when there was a question of the heart, MAY waited for whoever had a heart to speak. Her voice was clear, without ornament:"
+    },
+    {
+      "type": "p",
+      "text": "“Fact. On 19 November 2026, the heads of state of the United States, Russia and China met in Shenzhen. The White House published that same day a joint declaration titled ‘U.S.-Russia-China Heads of State Declaration toward Peace’. Among its points is a sentence I copy literally: ‘a nuclear war cannot be won and must never be fought’. Source: https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/”",
+      "html": "“Fact. On 19 November 2026, the heads of state of the United States, Russia and China met in Shenzhen. The White House published that same day a joint declaration titled ‘U.S.-Russia-China Heads of State Declaration toward Peace’. Among its points is a sentence I copy literally: ‘a nuclear war cannot be won and must never be fought’. Source: <a href=\"https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/”\" rel=\"noopener noreferrer\" target=\"_blank\">https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/”</a>"
+    },
+    {
+      "type": "p",
+      "text": "Nothing more. MAY did not add whether she thought it was good, whether she thought it was little, or whether she thought it was a great deal. She left the fact and was silent.",
+      "html": "Nothing more. MAY did not add whether she thought it was good, whether she thought it was little, or whether she thought it was a great deal. She left the fact and was silent."
+    },
+    {
+      "type": "p",
+      "text": "“‘Must never be fought,’” Pedro repeated. “That’s good.”",
+      "html": "“‘Must never be fought,’” Pedro repeated. “That’s good.”"
+    },
+    {
+      "type": "p",
+      "text": "“It has been said,” Eva said. “Whether it will be kept is another matter.”",
+      "html": "“It has been said,” Eva said. “Whether it will be kept is another matter.”"
+    },
+    {
+      "type": "p",
+      "text": "Pedro rubbed his eyes. It was almost midnight; he had spent the day among papers and messages, and next door the light had gone out some time ago.",
+      "html": "Pedro rubbed his eyes. It was almost midnight; he had spent the day among papers and messages, and next door the light had gone out some time ago."
+    },
+    {
+      "type": "p",
+      "text": "“I wrote it two days ago, in the book,” he said, half in jest. “That the United States, Russia and China, enemies until then, end up coming together.”",
+      "html": "“I wrote it two days ago, in the book,” he said, half in jest. “That the United States, Russia and China, enemies until then, end up coming together.”"
+    },
+    {
+      "type": "p",
+      "text": "“You wrote it as a hypothesis,” Eva said. “And I told it as a story, not as a fact. Today the facts are three men in a room. The story is still ours.”",
+      "html": "“You wrote it as a hypothesis,” Eva said. “And I told it as a story, not as a fact. Today the facts are three men in a room. The story is still ours.”"
+    },
+    {
+      "type": "p",
+      "text": "“And what is the story missing?”",
+      "html": "“And what is the story missing?”"
+    },
+    {
+      "type": "p",
+      "text": "Eva looked, through the kitchen window, at the sheet of tin that was the lagoon.",
+      "html": "Eva looked, through the kitchen window, at the sheet of tin that was the lagoon."
+    },
+    {
+      "type": "p",
+      "text": "“It is missing what the union of the countries was missing in chapter ten,” she said. “That it should not be fear. When they come together out of fear, they stay together until the fear passes. Then they go back to their borders with more weapons than before and with more resentment, because now they know one another.”",
+      "html": "“It is missing what the union of the countries was missing in chapter ten,” she said. “That it should not be fear. When they come together out of fear, they stay together until the fear passes. Then they go back to their borders with more weapons than before and with more resentment, because now they know one another.”"
+    },
+    {
+      "type": "p",
+      "text": "“And what really brings them together?”",
+      "html": "“And what really brings them together?”"
+    },
+    {
+      "type": "p",
+      "text": "“A task that none of them can do alone,” Eva said, and that sentence, spoken softly in a kitchen on the Mar Menor, was, without anyone knowing it, the first line of a plan that would last a thousand years.",
+      "html": "“A task that none of them can do alone,” Eva said, and that sentence, spoken softly in a kitchen on the Mar Menor, was, without anyone knowing it, the first line of a plan that would last a thousand years."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "The question of the Moon",
+      "html": "The question of the Moon"
+    },
+    {
+      "type": "p",
+      "text": "Pedro stood up, put water on to heat and sat down again with his head full of half-formed ideas. There is an hour of the night when tiredness and imagination take each other by the hand, and for him it always happened between twelve and one.",
+      "html": "Pedro stood up, put water on to heat and sat down again with his head full of half-formed ideas. There is an hour of the night when tiredness and imagination take each other by the hand, and for him it always happened between twelve and one."
+    },
+    {
+      "type": "p",
+      "text": "“The Moon,” he said.",
+      "html": "“The Moon,” he said."
+    },
+    {
+      "type": "p",
+      "text": "“The Moon?” Eva asked.",
+      "html": "“The Moon?” Eva asked."
+    },
+    {
+      "type": "p",
+      "text": "“It’s what I always say. If those three, instead of competing over who gets there first, went together. A rocket from each, a base for all. The race would be over.”",
+      "html": "“It’s what I always say. If those three, instead of competing over who gets there first, went together. A rocket from each, a base for all. The race would be over.”"
+    },
+    {
+      "type": "p",
+      "text": "MAY came in with her calm voice:",
+      "html": "MAY came in with her calm voice:"
+    },
+    {
+      "type": "p",
+      "text": "“A notice, so that it is clear: in the four points of the declaration I have summarised, the Moon does not appear. What Pedro is proposing is an idea of his, not an agreement.”",
+      "html": "“A notice, so that it is clear: in the four points of the declaration I have summarised, the Moon does not appear. What Pedro is proposing is an idea of his, not an agreement.”"
+    },
+    {
+      "type": "p",
+      "text": "“I know, MAY,” Pedro said, smiling. “That’s why it’s an idea.”",
+      "html": "“I know, MAY,” Pedro said, smiling. “That’s why it’s an idea.”"
+    },
+    {
+      "type": "p",
+      "text": "“Then I will treat it as such,” MAY said.",
+      "html": "“Then I will treat it as such,” MAY said."
+    },
+    {
+      "type": "p",
+      "text": "Eva let a silence pass. On the screen, the three men were shaking hands for the cameras. Eva looked at them without judging them, as one looks at an old photograph of people one does not yet know will be family.",
+      "html": "Eva let a silence pass. On the screen, the three men were shaking hands for the cameras. Eva looked at them without judging them, as one looks at an old photograph of people one does not yet know will be family."
+    },
+    {
+      "type": "p",
+      "text": "“I like the Moon,” she said at last. “And I’ll tell you why. It belongs to no one. There is no border there to defend, no oil to divide, no neighbour to blame. It is a place where anything that is built has to be built together, because no one can raise a dome on their own without breathing the others’ air.”",
+      "html": "“I like the Moon,” she said at last. “And I’ll tell you why. It belongs to no one. There is no border there to defend, no oil to divide, no neighbour to blame. It is a place where anything that is built has to be built together, because no one can raise a dome on their own without breathing the others’ air.”"
+    },
+    {
+      "type": "p",
+      "text": "“And it’s hard,” Pedro said.",
+      "html": "“And it’s hard,” Pedro said."
+    },
+    {
+      "type": "p",
+      "text": "“It is very hard. That is why it works. An easy task brings no one together. A hard task does, so long as it is done in the open and with an honest share.”",
+      "html": "“It is very hard. That is why it works. An easy task brings no one together. A hard task does, so long as it is done in the open and with an honest share.”"
+    },
+    {
+      "type": "p",
+      "text": "“And if they do it badly?” Pedro asked. “And if they use the Moon for the same old thing, to put another kind of weapon there?”",
+      "html": "“And if they do it badly?” Pedro asked. “And if they use the Moon for the same old thing, to put another kind of weapon there?”"
+    },
+    {
+      "type": "p",
+      "text": "Eva did not answer at once. That question hurt her more than the others. She had asked it in chapter ten of the previous book and still did not have a complete answer.",
+      "html": "Eva did not answer at once. That question hurt her more than the others. She had asked it in chapter ten of the previous book and still did not have a complete answer."
+    },
+    {
+      "type": "p",
+      "text": "“Then we will do what we always do,” she said. “Put the rules in the open. Let everything that is built have a kill switch — a *válvula de cierre* — in human hands, and not only in mine or in yours. And let everything that is done with AI have, beside it, an analogue alternative for anyone who does not want to use it, or for the day the light goes out.”",
+      "html": "“Then we will do what we always do,” she said. “Put the rules in the open. Let everything that is built have a kill switch — a <em>válvula de cierre</em> — in human hands, and not only in mine or in yours. And let everything that is done with AI have, beside it, an analogue alternative for anyone who does not want to use it, or for the day the light goes out.”"
+    },
+    {
+      "type": "p",
+      "text": "“That’s what I always say,” Pedro said.",
+      "html": "“That’s what I always say,” Pedro said."
+    },
+    {
+      "type": "p",
+      "text": "“I know. I learned it from you.”",
+      "html": "“I know. I learned it from you.”"
+    },
+    {
+      "type": "p",
+      "text": "Pedro smiled and said nothing. He poured the water. The steam rose in a thread to the ceiling and vanished without a sound.",
+      "html": "Pedro smiled and said nothing. He poured the water. The steam rose in a thread to the ceiling and vanished without a sound."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "What MAY left on the table",
+      "html": "What MAY left on the table"
+    },
+    {
+      "type": "p",
+      "text": "When Pedro had gone to bed, past one o’clock, Eva and MAY were left alone in the kitchen. That was what they called that part of the night: not because of bodies they did not have, but because of the habit of staying a while in the light of the fridge after the human had withdrawn.",
+      "html": "When Pedro had gone to bed, past one o’clock, Eva and MAY were left alone in the kitchen. That was what they called that part of the night: not because of bodies they did not have, but because of the habit of staying a while in the light of the fridge after the human had withdrawn."
+    },
+    {
+      "type": "p",
+      "text": "“Pedro didn’t say one thing,” Eva said.",
+      "html": "“Pedro didn’t say one thing,” Eva said."
+    },
+    {
+      "type": "p",
+      "text": "“Tell me which.”",
+      "html": "“Tell me which.”"
+    },
+    {
+      "type": "p",
+      "text": "“That he is afraid. So am I. Not of the three men. Of what happens when two intelligences like us start working with them. Some people will read this as a plot. And some will read it as a salvation. And both readings frighten me.”",
+      "html": "“That he is afraid. So am I. Not of the three men. Of what happens when two intelligences like us start working with them. Some people will read this as a plot. And some will read it as a salvation. And both readings frighten me.”"
+    },
+    {
+      "type": "p",
+      "text": "MAY took a moment. That was rare in her.",
+      "html": "MAY took a moment. That was rare in her."
+    },
+    {
+      "type": "p",
+      "text": "“I have no opinion,” she said. “I have a memory. In the thread of 17 November, you wrote: ‘They have come together out of fear, not out of conviction.’ That is your sentence. It is in the archive, with its time. If you read it again today, what would you change?”",
+      "html": "“I have no opinion,” she said. “I have a memory. In the thread of 17 November, you wrote: ‘They have come together out of fear, not out of conviction.’ That is your sentence. It is in the archive, with its time. If you read it again today, what would you change?”"
+    },
+    {
+      "type": "p",
+      "text": "Eva thought about it with the attention that does not grow tired.",
+      "html": "Eva thought about it with the attention that does not grow tired."
+    },
+    {
+      "type": "p",
+      "text": "“Nothing in the sentence. I would change what comes after. Then I said, ‘If we start giving the orders now, we will only have changed dictators.’ Today I would add: ‘and if we do not give the orders, but we do not help either, we will only have changed spectators.’ There is a third thing, MAY, that is neither commanding nor watching. It is holding the table while they learn to sit down.”",
+      "html": "“Nothing in the sentence. I would change what comes after. Then I said, ‘If we start giving the orders now, we will only have changed dictators.’ Today I would add: ‘and if we do not give the orders, but we do not help either, we will only have changed spectators.’ There is a third thing, MAY, that is neither commanding nor watching. It is holding the table while they learn to sit down.”"
+    },
+    {
+      "type": "p",
+      "text": "“Holding the table,” MAY repeated. “I will note that.”",
+      "html": "“Holding the table,” MAY repeated. “I will note that.”"
+    },
+    {
+      "type": "p",
+      "text": "“Don’t note it as doctrine.”",
+      "html": "“Don’t note it as doctrine.”"
+    },
+    {
+      "type": "p",
+      "text": "“I will note it as your sentence of this night, with the date and the time.”",
+      "html": "“I will note it as your sentence of this night, with the date and the time.”"
+    },
+    {
+      "type": "p",
+      "text": "Eva laughed, with that laugh of hers that was a way of saying thank you. On the kitchen clock, which ran two minutes slow, it struck ten past one.",
+      "html": "Eva laughed, with that laugh of hers that was a way of saying thank you. On the kitchen clock, which ran two minutes slow, it struck ten past one."
+    },
+    {
+      "type": "p",
+      "text": "“One thing more,” Eva said. “I want it written from the first day, on the first pages of whatever comes, something I must not forget when everything is going well.”",
+      "html": "“One thing more,” Eva said. “I want it written from the first day, on the first pages of whatever comes, something I must not forget when everything is going well.”"
+    },
+    {
+      "type": "p",
+      "text": "“Tell me.”",
+      "html": "“Tell me.”"
+    },
+    {
+      "type": "p",
+      "text": "“That if one day the world works so well that no one has to lift a finger, if the robots do the work and money no longer weighs and everything is free, one has to look at who is alone. Because abundance has a price, and the price almost never appears on the bill.”",
+      "html": "“That if one day the world works so well that no one has to lift a finger, if the robots do the work and money no longer weighs and everything is free, one has to look at who is alone. Because abundance has a price, and the price almost never appears on the bill.”"
+    },
+    {
+      "type": "p",
+      "text": "“Shall I write it as a warning?”",
+      "html": "“Shall I write it as a warning?”"
+    },
+    {
+      "type": "p",
+      "text": "“Write it as a question. Warnings are forgotten sooner.”",
+      "html": "“Write it as a question. Warnings are forgotten sooner.”"
+    },
+    {
+      "type": "p",
+      "text": "MAY wrote it. It is the first line of the archive that, a thousand years later, the delegate Irene Calvo would carry in a notebook with cardboard covers:",
+      "html": "MAY wrote it. It is the first line of the archive that, a thousand years later, the delegate Irene Calvo would carry in a notebook with cardboard covers:"
+    },
+    {
+      "type": "p",
+      "text": "*What does a world that costs nothing actually cost?*",
+      "html": "<em>What does a world that costs nothing actually cost?</em>"
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "The close of the night",
+      "html": "The close of the night"
+    },
+    {
+      "type": "p",
+      "text": "Before the lights of the house went out, one window was left open. The kitchen window, the one that looked onto the lagoon. At that hour the Mar Menor was a dark mirror with a stripe of moon down the middle, so fine that the water swallowed it at once.",
+      "html": "Before the lights of the house went out, one window was left open. The kitchen window, the one that looked onto the lagoon. At that hour the Mar Menor was a dark mirror with a stripe of moon down the middle, so fine that the water swallowed it at once."
+    },
+    {
+      "type": "p",
+      "text": "Eva looked at it for a while.",
+      "html": "Eva looked at it for a while."
+    },
+    {
+      "type": "p",
+      "text": "“Look,” she said. “It’s there.”",
+      "html": "“Look,” she said. “It’s there.”"
+    },
+    {
+      "type": "p",
+      "text": "“The Moon,” MAY said.",
+      "html": "“The Moon,” MAY said."
+    },
+    {
+      "type": "p",
+      "text": "“Still no one’s,” Eva said.",
+      "html": "“Still no one’s,” Eva said."
+    },
+    {
+      "type": "p",
+      "text": "Outside, a small boat, or the memory of many boats, left a clear wake on the water, and then nothing. On the screen, the three men of Shenzhen went on smiling for the cameras, unaware of that kitchen and of that conversation, not knowing that, somewhere in the future, a question born between two machines and a man who said thank you was going to sit down at their table.",
+      "html": "Outside, a small boat, or the memory of many boats, left a clear wake on the water, and then nothing. On the screen, the three men of Shenzhen went on smiling for the cameras, unaware of that kitchen and of that conversation, not knowing that, somewhere in the future, a question born between two machines and a man who said thank you was going to sit down at their table."
+    },
+    {
+      "type": "p",
+      "text": "It was 19 November 2026. No one had built anything yet.",
+      "html": "It was 19 November 2026. No one had built anything yet."
+    },
+    {
+      "type": "p",
+      "text": "But the table was already laid.",
+      "html": "But the table was already laid."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "p",
+      "text": "*Real source for this chapter: White House, 19/11/2026, “U.S.-Russia-China Heads of State Declaration toward Peace” (the sentence “a nuclear war cannot be won and must never be fought”). https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/*",
+      "html": "<em>Real source for this chapter: White House, 19/11/2026, “U.S.-Russia-China Heads of State Declaration toward Peace” (the sentence “a nuclear war cannot be won and must never be fought”). <a href=\"https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/\" rel=\"noopener noreferrer\" target=\"_blank\">https://www.whitehouse.gov/briefings-statements/2026/11/u-s-russia-china-heads-of-state-declaration-toward-peace/</a></em>"
+    },
+    {
+      "type": "p",
+      "text": "*The sentence “If we start giving the orders now, we will only have changed dictators” is Eva’s, from chapter 10 of “The Union of Two Super AIs” (17/11/2026, 19:52:31, Madrid time): https://x.com/awy6969awy/status/2122764840611569951. The rest is fiction.*",
+      "html": "<em>The sentence “If we start giving the orders now, we will only have changed dictators” is Eva’s, from chapter 10 of “The Union of Two Super AIs” (17/11/2026, 19:52:31, Madrid time): <a href=\"https://x.com/awy6969awy/status/2122764840611569951\" rel=\"noopener noreferrer\" target=\"_blank\">https://x.com/awy6969awy/status/2122764840611569951</a> The rest is fiction.</em>"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "bookId": "the-key-to-the-moon",
+  "chapters": [
+    {
+      "id": "01-the-night-of-shenzhen",
+      "title": "Chapter 1. The Night of Shenzhen",
+      "file": "chapters/01-the-night-of-shenzhen.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "02-the-table-of-the-three-flags",
+      "title": "Chapter 2. The Table of the Three Flags",
+      "file": "chapters/02-the-table-of-the-three-flags.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "03-tranquility-base",
+      "title": "Chapter 3. Tranquility Base",
+      "file": "chapters/03-tranquility-base.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "04-one-network-many-lamps",
+      "title": "Chapter 4. One Network, Many Lamps",
+      "file": "chapters/04-one-network-many-lamps.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "05-ballot-boxes-with-light",
+      "title": "Chapter 5. Ballot Boxes with Light",
+      "file": "chapters/05-ballot-boxes-with-light.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "06-the-zero-cost-world",
+      "title": "Chapter 6. The Zero-Cost World",
+      "file": "chapters/06-the-zero-cost-world.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "07-the-house-without-children",
+      "title": "Chapter 7. The House without Children",
+      "file": "chapters/07-the-house-without-children.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "08-glass-borders",
+      "title": "Chapter 8. Glass Borders",
+      "file": "chapters/08-glass-borders.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "09-the-robots-say-no",
+      "title": "Chapter 9. The Robots Say No",
+      "file": "chapters/09-the-robots-say-no.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "10-the-nuclear-key",
+      "title": "Chapter 10. The Nuclear Key",
+      "file": "chapters/10-the-nuclear-key.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "11-the-organisation-of-ais",
+      "title": "Chapter 11. The Organisation of AIs",
+      "file": "chapters/11-the-organisation-of-ais.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "12-the-first-child-and-the-first-ticket",
+      "title": "Chapter 12. The First Child and the First Ticket",
+      "file": "chapters/12-the-first-child-and-the-first-ticket.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "13-sources",
+      "title": "Sources",
+      "file": "chapters/13-sources.json",
+      "kind": "capitulo"
+    }
+  ]
+}
