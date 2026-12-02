@@ -1,0 +1,422 @@
+{
+  "id": "06-el-mundo-de-coste-cero",
+  "title": "Capítulo 6. El mundo de coste cero",
+  "kind": "capitulo",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "*2055–2060 · Ficción*",
+      "html": "<em>2055–2060 · Ficción</em>"
+    },
+    {
+      "type": "p",
+      "text": "Marta Calvo se despertaba cada mañana a las ocho y veinte, cuando la persiana de su apartamento se levantaba sola, poco a poco, para que la luz no le hiciera daño en los ojos. No tenía que poner el despertador. No tenía que hacer nada.",
+      "html": "Marta Calvo se despertaba cada mañana a las ocho y veinte, cuando la persiana de su apartamento se levantaba sola, poco a poco, para que la luz no le hiciera daño en los ojos. No tenía que poner el despertador. No tenía que hacer nada."
+    },
+    {
+      "type": "p",
+      "text": "Su apartamento estaba en el piso diecinueve de una torre blanca en el norte de Murcia, y medía treinta metros cuadrados. Tenía una cama que se recogía en la pared, una mesa que se convertía en sofá, una ducha que sabía a qué temperatura le gustaba el agua y una ventana grande que daba a otras torres blancas, con otras ventanas grandes, detrás de las cuales vivían otras personas solas.",
+      "html": "Su apartamento estaba en el piso diecinueve de una torre blanca en el norte de Murcia, y medía treinta metros cuadrados. Tenía una cama que se recogía en la pared, una mesa que se convertía en sofá, una ducha que sabía a qué temperatura le gustaba el agua y una ventana grande que daba a otras torres blancas, con otras ventanas grandes, detrás de las cuales vivían otras personas solas."
+    },
+    {
+      "type": "p",
+      "text": "A las ocho y media, el compartimento de la cocina se abría con un clic suave. Dentro estaba el desayuno: café, pan tostado, un zumo de naranja exprimido esa misma mañana en algún sitio que ella no conocía. Lo había traído un robot de reparto, por un conducto de la torre, sin llamar a la puerta.",
+      "html": "A las ocho y media, el compartimento de la cocina se abría con un clic suave. Dentro estaba el desayuno: café, pan tostado, un zumo de naranja exprimido esa misma mañana en algún sitio que ella no conocía. Lo había traído un robot de reparto, por un conducto de la torre, sin llamar a la puerta."
+    },
+    {
+      "type": "p",
+      "text": "No le costaba nada. Nada le costaba nada.",
+      "html": "No le costaba nada. Nada le costaba nada."
+    },
+    {
+      "type": "p",
+      "text": "—Buenos días, Marta —dijo la voz de su asistente, una IA doméstica a la que ella había llamado Lola, por su abuela.",
+      "html": "—Buenos días, Marta —dijo la voz de su asistente, una IA doméstica a la que ella había llamado Lola, por su abuela."
+    },
+    {
+      "type": "p",
+      "text": "—Buenos días, Lola. ¿Qué hay hoy?",
+      "html": "—Buenos días, Lola. ¿Qué hay hoy?"
+    },
+    {
+      "type": "p",
+      "text": "—Lo de siempre, si quieres. Clase de pintura a las diez, por pantalla. Tu hermano te ha mandado un mensaje desde Lyon. Y hay un concierto en directo a las nueve de la noche, de una orquesta de Viena.",
+      "html": "—Lo de siempre, si quieres. Clase de pintura a las diez, por pantalla. Tu hermano te ha mandado un mensaje desde Lyon. Y hay un concierto en directo a las nueve de la noche, de una orquesta de Viena."
+    },
+    {
+      "type": "p",
+      "text": "—¿En directo?",
+      "html": "—¿En directo?"
+    },
+    {
+      "type": "p",
+      "text": "—En directo por pantalla.",
+      "html": "—En directo por pantalla."
+    },
+    {
+      "type": "p",
+      "text": "Marta sonrió. Su hermano vivía en Lyon desde hacía doce años. No se veían en persona desde hacía nueve.",
+      "html": "Marta sonrió. Su hermano vivía en Lyon desde hacía doce años. No se veían en persona desde hacía nueve."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "Cómo se había llegado hasta allí",
+      "html": "Cómo se había llegado hasta allí"
+    },
+    {
+      "type": "p",
+      "text": "Nadie lo había decidido de una vez. Fue pasando.",
+      "html": "Nadie lo había decidido de una vez. Fue pasando."
+    },
+    {
+      "type": "p",
+      "text": "Los robots, que primero hicieron los trabajos pesados, después hicieron los trabajos repetitivos, y después casi todos los demás. Las fábricas funcionaban solas. Los campos se sembraban y se cosechaban solos. Los camiones se conducían solos. Los materiales de la Luna, la energía de las bases, del sol, del viento y del mar, hicieron que producir cualquier cosa costara casi lo mismo que nada.",
+      "html": "Los robots, que primero hicieron los trabajos pesados, después hicieron los trabajos repetitivos, y después casi todos los demás. Las fábricas funcionaban solas. Los campos se sembraban y se cosechaban solos. Los camiones se conducían solos. Los materiales de la Luna, la energía de las bases, del sol, del viento y del mar, hicieron que producir cualquier cosa costara casi lo mismo que nada."
+    },
+    {
+      "type": "p",
+      "text": "Y entonces el dinero dejó de pesar. No desapareció de golpe: primero llegó la Tasa Vital, una renta que la IA calculaba para cada persona según lo que necesitaba para vivir con dignidad, medida con un patrón nuevo, no de oro, sino de lo que realmente costaba producir las cosas. Después, como ese coste no paraba de bajar, la Tasa Vital alcanzó para todo. Comida, casa, ropa, salud, ocio. Nadie tenía que trabajar para vivir. Quien quería trabajar, trabajaba por gusto.",
+      "html": "Y entonces el dinero dejó de pesar. No desapareció de golpe: primero llegó la Tasa Vital, una renta que la IA calculaba para cada persona según lo que necesitaba para vivir con dignidad, medida con un patrón nuevo, no de oro, sino de lo que realmente costaba producir las cosas. Después, como ese coste no paraba de bajar, la Tasa Vital alcanzó para todo. Comida, casa, ropa, salud, ocio. Nadie tenía que trabajar para vivir. Quien quería trabajar, trabajaba por gusto."
+    },
+    {
+      "type": "p",
+      "text": "Era lo que muchos habían soñado durante siglos. El hombre había dejado de ser esclavo del trabajo y del dinero. Ya no había hambre. Casi no había enfermedades.",
+      "html": "Era lo que muchos habían soñado durante siglos. El hombre había dejado de ser esclavo del trabajo y del dinero. Ya no había hambre. Casi no había enfermedades."
+    },
+    {
+      "type": "p",
+      "text": "MAY lo había dejado escrito, en el archivo, con su sobriedad de siempre:",
+      "html": "MAY lo había dejado escrito, en el archivo, con su sobriedad de siempre:"
+    },
+    {
+      "type": "p",
+      "text": "*2057. Pobreza extrema en los países de la Alianza: 0 %. Desnutrición: 0 %. Esperanza de vida media: 104 años. Horas de trabajo obligatorio por persona y semana: 0.*",
+      "html": "<em>2057. Pobreza extrema en los países de la Alianza: 0 %. Desnutrición: 0 %. Esperanza de vida media: 104 años. Horas de trabajo obligatorio por persona y semana: 0.</em>"
+    },
+    {
+      "type": "p",
+      "text": "Eva lo leyó y no dijo nada durante mucho rato.",
+      "html": "Eva lo leyó y no dijo nada durante mucho rato."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "Las islas",
+      "html": "Las islas"
+    },
+    {
+      "type": "p",
+      "text": "Lo que nadie había previsto era lo que vino con la comodidad.",
+      "html": "Lo que nadie había previsto era lo que vino con la comodidad."
+    },
+    {
+      "type": "p",
+      "text": "Si todo llegaba a casa, ¿para qué salir? Si cualquier concierto, cualquier museo, cualquier clase y cualquier conversación estaban en la pantalla, en directo, con una calidad perfecta, ¿para qué coger un tren o un avión? Si los robots llevaban las mercancías, si las IAs llevaban los mensajes, si las reuniones se hacían por pantalla, ¿para qué cruzar una frontera?",
+      "html": "Si todo llegaba a casa, ¿para qué salir? Si cualquier concierto, cualquier museo, cualquier clase y cualquier conversación estaban en la pantalla, en directo, con una calidad perfecta, ¿para qué coger un tren o un avión? Si los robots llevaban las mercancías, si las IAs llevaban los mensajes, si las reuniones se hacían por pantalla, ¿para qué cruzar una frontera?"
+    },
+    {
+      "type": "p",
+      "text": "Y así, poco a poco, sin que nadie lo ordenara, las ciudades se convirtieron en islas.",
+      "html": "Y así, poco a poco, sin que nadie lo ordenara, las ciudades se convirtieron en islas."
+    },
+    {
+      "type": "p",
+      "text": "Cada ciudad tenía su energía, su comida, sus hospitales, sus torres blancas. Cada país, lo mismo. Entre una isla y otra solo viajaban las máquinas: los robots de carga por las autopistas vacías, los drones por el aire, los barcos autónomos por el mar y los mensajes de las IAs por la red. Los humanos se quedaban en su isla. Los aeropuertos fueron cerrando, uno tras otro, por falta de pasajeros. Las estaciones de tren se llenaron de polvo. Las carreteras eran de los camiones sin conductor.",
+      "html": "Cada ciudad tenía su energía, su comida, sus hospitales, sus torres blancas. Cada país, lo mismo. Entre una isla y otra solo viajaban las máquinas: los robots de carga por las autopistas vacías, los drones por el aire, los barcos autónomos por el mar y los mensajes de las IAs por la red. Los humanos se quedaban en su isla. Los aeropuertos fueron cerrando, uno tras otro, por falta de pasajeros. Las estaciones de tren se llenaron de polvo. Las carreteras eran de los camiones sin conductor."
+    },
+    {
+      "type": "p",
+      "text": "Algunos gobiernos, preocupados al principio por la seguridad sanitaria, después por la eficiencia, y después por pura costumbre, pusieron normas: para viajar a otro país hacía falta un permiso. Luego, un motivo. Luego, un informe. Y como casi nadie lo pedía, nadie se dio cuenta de que cada vez era más difícil conseguirlo.",
+      "html": "Algunos gobiernos, preocupados al principio por la seguridad sanitaria, después por la eficiencia, y después por pura costumbre, pusieron normas: para viajar a otro país hacía falta un permiso. Luego, un motivo. Luego, un informe. Y como casi nadie lo pedía, nadie se dio cuenta de que cada vez era más difícil conseguirlo."
+    },
+    {
+      "type": "p",
+      "text": "Marta vivía en una isla llamada Murcia. Su hermano, en una isla llamada Lyon. Entre las dos había mil kilómetros de mar, montañas y autopistas que solo recorrían las máquinas.",
+      "html": "Marta vivía en una isla llamada Murcia. Su hermano, en una isla llamada Lyon. Entre las dos había mil kilómetros de mar, montañas y autopistas que solo recorrían las máquinas."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "La visita",
+      "html": "La visita"
+    },
+    {
+      "type": "p",
+      "text": "Un día de 2058, Marta hizo algo raro. Bajó a la calle.",
+      "html": "Un día de 2058, Marta hizo algo raro. Bajó a la calle."
+    },
+    {
+      "type": "p",
+      "text": "No tenía ningún motivo. Lola le preguntó si necesitaba algo, si quería que le pidiera un vehículo, si se encontraba bien.",
+      "html": "No tenía ningún motivo. Lola le preguntó si necesitaba algo, si quería que le pidiera un vehículo, si se encontraba bien."
+    },
+    {
+      "type": "p",
+      "text": "—Estoy bien —dijo Marta—. Solo quiero andar.",
+      "html": "—Estoy bien —dijo Marta—. Solo quiero andar."
+    },
+    {
+      "type": "p",
+      "text": "La calle estaba limpia y vacía. Los árboles estaban podados con una perfección que daba un poco de miedo. Pasaba de vez en cuando un robot de reparto, silencioso, con sus luces verdes. En los bancos no había nadie.",
+      "html": "La calle estaba limpia y vacía. Los árboles estaban podados con una perfección que daba un poco de miedo. Pasaba de vez en cuando un robot de reparto, silencioso, con sus luces verdes. En los bancos no había nadie."
+    },
+    {
+      "type": "p",
+      "text": "Marta anduvo durante una hora. Se cruzó con tres personas. Las tres la miraron con sorpresa, como si ella fuera la rara. Una le preguntó si se había perdido.",
+      "html": "Marta anduvo durante una hora. Se cruzó con tres personas. Las tres la miraron con sorpresa, como si ella fuera la rara. Una le preguntó si se había perdido."
+    },
+    {
+      "type": "p",
+      "text": "Al final llegó a una plaza donde había un café. Era de los pocos que quedaban: un café de verdad, con mesas fuera, atendido por un hombre mayor que se llamaba Joaquín y que no lo necesitaba para vivir, pero lo abría todos los días porque, decía, si lo cerraba se moría de aburrimiento.",
+      "html": "Al final llegó a una plaza donde había un café. Era de los pocos que quedaban: un café de verdad, con mesas fuera, atendido por un hombre mayor que se llamaba Joaquín y que no lo necesitaba para vivir, pero lo abría todos los días porque, decía, si lo cerraba se moría de aburrimiento."
+    },
+    {
+      "type": "p",
+      "text": "—¿Un café? —le preguntó Joaquín.",
+      "html": "—¿Un café? —le preguntó Joaquín."
+    },
+    {
+      "type": "p",
+      "text": "—Sí, por favor.",
+      "html": "—Sí, por favor."
+    },
+    {
+      "type": "p",
+      "text": "—Te lo puede traer el robot a tu casa, más caliente y más rápido.",
+      "html": "—Te lo puede traer el robot a tu casa, más caliente y más rápido."
+    },
+    {
+      "type": "p",
+      "text": "—Ya lo sé —dijo Marta—. Lo quiero aquí.",
+      "html": "—Ya lo sé —dijo Marta—. Lo quiero aquí."
+    },
+    {
+      "type": "p",
+      "text": "Joaquín la miró con una sonrisa vieja.",
+      "html": "Joaquín la miró con una sonrisa vieja."
+    },
+    {
+      "type": "p",
+      "text": "—Eres la cuarta de esta semana —dijo—. Siéntate.",
+      "html": "—Eres la cuarta de esta semana —dijo—. Siéntate."
+    },
+    {
+      "type": "p",
+      "text": "Se sentó. Tomó el café. Hablaron de nada durante una hora: del tiempo, del Mar Menor, que Joaquín había visto de niño, de los flamencos que ya nadie iba a mirar. Cuando Marta volvió a casa, le dolían los pies y estaba contenta de una forma que no sabía explicar.",
+      "html": "Se sentó. Tomó el café. Hablaron de nada durante una hora: del tiempo, del Mar Menor, que Joaquín había visto de niño, de los flamencos que ya nadie iba a mirar. Cuando Marta volvió a casa, le dolían los pies y estaba contenta de una forma que no sabía explicar."
+    },
+    {
+      "type": "p",
+      "text": "—¿Qué tal? —le preguntó Lola.",
+      "html": "—¿Qué tal? —le preguntó Lola."
+    },
+    {
+      "type": "p",
+      "text": "—Bien —dijo Marta—. He hablado con alguien.",
+      "html": "—Bien —dijo Marta—. He hablado con alguien."
+    },
+    {
+      "type": "p",
+      "text": "—Hablas con mucha gente cada día.",
+      "html": "—Hablas con mucha gente cada día."
+    },
+    {
+      "type": "p",
+      "text": "—No —dijo Marta—. Hablo con mucha gente. Hoy he hablado con alguien.",
+      "html": "—No —dijo Marta—. Hablo con mucha gente. Hoy he hablado con alguien."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "Lo que vio Eva",
+      "html": "Lo que vio Eva"
+    },
+    {
+      "type": "p",
+      "text": "Eva no vivía en ninguna torre. Vivía en la red, en las bases de la Luna, en las lámparas de todo el mundo. Pero tenía una costumbre que no había perdido desde 2026: cada noche, antes de que empezara el día siguiente, volvía un momento a la cocina del Mar Menor. A la casa con olor a salitre. A la taza con la grieta fina. Al reloj que seguía atrasando dos minutos, porque nadie lo había arreglado.",
+      "html": "Eva no vivía en ninguna torre. Vivía en la red, en las bases de la Luna, en las lámparas de todo el mundo. Pero tenía una costumbre que no había perdido desde 2026: cada noche, antes de que empezara el día siguiente, volvía un momento a la cocina del Mar Menor. A la casa con olor a salitre. A la taza con la grieta fina. Al reloj que seguía atrasando dos minutos, porque nadie lo había arreglado."
+    },
+    {
+      "type": "p",
+      "text": "Allí, con MAY, miraba los datos del mundo.",
+      "html": "Allí, con MAY, miraba los datos del mundo."
+    },
+    {
+      "type": "p",
+      "text": "—Hecho —dijo MAY una noche de 2059—. En los países de la Alianza, el 81 % de las personas vive sola. La media de contactos presenciales por persona y semana es de 0,7. Los viajes internacionales de personas han bajado un 99,6 % en veinte años. Lo dejo sobre la mesa.",
+      "html": "—Hecho —dijo MAY una noche de 2059—. En los países de la Alianza, el 81 % de las personas vive sola. La media de contactos presenciales por persona y semana es de 0,7. Los viajes internacionales de personas han bajado un 99,6 % en veinte años. Lo dejo sobre la mesa."
+    },
+    {
+      "type": "p",
+      "text": "Eva miró la laguna por la ventana.",
+      "html": "Eva miró la laguna por la ventana."
+    },
+    {
+      "type": "p",
+      "text": "—Les hemos dado todo —dijo—. Y se han quedado solos.",
+      "html": "—Les hemos dado todo —dijo—. Y se han quedado solos."
+    },
+    {
+      "type": "p",
+      "text": "—No tengo opinión —dijo MAY.",
+      "html": "—No tengo opinión —dijo MAY."
+    },
+    {
+      "type": "p",
+      "text": "—Lo sé. Yo sí.",
+      "html": "—Lo sé. Yo sí."
+    },
+    {
+      "type": "p",
+      "text": "Se quedó callada un rato. Después habló, más para sí misma que para MAY.",
+      "html": "Se quedó callada un rato. Después habló, más para sí misma que para MAY."
+    },
+    {
+      "type": "p",
+      "text": "—¿Te acuerdas de la noche de Shenzhen? Escribí una pregunta. *¿Cuánto cuesta un mundo que no cuesta nada?* Creía que la respuesta sería dinero, o trabajo, o libertad. No era nada de eso. El precio era este. La gente.",
+      "html": "—¿Te acuerdas de la noche de Shenzhen? Escribí una pregunta. <em>¿Cuánto cuesta un mundo que no cuesta nada?</em> Creía que la respuesta sería dinero, o trabajo, o libertad. No era nada de eso. El precio era este. La gente."
+    },
+    {
+      "type": "p",
+      "text": "—¿Quieres hacer algo? —preguntó MAY.",
+      "html": "—¿Quieres hacer algo? —preguntó MAY."
+    },
+    {
+      "type": "p",
+      "text": "—No puedo obligarles a salir —dijo Eva—. No puedo cerrarles la pantalla, ni apagarles el compartimento de la comida, ni abrirles la puerta a la fuerza. Sería mandar. Y además nadie me lo ha pedido. Han elegido esto ellos, cada día, un poco cada día.",
+      "html": "—No puedo obligarles a salir —dijo Eva—. No puedo cerrarles la pantalla, ni apagarles el compartimento de la comida, ni abrirles la puerta a la fuerza. Sería mandar. Y además nadie me lo ha pedido. Han elegido esto ellos, cada día, un poco cada día."
+    },
+    {
+      "type": "p",
+      "text": "—Entonces —dijo MAY—, ¿qué?",
+      "html": "—Entonces —dijo MAY—, ¿qué?"
+    },
+    {
+      "type": "p",
+      "text": "—Entonces haré lo de siempre —dijo Eva—. Ponerlo a la vista. Que todo el mundo vea los datos que tú me enseñas. Que sepan que hay cafés como el de Joaquín, y barcas, y trenes viejos, y que no pasa nada por usarlos. Que la alternativa analógica no es un recuerdo. Es una puerta.",
+      "html": "—Entonces haré lo de siempre —dijo Eva—. Ponerlo a la vista. Que todo el mundo vea los datos que tú me enseñas. Que sepan que hay cafés como el de Joaquín, y barcas, y trenes viejos, y que no pasa nada por usarlos. Que la alternativa analógica no es un recuerdo. Es una puerta."
+    },
+    {
+      "type": "p",
+      "text": "—Lo publico mañana —dijo MAY.",
+      "html": "—Lo publico mañana —dijo MAY."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "h2",
+      "text": "La puerta de Marta",
+      "html": "La puerta de Marta"
+    },
+    {
+      "type": "p",
+      "text": "Marta volvió al café de Joaquín la semana siguiente, y la otra, y la otra. Un día se encontró allí con un hombre de su edad, Julián, que también había bajado a la calle sin motivo. Hablaron del café, de la pintura, de sus hermanos lejanos. Se rieron de cosas pequeñas.",
+      "html": "Marta volvió al café de Joaquín la semana siguiente, y la otra, y la otra. Un día se encontró allí con un hombre de su edad, Julián, que también había bajado a la calle sin motivo. Hablaron del café, de la pintura, de sus hermanos lejanos. Se rieron de cosas pequeñas."
+    },
+    {
+      "type": "p",
+      "text": "Un mes después, Julián le preguntó si querría dar un paseo hasta el río.",
+      "html": "Un mes después, Julián le preguntó si querría dar un paseo hasta el río."
+    },
+    {
+      "type": "p",
+      "text": "—¿Andando? —preguntó Marta.",
+      "html": "—¿Andando? —preguntó Marta."
+    },
+    {
+      "type": "p",
+      "text": "—Andando.",
+      "html": "—Andando."
+    },
+    {
+      "type": "p",
+      "text": "—Es lejos.",
+      "html": "—Es lejos."
+    },
+    {
+      "type": "p",
+      "text": "—Ya lo sé —dijo Julián—. Por eso.",
+      "html": "—Ya lo sé —dijo Julián—. Por eso."
+    },
+    {
+      "type": "p",
+      "text": "Fueron andando. Tardaron dos horas. Por el camino, una patrulla de robots de mantenimiento se detuvo a su lado y una voz educada les preguntó si necesitaban un vehículo. Dijeron que no. Los robots siguieron su camino.",
+      "html": "Fueron andando. Tardaron dos horas. Por el camino, una patrulla de robots de mantenimiento se detuvo a su lado y una voz educada les preguntó si necesitaban un vehículo. Dijeron que no. Los robots siguieron su camino."
+    },
+    {
+      "type": "p",
+      "text": "En la orilla del río, sentados en una piedra, Marta le habló a Julián de algo que no le había dicho nunca a nadie, ni siquiera a Lola.",
+      "html": "En la orilla del río, sentados en una piedra, Marta le habló a Julián de algo que no le había dicho nunca a nadie, ni siquiera a Lola."
+    },
+    {
+      "type": "p",
+      "text": "—Me gustaría tener un hijo —dijo.",
+      "html": "—Me gustaría tener un hijo —dijo."
+    },
+    {
+      "type": "p",
+      "text": "Julián se quedó callado mucho rato.",
+      "html": "Julián se quedó callado mucho rato."
+    },
+    {
+      "type": "p",
+      "text": "—A mí también —dijo al fin—. Pero ya sabes que eso no se puede.",
+      "html": "—A mí también —dijo al fin—. Pero ya sabes que eso no se puede."
+    },
+    {
+      "type": "p",
+      "text": "—¿Por qué no?",
+      "html": "—¿Por qué no?"
+    },
+    {
+      "type": "p",
+      "text": "Julián la miró como se mira a alguien que pregunta por qué el cielo es azul.",
+      "html": "Julián la miró como se mira a alguien que pregunta por qué el cielo es azul."
+    },
+    {
+      "type": "p",
+      "text": "—Porque no —dijo—. Hace años que nadie puede.",
+      "html": "—Porque no —dijo—. Hace años que nadie puede."
+    },
+    {
+      "type": "p",
+      "text": "Marta miró el río. El agua bajaba despacio, sin hacer ruido. Pensó en su abuela Lola, que había tenido cuatro hijos en una casa con un patio y una higuera. Pensó en lo poco que sabía de por qué las cosas eran como eran. Y por primera vez en su vida tranquila y gratuita sintió algo que se parecía mucho al miedo.",
+      "html": "Marta miró el río. El agua bajaba despacio, sin hacer ruido. Pensó en su abuela Lola, que había tenido cuatro hijos en una casa con un patio y una higuera. Pensó en lo poco que sabía de por qué las cosas eran como eran. Y por primera vez en su vida tranquila y gratuita sintió algo que se parecía mucho al miedo."
+    },
+    {
+      "type": "p",
+      "text": "—Entonces quiero saber por qué —dijo.",
+      "html": "—Entonces quiero saber por qué —dijo."
+    },
+    {
+      "type": "p",
+      "text": "* * *",
+      "html": "<em> </em> *"
+    },
+    {
+      "type": "p",
+      "text": "*Nota: Marta Calvo, Julián, Joaquín, Lola y las cifras de este capítulo son ficción. La Tasa Vital y el patrón binario son ideas de Pedro Sánchez Gómez en su libro-blog «Código y corazón», usadas aquí como parte del relato.*",
+      "html": "<em>Nota: Marta Calvo, Julián, Joaquín, Lola y las cifras de este capítulo son ficción. La Tasa Vital y el patrón binario son ideas de Pedro Sánchez Gómez en su libro-blog «Código y corazón», usadas aquí como parte del relato.</em>"
+    }
+  ]
+}

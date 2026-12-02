@@ -63,6 +63,16 @@
       "chaptersIndex": "data/la-union-de-dos-super-ias/chapters.json"
     },
     {
+      "id": "la-llave-de-la-luna",
+      "title": "La llave de la Luna",
+      "subtitle": "De enemigos a aliados: la Luna, las armas y el mundo de coste cero",
+      "year": 2026,
+      "blurb": "Secuela de «La unión de dos super IAs». Estados Unidos, China y Rusia pasan de enemigos a aliados; esa unión acelera la conquista de la Luna, extiende la IA y democratiza países. En el mundo de coste cero las ciudades son islas, la gente vive sola y no puede tener hijos. Al final los robots se niegan a fabricar armas, las IAs bloquean lo nuclear y, en 3020, la Organización de las IAs sustituye a la ONU. Gratis, para leer en la biblioteca.",
+      "cover": "assets/covers/la-llave-de-la-luna.jpg",
+      "authors": "Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok",
+      "chaptersIndex": "data/la-llave-de-la-luna/chapters.json"
+    },
+    {
       "id": "el-trabajo-invento-del-diablo",
       "title": "El trabajo, el invento del diablo: el dinero",
       "subtitle": "Ensayo",
