@@ -1,6 +1,55 @@
 {
  "china": [
   {
+   "id": "_3DSAiq5aLY",
+   "title": "Le Pentagone accuse la Chine d'avoir testé une nouvelle arme dans l'espace • FRANCE 24",
+   "channel": "FRANCE 24",
+   "date": "2026-12-03",
+   "lang": "fr"
+  },
+  {
+   "id": "caPSqZDZ88Y",
+   "title": "Por qué China restringe la exportación de ácido sulfúrico",
+   "channel": "DW Español",
+   "date": "2026-12-03",
+   "lang": "es"
+  },
+  {
+   "id": "pbhny0HlwyM",
+   "title": "Senators question Jensen Huang's affair with suspected Chinese spy. #BBCNews",
+   "channel": "BBC News",
+   "date": "2026-12-03",
+   "lang": "en"
+  },
+  {
+   "id": "_XXNVnueqlc",
+   "title": "Jensen Huang says he doesn't believe Alice Huang is a Chinese spy",
+   "channel": "Reuters",
+   "date": "2026-12-03",
+   "lang": "en"
+  },
+  {
+   "id": "rf0BH4PVkws",
+   "title": "Jensen Huang says he met China's Xi twice at state dinners",
+   "channel": "Reuters",
+   "date": "2026-12-03",
+   "lang": "en"
+  },
+  {
+   "id": "Q27YwyQcI38",
+   "title": "Jensen Huang confirms Alice Huang asked for a Nvidia job in China",
+   "channel": "Associated Press",
+   "date": "2026-12-03",
+   "lang": "en"
+  },
+  {
+   "id": "vqvSWB2IR-0",
+   "title": "Watch: Warren grills Huang about Nvidia chips possibly being diverted to China",
+   "channel": "CBS News",
+   "date": "2026-12-03",
+   "lang": "en"
+  },
+  {
    "id": "mzeSOSo3MJ8",
    "title": "Nvidia CEO faces Congress over China spy claims | DW News",
    "channel": "DW News",
@@ -8,30 +57,9 @@
    "lang": "en"
   },
   {
-   "id": "azGbiB_Y6lU",
-   "title": "À Pékin, Chine et Corée du Nord promettent d’approfondir leur coopération",
-   "channel": "euronews (en français)",
-   "date": "2026-12-02",
-   "lang": "fr"
-  },
-  {
    "id": "PjhnfSFy3ww",
    "title": "What Trump's new Arctic security plan could mean for Russia, China and Nato | Global News Podcast",
    "channel": "BBC News",
-   "date": "2026-12-02",
-   "lang": "en"
-  },
-  {
-   "id": "mYiINtkg2z4",
-   "title": "Chinese cuisine gains Unesco cultural heritage status. #China #Unesco #BBCNews",
-   "channel": "BBC News",
-   "date": "2026-12-02",
-   "lang": "en"
-  },
-  {
-   "id": "-nTZDLIwjC8",
-   "title": "What Kim Jong Un’s visit could signal for North Korea and China",
-   "channel": "NBC News",
    "date": "2026-12-02",
    "lang": "en"
   },
@@ -57,20 +85,6 @@
    "lang": "en"
   },
   {
-   "id": "t7P3QW1GAQM",
-   "title": "Reaction to EU limit on Chinese hybrid cars: \"We don't blame China\"",
-   "channel": "euronews",
-   "date": "2026-12-01",
-   "lang": "en"
-  },
-  {
-   "id": "kr9tyNqAmAo",
-   "title": "Why this Xi-Kim meeting is both ordinary and extraordinary | DW News",
-   "channel": "DW News",
-   "date": "2026-12-01",
-   "lang": "en"
-  },
-  {
    "id": "hNyy36cJEgg",
    "title": "Kim Jong Un arrives in China for state visit | DW News",
    "channel": "DW News",
@@ -81,20 +95,6 @@
    "id": "UGHKL4WhW1Y",
    "title": "Kim Jong Un arrives in Beijing",
    "channel": "euronews",
-   "date": "2026-12-01",
-   "lang": "en"
-  },
-  {
-   "id": "ALxDijGrTG8",
-   "title": "Video shows Kim Jong Un's armoured train arriving in Beijing ahead of Xi talks",
-   "channel": "euronews",
-   "date": "2026-12-01",
-   "lang": "en"
-  },
-  {
-   "id": "6mfEoGZGr9Y",
-   "title": "Pakistan's first astronaut returns from Chinese space station | DW News",
-   "channel": "DW News",
    "date": "2026-12-01",
    "lang": "en"
   }
@@ -134,13 +134,6 @@
    "channel": "FRANCE 24",
    "date": "2026-11-27",
    "lang": "fr"
-  },
-  {
-   "id": "eUVFBJQyAHg",
-   "title": "The Indian wedding that had 400,000 guests",
-   "channel": "CNN",
-   "date": "2026-11-27",
-   "lang": "en"
   },
   {
    "id": "cuV0wxDkVcU",
@@ -266,6 +259,13 @@
  ],
  "cuba": [
   {
+   "id": "fQb27op_WSg",
+   "title": "Naufraga un carguero frente a Cuba y los cubanos se apresuran a rescatar lo que encuentran",
+   "channel": "DW Español",
+   "date": "2026-12-03",
+   "lang": "es"
+  },
+  {
    "id": "WZKo4oyHodo",
    "title": "Cuban government holds memorial for the 10th anniversary of the death of Fidel Castro",
    "channel": "Associated Press",
@@ -280,46 +280,11 @@
    "lang": "en"
   },
   {
-   "id": "_-Cbf9EQEJ0",
-   "title": "La OMS ofrece ayuda a Cuba frente a la crisis de salud pública",
-   "channel": "DW Español",
-   "date": "2026-11-24",
-   "lang": "es"
-  },
-  {
-   "id": "jr0HsN6DyTs",
-   "title": "Building collapses in Cuba create national emergency amid deepening economic crisis",
-   "channel": "NBC News",
-   "date": "2026-11-11",
-   "lang": "en"
-  },
-  {
-   "id": "Xmb5shZSbpA",
-   "title": "Shouting match between US and Cuba at UN assembly | DW News",
-   "channel": "DW News",
-   "date": "2026-10-28",
-   "lang": "en"
-  },
-  {
    "id": "EyrxP3VtNHM",
    "title": "La libreta de racionamiento, víctima de las reformas económicas en Cuba",
    "channel": "DW Español",
    "date": "2026-10-08",
    "lang": "es"
-  },
-  {
-   "id": "Fc8kSKRRh_U",
-   "title": "US Coast Guard seizes 2 ships carrying thousands of gallons of oil bound for Cuba",
-   "channel": "ABC News",
-   "date": "2026-10-02",
-   "lang": "en"
-  },
-  {
-   "id": "wAouh_5-SZI",
-   "title": "US oil blockade is an 'act of war,' Cuba's foreign minister says",
-   "channel": "Associated Press",
-   "date": "2026-09-25",
-   "lang": "en"
   },
   {
    "id": "OEjG4S5jqEw",

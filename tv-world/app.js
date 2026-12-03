@@ -435,44 +435,32 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
     china: [
-      { id: "ew-o0ATE4uc", title: "Nvidia's \"bulldog\" lawyer ran $10 million lobbying push to prevent restricting chip sales to China", channel: "CBS News", date: "2026-12-03" },
-      { id: "QQvk3Kir5hY", title: "Watch Kim Jong Un's visit to Tianjin in China", channel: "Associated Press", date: "2026-12-03" },
-      { id: "7ie8aQTrEIU", title: "Meeks: Alleged Chinese asset asked Jensen Huang for a job", channel: "NBC News", date: "2026-12-03" },
-      { id: "gWGHOir6IXg", title: "Watch LIVE: Nvidia CEO Jensen Huang grilled over ‘China spy’ affair scandal by Congress", channel: "ITV News", date: "2026-12-03" },
+      { id: "_3DSAiq5aLY", title: "Le Pentagone accuse la Chine d'avoir testé une nouvelle arme dans l'espace • FRANCE 24", channel: "FRANCE 24", date: "2026-12-03" },
+      { id: "caPSqZDZ88Y", title: "Por qué China restringe la exportación de ácido sulfúrico", channel: "DW Español", date: "2026-12-03" },
+      { id: "pbhny0HlwyM", title: "Senators question Jensen Huang's affair with suspected Chinese spy. #BBCNews", channel: "BBC News", date: "2026-12-03" },
+      { id: "_XXNVnueqlc", title: "Jensen Huang says he doesn't believe Alice Huang is a Chinese spy", channel: "Reuters", date: "2026-12-03" },
+      { id: "rf0BH4PVkws", title: "Jensen Huang says he met China's Xi twice at state dinners", channel: "Reuters", date: "2026-12-03" },
+      { id: "Q27YwyQcI38", title: "Jensen Huang confirms Alice Huang asked for a Nvidia job in China", channel: "Associated Press", date: "2026-12-03" },
+      { id: "vqvSWB2IR-0", title: "Watch: Warren grills Huang about Nvidia chips possibly being diverted to China", channel: "CBS News", date: "2026-12-03" },
       { id: "mzeSOSo3MJ8", title: "Nvidia CEO faces Congress over China spy claims | DW News", channel: "DW News", date: "2026-12-02" },
-      { id: "azGbiB_Y6lU", title: "À Pékin, Chine et Corée du Nord promettent d’approfondir leur coopération", channel: "euronews (en français)", date: "2026-12-02" },
       { id: "PjhnfSFy3ww", title: "What Trump's new Arctic security plan could mean for Russia, China and Nato | Global News Podcast", channel: "BBC News", date: "2026-12-02" },
-      { id: "mYiINtkg2z4", title: "Chinese cuisine gains Unesco cultural heritage status. #China #Unesco #BBCNews", channel: "BBC News", date: "2026-12-02" },
-      { id: "-nTZDLIwjC8", title: "What Kim Jong Un’s visit could signal for North Korea and China", channel: "NBC News", date: "2026-12-02" },
       { id: "rGgAvQDxXlY", title: "Rubio on investigating potential Nvidia chips in China", channel: "NBC News", date: "2026-12-02" },
+      { id: "riYnH9JXBd0", title: "China tested space weapon in October, sources say", channel: "ABC News", date: "2026-12-02" },
       { id: "y1mhah7jTIA", title: "EU quotas on hybrid cars come into force following China trade deal", channel: "euronews", date: "2026-12-01" },
-      { id: "t7P3QW1GAQM", title: "Reaction to EU limit on Chinese hybrid cars: \"We don't blame China\"", channel: "euronews", date: "2026-12-01" },
-      { id: "kr9tyNqAmAo", title: "Why this Xi-Kim meeting is both ordinary and extraordinary | DW News", channel: "DW News", date: "2026-12-01" },
       { id: "hNyy36cJEgg", title: "Kim Jong Un arrives in China for state visit | DW News", channel: "DW News", date: "2026-12-01" },
-      { id: "UGHKL4WhW1Y", title: "Kim Jong Un arrives in Beijing", channel: "euronews", date: "2026-12-01" },
-      { id: "ALxDijGrTG8", title: "Video shows Kim Jong Un's armoured train arriving in Beijing ahead of Xi talks", channel: "euronews", date: "2026-12-01" },
-      { id: "6mfEoGZGr9Y", title: "Pakistan's first astronaut returns from Chinese space station | DW News", channel: "DW News", date: "2026-12-01" },
-      { id: "G_L8_g10VYg", title: "China welcomes North Korea's Kim Jong Un as world grapples with new nuclear realities", channel: "CBS News", date: "2026-12-01" },
-      { id: "iprDpsX9-kM", title: "Kim Jong Un arrives in Beijing for first state visit to China | BBC News", channel: "BBC News", date: "2026-12-01" },
-      { id: "zhA5LGOZZFc", title: "Nvidia CEO Jensen Huang: I did not believe Alice Huang was a Chinese intelligence asset or spy", channel: "CNBC Television", date: "2026-12-01" },
-      { id: "IdIQ1kxJmcw", title: "North Korean leader Kim Jong-un to head to China on state visit", channel: "euronews", date: "2026-11-30" },
-      { id: "8O43vy44_aE", title: "Chinese spacecraft with Pakistani astronaut returns to Earth, state media says", channel: "euronews", date: "2026-11-30" },
-      { id: "_0FwjYzstFI", title: "Chinese spacecraft with Pakistani astronaut returns to Earth, state media says", channel: "euronews", date: "2026-11-30" },
-      { id: "9dulYeaoM_4", title: "Kim Jong-un inicia una visita de Estado a China invitado por Xi Jinping para reforzar su alianza", channel: "euronews (en español)", date: "2026-11-30" },
-      { id: "vyERo6Z8swg", title: "Rare access to China’s desert landing site for spacecraft", channel: "CNN", date: "2026-11-30" }
+      { id: "UGHKL4WhW1Y", title: "Kim Jong Un arrives in Beijing", channel: "euronews", date: "2026-12-01" }
     ],
     india: [
-      { id: "U4GBTCEMFk4", title: "India, la potencia espacial que hace más con menos • FRANCE 24 Español", channel: "FRANCE 24 Español", date: "2026-12-03" },
-      { id: "_9tSpiVCfMY", title: "Why does India want a bigger parliament? #India #BBCNews", channel: "BBC News", date: "2026-12-03" },
       { id: "UAc7iKjdY9o", title: "Vins de Bordeaux : l'Inde, un marché à conquérir grâce à la baisse des taxes ? • FRANCE 24", channel: "FRANCE 24", date: "2026-12-02" },
+      { id: "HJuDFRAvv0Q", title: "The world is betting on India | DW News", channel: "DW News", date: "2026-11-29" },
       { id: "m7k_6bzysN0", title: "Why India is making trade deals with everyone | DW News", channel: "DW News", date: "2026-11-29" },
       { id: "2Ytky3ey8lI", title: "Why is India so afraid of Pakistan's new Netflix series? • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-11-27" },
       { id: "t4DAGHlbn2Y", title: "Sur Netflix Inde, une série pakistanaise interdit par le gouvernement Modi • FRANCE 24", channel: "FRANCE 24", date: "2026-11-27" },
-      { id: "eUVFBJQyAHg", title: "The Indian wedding that had 400,000 guests", channel: "CNN", date: "2026-11-27" },
       { id: "cuV0wxDkVcU", title: "Amid Tensions in India, Sikhs and Hindus are building mosques for Muslims | DW News", channel: "DW News", date: "2026-11-26" },
       { id: "CFlD7aNekKU", title: "China, EU and India among trading partners targeted by the new US tariffs | DW News", channel: "DW News", date: "2026-11-25" },
       { id: "zuXXYar0SBc", title: "Nepal's pivot to India | DW News", channel: "DW News", date: "2026-11-23" },
       { id: "BGxVljhvdM0", title: "Protesters storm Meta office building in India", channel: "CNN", date: "2026-11-22" },
+      { id: "1MQ0WnDAKls", title: "Indian man jailed for over 19 years for failed plot to kill Sikh leader | DW News", channel: "DW News", date: "2026-11-21" },
       { id: "fSY9sIKScTk", title: "India's EV boom has a charging problem | DW News", channel: "DW News", date: "2026-11-20" },
       { id: "8na7dNsPHcA", title: "Prince William and Kate play cricket with Tendulkar in India", channel: "Reuters", date: "2026-11-16" }
     ],
@@ -489,14 +477,10 @@
       { id: "9TV7uyC3OtE", title: "Classement Fifa : la France termine l'année sur le podium, le Maroc dans le top 5 • FRANCE 24", channel: "FRANCE 24", date: "2026-11-19" }
     ],
     cuba: [
+      { id: "fQb27op_WSg", title: "Naufraga un carguero frente a Cuba y los cubanos se apresuran a rescatar lo que encuentran", channel: "DW Español", date: "2026-12-03" },
       { id: "WZKo4oyHodo", title: "Cuban government holds memorial for the 10th anniversary of the death of Fidel Castro", channel: "Associated Press", date: "2026-11-27" },
       { id: "mDlbPltbRFw", title: "Cuba marks 10 years since Fidel Castro's death", channel: "Reuters", date: "2026-11-27" },
-      { id: "_-Cbf9EQEJ0", title: "La OMS ofrece ayuda a Cuba frente a la crisis de salud pública", channel: "DW Español", date: "2026-11-24" },
-      { id: "jr0HsN6DyTs", title: "Building collapses in Cuba create national emergency amid deepening economic crisis", channel: "NBC News", date: "2026-11-11" },
-      { id: "Xmb5shZSbpA", title: "Shouting match between US and Cuba at UN assembly | DW News", channel: "DW News", date: "2026-10-28" },
       { id: "EyrxP3VtNHM", title: "La libreta de racionamiento, víctima de las reformas económicas en Cuba", channel: "DW Español", date: "2026-10-08" },
-      { id: "Fc8kSKRRh_U", title: "US Coast Guard seizes 2 ships carrying thousands of gallons of oil bound for Cuba", channel: "ABC News", date: "2026-10-02" },
-      { id: "wAouh_5-SZI", title: "US oil blockade is an 'act of war,' Cuba's foreign minister says", channel: "Associated Press", date: "2026-09-25" },
       { id: "OEjG4S5jqEw", title: "Cuba abandona durante el discurso de Trump", channel: "euronews (en español)", date: "2026-09-23" }
     ]
   };
