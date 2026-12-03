@@ -435,13 +435,16 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
     china: [
+      { id: "ew-o0ATE4uc", title: "Nvidia's \"bulldog\" lawyer ran $10 million lobbying push to prevent restricting chip sales to China", channel: "CBS News", date: "2026-12-03" },
+      { id: "QQvk3Kir5hY", title: "Watch Kim Jong Un's visit to Tianjin in China", channel: "Associated Press", date: "2026-12-03" },
+      { id: "7ie8aQTrEIU", title: "Meeks: Alleged Chinese asset asked Jensen Huang for a job", channel: "NBC News", date: "2026-12-03" },
+      { id: "gWGHOir6IXg", title: "Watch LIVE: Nvidia CEO Jensen Huang grilled over ‘China spy’ affair scandal by Congress", channel: "ITV News", date: "2026-12-03" },
       { id: "mzeSOSo3MJ8", title: "Nvidia CEO faces Congress over China spy claims | DW News", channel: "DW News", date: "2026-12-02" },
       { id: "azGbiB_Y6lU", title: "À Pékin, Chine et Corée du Nord promettent d’approfondir leur coopération", channel: "euronews (en français)", date: "2026-12-02" },
       { id: "PjhnfSFy3ww", title: "What Trump's new Arctic security plan could mean for Russia, China and Nato | Global News Podcast", channel: "BBC News", date: "2026-12-02" },
       { id: "mYiINtkg2z4", title: "Chinese cuisine gains Unesco cultural heritage status. #China #Unesco #BBCNews", channel: "BBC News", date: "2026-12-02" },
       { id: "-nTZDLIwjC8", title: "What Kim Jong Un’s visit could signal for North Korea and China", channel: "NBC News", date: "2026-12-02" },
       { id: "rGgAvQDxXlY", title: "Rubio on investigating potential Nvidia chips in China", channel: "NBC News", date: "2026-12-02" },
-      { id: "riYnH9JXBd0", title: "China tested space weapon in October, sources say", channel: "ABC News", date: "2026-12-02" },
       { id: "y1mhah7jTIA", title: "EU quotas on hybrid cars come into force following China trade deal", channel: "euronews", date: "2026-12-01" },
       { id: "t7P3QW1GAQM", title: "Reaction to EU limit on Chinese hybrid cars: \"We don't blame China\"", channel: "euronews", date: "2026-12-01" },
       { id: "kr9tyNqAmAo", title: "Why this Xi-Kim meeting is both ordinary and extraordinary | DW News", channel: "DW News", date: "2026-12-01" },
@@ -451,19 +454,17 @@
       { id: "6mfEoGZGr9Y", title: "Pakistan's first astronaut returns from Chinese space station | DW News", channel: "DW News", date: "2026-12-01" },
       { id: "G_L8_g10VYg", title: "China welcomes North Korea's Kim Jong Un as world grapples with new nuclear realities", channel: "CBS News", date: "2026-12-01" },
       { id: "iprDpsX9-kM", title: "Kim Jong Un arrives in Beijing for first state visit to China | BBC News", channel: "BBC News", date: "2026-12-01" },
-      { id: "omATCHLmxTU", title: "Why is Kim Jong Un in China, and what does it mean for the rest of the world?", channel: "ITV News", date: "2026-12-01" },
-      { id: "UYmNnwRM_4g", title: "Congress prepares to grill Jensen Huang over China security concerns | BBC News", channel: "BBC News", date: "2026-12-01" },
       { id: "zhA5LGOZZFc", title: "Nvidia CEO Jensen Huang: I did not believe Alice Huang was a Chinese intelligence asset or spy", channel: "CNBC Television", date: "2026-12-01" },
       { id: "IdIQ1kxJmcw", title: "North Korean leader Kim Jong-un to head to China on state visit", channel: "euronews", date: "2026-11-30" },
       { id: "8O43vy44_aE", title: "Chinese spacecraft with Pakistani astronaut returns to Earth, state media says", channel: "euronews", date: "2026-11-30" },
       { id: "_0FwjYzstFI", title: "Chinese spacecraft with Pakistani astronaut returns to Earth, state media says", channel: "euronews", date: "2026-11-30" },
       { id: "9dulYeaoM_4", title: "Kim Jong-un inicia una visita de Estado a China invitado por Xi Jinping para reforzar su alianza", channel: "euronews (en español)", date: "2026-11-30" },
-      { id: "vyERo6Z8swg", title: "Rare access to China’s desert landing site for spacecraft", channel: "CNN", date: "2026-11-30" },
-      { id: "9iglXTyaiMc", title: "China’s Xi Jinping to host North Korea’s Kim Jong Un in state visit", channel: "Associated Press", date: "2026-11-30" }
+      { id: "vyERo6Z8swg", title: "Rare access to China’s desert landing site for spacecraft", channel: "CNN", date: "2026-11-30" }
     ],
     india: [
+      { id: "U4GBTCEMFk4", title: "India, la potencia espacial que hace más con menos • FRANCE 24 Español", channel: "FRANCE 24 Español", date: "2026-12-03" },
+      { id: "_9tSpiVCfMY", title: "Why does India want a bigger parliament? #India #BBCNews", channel: "BBC News", date: "2026-12-03" },
       { id: "UAc7iKjdY9o", title: "Vins de Bordeaux : l'Inde, un marché à conquérir grâce à la baisse des taxes ? • FRANCE 24", channel: "FRANCE 24", date: "2026-12-02" },
-      { id: "HJuDFRAvv0Q", title: "The world is betting on India | DW News", channel: "DW News", date: "2026-11-29" },
       { id: "m7k_6bzysN0", title: "Why India is making trade deals with everyone | DW News", channel: "DW News", date: "2026-11-29" },
       { id: "2Ytky3ey8lI", title: "Why is India so afraid of Pakistan's new Netflix series? • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-11-27" },
       { id: "t4DAGHlbn2Y", title: "Sur Netflix Inde, une série pakistanaise interdit par le gouvernement Modi • FRANCE 24", channel: "FRANCE 24", date: "2026-11-27" },
@@ -472,7 +473,6 @@
       { id: "CFlD7aNekKU", title: "China, EU and India among trading partners targeted by the new US tariffs | DW News", channel: "DW News", date: "2026-11-25" },
       { id: "zuXXYar0SBc", title: "Nepal's pivot to India | DW News", channel: "DW News", date: "2026-11-23" },
       { id: "BGxVljhvdM0", title: "Protesters storm Meta office building in India", channel: "CNN", date: "2026-11-22" },
-      { id: "1MQ0WnDAKls", title: "Indian man jailed for over 19 years for failed plot to kill Sikh leader | DW News", channel: "DW News", date: "2026-11-21" },
       { id: "fSY9sIKScTk", title: "India's EV boom has a charging problem | DW News", channel: "DW News", date: "2026-11-20" },
       { id: "8na7dNsPHcA", title: "Prince William and Kate play cricket with Tendulkar in India", channel: "Reuters", date: "2026-11-16" }
     ],
