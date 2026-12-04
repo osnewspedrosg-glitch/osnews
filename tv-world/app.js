@@ -435,6 +435,10 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
     china: [
+      { id: "AkjY8K-rlmE", title: "Sommet adopt IA: l'Europe face à la domination américaine et chinoise • FRANCE 24", channel: "FRANCE 24", date: "2026-12-04" },
+      { id: "47yZqMQZ7F8", title: "Nvidia CEO faces scrutiny over Trump ties and China risks", channel: "euronews", date: "2026-12-04" },
+      { id: "FMhWvNnJszA", title: "Why this robot training in zero-G matters in the US-China space race", channel: "CNN", date: "2026-12-04" },
+      { id: "RjPcC9uIS6U", title: "China unveils a humanoid robot soldier", channel: "NBC News", date: "2026-12-04" },
       { id: "mGVuJ-fbhD8", title: "Huang admite que equipos con chips de Nvidia llegan ilegalmente a China", channel: "DW Español", date: "2026-12-04" },
       { id: "-ZuEdWldvPE", title: "Nvidia CEO faces Congress: Is China circumventing US AI chip export controls? | DW News", channel: "DW News", date: "2026-12-04" },
       { id: "0O_1B8ZZsJU", title: "Jensen Huang de Nvidia admite que chips de IA probablemente ingresaron de contrabando a China", channel: "FRANCE 24 Español", date: "2026-12-04" },
