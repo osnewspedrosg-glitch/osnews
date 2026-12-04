@@ -85,6 +85,55 @@
    "lang": "en"
   },
   {
+   "id": "VvfkWfyYy8M",
+   "title": "'A dysfunction': MEP on China shipments being cheaper than Europe's",
+   "channel": "euronews",
+   "date": "2026-12-04",
+   "lang": "en"
+  },
+  {
+   "id": "rUR42jSVfts",
+   "title": "Nvidia chips 'not supposed to get there': analyst on China smuggling",
+   "channel": "euronews",
+   "date": "2026-12-04",
+   "lang": "en"
+  },
+  {
+   "id": "e0C5zjCisRU",
+   "title": "Return of the Mac(ron)? Handling Putin, A right wing reign in Spain, Beijing’s ‘Dictator Diplomacy’",
+   "channel": "FRANCE 24 English",
+   "date": "2026-12-04",
+   "lang": "en"
+  },
+  {
+   "id": "Rcif2ugRfdE",
+   "title": "Jensen Huang’s scandal could supercharge China’s AI Chip Push",
+   "channel": "CNN",
+   "date": "2026-12-04",
+   "lang": "en"
+  },
+  {
+   "id": "qIIofthI4A4",
+   "title": "LIVE: President Trump visits Taiwanese chip giant TSMC's Phoenix campus",
+   "channel": "Reuters",
+   "date": "2026-12-04",
+   "lang": "en"
+  },
+  {
+   "id": "Jj8L6uPIy7I",
+   "title": "Latest news on Nvidia as CBS News probe finds \"core\" partner is part-owned by China",
+   "channel": "CBS News",
+   "date": "2026-12-04",
+   "lang": "en"
+  },
+  {
+   "id": "CgsCOeO00kY",
+   "title": "CBS News investigation finds Nvidia's \"core\" partner is partly owned by China",
+   "channel": "CBS News",
+   "date": "2026-12-04",
+   "lang": "en"
+  },
+  {
    "id": "_3DSAiq5aLY",
    "title": "Le Pentagone accuse la Chine d'avoir testé une nouvelle arme dans l'espace • FRANCE 24",
    "channel": "FRANCE 24",
@@ -128,6 +177,13 @@
   }
  ],
  "india": [
+  {
+   "id": "iOWni-T37VE",
+   "title": "Why India and Pakistan's latest battle is over Netflix | DW News",
+   "channel": "DW News",
+   "date": "2026-12-04",
+   "lang": "en"
+  },
   {
    "id": "UAc7iKjdY9o",
    "title": "Vins de Bordeaux : l'Inde, un marché à conquérir grâce à la baisse des taxes ? • FRANCE 24",
@@ -215,6 +271,27 @@
  ],
  "morocco": [
   {
+   "id": "weblUknbiE8",
+   "title": "Líder ultraderechista afirma que España no organizará un Mundial con Marruecos con Ceuta invadida",
+   "channel": "DW Español",
+   "date": "2026-12-04",
+   "lang": "es"
+  },
+  {
+   "id": "_FfPu0_VeJI",
+   "title": "Anger in Morocco as UNESCO adds Algeria's zellige to heritage list • FRANCE 24 English",
+   "channel": "FRANCE 24 English",
+   "date": "2026-12-04",
+   "lang": "en"
+  },
+  {
+   "id": "zXu1VfMy2GI",
+   "title": "CAF Awards 2026 : le Maroc rafle la mise • FRANCE 24",
+   "channel": "FRANCE 24",
+   "date": "2026-12-04",
+   "lang": "fr"
+  },
+  {
    "id": "H2WY6HBVaDg",
    "title": "Maroc : retour sur le succès du jardin Majorelle à Marrakech • FRANCE 24",
    "channel": "FRANCE 24",
@@ -290,6 +367,27 @@
    "id": "_GTVltG6K4U",
    "title": "Why Trump Is Going After Cuba's Doctors | The Global Story",
    "channel": "BBC News",
+   "date": "2026-12-04",
+   "lang": "en"
+  },
+  {
+   "id": "YDWDkaWHbBQ",
+   "title": "LIVE: View of Havana as unusual low-flying jet spotted over city",
+   "channel": "Reuters",
+   "date": "2026-12-04",
+   "lang": "en"
+  },
+  {
+   "id": "DLc0SyE75Xc",
+   "title": "Low-flying jet speeds over Cuban capital",
+   "channel": "Reuters",
+   "date": "2026-12-04",
+   "lang": "en"
+  },
+  {
+   "id": "F1EMpD9FWyc",
+   "title": "Plane drops leaflets over Havana calling for free elections",
+   "channel": "Associated Press",
    "date": "2026-12-04",
    "lang": "en"
   },
