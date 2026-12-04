@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Llave Huella">
+  <rect width="64" height="64" rx="14" fill="#0b1220"/>
+  <circle cx="26" cy="28" r="11" fill="none" stroke="#22e6ff" stroke-width="3"/>
+  <rect x="25" y="28" width="22" height="6" rx="2" fill="#3dff9a"/>
+  <rect x="41" y="26" width="5" height="10" rx="1.5" fill="#3dff9a"/>
+  <path d="M20 42c2-6 6-9 10-9" fill="none" stroke="#9aabc4" stroke-width="2" stroke-linecap="round"/>
+  <path d="M18 46c3-8 8-12 14-12" fill="none" stroke="#9aabc4" stroke-width="2" stroke-linecap="round"/>
+  <path d="M22 50c2-5 5-8 9-8" fill="none" stroke="#9aabc4" stroke-width="2" stroke-linecap="round"/>
+</svg>

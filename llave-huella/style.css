@@ -1,0 +1,164 @@
+/* Llave Huella · demo educativa OSNews. Diseño oscuro, pensado para móvil. */
+:root{
+  --fondo:#0b1220;
+  --tarj:#141c2e;
+  --borde:#243152;
+  --texto:#e8eef8;
+  --suave:#9aabc4;
+  --eva:#22e6ff;
+  --ok:#3dff9a;
+  --aviso:#3a2e14;
+  --aviso-borde:#c9a227;
+  --mal:#7f1d1d;
+  --mal-borde:#ef9a9a;
+  --linea:rgba(255,255,255,.35);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:radial-gradient(1200px 500px at 50% -10%,#1a2748 0%,var(--fondo) 58%) no-repeat,var(--fondo);
+  color:var(--texto);
+  font:18px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  padding:0 0 env(safe-area-inset-bottom);
+}
+.cab{display:flex;gap:12px;align-items:center;padding:14px 16px 6px;max-width:760px;margin:0 auto}
+.logo{width:56px;height:56px;flex:none}
+h1{font-size:1.35rem;margin:0;letter-spacing:.2px}
+.sub{margin:2px 0 0;color:var(--suave);font-size:.95rem}
+h2{font-size:1.15rem;margin:0 0 10px}
+h3{font-size:1rem;margin:16px 0 8px}
+main,.aviso,.pie,.nav-lados{max-width:760px;margin-left:auto;margin-right:auto}
+.aviso{
+  margin:8px 12px 4px;
+  background:var(--aviso);
+  border:1px solid var(--aviso-borde);
+  color:#ffe9b0;
+  border-radius:14px;
+  padding:12px 14px;
+  font-size:.95rem;
+}
+.tarjeta{
+  background:var(--tarj);
+  border:1px solid var(--borde);
+  border-radius:16px;
+  padding:16px;
+  margin:10px 12px;
+}
+.nav-lados{
+  display:grid;grid-template-columns:1fr 1fr;gap:8px;
+  padding:8px 12px;
+}
+.nav-lados a,.btn-lado{
+  display:flex;flex-direction:column;justify-content:center;align-items:flex-start;
+  min-height:64px;padding:12px 14px;border-radius:14px;
+  background:#16313a;border:1px solid rgba(34,230,255,.35);
+  color:var(--texto);text-decoration:none;font-weight:700;
+}
+.nav-lados a span,.btn-lado span{display:block;font-weight:400;color:var(--suave);font-size:.85rem}
+.nav-lados a.aqui{outline:2px solid var(--eva)}
+.presencia{
+  display:flex;flex-wrap:wrap;gap:8px;align-items:center;
+  margin:0 12px 8px;font-size:.9rem;color:var(--suave);
+}
+.punto{width:10px;height:10px;border-radius:50%;background:#555;display:inline-block;margin-right:6px}
+.punto.on{background:var(--ok);box-shadow:0 0 8px var(--ok)}
+.punto.off{background:#8a4b4b}
+.esquema{list-style:none;padding:0;margin:0;counter-reset:paso}
+.esquema li{
+  position:relative;padding:12px 12px 12px 52px;margin:0 0 8px;
+  background:#0a101c;border:1px solid var(--borde);border-radius:12px;
+}
+.esquema li::before{
+  counter-increment:paso;content:counter(paso);
+  position:absolute;left:12px;top:12px;
+  width:28px;height:28px;border-radius:50%;
+  background:#16313a;color:var(--eva);font-weight:800;
+  display:flex;align-items:center;justify-content:center;font-size:.9rem;
+}
+.enlaces-grandes{display:grid;gap:10px}
+.enlace-grande{
+  display:block;padding:18px 16px;border-radius:16px;
+  background:#0a101c;border:1px solid var(--borde);
+  color:var(--texto);text-decoration:none;min-height:72px;
+}
+.enlace-grande strong{display:block;font-size:1.15rem;color:var(--eva);margin-bottom:4px}
+label, .etiq{display:block;margin:10px 0 4px;font-weight:700;font-size:.95rem}
+input[type="text"],input[type="password"],textarea{
+  width:100%;font:inherit;color:var(--texto);background:#0a101c;
+  border:1px solid var(--borde);border-radius:12px;padding:12px 14px;min-height:52px;
+}
+.fila-check{display:flex;gap:10px;align-items:flex-start;margin:12px 0;font-size:.95rem}
+.fila-check input{width:22px;height:22px;margin-top:2px;flex:none}
+button, .grande{
+  font:inherit;font-weight:700;cursor:pointer;touch-action:manipulation;
+  min-height:52px;border:0;border-radius:14px;padding:12px 16px;
+  background:#128a7a;color:#fff;width:100%;margin-top:8px;
+}
+button.sec{background:#37474f}
+button.peligro{background:#8a1c1c}
+button:disabled{opacity:.45;cursor:not-allowed}
+.huella-btn{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;
+  width:100%;min-height:120px;border-radius:20px;margin:8px 0;
+  background:#102233;border:2px solid var(--eva);color:var(--eva);font-size:1.1rem;
+}
+.huella-btn svg{width:64px;height:64px}
+.huella-btn.hecha{border-color:var(--ok);color:var(--ok)}
+.otp{
+  font-family:ui-monospace,Menlo,Consolas,monospace;
+  letter-spacing:.08em;background:#0a101c;border:1px dashed var(--borde);
+  border-radius:12px;padding:12px;text-align:center;margin:8px 0;
+  word-break:break-all;
+}
+.resultado{
+  border-radius:14px;padding:14px;margin:10px 0;font-weight:700;
+}
+.resultado.ok{background:#0d3b2e;border:1px solid var(--ok);color:var(--ok)}
+.resultado.mal{
+  background:var(--mal);border:1px solid var(--mal-borde);color:#fff;
+  font-size:1.15rem;text-align:center;letter-spacing:.02em;
+}
+.resultado.aviso{background:var(--aviso);border:1px solid var(--aviso-borde);color:#ffe9b0}
+.resultado.coaccion-banco{background:#3a1020;border:1px solid #f5a;color:#f8c}
+.saldo{font-size:2rem;font-variant-numeric:tabular-nums;margin:8px 0;color:var(--ok)}
+.registro{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+.registro li{
+  background:#0a101c;border:1px solid var(--borde);border-radius:12px;padding:12px;
+  font-size:.95rem;
+}
+.registro li.coaccion{border-color:#f5a;background:#2a1018}
+.registro li.mal{border-color:#ef9a9a}
+.registro time{display:block;color:var(--suave);font-size:.8rem;margin-bottom:4px}
+.llamada{
+  background:#0a101c;border:1px solid var(--eva);border-radius:16px;padding:16px;margin-top:8px;
+}
+.llamada .en-curso{color:var(--eva);font-weight:700;display:flex;align-items:center;gap:8px}
+.llamada .en-curso i{
+  width:12px;height:12px;border-radius:50%;background:var(--ok);
+  animation:pulso 1.4s ease-in-out infinite;display:inline-block;
+}
+@keyframes pulso{0%,100%{opacity:.45}50%{opacity:1}}
+.pasos{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}
+.pasos span{
+  border-radius:999px;padding:6px 10px;font-size:.8rem;border:1px solid var(--borde);color:var(--suave);
+}
+.pasos span.on{border-color:var(--ok);color:var(--ok)}
+.tiny,.nota{color:var(--suave);font-size:.9rem}
+.tiny{font-size:.8rem}
+.autores{font-weight:700}
+a{color:#80cbc4}
+a:visited{color:#a7c7c3}
+.pie{padding:10px 16px 32px;text-align:center}
+.oculto{display:none!important}
+.sr{position:absolute;left:-999px;width:1px;height:1px;overflow:hidden}
+@media (max-width:720px){
+  body{font-size:17px}
+  h1{font-size:1.2rem}
+  .tarjeta,.aviso{margin-left:8px;margin-right:8px}
+  .nav-lados{padding-left:8px;padding-right:8px;grid-template-columns:1fr}
+  .saldo{font-size:1.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+}

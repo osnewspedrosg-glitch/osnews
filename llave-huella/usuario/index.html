@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Usuario · Llave Huella · OSNews</title>
+<meta name="description" content="Lado usuario de la demo Llave Huella. No es un banco real. No introduzcas datos reales.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="cab">
+  <img class="logo" src="../icon.svg" width="56" height="56" alt="">
+  <div>
+    <h1>Usuario · Llave Huella</h1>
+    <p class="sub">Tu acceso al Banco Bot de pruebas.</p>
+  </div>
+</header>
+
+<p class="aviso" role="note"><b>Demo educativa, no es un banco real, no introduzcas datos reales.</b> Las palabras se quedan en este navegador. No uses tu DNI, tu nombre real ni contraseñas de verdad.</p>
+
+<nav class="nav-lados" aria-label="Las dos webs">
+  <a class="aqui" href="./">Usuario<span>Estás aquí</span></a>
+  <a href="../banco/" target="_blank" rel="noopener">Banco / Bot<span>Ábrelo en otra pestaña</span></a>
+</nav>
+<p class="tiny" style="max-width:760px;margin:0 auto 8px;padding:0 12px"><a href="../">Índice y cómo funciona</a></p>
+
+<p class="presencia" id="presencia" role="status">
+  <span><i class="punto off" id="puntoBanco"></i><span id="txtBanco">Banco: no conectado. Ábrelo en otra pestaña de este mismo navegador.</span></span>
+</p>
+
+<main>
+  <section class="tarjeta" id="alta" hidden>
+    <h2>Darte de alta (solo en este aparato)</h2>
+    <p class="nota">Elige palabras fáciles de recordar y distintas entre sí. La <b>palabra clave del banco</b> es la que el banco de verdad debe decirte primero, para que sepas que no es un impostor.</p>
+    <form id="formAlta">
+      <label for="palabraBuena">Palabra buena (todo va bien)</label>
+      <input type="text" id="palabraBuena" name="buena" maxlength="32" autocomplete="off" required>
+      <label for="palabraMala">Palabra de coacción (si algo va mal)</label>
+      <input type="text" id="palabraMala" name="mala" maxlength="32" autocomplete="off" required>
+      <label for="palabraBanco">Palabra clave del banco (él te la dirá primero)</label>
+      <input type="text" id="palabraBanco" name="banco" maxlength="32" autocomplete="off" required>
+      <p class="nota">Tu clave de respaldo (guárdala tú; solo se muestra ahora):</p>
+      <p class="otp" id="claveRespaldo"></p>
+      <button type="submit">Crear mi acceso</button>
+    </form>
+    <p class="resultado mal oculto" id="errorAlta" role="alert"></p>
+  </section>
+
+  <section class="tarjeta" id="acceso" hidden>
+    <h2>Pedir entrada</h2>
+    <p class="pasos" aria-label="Pasos">
+      <span id="paso1">1. Huella</span>
+      <span id="paso2">2. IA personal</span>
+      <span id="paso3">3. Segunda puerta</span>
+      <span id="paso4">4. Palabra del banco</span>
+      <span id="paso5">5. Tu palabra</span>
+    </p>
+    <p class="nota" id="estadoCuenta"></p>
+
+    <button type="button" class="huella-btn" id="btnHuella1">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8c-8 0-18 8-18 22 0 16 8 28 10 30M32 8c8 0 18 8 18 22 0 16-8 28-10 30M26 20c0-6 12-6 12 0 0 18-4 28-6 32M22 28c0 14 3 22 4 26M42 28c0 14-3 22-4 26M32 22v28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+      Poner el dedo
+    </button>
+    <p class="nota" id="notaOtp" hidden>Clave de un solo uso (solo en esta pantalla, caduca en 60 s):</p>
+    <p class="otp" id="otpVista" hidden></p>
+    <p id="iaVista" class="nota"></p>
+
+    <button type="button" class="huella-btn" id="btnHuella2" hidden>
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8c-8 0-18 8-18 22 0 16 8 28 10 30M32 8c8 0 18 8 18 22 0 16-8 28-10 30M26 20c0-6 12-6 12 0 0 18-4 28-6 32M22 28c0 14 3 22 4 26M42 28c0 14-3 22-4 26M32 22v28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+      Segunda puerta: poner el dedo otra vez
+    </button>
+
+    <div id="cajaBanco" hidden>
+      <h3>El banco debe decir su palabra primero</h3>
+      <p class="nota">Si no es la que registraste, no sigas y no des tu palabra.</p>
+      <button type="button" id="btnPedirPalabra">Pedir al banco que diga su palabra</button>
+      <p id="palabraOida" class="otp" hidden></p>
+      <p id="veredictoBanco" class="resultado oculto" role="alert"></p>
+    </div>
+
+    <form id="formEntrada" hidden>
+      <label for="secreto">Tu palabra (o la clave de respaldo)</label>
+      <input type="text" id="secreto" name="secreto" maxlength="40" autocomplete="off" required>
+      <label class="fila-check"><input type="checkbox" id="contextoHostil"> Simular un contexto raro (hora o aparato que no encaja)</label>
+      <button type="submit">Pedir entrada al banco</button>
+    </form>
+
+    <div id="resultadoAcceso" class="resultado oculto" role="status"></div>
+    <p class="saldo oculto" id="saldoVista"></p>
+  </section>
+
+  <section class="tarjeta" id="llamadaUsuario" hidden>
+    <h2>Llamada de restablecimiento</h2>
+    <p class="nota">Si el Banco inicia una llamada, aquí verás primero la palabra que dice. Si no es la tuya, se corta y no debes dar el DNI ni tu palabra.</p>
+    <p id="palabraLlamada" class="otp" hidden></p>
+    <p id="veredictoLlamada" class="resultado oculto" role="alert"></p>
+    <p id="resultadoLlamadaUser" class="resultado oculto" role="status"></p>
+  </section>
+
+  <section class="tarjeta" id="privacidad" hidden>
+    <h2>Datos en este aparato</h2>
+    <button type="button" class="sec" id="btnBorrar">Borrar mi alta y el registro de este navegador</button>
+  </section>
+</main>
+
+<footer class="pie">
+  <p class="tiny">Contador anónimo de visitas (GoatCounter, cuenta osnews-may), sin cookies ni datos personales.</p>
+  <p class="autores">Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok</p>
+</footer>
+<noscript><p class="aviso">Esta demo necesita JavaScript (todo se queda en tu aparato).</p></noscript>
+<script src="../comun.js"></script>
+<script src="usuario.js"></script>
+<script src="../../contador-osnews.js" data-uso="llave-huella-usuario-uso" data-uso-titulo="Uso de Llave Huella (usuario)"></script>
+<script data-goatcounter="https://osnews-may.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

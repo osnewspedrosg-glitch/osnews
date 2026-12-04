@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Banco Bot de pruebas · Llave Huella · OSNews</title>
+<meta name="description" content="Lado Banco/Bot de la demo Llave Huella. No es un banco real. No introduzcas datos reales.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="cab">
+  <img class="logo" src="../icon.svg" width="56" height="56" alt="">
+  <div>
+    <h1>Banco Bot de pruebas</h1>
+    <p class="sub">Caja ficticia de OSNews. Valida accesos y llamadas simuladas.</p>
+  </div>
+</header>
+
+<p class="aviso" role="note"><b>Demo educativa, no es un banco real, no introduzcas datos reales.</b> No uses tu DNI, tu nombre real ni contraseñas de verdad. Esta página no guarda ni envía DNI ni nombres.</p>
+
+<nav class="nav-lados" aria-label="Las dos webs">
+  <a href="../usuario/" target="_blank" rel="noopener">Usuario<span>Ábrelo en otra pestaña</span></a>
+  <a class="aqui" href="./">Banco / Bot<span>Estás aquí</span></a>
+</nav>
+<p class="tiny" style="max-width:760px;margin:0 auto 8px;padding:0 12px"><a href="../">Índice y cómo funciona</a></p>
+
+<p class="presencia" id="presencia" role="status">
+  <span><i class="punto off" id="puntoUsuario"></i><span id="txtUsuario">Usuario: no conectado. Ábrelo en otra pestaña de este mismo navegador.</span></span>
+</p>
+
+<main>
+  <section class="tarjeta">
+    <h2>Autenticación del banco</h2>
+    <p class="nota">Para que el usuario sepa que somos el banco de verdad, decimos primero la <b>palabra clave del banco</b> que registró al darse de alta. Si no coincide, su web avisa «¡No es tu banco, no sigas!» y corta.</p>
+    <p class="otp" id="palabraDicha">Aún no hemos dicho nuestra palabra.</p>
+    <label class="fila-check"><input type="checkbox" id="modoImpostor"> Simular banco impostor (decimos una palabra que no es la suya)</label>
+    <button type="button" id="btnDecirPalabra">Decir ahora la palabra clave del banco</button>
+    <p id="estadoAuth" class="nota"></p>
+  </section>
+
+  <section class="tarjeta">
+    <h2>Probar a Grok / atacante</h2>
+    <p class="nota">Intento de acceso sin huella ni claves. Siempre debe devolver ACCESO NO PERMITIDO.</p>
+    <button type="button" class="peligro" id="btnAtacante">Probar a Grok / atacante</button>
+    <div id="resultadoAtacante" class="resultado oculto" role="status"></div>
+  </section>
+
+  <section class="tarjeta">
+    <h2>Restablecer servicio por llamada de teléfono</h2>
+    <p class="nota">Llamada simulada. Primero el banco dice su palabra. Solo si el usuario confirma que es su banco, se piden DNI y nombre de ejemplo y su palabra clave.</p>
+    <button type="button" id="btnIniciarLlamada">Iniciar llamada y decir la palabra del banco</button>
+    <div class="llamada oculto" id="panelLlamada">
+      <p class="en-curso"><i></i> En llamada (simulada)</p>
+      <p class="otp" id="palabraEnLlamada"></p>
+      <p id="esperaConfirmacion" class="nota">Esperando a que la web de Usuario compruebe la palabra…</p>
+      <form id="formLlamada" hidden>
+        <p class="aviso" role="note"><b>No escribas tu DNI real.</b> Usa los datos ficticios de ejemplo. La demo no guarda ni envía el DNI ni el nombre.</p>
+        <label for="dni">DNI (ficticio de ejemplo)</label>
+        <input type="text" id="dni" name="dni" maxlength="16" autocomplete="off">
+        <label for="nombre">Nombre (ficticio de ejemplo)</label>
+        <input type="text" id="nombre" name="nombre" maxlength="40" autocomplete="off">
+        <label for="palabraLlamada">Palabra clave del usuario</label>
+        <input type="text" id="palabraLlamada" name="secreto" maxlength="40" autocomplete="off">
+        <p class="tiny">El DNI y el nombre no bastan por sí solos: no son secretos. Lo que cuenta es la palabra clave. En un sistema real, lo seguro es además devolver la llamada al número registrado.</p>
+        <button type="submit">Confirmar en la llamada</button>
+      </form>
+      <p id="corteLlamada" class="resultado mal oculto" role="alert"></p>
+      <p id="resultadoLlamada" class="resultado oculto" role="status"></p>
+    </div>
+  </section>
+
+  <section class="tarjeta">
+    <h2>Estado y avisos</h2>
+    <p id="estadoServicio" class="nota"></p>
+    <div id="avisoVivo" class="resultado oculto" role="alert"></div>
+  </section>
+
+  <section class="tarjeta">
+    <h2>Registro de intentos</h2>
+    <p class="nota">En vivo. Los avisos de coacción solo se ven aquí, no en la pantalla del usuario. No se apuntan DNI, nombres ni palabras en claro.</p>
+    <ul class="registro" id="registro"></ul>
+  </section>
+</main>
+
+<footer class="pie">
+  <p class="tiny">Contador anónimo de visitas (GoatCounter, cuenta osnews-may), sin cookies ni datos personales.</p>
+  <p class="autores">Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok</p>
+</footer>
+<noscript><p class="aviso">Esta demo necesita JavaScript (todo se queda en tu aparato).</p></noscript>
+<script src="../comun.js"></script>
+<script src="banco.js"></script>
+<script src="../../contador-osnews.js" data-uso="llave-huella-banco-uso" data-uso-titulo="Uso de Llave Huella (banco)"></script>
+<script data-goatcounter="https://osnews-may.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

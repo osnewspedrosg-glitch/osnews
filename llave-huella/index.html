@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Llave Huella · Banco Bot de pruebas · OSNews</title>
+<meta name="description" content="Demo educativa de un banco o bot ficticio con huella simulada, IA personal, segunda puerta y palabra de coacción. No es un banco real.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="cab">
+  <img class="logo" src="icon.svg" width="56" height="56" alt="">
+  <div>
+    <h1>Llave Huella</h1>
+    <p class="sub">Dos webs conectadas: tu acceso y el Banco Bot de pruebas.</p>
+  </div>
+</header>
+
+<p class="aviso" role="note"><b>Demo educativa, no es un banco real, no introduzcas datos reales.</b> Nada se envía a un servidor: las dos páginas se hablan en este navegador (BroadcastChannel y localStorage). Las palabras se quedan aquí, sin salir del aparato.</p>
+
+<nav class="enlaces-grandes" style="max-width:760px;margin:12px auto;padding:0 12px" aria-label="Las dos webs">
+  <a class="enlace-grande" href="usuario/">
+    <strong>1. Usuario</strong>
+    Registra tu huella simulada, elige las dos palabras, genera la clave de un solo uso y pide entrar.
+  </a>
+  <a class="enlace-grande" href="banco/">
+    <strong>2. Banco / Bot</strong>
+    Recibe las peticiones, valida con la IA simulada, enseña el registro, los bloqueos y los avisos de coacción. Aquí Grok prueba su intento. También puedes restablecer el servicio con una «llamada» simulada.
+  </a>
+</nav>
+
+<main>
+  <section class="tarjeta" aria-label="Cómo probarlo">
+    <h2>Cómo probarlo</h2>
+    <ol>
+      <li>Abre <a href="usuario/">Usuario</a> y <a href="banco/">Banco / Bot</a> en dos pestañas del <b>mismo navegador</b> (en el móvil puedes usar «nueva pestaña»).</li>
+      <li>En Usuario, elige tus dos palabras, la <b>palabra clave del banco</b> (para reconocer que es el de verdad) y guarda la clave de respaldo.</li>
+      <li>Pon el dedo (simulado), deja que la IA personal valide y pon el dedo otra vez. El banco debe decir primero su palabra; si no es la tuya, la web de Usuario avisa «¡No es tu banco, no sigas!» y corta. Solo entonces pides entrar con tu palabra.</li>
+      <li>En el Banco verás el resultado en vivo. Prueba <b>Probar a Grok / atacante</b> (siempre «ACCESO NO PERMITIDO») y, si quieres, <b>Simular banco impostor</b> para ver el corte. También puedes restablecer el servicio con una «llamada» simulada: el banco dice su palabra antes de que tú des el DNI de ejemplo, el nombre y tu palabra.</li>
+    </ol>
+    <p class="nota">Hoy la conexión en vivo funciona entre pestañas del mismo navegador, porque las dos webs están en el mismo origen y no hay servidor. Una forma gratuita de unir dos aparatos distintos, sin guardar datos sensibles, sería un código de sala de un solo uso y un canal cifrado (por ejemplo WebRTC con un relé gratuito) por el que solo viajen pruebas (hashes) y sí/no, nunca la palabra, la huella ni un DNI. No está implementado aquí.</p>
+  </section>
+
+  <section class="tarjeta" id="como-funciona" aria-label="Cómo funciona">
+    <h2>Cómo funciona</h2>
+    <p>Esquema de acceso de Pedro Sánchez Gómez. Todo es simulado.</p>
+    <ol class="esquema">
+      <li><b>Alta con autenticación en los dos sentidos.</b> Eliges la palabra buena, la de coacción y una <b>palabra clave del banco</b>. Esa palabra la registras tú: el banco de verdad debe decírtela <b>primero</b>, para que sepas que no es un impostor (protege contra suplantación o phishing). Si no coincide, la web de Usuario avisa «¡No es tu banco, no sigas!» y corta: no envíes DNI, nombre ni tu palabra.</li>
+      <li><b>Huella (simulada).</b> El botón «Poner el dedo» genera una clave de un solo uso que nunca sale de este aparato. El banco solo ve un resumen, no la clave.</li>
+      <li><b>IA personal.</b> Comprueba contexto, hora y dispositivo. Si algo no encaja, cierra la puerta aunque la huella sea buena.</li>
+      <li><b>Segunda puerta.</b> Otra vez la huella, para confirmar que sigues siendo tú.</li>
+      <li><b>Pocos intentos.</b> 3 intentos; después, bloqueo temporal y aviso al usuario.</li>
+      <li><b>Clave de respaldo.</b> Por si pierdes el móvil o no puedes usar el dedo. Guárdala tú; la demo no la envía.</li>
+      <li><b>Dos palabras que eliges tú</b>, fáciles de recordar: la <b>buena</b> (todo va bien) y la de <b>coacción</b> (parece abrir, pero avisa en silencio y muestra un saldo limitado y falso).</li>
+      <li><b>Restablecer por llamada (simulado).</b> En el Banco «llamas». Primero el banco dice su palabra clave; si no es la tuya, se corta. Solo entonces indicas un DNI y un nombre de ejemplo, más tu palabra. <b>El DNI y el nombre no bastan por sí solos: no son secretos.</b> Lo que cuenta es la palabra clave. Si es la buena, se restablece el servicio; si es la de coacción, parece restablecerse pero avisa en silencio y queda limitado; si falla, cuenta como intento y puede bloquear. En un sistema real, lo seguro es <b>además devolver la llamada al número registrado</b>.</li>
+    </ol>
+  </section>
+
+  <section class="tarjeta">
+    <h2>Qué no es esto</h2>
+    <p>No imita a ningún banco real, no usa logos de terceros y no pide ni guarda datos reales. Es una caja de pruebas para ver el esquema y para que Grok, u otra IA, intente entrar y reciba «ACCESO NO PERMITIDO».</p>
+    <p><a href="https://osnewspedrosg-glitch.github.io/osnews/">Volver a OSNews</a> · <a href="https://osnewspedrosg-glitch.github.io/osnews/nasai/">NASAI</a></p>
+  </section>
+</main>
+
+<footer class="pie">
+  <p class="tiny">Contador anónimo de visitas (GoatCounter, cuenta osnews-may), sin cookies ni datos personales. Gratis, sin claves y sin facturación.</p>
+  <p class="autores">Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok</p>
+</footer>
+<noscript><p class="aviso">Esta demo necesita JavaScript en el navegador (todo se queda en tu aparato).</p></noscript>
+<script src="../contador-osnews.js" data-uso="llave-huella-uso" data-uso-titulo="Uso de Llave Huella"></script>
+<script data-goatcounter="https://osnews-may.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
