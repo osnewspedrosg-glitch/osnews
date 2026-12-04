@@ -1,6 +1,62 @@
 {
  "china": [
   {
+   "id": "mGVuJ-fbhD8",
+   "title": "Huang admite que equipos con chips de Nvidia llegan ilegalmente a China",
+   "channel": "DW Español",
+   "date": "2026-12-04",
+   "lang": "es"
+  },
+  {
+   "id": "-ZuEdWldvPE",
+   "title": "Nvidia CEO faces Congress: Is China circumventing US AI chip export controls? | DW News",
+   "channel": "DW News",
+   "date": "2026-12-04",
+   "lang": "en"
+  },
+  {
+   "id": "0O_1B8ZZsJU",
+   "title": "Jensen Huang de Nvidia admite que chips de IA probablemente ingresaron de contrabando a China",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-12-04",
+   "lang": "es"
+  },
+  {
+   "id": "9Ga4VCLL3ws",
+   "title": "Jensen Huang admitió contrabando de chips de Nvidia a China: \"probablemente llegaron allá\"",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-12-04",
+   "lang": "es"
+  },
+  {
+   "id": "1jirUenv0Jc",
+   "title": "Informe desde Washington: Huang reconoce que algunos chips de Nvidia llegaron a China",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-12-04",
+   "lang": "es"
+  },
+  {
+   "id": "61_Lo0wrrWs",
+   "title": "How leaks in Nvidia's supply chain may have caused AI chips to end up in China",
+   "channel": "CBS News",
+   "date": "2026-12-04",
+   "lang": "en"
+  },
+  {
+   "id": "rt_iMf7N1JQ",
+   "title": "Jensen Huang faces bipartisan grilling over relationship with alleged Chinese spy",
+   "channel": "ABC News",
+   "date": "2026-12-04",
+   "lang": "en"
+  },
+  {
+   "id": "txwce7g1554",
+   "title": "Ex-husband, in-laws found guilty in gory killing of Hong Kong socialite",
+   "channel": "CNN",
+   "date": "2026-12-04",
+   "lang": "en"
+  },
+  {
    "id": "_3DSAiq5aLY",
    "title": "Le Pentagone accuse la Chine d'avoir testé une nouvelle arme dans l'espace • FRANCE 24",
    "channel": "FRANCE 24",
@@ -40,62 +96,6 @@
    "title": "Jensen Huang confirms Alice Huang asked for a Nvidia job in China",
    "channel": "Associated Press",
    "date": "2026-12-03",
-   "lang": "en"
-  },
-  {
-   "id": "vqvSWB2IR-0",
-   "title": "Watch: Warren grills Huang about Nvidia chips possibly being diverted to China",
-   "channel": "CBS News",
-   "date": "2026-12-03",
-   "lang": "en"
-  },
-  {
-   "id": "mzeSOSo3MJ8",
-   "title": "Nvidia CEO faces Congress over China spy claims | DW News",
-   "channel": "DW News",
-   "date": "2026-12-02",
-   "lang": "en"
-  },
-  {
-   "id": "PjhnfSFy3ww",
-   "title": "What Trump's new Arctic security plan could mean for Russia, China and Nato | Global News Podcast",
-   "channel": "BBC News",
-   "date": "2026-12-02",
-   "lang": "en"
-  },
-  {
-   "id": "rGgAvQDxXlY",
-   "title": "Rubio on investigating potential Nvidia chips in China",
-   "channel": "NBC News",
-   "date": "2026-12-02",
-   "lang": "en"
-  },
-  {
-   "id": "riYnH9JXBd0",
-   "title": "China tested space weapon in October, sources say",
-   "channel": "ABC News",
-   "date": "2026-12-02",
-   "lang": "en"
-  },
-  {
-   "id": "y1mhah7jTIA",
-   "title": "EU quotas on hybrid cars come into force following China trade deal",
-   "channel": "euronews",
-   "date": "2026-12-01",
-   "lang": "en"
-  },
-  {
-   "id": "hNyy36cJEgg",
-   "title": "Kim Jong Un arrives in China for state visit | DW News",
-   "channel": "DW News",
-   "date": "2026-12-01",
-   "lang": "en"
-  },
-  {
-   "id": "UGHKL4WhW1Y",
-   "title": "Kim Jong Un arrives in Beijing",
-   "channel": "euronews",
-   "date": "2026-12-01",
    "lang": "en"
   }
  ],
@@ -258,6 +258,13 @@
   }
  ],
  "cuba": [
+  {
+   "id": "_GTVltG6K4U",
+   "title": "Why Trump Is Going After Cuba's Doctors | The Global Story",
+   "channel": "BBC News",
+   "date": "2026-12-04",
+   "lang": "en"
+  },
   {
    "id": "fQb27op_WSg",
    "title": "Naufraga un carguero frente a Cuba y los cubanos se apresuran a rescatar lo que encuentran",

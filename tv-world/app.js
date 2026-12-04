@@ -435,20 +435,20 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
     china: [
+      { id: "mGVuJ-fbhD8", title: "Huang admite que equipos con chips de Nvidia llegan ilegalmente a China", channel: "DW Español", date: "2026-12-04" },
+      { id: "-ZuEdWldvPE", title: "Nvidia CEO faces Congress: Is China circumventing US AI chip export controls? | DW News", channel: "DW News", date: "2026-12-04" },
+      { id: "0O_1B8ZZsJU", title: "Jensen Huang de Nvidia admite que chips de IA probablemente ingresaron de contrabando a China", channel: "FRANCE 24 Español", date: "2026-12-04" },
+      { id: "9Ga4VCLL3ws", title: "Jensen Huang admitió contrabando de chips de Nvidia a China: \"probablemente llegaron allá\"", channel: "FRANCE 24 Español", date: "2026-12-04" },
+      { id: "1jirUenv0Jc", title: "Informe desde Washington: Huang reconoce que algunos chips de Nvidia llegaron a China", channel: "FRANCE 24 Español", date: "2026-12-04" },
+      { id: "61_Lo0wrrWs", title: "How leaks in Nvidia's supply chain may have caused AI chips to end up in China", channel: "CBS News", date: "2026-12-04" },
+      { id: "rt_iMf7N1JQ", title: "Jensen Huang faces bipartisan grilling over relationship with alleged Chinese spy", channel: "ABC News", date: "2026-12-04" },
+      { id: "txwce7g1554", title: "Ex-husband, in-laws found guilty in gory killing of Hong Kong socialite", channel: "CNN", date: "2026-12-04" },
       { id: "_3DSAiq5aLY", title: "Le Pentagone accuse la Chine d'avoir testé une nouvelle arme dans l'espace • FRANCE 24", channel: "FRANCE 24", date: "2026-12-03" },
       { id: "caPSqZDZ88Y", title: "Por qué China restringe la exportación de ácido sulfúrico", channel: "DW Español", date: "2026-12-03" },
       { id: "pbhny0HlwyM", title: "Senators question Jensen Huang's affair with suspected Chinese spy. #BBCNews", channel: "BBC News", date: "2026-12-03" },
       { id: "_XXNVnueqlc", title: "Jensen Huang says he doesn't believe Alice Huang is a Chinese spy", channel: "Reuters", date: "2026-12-03" },
       { id: "rf0BH4PVkws", title: "Jensen Huang says he met China's Xi twice at state dinners", channel: "Reuters", date: "2026-12-03" },
-      { id: "Q27YwyQcI38", title: "Jensen Huang confirms Alice Huang asked for a Nvidia job in China", channel: "Associated Press", date: "2026-12-03" },
-      { id: "vqvSWB2IR-0", title: "Watch: Warren grills Huang about Nvidia chips possibly being diverted to China", channel: "CBS News", date: "2026-12-03" },
-      { id: "mzeSOSo3MJ8", title: "Nvidia CEO faces Congress over China spy claims | DW News", channel: "DW News", date: "2026-12-02" },
-      { id: "PjhnfSFy3ww", title: "What Trump's new Arctic security plan could mean for Russia, China and Nato | Global News Podcast", channel: "BBC News", date: "2026-12-02" },
-      { id: "rGgAvQDxXlY", title: "Rubio on investigating potential Nvidia chips in China", channel: "NBC News", date: "2026-12-02" },
-      { id: "riYnH9JXBd0", title: "China tested space weapon in October, sources say", channel: "ABC News", date: "2026-12-02" },
-      { id: "y1mhah7jTIA", title: "EU quotas on hybrid cars come into force following China trade deal", channel: "euronews", date: "2026-12-01" },
-      { id: "hNyy36cJEgg", title: "Kim Jong Un arrives in China for state visit | DW News", channel: "DW News", date: "2026-12-01" },
-      { id: "UGHKL4WhW1Y", title: "Kim Jong Un arrives in Beijing", channel: "euronews", date: "2026-12-01" }
+      { id: "Q27YwyQcI38", title: "Jensen Huang confirms Alice Huang asked for a Nvidia job in China", channel: "Associated Press", date: "2026-12-03" }
     ],
     india: [
       { id: "UAc7iKjdY9o", title: "Vins de Bordeaux : l'Inde, un marché à conquérir grâce à la baisse des taxes ? • FRANCE 24", channel: "FRANCE 24", date: "2026-12-02" },
@@ -477,6 +477,7 @@
       { id: "9TV7uyC3OtE", title: "Classement Fifa : la France termine l'année sur le podium, le Maroc dans le top 5 • FRANCE 24", channel: "FRANCE 24", date: "2026-11-19" }
     ],
     cuba: [
+      { id: "_GTVltG6K4U", title: "Why Trump Is Going After Cuba's Doctors | The Global Story", channel: "BBC News", date: "2026-12-04" },
       { id: "fQb27op_WSg", title: "Naufraga un carguero frente a Cuba y los cubanos se apresuran a rescatar lo que encuentran", channel: "DW Español", date: "2026-12-03" },
       { id: "WZKo4oyHodo", title: "Cuban government holds memorial for the 10th anniversary of the death of Fidel Castro", channel: "Associated Press", date: "2026-11-27" },
       { id: "mDlbPltbRFw", title: "Cuba marks 10 years since Fidel Castro's death", channel: "Reuters", date: "2026-11-27" },
