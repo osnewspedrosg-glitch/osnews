@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T00:06:12+01:00",
+ "fetched_at": "2026-12-05T08:07:56+01:00",
  "timezone": "Europe/Madrid",
  "method": "x.search_posts_all, cuentas oficiales, desde 2026-10-01T00:00:00Z, -is:retweet -is:reply",
  "accounts": [
@@ -27,6 +27,198 @@
  ],
  "countries": {
   "china": [
+   {
+    "id": "2129098481587392787",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-05",
+    "time": "07:20",
+    "text": "EXCLUSIVE: Exxon inspected key Venezuela oil project where China has stake, sources say https://t.co/HJQC713v2c",
+    "url": "https://x.com/Reuters/status/2129098481587392787",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129095632816046575",
+    "account": "BBCWorld",
+    "name": "BBC News (World)",
+    "date": "2026-12-05",
+    "time": "07:08",
+    "text": "Highway tunnel fire in China kills 26, state media reports https://t.co/AmT3ktcV1h",
+    "url": "https://x.com/BBCWorld/status/2129095632816046575",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129085911488958520",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-05",
+    "time": "06:30",
+    "text": "Pressure mounts on Lutnick ahead of US hearing on Nvidia, China chips https://t.co/ku8aO8WhNi",
+    "url": "https://x.com/Reuters/status/2129085911488958520",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129085870074482694",
+    "account": "washingtonpost",
+    "name": "The Washington Post",
+    "date": "2026-12-05",
+    "time": "06:30",
+    "text": "Column: The point of live-broadcasting a Senate hearing is to bring a transparency to matters of national interest — in this case, whether Nvidia knowingly supplied advanced AI chip technology to China via Jensen Huang’s relationship with a supposed spy. https://t.co/1mEeqEtWtA https://t.co/vnCCqhVxsQ",
+    "url": "https://x.com/washingtonpost/status/2129085870074482694",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129085037018751485",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-12-05",
+    "time": "06:26",
+    "text": "Presidente de #Panamá amenaza con endurecer política hacia #China \n\n#JoséMulino advirtió que subirá el tono a Pekín ante los problemas que enfrentan los cargueros panemeños en puertos chinos. (jc)\nhttps://t.co/9BA7nMVQMR",
+    "url": "https://x.com/dw_espanol/status/2129085037018751485",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129073313515188669",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-05",
+    "time": "05:40",
+    "text": "China-linked hackers used AI to breach US agencies, NYT reports https://t.co/3pdigMkYdE",
+    "url": "https://x.com/Reuters/status/2129073313515188669",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129070816235065599",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-05",
+    "time": "05:30",
+    "text": "Chinese-linked hackers said to have hacked several US agencies, NYT reports https://t.co/Ks4YUtd2zF",
+    "url": "https://x.com/Reuters/status/2129070816235065599",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129035586878984512",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-05",
+    "time": "03:10",
+    "text": "EXCLUSIVE: Exxon inspected key Venezuela oil project where China has stake, sources say https://t.co/jxKMiAHKm2",
+    "url": "https://x.com/Reuters/status/2129035586878984512",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129025693954486585",
+    "account": "CNN",
+    "name": "CNN",
+    "date": "2026-12-05",
+    "time": "02:30",
+    "text": "A Chinese AI firm blacklisted by the Commerce Department trains its AI models using computing power that appears to draw heavily on Nvidia chips, according to new research shared exclusively with CNN. https://t.co/VtckbYTEcp",
+    "url": "https://x.com/CNN/status/2129025693954486585",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129022990822133936",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-05",
+    "time": "02:20",
+    "text": "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say https://t.co/gecehHX6c7",
+    "url": "https://x.com/Reuters/status/2129022990822133936",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129017106289090625",
+    "account": "nytimes",
+    "name": "The New York Times",
+    "date": "2026-12-05",
+    "time": "01:56",
+    "text": "Hackers tied to China are most likely responsible for several recent intrusions into government computer systems, including sensitive networks used by the CIA and the FBI, in cyberattacks using an advanced A.I. hacking tool, according to U.S. officials. https://t.co/yc2JAdwDts",
+    "url": "https://x.com/nytimes/status/2129017106289090625",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129011658634723508",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-05",
+    "time": "01:35",
+    "text": "China-linked hackers used AI to breach US agencies, NYT reports https://t.co/N91kHHaluI",
+    "url": "https://x.com/Reuters/status/2129011658634723508",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129010484477096287",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-05",
+    "time": "01:30",
+    "text": "Pressure mounts on Lutnick ahead of US hearing on Nvidia, China chips https://t.co/NaoqXv2A38",
+    "url": "https://x.com/Reuters/status/2129010484477096287",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129005393443442704",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-05",
+    "time": "01:10",
+    "text": "Chinese-linked hackers said to have hacked several US agencies, NYT reports https://t.co/9QEgzAHf1k",
+    "url": "https://x.com/Reuters/status/2129005393443442704",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2128996554925109711",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-05",
+    "time": "00:35",
+    "text": "Eli Lilly launches weight-loss pill in China https://t.co/wpyvnLCuSj",
+    "url": "https://x.com/Reuters/status/2128996554925109711",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2128995263226200404",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-12-05",
+    "time": "00:30",
+    "text": "¿Guerra de satélites? De qué son capaces las armas espaciales\n\nRusia, China y ahora también Alemania: cada vez más países buscan armarse en el espacio. ¿Por qué los satélites son los principales objetivos y en qué se diferencian las armas espaciales? (md)\n\nhttps://t.co/MHwDRiBZI3",
+    "url": "https://x.com/dw_espanol/status/2128995263226200404",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
    {
     "id": "2128988972235755676",
     "account": "Reuters",
@@ -6453,6 +6645,18 @@
   ],
   "india": [
    {
+    "id": "2128990268330324193",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-05",
+    "time": "00:10",
+    "text": "EXCLUSIVE: Pernod accuses India of breaching UK trade pact as Britain criticises Scotch tariffs https://t.co/RbGymcXOOT",
+    "url": "https://x.com/Reuters/status/2128990268330324193",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2128953778976010681",
     "account": "Reuters",
     "name": "Reuters",
@@ -9410,6 +9614,18 @@
   ],
   "morocco": [
    {
+    "id": "2129013630549275058",
+    "account": "euronews",
+    "name": "euronews",
+    "date": "2026-12-05",
+    "time": "01:42",
+    "text": "The latest report from the National Centre for Immigration and Borders adds that number up to 235 Moroccan agents or spies who entered Ceuta between 20 June and 9 September. #EuropeNews https://t.co/mRYrq8H1eQ",
+    "url": "https://x.com/euronews/status/2129013630549275058",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2128982060794523914",
     "account": "France24_fr",
     "name": "FRANCE 24 Français",
@@ -10236,6 +10452,78 @@
    }
   ],
   "cuba": [
+   {
+    "id": "2129071374031298991",
+    "account": "France24_es",
+    "name": "FRANCE 24 Español",
+    "date": "2026-12-05",
+    "time": "05:32",
+    "text": "🇨🇺 El Gobierno cubano denunció una incursión aérea sobre zonas urbanas de #LaHabana, después de que un avión pequeño sobrevolara la capital y presuntamente arrojara octavillas con mensajes a favor de las \"libertades civiles\" y de \"elecciones libres\". Lo analizamos con Sergio",
+    "url": "https://x.com/France24_es/status/2129071374031298991",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129062276309348450",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-12-05",
+    "time": "04:56",
+    "text": "Ejército de #Cuba ve \"provocador\" el sobrevuelo de #avioneta en #LaHabana\n\nSe trata de \"una provocación de extrema gravedad que pudo provocar además incidentes muy riesgosos\", dijo la entidad militar. (jc)\nhttps://t.co/OjFnwqAqHH",
+    "url": "https://x.com/dw_espanol/status/2129062276309348450",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129025464249520171",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-05",
+    "time": "02:30",
+    "text": "Hundreds of Cubans flocked this week to a beach west of Havana to collect sweets, canned goods, appliances and other items washed ashore after the containership Halima sank off the island's north coast https://t.co/FNjwPvIfB8 https://t.co/7LHeB4E2nc",
+    "url": "https://x.com/Reuters/status/2129025464249520171",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129024292608233600",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-12-05",
+    "time": "02:25",
+    "text": "Una avioneta lanza sobre La Habana panfletos que piden \"la independencia del pueblo cubano\"\n\nUna avioneta sobrevoló este viernes el centro de La Habana y lanzó panfletos en los que llama a \"la independencia del pueblo cubano\", en una acción inédita en décadas que fue rechazada https://t.co/5JdZdjcZZW",
+    "url": "https://x.com/dw_espanol/status/2129024292608233600",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129000692438176104",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-12-05",
+    "time": "00:51",
+    "text": "Cuba denuncia que una avioneta sobrevoló La Habana y tiró panfletos\n\nUna avioneta sobrevoló este viernes el espacio aéreo urbano de la capital cubana, La Habana y lanzó panfletos con mensajes de independencia para la isla. El presidente cubano, Miguel Díaz-Canel, calificó el https://t.co/6mhtWCXqfb",
+    "url": "https://x.com/dw_espanol/status/2129000692438176104",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2128997821537804656",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-05",
+    "time": "00:40",
+    "text": "Cuba slams airspace violation after plane flies over Havana, pamphlets scattered https://t.co/UPPS4AyjEK",
+    "url": "https://x.com/Reuters/status/2128997821537804656",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
    {
     "id": "2128987461736898626",
     "account": "el_pais",
