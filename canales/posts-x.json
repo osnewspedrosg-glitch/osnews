@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T16:06:28+01:00",
+ "fetched_at": "2026-12-05T23:57:59+01:00",
  "timezone": "Europe/Madrid",
  "method": "x.search_posts_all, official politician (government-verified) and official European/US TV-news accounts; start_time 2026-09-01T00:00:00Z (TV China/India/Morocco/Cuba from 2026-10-01T00:00:00Z); -is:retweet -is:reply; literal text only, country must appear in the post",
  "accounts": {
@@ -279,6 +279,78 @@
  "countries": {
   "china": [
    {
+    "id": "2129340068624007267",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-05",
+    "time": "23:20",
+    "text": "China says it used water cannon against Philippine vessel in South China Sea https://t.co/CwLuFvl6At",
+    "url": "https://x.com/Reuters/status/2129340068624007267",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129314869228814846",
+    "account": "el_pais",
+    "name": "EL PAÍS",
+    "date": "2026-12-05",
+    "time": "21:40",
+    "text": "📹 | China consigue tomar muestras de un asteroide, la cuasiluna Kamo’oalewa, a 20 millones de kilómetros de la Tierra https://t.co/yOFoGcSXPP https://t.co/xB3j2Xntec",
+    "url": "https://x.com/el_pais/status/2129314869228814846",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129305131003129974",
+    "account": "euronews",
+    "name": "euronews",
+    "date": "2026-12-05",
+    "time": "21:01",
+    "text": "The head of MI6 warns that humans must control AI which is fuelling conflict, says 'we must talk' to China and quotes Persian Rumi to Iran: \"There is a field. I'll meet you there.\" #EuropeNews\n➡️ https://t.co/rZ9DqeFvUK https://t.co/A7MOmvRfAG",
+    "url": "https://x.com/euronews/status/2129305131003129974",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129282173219869155",
+    "account": "washingtonpost",
+    "name": "The Washington Post",
+    "date": "2026-12-05",
+    "time": "19:30",
+    "text": "Nvidia’s Jensen Huang is set to appear in front of the House Intelligence Committee on Thursday for a classified hearing, as he continues to face questions over his company’s oversight and his affair with a woman accused of being a Chinese spy. https://t.co/JoV7YRKXAU",
+    "url": "https://x.com/washingtonpost/status/2129282173219869155",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129277172137210227",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-05",
+    "time": "19:10",
+    "text": "China says it used water cannon against Philippine vessel in South China Sea https://t.co/Ssb5J99r50",
+    "url": "https://x.com/Reuters/status/2129277172137210227",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129248471051899197",
+    "account": "BrunoRguezP",
+    "name": "Bruno Rodríguez P",
+    "date": "2026-12-05",
+    "time": "17:16",
+    "text": "Lamentamos las víctimas provocadas por un incendio en un túnel vial en el sureste de #China.\n\nNuestras condolencias al Partido, al Gobierno y al Pueblo de esa hermana nación, en especial a los familiares y allegados de los fallecidos. https://t.co/br1ekyvaes",
+    "url": "https://x.com/BrunoRguezP/status/2129248471051899197",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
     "id": "2129197614486991155",
     "account": "euronewses",
     "name": "euronews español",
@@ -421,6 +493,90 @@
     "lang": "",
     "role": "tv",
     "scope": "tv"
+   },
+   {
+    "id": "2129053244261572734",
+    "account": "Chinamission2un",
+    "name": "Chinese Mission to UN",
+    "date": "2026-12-05",
+    "time": "04:20",
+    "text": "Guided by Xi Jinping Thought on the Rule of Law, China will uphold the spirit of the Constitution, safeguard its authority, and promote its implementation, with a view to advancing the rule of law in China and building a higher level of peaceful China. https://t.co/qp9lGvFbxY",
+    "url": "https://x.com/Chinamission2un/status/2129053244261572734",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2129053163206386056",
+    "account": "Chinamission2un",
+    "name": "Chinese Mission to UN",
+    "date": "2026-12-05",
+    "time": "04:20",
+    "text": "China upholds rule of law and Constitution-based governance. Just in this year, under the framework of the Constitution, China has successively enacted a series of important laws, including the Cybersecurity Law, the Ecological and Environmental Code, the Ethnic Unity and https://t.co/Y8gFlchR7l",
+    "url": "https://x.com/Chinamission2un/status/2129053163206386056",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2129053063851704707",
+    "account": "Chinamission2un",
+    "name": "Chinese Mission to UN",
+    "date": "2026-12-05",
+    "time": "04:19",
+    "text": "December 4 marks the 13th National Constitution Day of China. The Constitution of the People's Republic of China is the fundamental law of the State and possesses supreme legal force. \n\nOn November 1, 2014, the 11th session of the 12th Standing Committee of the National People's https://t.co/f5HC790lI0",
+    "url": "https://x.com/Chinamission2un/status/2129053063851704707",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2129046697548333550",
+    "account": "Chinamission2un",
+    "name": "Chinese Mission to UN",
+    "date": "2026-12-05",
+    "time": "03:54",
+    "text": "孙磊大使在建和架构审查决议周年纪念会议上的发言https://t.co/qT98O9BTcH https://t.co/qiUyWcKbLn",
+    "url": "https://x.com/Chinamission2un/status/2129046697548333550",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2129041773854937119",
+    "account": "Chinamission2un",
+    "name": "Chinese Mission to UN",
+    "date": "2026-12-05",
+    "time": "03:34",
+    "text": "“The timing of this project could not be better as this young nation stands at a critical juncture in its peace and political transition\": #UNMISS SRSG, Anita Kiki Gbeho, launched a new $433,000 initiative, funded by the Government of China, to strengthen civil society capacities https://t.co/vNdkPuHEfj",
+    "url": "https://x.com/Chinamission2un/status/2129041773854937119",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2129038809241387252",
+    "account": "Chinamission2un",
+    "name": "Chinese Mission to UN",
+    "date": "2026-12-05",
+    "time": "03:23",
+    "text": "From stability to opportunities: Understanding China's contribution to global development\n#GlobalEconomy #China https://t.co/xctMYEyXUh",
+    "url": "https://x.com/Chinamission2un/status/2129038809241387252",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2129038499978400125",
+    "account": "Chinamission2un",
+    "name": "Chinese Mission to UN",
+    "date": "2026-12-05",
+    "time": "03:21",
+    "text": "Why did Nauru choose to resume diplomatic ties with China?\n\nNauruan President David Adeang: “We wanted to be on the right side of history.” https://t.co/g9lfDsjrQy",
+    "url": "https://x.com/Chinamission2un/status/2129038499978400125",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
    },
    {
     "id": "2129035586878984512",
@@ -9785,6 +9941,42 @@
   ],
   "india": [
    {
+    "id": "2129187010074313030",
+    "account": "narendramodi",
+    "name": "Narendra Modi",
+    "date": "2026-12-05",
+    "time": "13:11",
+    "text": "Warm wishes to the people of Israel and the Jewish community across the world on the joyous occasion of Hanukkah.\n\nMay this festival of lights bring renewed hope, enduring strength and happiness to all.\n\nלרגל חג החנוכה איחולים לבביים לעם ישראל ולקהילה היהודית ברחבי העולם. \nמאחל",
+    "url": "https://x.com/narendramodi/status/2129187010074313030",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2129106091816759350",
+    "account": "narendramodi",
+    "name": "Narendra Modi",
+    "date": "2026-12-05",
+    "time": "07:50",
+    "text": "Sharing my remarks during the Welspun's home textile unit in Kutch, Gujarat. https://t.co/XVekeRZrpr",
+    "url": "https://x.com/narendramodi/status/2129106091816759350",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2129004904660521074",
+    "account": "DrSJaishankar",
+    "name": "Dr. S. Jaishankar",
+    "date": "2026-12-05",
+    "time": "01:08",
+    "text": "Warm greetings to DPM &amp; FM @SihasakPh, the Government and people of Thailand on their National Day.\n \nOur longstanding bonds of friendship and Strategic Partnership continue to deepen and diversify.\n\n🇮🇳 🇹🇭 https://t.co/dUQW7ojnxZ",
+    "url": "https://x.com/DrSJaishankar/status/2129004904660521074",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
     "id": "2128990268330324193",
     "account": "Reuters",
     "name": "Reuters",
@@ -18897,6 +19089,78 @@
   ],
   "cuba": [
    {
+    "id": "2129344253969281075",
+    "account": "PresidenciaCuba",
+    "name": "Presidencia Cuba 🇨🇺",
+    "date": "2026-12-05",
+    "time": "23:36",
+    "text": "🇨🇺| Recibió el Presidente @DiazCanelB a una delegación de congresistas colombianos, miembros del Pacto Histórico, encabezada por la senadora Alejandra Omaña.\n\n🔗| Los detalles del encuentro en el enlace:\n\nhttps://t.co/aEmiJGGGzs https://t.co/mwXIcoqK8R",
+    "url": "https://x.com/PresidenciaCuba/status/2129344253969281075",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2129340655700967914",
+    "account": "France24_es",
+    "name": "FRANCE 24 Español",
+    "date": "2026-12-05",
+    "time": "23:22",
+    "text": "🇨🇺 El Gobierno #cubano denunció una incursión aérea sobre zonas urbanas de La Habana, después de que un #avión pequeño sobrevolara la capital y presuntamente arrojara octavillas con mensajes a favor de las \"libertades civiles\" y de \"elecciones libres\" ⤵️\nhttps://t.co/FhompdMdk8",
+    "url": "https://x.com/France24_es/status/2129340655700967914",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129284670881694099",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-05",
+    "time": "19:40",
+    "text": "Guillermo Quintana, a longtime Cuban inspection officer, helps lead the government's efforts to stop the poaching of endangered sea turtles that forage and migrate in the waters off Cuba. But he has a problem: his patrol boats have no fuel https://t.co/4tYlLbRsC0 https://t.co/22M1eOjdcg",
+    "url": "https://x.com/Reuters/status/2129284670881694099",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129258753996251511",
+    "account": "DiazCanelB",
+    "name": "Miguel Díaz-Canel Bermúdez",
+    "date": "2026-12-05",
+    "time": "17:57",
+    "text": "Hace 70 años en Alegría de Pío, el 5 de diciembre de 1956, el recién nacido Ejército Rebelde, comandado por #Fidel, fue diezmado literalmente por bombardeos despiadados del ejército de Batista. Pero nunca se rindió la tropa.\n\n1/2 https://t.co/hpu50FU2rM",
+    "url": "https://x.com/DiazCanelB/status/2129258753996251511",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2129248471051899197",
+    "account": "BrunoRguezP",
+    "name": "Bruno Rodríguez P",
+    "date": "2026-12-05",
+    "time": "17:16",
+    "text": "Lamentamos las víctimas provocadas por un incendio en un túnel vial en el sureste de #China.\n\nNuestras condolencias al Partido, al Gobierno y al Pueblo de esa hermana nación, en especial a los familiares y allegados de los fallecidos. https://t.co/br1ekyvaes",
+    "url": "https://x.com/BrunoRguezP/status/2129248471051899197",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2129239411061674203",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-05",
+    "time": "16:40",
+    "text": "As crisis bites, Cuba`s endangered sea turtles fend for themselves https://t.co/lqYu6Kkr8n",
+    "url": "https://x.com/Reuters/status/2129239411061674203",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2129223014118256774",
     "account": "Reuters",
     "name": "Reuters",
@@ -18907,6 +19171,30 @@
     "lang": "en",
     "role": "tv",
     "scope": "tv"
+   },
+   {
+    "id": "2129220892257374587",
+    "account": "BrunoRguezP",
+    "name": "Bruno Rodríguez P",
+    "date": "2026-12-05",
+    "time": "15:26",
+    "text": "Israel continúa su genocidio impune en #Gaza.\n\nEn 3 años de conflicto, las fuerzas israelíes han asesinado a más de 74. 800 palestinos y provocado heridas a más de 176.400.\n1,98 millones de palestinos, el 94% de la población de la Franja, requieren asistencia en materia de https://t.co/KK1esF3ZqC",
+    "url": "https://x.com/BrunoRguezP/status/2129220892257374587",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2129203473635742008",
+    "account": "DiazCanelB",
+    "name": "Miguel Díaz-Canel Bermúdez",
+    "date": "2026-12-05",
+    "time": "14:17",
+    "text": "¡Felicidades, Luis Giraldo Casanova!\n\nHoy, 5 de diciembre, celebramos el cumpleaños 70 de una leyenda del béisbol cubano: \"El Señor Pelotero\".\n\n1/2 https://t.co/50kykReFXv",
+    "url": "https://x.com/DiazCanelB/status/2129203473635742008",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
    },
    {
     "id": "2129177754335649965",
@@ -18979,6 +19267,30 @@
     "lang": "es",
     "role": "tv",
     "scope": "tv"
+   },
+   {
+    "id": "2129008753769164806",
+    "account": "BrunoRguezP",
+    "name": "Bruno Rodríguez P",
+    "date": "2026-12-05",
+    "time": "01:23",
+    "text": "News release by the Ministry of the Revolutionary Armed Forces on the flagrant violation of our airspace by a light aircraft, a highly risky and irresponsible  provocation act that violates International Law as well as #Cuba's airspace and laws.\n\nhttps://t.co/7l7s9OA0Wa https://t.co/7v7qY5wK6c",
+    "url": "https://x.com/BrunoRguezP/status/2129008753769164806",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2129007674146553952",
+    "account": "BrunoRguezP",
+    "name": "Bruno Rodríguez P",
+    "date": "2026-12-05",
+    "time": "01:19",
+    "text": "Nota Informativa del Ministerio de las Fuerzas Armadas Revolucionarias sobre la violación flagrante de nuestro espacio aéreo por una avioneta ligera, un acto provocador, altamente peligroso e irresponsable, que transgrede el Derecho Internacional, el espacio soberano de Cuba y https://t.co/Vb7qlciAl9",
+    "url": "https://x.com/BrunoRguezP/status/2129007674146553952",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
    },
    {
     "id": "2129000692438176104",

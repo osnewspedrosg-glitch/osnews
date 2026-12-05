@@ -435,33 +435,18 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
     china: [
+      { id: "tTaNElbPQqE", title: "Highway tunnel fire in China kills 26 | DW News", channel: "DW News", date: "2026-12-05" },
+      { id: "How7W1ldduY", title: "China's demographic decline is India's biggest opportunity | Mapped Out", channel: "DW News", date: "2026-12-05" },
+      { id: "ViSTidtHPcw", title: "China investiga el incendio en un túnel que ha dejado 26 muertos", channel: "euronews (en español)", date: "2026-12-05" },
+      { id: "tiRNRYJrIVY", title: "China tunnel fire kills 26 in world's deadliest such blaze in years", channel: "euronews", date: "2026-12-05" },
+      { id: "LjdYTbUt1Gg", title: "Chine : au moins 26 morts dans l'incendie d'un tunnel autoroutier dans le Fujian", channel: "euronews (en français)", date: "2026-12-05" },
       { id: "mGVuJ-fbhD8", title: "Huang admite que equipos con chips de Nvidia llegan ilegalmente a China", channel: "DW Español", date: "2026-12-04" },
       { id: "-ZuEdWldvPE", title: "Nvidia CEO faces Congress: Is China circumventing US AI chip export controls? | DW News", channel: "DW News", date: "2026-12-04" },
       { id: "0O_1B8ZZsJU", title: "Jensen Huang de Nvidia admite que chips de IA probablemente ingresaron de contrabando a China", channel: "FRANCE 24 Español", date: "2026-12-04" },
-      { id: "9Ga4VCLL3ws", title: "Jensen Huang admitió contrabando de chips de Nvidia a China: \"probablemente llegaron allá\"", channel: "FRANCE 24 Español", date: "2026-12-04" },
-      { id: "1jirUenv0Jc", title: "Informe desde Washington: Huang reconoce que algunos chips de Nvidia llegaron a China", channel: "FRANCE 24 Español", date: "2026-12-04" },
-      { id: "61_Lo0wrrWs", title: "How leaks in Nvidia's supply chain may have caused AI chips to end up in China", channel: "CBS News", date: "2026-12-04" },
-      { id: "rt_iMf7N1JQ", title: "Jensen Huang faces bipartisan grilling over relationship with alleged Chinese spy", channel: "ABC News", date: "2026-12-04" },
-      { id: "txwce7g1554", title: "Ex-husband, in-laws found guilty in gory killing of Hong Kong socialite", channel: "CNN", date: "2026-12-04" },
-      { id: "AkjY8K-rlmE", title: "Sommet adopt IA: l'Europe face à la domination américaine et chinoise • FRANCE 24", channel: "FRANCE 24", date: "2026-12-04" },
-      { id: "47yZqMQZ7F8", title: "Nvidia CEO faces scrutiny over Trump ties and China risks", channel: "euronews", date: "2026-12-04" },
-      { id: "FMhWvNnJszA", title: "Why this robot training in zero-G matters in the US-China space race", channel: "CNN", date: "2026-12-04" },
-      { id: "RjPcC9uIS6U", title: "China unveils a humanoid robot soldier", channel: "NBC News", date: "2026-12-04" },
-      { id: "VvfkWfyYy8M", title: "'A dysfunction': MEP on China shipments being cheaper than Europe's", channel: "euronews", date: "2026-12-04" },
-      { id: "rUR42jSVfts", title: "Nvidia chips 'not supposed to get there': analyst on China smuggling", channel: "euronews", date: "2026-12-04" },
-      { id: "e0C5zjCisRU", title: "Return of the Mac(ron)? Handling Putin, A right wing reign in Spain, Beijing’s ‘Dictator Diplomacy’", channel: "FRANCE 24 English", date: "2026-12-04" },
-      { id: "Rcif2ugRfdE", title: "Jensen Huang’s scandal could supercharge China’s AI Chip Push", channel: "CNN", date: "2026-12-04" },
-      { id: "qIIofthI4A4", title: "LIVE: President Trump visits Taiwanese chip giant TSMC's Phoenix campus", channel: "Reuters", date: "2026-12-04" },
-      { id: "Jj8L6uPIy7I", title: "Latest news on Nvidia as CBS News probe finds \"core\" partner is part-owned by China", channel: "CBS News", date: "2026-12-04" },
-      { id: "CgsCOeO00kY", title: "CBS News investigation finds Nvidia's \"core\" partner is partly owned by China", channel: "CBS News", date: "2026-12-04" },
-      { id: "_3DSAiq5aLY", title: "Le Pentagone accuse la Chine d'avoir testé une nouvelle arme dans l'espace • FRANCE 24", channel: "FRANCE 24", date: "2026-12-03" },
-      { id: "caPSqZDZ88Y", title: "Por qué China restringe la exportación de ácido sulfúrico", channel: "DW Español", date: "2026-12-03" },
-      { id: "pbhny0HlwyM", title: "Senators question Jensen Huang's affair with suspected Chinese spy. #BBCNews", channel: "BBC News", date: "2026-12-03" },
-      { id: "_XXNVnueqlc", title: "Jensen Huang says he doesn't believe Alice Huang is a Chinese spy", channel: "Reuters", date: "2026-12-03" },
-      { id: "rf0BH4PVkws", title: "Jensen Huang says he met China's Xi twice at state dinners", channel: "Reuters", date: "2026-12-03" },
-      { id: "Q27YwyQcI38", title: "Jensen Huang confirms Alice Huang asked for a Nvidia job in China", channel: "Associated Press", date: "2026-12-03" }
+      { id: "9Ga4VCLL3ws", title: "Jensen Huang admitió contrabando de chips de Nvidia a China: \"probablemente llegaron allá\"", channel: "FRANCE 24 Español", date: "2026-12-04" }
     ],
     india: [
+      { id: "How7W1ldduY", title: "China's demographic decline is India's biggest opportunity | Mapped Out", channel: "DW News", date: "2026-12-05" },
       { id: "iOWni-T37VE", title: "Why India and Pakistan's latest battle is over Netflix | DW News", channel: "DW News", date: "2026-12-04" },
       { id: "UAc7iKjdY9o", title: "Vins de Bordeaux : l'Inde, un marché à conquérir grâce à la baisse des taxes ? • FRANCE 24", channel: "FRANCE 24", date: "2026-12-02" },
       { id: "HJuDFRAvv0Q", title: "The world is betting on India | DW News", channel: "DW News", date: "2026-11-29" },
@@ -472,11 +457,10 @@
       { id: "CFlD7aNekKU", title: "China, EU and India among trading partners targeted by the new US tariffs | DW News", channel: "DW News", date: "2026-11-25" },
       { id: "zuXXYar0SBc", title: "Nepal's pivot to India | DW News", channel: "DW News", date: "2026-11-23" },
       { id: "BGxVljhvdM0", title: "Protesters storm Meta office building in India", channel: "CNN", date: "2026-11-22" },
-      { id: "1MQ0WnDAKls", title: "Indian man jailed for over 19 years for failed plot to kill Sikh leader | DW News", channel: "DW News", date: "2026-11-21" },
-      { id: "fSY9sIKScTk", title: "India's EV boom has a charging problem | DW News", channel: "DW News", date: "2026-11-20" },
-      { id: "8na7dNsPHcA", title: "Prince William and Kate play cricket with Tendulkar in India", channel: "Reuters", date: "2026-11-16" }
+      { id: "1MQ0WnDAKls", title: "Indian man jailed for over 19 years for failed plot to kill Sikh leader | DW News", channel: "DW News", date: "2026-11-21" }
     ],
     morocco: [
+      { id: "GTsLlOwBZF0", title: "UNESCO adds zellige mosaic art to heritage list, reigniting Algerian-Moroccan tensions • FRANCE 24", channel: "FRANCE 24 English", date: "2026-12-05" },
       { id: "weblUknbiE8", title: "Líder ultraderechista afirma que España no organizará un Mundial con Marruecos con Ceuta invadida", channel: "DW Español", date: "2026-12-04" },
       { id: "_FfPu0_VeJI", title: "Anger in Morocco as UNESCO adds Algeria's zellige to heritage list • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-12-04" },
       { id: "zXu1VfMy2GI", title: "CAF Awards 2026 : le Maroc rafle la mise • FRANCE 24", channel: "FRANCE 24", date: "2026-12-04" },
@@ -487,22 +471,24 @@
       { id: "cLx1A9TPNb4", title: "CAN-2025 : devant le TAS, le Sénégal récupère son titre aux dépens du Maroc • FRANCE 24", channel: "FRANCE 24", date: "2026-11-24" },
       { id: "onIiprD3Zt0", title: "CAN 2025 : le TAS va trancher entre le Sénégal et le Maroc • FRANCE 24", channel: "FRANCE 24", date: "2026-11-24" },
       { id: "hYeCvxESM1k", title: "Así es el insólito parque de esculturas marroquí", channel: "euronews (en español)", date: "2026-11-23" },
-      { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" },
-      { id: "WwJFHSPbmUE", title: "Marruecos: un parque de esculturas surrealistas pone el mundo del revés", channel: "euronews (en español)", date: "2026-11-22" },
-      { id: "9TV7uyC3OtE", title: "Classement Fifa : la France termine l'année sur le podium, le Maroc dans le top 5 • FRANCE 24", channel: "FRANCE 24", date: "2026-11-19" }
+      { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
     cuba: [
+      { id: "E9rCj62_tPk", title: "Una avioneta lanza sobre La Habana panfletos que piden \"la independencia del pueblo cubano\"", channel: "DW Español", date: "2026-12-05" },
+      { id: "9_dTanPYUds", title: "Mystery plane drops 'freedom' leaflets over Havana | DW News", channel: "DW News", date: "2026-12-05" },
+      { id: "QQntqYj04yQ", title: "Cuba turtle-poaching spikes as fuel shortage grounds patrol boats", channel: "Reuters", date: "2026-12-05" },
+      { id: "kvAJxuqGPIw", title: "Cubans react after plane dropped pamphlets over Havana", channel: "Reuters", date: "2026-12-05" },
+      { id: "yGIsWWIYEzg", title: "From wreck to riches? Shipwreck sparks Cuban treasure hunt", channel: "Reuters", date: "2026-12-05" },
+      { id: "k9r1zWi_CPc", title: "Pilot’s daring Cuba flyover", channel: "NBC News", date: "2026-12-05" },
       { id: "_GTVltG6K4U", title: "Why Trump Is Going After Cuba's Doctors | The Global Story", channel: "BBC News", date: "2026-12-04" },
       { id: "YDWDkaWHbBQ", title: "LIVE: View of Havana as unusual low-flying jet spotted over city", channel: "Reuters", date: "2026-12-04" },
       { id: "DLc0SyE75Xc", title: "Low-flying jet speeds over Cuban capital", channel: "Reuters", date: "2026-12-04" },
       { id: "F1EMpD9FWyc", title: "Plane drops leaflets over Havana calling for free elections", channel: "Associated Press", date: "2026-12-04" },
       { id: "fQb27op_WSg", title: "Naufraga un carguero frente a Cuba y los cubanos se apresuran a rescatar lo que encuentran", channel: "DW Español", date: "2026-12-03" },
-      { id: "WZKo4oyHodo", title: "Cuban government holds memorial for the 10th anniversary of the death of Fidel Castro", channel: "Associated Press", date: "2026-11-27" },
-      { id: "mDlbPltbRFw", title: "Cuba marks 10 years since Fidel Castro's death", channel: "Reuters", date: "2026-11-27" },
-      { id: "EyrxP3VtNHM", title: "La libreta de racionamiento, víctima de las reformas económicas en Cuba", channel: "DW Español", date: "2026-10-08" },
-      { id: "OEjG4S5jqEw", title: "Cuba abandona durante el discurso de Trump", channel: "euronews (en español)", date: "2026-09-23" }
+      { id: "WZKo4oyHodo", title: "Cuban government holds memorial for the 10th anniversary of the death of Fidel Castro", channel: "Associated Press", date: "2026-11-27" }
     ]
   };
+
 
   const BBC_LANG = {
     es: { label: "BBC News Mundo", url: "https://www.bbc.com/mundo" },
