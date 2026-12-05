@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T08:07:56+01:00",
+ "fetched_at": "2026-12-05T16:06:28+01:00",
  "timezone": "Europe/Madrid",
  "method": "x.search_posts_all, cuentas oficiales, desde 2026-10-01T00:00:00Z, -is:retweet -is:reply",
  "accounts": [
@@ -27,6 +27,66 @@
  ],
  "countries": {
   "china": [
+   {
+    "id": "2129197614486991155",
+    "account": "euronewses",
+    "name": "euronews español",
+    "date": "2026-12-05",
+    "time": "13:54",
+    "text": "Al menos 26 fallecidos en el incendio dentro de un túnel en China\n➡️ https://t.co/d4PReHeMIg https://t.co/simqrfNVKD",
+    "url": "https://x.com/euronewses/status/2129197614486991155",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129194111240376656",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-05",
+    "time": "13:40",
+    "text": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports https://t.co/E8id6jbYhq",
+    "url": "https://x.com/Reuters/status/2129194111240376656",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129191463690879184",
+    "account": "CNNEE",
+    "name": "CNN en Español",
+    "date": "2026-12-05",
+    "time": "13:29",
+    "text": "Mariachi Dragón: el grupo que lleva la música mexicana a los escenarios de China\n\nhttps://t.co/gQb8CaMaoX",
+    "url": "https://x.com/CNNEE/status/2129191463690879184",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129185636263281009",
+    "account": "euronews",
+    "name": "euronews",
+    "date": "2026-12-05",
+    "time": "13:06",
+    "text": "The blaze was the world's deadliest road tunnel fire in years. Previous major tunnel fires have occurred in South Korea, northern China and in the Mont Blanc tunnel between France and Italy. https://t.co/8mJidsqcQV",
+    "url": "https://x.com/euronews/status/2129185636263281009",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129132453407187267",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-05",
+    "time": "09:35",
+    "text": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports https://t.co/h6nMWoUWDP",
+    "url": "https://x.com/Reuters/status/2129132453407187267",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
    {
     "id": "2129098481587392787",
     "account": "Reuters",
@@ -10452,6 +10512,30 @@
    }
   ],
   "cuba": [
+   {
+    "id": "2129223014118256774",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-05",
+    "time": "15:35",
+    "text": "A small plane flew over Havana dropping leaflets calling for 'independence of the Cuban people' in what authorities condemned as a violation of the island's airspace https://t.co/WQNXQJVhlt https://t.co/vKf0VKhnl3",
+    "url": "https://x.com/Reuters/status/2129223014118256774",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129177754335649965",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-05",
+    "time": "12:35",
+    "text": "As crisis bites, Cuba`s endangered sea turtles fend for themselves https://t.co/vKXowpvA2f",
+    "url": "https://x.com/Reuters/status/2129177754335649965",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
    {
     "id": "2129071374031298991",
     "account": "France24_es",
