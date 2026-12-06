@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T08:06:14+01:00",
+ "fetched_at": "2026-12-06T16:02:40+01:00",
  "timezone": "Europe/Madrid",
  "method": "x.search_posts_all, official politician (government-verified) and official European/US TV-news accounts; start_time 2026-09-01T00:00:00Z (TV China/India/Morocco/Cuba from 2026-10-01T00:00:00Z); -is:retweet -is:reply; literal text only, country must appear in the post",
  "accounts": {
@@ -278,6 +278,78 @@
  },
  "countries": {
   "china": [
+   {
+    "id": "2129566569629966671",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-06",
+    "time": "14:20",
+    "text": "China coast guard expels Japanese fishing boat from disputed waters, says Xinhua https://t.co/UUHUevhzku",
+    "url": "https://x.com/Reuters/status/2129566569629966671",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129542662428442899",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-06",
+    "time": "12:45",
+    "text": "North Korea says China summit concludes most significant year in bilateral ties https://t.co/D7XyLb5qvu",
+    "url": "https://x.com/Reuters/status/2129542662428442899",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129503655493525684",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-06",
+    "time": "10:10",
+    "text": "China coast guard expels Japanese fishing boat from disputed waters, says Xinhua https://t.co/M73wPZm6EF",
+    "url": "https://x.com/Reuters/status/2129503655493525684",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129481009955483756",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-06",
+    "time": "08:40",
+    "text": "North Korea says China summit concludes most significant year in bilateral ties https://t.co/PJvv94dS88",
+    "url": "https://x.com/Reuters/status/2129481009955483756",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129471000618455391",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-12-06",
+    "time": "08:00",
+    "text": "#Sonda china #Tianwen2 recoge muestras de #asteroide cercano a la Tierra\n\nLa sonda, lanzada en mayo de 2025, recorrió más de 1000 millones de kilómetros y tras recolectar las muestras, reanudó su vuelo. (jc)\nhttps://t.co/QdwPZ0GgmR",
+    "url": "https://x.com/dw_espanol/status/2129471000618455391",
+    "role": "tv",
+    "lang": "es",
+    "scope": "us_eu"
+   },
+   {
+    "id": "2129362171213541446",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-12-06",
+    "time": "00:47",
+    "text": "Fallecen 26 personas tras incendiarse un camión dentro de un túnel en China\n\nUn camión se incendió en el interior de un túnel de autopista en la provincia china de Fujian y dejó atrapados a los vehículos que circulaban detrás. El accidente causó la muerte de 26 personas. \n\nSegún https://t.co/2WYh257fjm",
+    "url": "https://x.com/dw_espanol/status/2129362171213541446",
+    "role": "tv",
+    "lang": "es",
+    "scope": "us_eu"
+   },
    {
     "id": "2129340068624007267",
     "account": "Reuters",
@@ -9937,33 +10009,177 @@
     "url": "https://x.com/WhiteHouse/status/2103181076722323643",
     "lang": "",
     "scope": "us_eu"
-   },
-   {
-    "id": "2129471000618455391",
-    "account": "dw_espanol",
-    "name": "DW Español",
-    "date": "2026-12-06",
-    "time": "08:00",
-    "text": "#Sonda china #Tianwen2 recoge muestras de #asteroide cercano a la Tierra\n\nLa sonda, lanzada en mayo de 2025, recorrió más de 1000 millones de kilómetros y tras recolectar las muestras, reanudó su vuelo. (jc)\nhttps://t.co/QdwPZ0GgmR",
-    "url": "https://x.com/dw_espanol/status/2129471000618455391",
-    "role": "tv",
-    "lang": "es",
-    "scope": "us_eu"
-   },
-   {
-    "id": "2129362171213541446",
-    "account": "dw_espanol",
-    "name": "DW Español",
-    "date": "2026-12-06",
-    "time": "00:47",
-    "text": "Fallecen 26 personas tras incendiarse un camión dentro de un túnel en China\n\nUn camión se incendió en el interior de un túnel de autopista en la provincia china de Fujian y dejó atrapados a los vehículos que circulaban detrás. El accidente causó la muerte de 26 personas. \n\nSegún https://t.co/2WYh257fjm",
-    "url": "https://x.com/dw_espanol/status/2129362171213541446",
-    "role": "tv",
-    "lang": "es",
-    "scope": "us_eu"
    }
   ],
   "india": [
+   {
+    "id": "2129568775976751604",
+    "account": "narendramodi",
+    "name": "Narendra Modi",
+    "date": "2026-12-06",
+    "time": "14:28",
+    "text": "Upon landing in Madurai earlier this evening, girl cadets of Sainik School Vallaba presented a handcrafted turban and shawl in the GI-tagged Madurai Sungudi tradition, using organic cotton and natural dyes.\n\nIt is wonderful to see our youth take such pride in India’s rich traditions.\n\nமுன்னதாக இன்று மாலை மதுரை வந்தடைந்தபோது, வல்லபா சைனிக் பள்ளியின் மாணவிகள், புவிசார் குறியீடு பெற்ற, மதுரை சுங்குடி கலை வேலைப்பாடு நிறைந்த, இயற்கை விவசாயப் பருத்தியைக் கொண்டு, இயற்கைச் சாயங்களைப் பயன்படுத்தி கைகளால் நெய்யப்பட்ட தலைப்பாகையையும், சால்வையையும் வழங்கினர்.\n\nஇந்தியாவின் வளமான பாரம்பரியங்களின் மீது நமது இளைஞர்கள் கொண்டுள்ள பெருமித உணர்வைக் காண்பது மிகுந்த மகிழ்ச்சியளிக்கிறது.",
+    "url": "https://x.com/narendramodi/status/2129568775976751604",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2129568226875195489",
+    "account": "narendramodi",
+    "name": "Narendra Modi",
+    "date": "2026-12-06",
+    "time": "14:26",
+    "text": "மெய்சிலிர்க்கும் தெய்வீக அனுபவத்தை மதுரையில் பெற்றேன்!\n\nதிருப்பரங்குன்றம் மலையின் உச்சியில் அமைந்துள்ள தெய்வீக தீபத்தூணை வான்வழியாகத் தரிசிக்கும் வாய்ப்பு கிடைத்தது.\n\nதிருப்பரங்குன்றத்தின் ஆன்மிக அற்புதங்களும், தமிழ்நாட்டு மக்களின் அளவற்ற பக்தியும்,  ஒட்டுமொத்த நாட்டிற்கும் உத்வேகம் அளிப்பதாய் அமைந்துள்ளன.\n\nமுருகப்பெருமானின் தெய்வீகப் பேரொளி, நமது நாட்டை என்றென்றும் ஒளிரச் செய்யட்டும்!",
+    "url": "https://x.com/narendramodi/status/2129568226875195489",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2129557504082514275",
+    "account": "narendramodi",
+    "name": "Narendra Modi",
+    "date": "2026-12-06",
+    "time": "13:44",
+    "text": "Today's visit to Madurai is unforgettable! https://t.co/lP0Lv0OiLa",
+    "url": "https://x.com/narendramodi/status/2129557504082514275",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2129546440099987695",
+    "account": "narendramodi",
+    "name": "Narendra Modi",
+    "date": "2026-12-06",
+    "time": "13:00",
+    "text": "A deeply moving and divine experience in Madurai!\n\nHad the opportunity to have an aerial Darshan of the sacred Deepathoon atop Thirupparankundram Hill. \n\nThe spiritual splendour of Thirupparankundram and the boundless devotion of the Tamil people are a source of inspiration for the entire nation.\n\nMay the divine light of Lord Murugan forever illuminate our land!",
+    "url": "https://x.com/narendramodi/status/2129546440099987695",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2129530018523209949",
+    "account": "narendramodi",
+    "name": "Narendra Modi",
+    "date": "2026-12-06",
+    "time": "11:54",
+    "text": "Vanakkam Madurai. \n\nVanakkam Tamil Nadu.\n\nவணக்கம் மதுரை.\n\nவணக்கம் தமிழ்நாடு. https://t.co/nqFvmrpV05",
+    "url": "https://x.com/narendramodi/status/2129530018523209949",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2129512931536884026",
+    "account": "narendramodi",
+    "name": "Narendra Modi",
+    "date": "2026-12-06",
+    "time": "10:47",
+    "text": "What happens when India’s top police leadership gets together to brainstorm on critical issues of internal security?   We have an insightful exchange of ideas and perspectives that will strengthen our internal security apparatus. \n\nHere are the highlights of my thoughts at the DGP-IGP Conference in Tirupati:\n\nBuild the police force a Viksit Bharat needs. I urged every state to draw up a ten-year roadmap for modern policing. \n\nWork across state and departmental boundaries. Because fraud crosses state lines. Police coordination must do the same. \n\nMake economic security a policing priority. Train officers to trace digital payments and follow the money. Catching fraudsters is only half the job. Returning victims’ money must be a priority. \n\nKeep pace with how India travels. Improve crowd management at airports and railway stations. \n\nMake tourism and live events safer. Expand trained tourist police units. Draw up a standard safety checklist for major concerts and sporting events. \n\nBuild on the gains against Maoist violence. I saluted the courage and sacrifice of our police personnel and called for continued vigilance. \n\nDetect document fraud early. Look for patterns across cases, share alerts between states and strengthen verification in border and sensitive districts. \n\nFight drugs on two fronts. Act firmly against traffickers and do more to keep children and young people away from drugs.",
+    "url": "https://x.com/narendramodi/status/2129512931536884026",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2129474102947909891",
+    "account": "MEAIndia",
+    "name": "Randhir Jaiswal",
+    "date": "2026-12-06",
+    "time": "08:12",
+    "text": "2026 Wrapped 🇮🇳\n\nA year of progress, milestones and achievements.\n\n@narendramodi @PMOIndia @airnewsalerts @DDNewslive @PIB_India https://t.co/zQEtTClXTS",
+    "url": "https://x.com/MEAIndia/status/2129474102947909891",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2129462987987812717",
+    "account": "narendramodi",
+    "name": "Narendra Modi",
+    "date": "2026-12-06",
+    "time": "07:28",
+    "text": "2026 Wrapped. \n\nThe constant track…India First. 🇮🇳 https://t.co/xSpib8gOUk",
+    "url": "https://x.com/narendramodi/status/2129462987987812717",
+    "role": "politician",
+    "lang": "en",
+    "scope": "country"
+   },
+   {
+    "id": "2129459662047379719",
+    "account": "DrSJaishankar",
+    "name": "Dr. S. Jaishankar",
+    "date": "2026-12-06",
+    "time": "07:15",
+    "text": "Pay tributes to Bharat Ratna Dr. Babasaheb Bhimrao Ambedkar ji on his Mahaparinirvan Diwas. His ideals of fairness, justice &amp; dignity remain a guiding light in our effort to build a #ViksitBharat",
+    "url": "https://x.com/DrSJaishankar/status/2129459662047379719",
+    "role": "politician",
+    "lang": "en",
+    "scope": "country"
+   },
+   {
+    "id": "2129441157646274627",
+    "account": "narendramodi",
+    "name": "Narendra Modi",
+    "date": "2026-12-06",
+    "time": "06:01",
+    "text": "During the ongoing DGP-IGP Conference in Tirupati, paid homage to Dr. Babasaheb Ambedkar on Mahaparinirvan Diwas.\n\nHis life was devoted to upholding human dignity and furthering social justice. \n\nWe remain committed to fulfilling his dreams for our nation. https://t.co/RPGmjWVXdc",
+    "url": "https://x.com/narendramodi/status/2129441157646274627",
+    "role": "politician",
+    "lang": "en",
+    "scope": "country"
+   },
+   {
+    "id": "2129410568973128090",
+    "account": "narendramodi",
+    "name": "Narendra Modi",
+    "date": "2026-12-06",
+    "time": "04:00",
+    "text": "Very informative article on Thirupparankundram. \n\nLooking forward to the divine experience of being there!\n\nதிருப்பரங்குன்றத்தைப் பற்றிய தகவல்கள் நிறைந்த கட்டுரை. \n\nஅத்திருத்தலத்தைத் தரிசிக்கும் தெய்வீக அனுபவத்தை ஆவலுடன் எதிர்நோக்கியுள்ளேன்! https://t.co/LFv9y5EVyG",
+    "url": "https://x.com/narendramodi/status/2129410568973128090",
+    "role": "politician",
+    "lang": "en",
+    "scope": "country"
+   },
+   {
+    "id": "2129390804787753066",
+    "account": "DrSJaishankar",
+    "name": "Dr. S. Jaishankar",
+    "date": "2026-12-06",
+    "time": "02:41",
+    "text": "Felicitations to FM @elinavaltonen, the Government and people of Finland on their National Day. \n\nLook forward to further strengthening our Strategic Partnership in Digitalization and Sustainability.\n\n🇮🇳 🇫🇮 https://t.co/TSm3cngxTb",
+    "url": "https://x.com/DrSJaishankar/status/2129390804787753066",
+    "role": "politician",
+    "lang": "en",
+    "scope": "country"
+   },
+   {
+    "id": "2129387858360463768",
+    "account": "narendramodi",
+    "name": "Narendra Modi",
+    "date": "2026-12-06",
+    "time": "02:30",
+    "text": "भारत रत्न बाबासाहेब डॉ. भीमराव अम्बेडकर जी को उनके महापरिनिर्वाण दिवस के अवसर पर मेरी आदरपूर्ण श्रद्धांजलि। \n\nसामाजिक न्याय, समानता और मानवीय गरिमा को सर्वोपरि रखने वाले उनके आदर्श एवं सिद्धांत विकसित भारत के संकल्प को साकार करने में सदैव हमारा मार्गदर्शन करते रहेंगे।",
+    "url": "https://x.com/narendramodi/status/2129387858360463768",
+    "role": "politician",
+    "lang": "hi",
+    "scope": "country"
+   },
+   {
+    "id": "2129351474626904399",
+    "account": "BBCWorld",
+    "name": "BBC News (World)",
+    "date": "2026-12-06",
+    "time": "00:05",
+    "text": "The Pakistani dramas winning fans in India – despite the divide https://t.co/oSPVGwkJVg",
+    "url": "https://x.com/BBCWorld/status/2129351474626904399",
+    "role": "tv",
+    "lang": "",
+    "scope": "us_eu"
+   },
    {
     "id": "2129187010074313030",
     "account": "narendramodi",
@@ -17355,93 +17571,21 @@
     "lang": "it",
     "role": "politician",
     "scope": "us_eu"
-   },
-   {
-    "id": "2129351474626904399",
-    "account": "BBCWorld",
-    "name": "BBC News (World)",
-    "date": "2026-12-06",
-    "time": "00:05",
-    "text": "The Pakistani dramas winning fans in India – despite the divide https://t.co/oSPVGwkJVg",
-    "url": "https://x.com/BBCWorld/status/2129351474626904399",
-    "role": "tv",
-    "lang": "",
-    "scope": "us_eu"
-   },
-   {
-    "id": "2129462987987812717",
-    "account": "narendramodi",
-    "name": "Narendra Modi",
-    "date": "2026-12-06",
-    "time": "07:28",
-    "text": "2026 Wrapped. \n\nThe constant track…India First. 🇮🇳 https://t.co/xSpib8gOUk",
-    "url": "https://x.com/narendramodi/status/2129462987987812717",
-    "role": "politician",
-    "lang": "en",
-    "scope": "country"
-   },
-   {
-    "id": "2129459662047379719",
-    "account": "DrSJaishankar",
-    "name": "Dr. S. Jaishankar",
-    "date": "2026-12-06",
-    "time": "07:15",
-    "text": "Pay tributes to Bharat Ratna Dr. Babasaheb Bhimrao Ambedkar ji on his Mahaparinirvan Diwas. His ideals of fairness, justice &amp; dignity remain a guiding light in our effort to build a #ViksitBharat",
-    "url": "https://x.com/DrSJaishankar/status/2129459662047379719",
-    "role": "politician",
-    "lang": "en",
-    "scope": "country"
-   },
-   {
-    "id": "2129441157646274627",
-    "account": "narendramodi",
-    "name": "Narendra Modi",
-    "date": "2026-12-06",
-    "time": "06:01",
-    "text": "During the ongoing DGP-IGP Conference in Tirupati, paid homage to Dr. Babasaheb Ambedkar on Mahaparinirvan Diwas.\n\nHis life was devoted to upholding human dignity and furthering social justice. \n\nWe remain committed to fulfilling his dreams for our nation. https://t.co/RPGmjWVXdc",
-    "url": "https://x.com/narendramodi/status/2129441157646274627",
-    "role": "politician",
-    "lang": "en",
-    "scope": "country"
-   },
-   {
-    "id": "2129410568973128090",
-    "account": "narendramodi",
-    "name": "Narendra Modi",
-    "date": "2026-12-06",
-    "time": "04:00",
-    "text": "Very informative article on Thirupparankundram. \n\nLooking forward to the divine experience of being there!\n\nதிருப்பரங்குன்றத்தைப் பற்றிய தகவல்கள் நிறைந்த கட்டுரை. \n\nஅத்திருத்தலத்தைத் தரிசிக்கும் தெய்வீக அனுபவத்தை ஆவலுடன் எதிர்நோக்கியுள்ளேன்! https://t.co/LFv9y5EVyG",
-    "url": "https://x.com/narendramodi/status/2129410568973128090",
-    "role": "politician",
-    "lang": "en",
-    "scope": "country"
-   },
-   {
-    "id": "2129390804787753066",
-    "account": "DrSJaishankar",
-    "name": "Dr. S. Jaishankar",
-    "date": "2026-12-06",
-    "time": "02:41",
-    "text": "Felicitations to FM @elinavaltonen, the Government and people of Finland on their National Day. \n\nLook forward to further strengthening our Strategic Partnership in Digitalization and Sustainability.\n\n🇮🇳 🇫🇮 https://t.co/TSm3cngxTb",
-    "url": "https://x.com/DrSJaishankar/status/2129390804787753066",
-    "role": "politician",
-    "lang": "en",
-    "scope": "country"
-   },
-   {
-    "id": "2129387858360463768",
-    "account": "narendramodi",
-    "name": "Narendra Modi",
-    "date": "2026-12-06",
-    "time": "02:30",
-    "text": "भारत रत्न बाबासाहेब डॉ. भीमराव अम्बेडकर जी को उनके महापरिनिर्वाण दिवस के अवसर पर मेरी आदरपूर्ण श्रद्धांजलि। \n\nसामाजिक न्याय, समानता और मानवीय गरिमा को सर्वोपरि रखने वाले उनके आदर्श एवं सिद्धांत विकसित भारत के संकल्प को साकार करने में सदैव हमारा मार्गदर्शन करते रहेंगे।",
-    "url": "https://x.com/narendramodi/status/2129387858360463768",
-    "role": "politician",
-    "lang": "hi",
-    "scope": "country"
    }
   ],
   "morocco": [
+   {
+    "id": "2129506671433056407",
+    "account": "France24_fr",
+    "name": "FRANCE 24 Français",
+    "date": "2026-12-06",
+    "time": "10:22",
+    "text": "\"Le chaos jusqu'au bout\" : les coulisses de Maroc – Sénégal, la finale la plus folle de la CAN\n➡️ https://t.co/SWyfjPupCe https://t.co/ywadgQF0Ia",
+    "url": "https://x.com/France24_fr/status/2129506671433056407",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
    {
     "id": "2129013630549275058",
     "account": "euronews",
@@ -19196,6 +19340,30 @@
    }
   ],
   "cuba": [
+   {
+    "id": "2129563867801870625",
+    "account": "BrunoRguezP",
+    "name": "Bruno Rodríguez P",
+    "date": "2026-12-06",
+    "time": "14:09",
+    "text": "“Una tras otra, todas las administraciones norteamericanas no han cesado de intentar forzar un cambio de régimen en Cuba, empleando una u otra vía, con mayor o menor agresividad. Resistir ha sido la palabra de orden y la clave de cada una de nuestras victorias, durante este medio siglo de ininterrumpida batallar, en que hemos partido invariablemente de jugarnos nuestra propia piel, sin dejar de reconocer la amplia y decisiva solidaridad recibida”. RAÚL\n\n#RaúlEsRaúl",
+    "url": "https://x.com/BrunoRguezP/status/2129563867801870625",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2129538352848531944",
+    "account": "DiazCanelB",
+    "name": "Miguel Díaz-Canel Bermúdez",
+    "date": "2026-12-06",
+    "time": "12:28",
+    "text": "Muy grato recibir a la delegación de congresistas del Pacto Histórico de #Colombia y ser testigo de su genuina solidaridad con #Cuba. \n\nLes agradecí por seguir fomentando los históricos lazos de amistad entre nuestros pueblos y defender el derecho de Cuba a la autodeterminación. https://t.co/3WAgQaWXAQ",
+    "url": "https://x.com/DiazCanelB/status/2129538352848531944",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
    {
     "id": "2129344253969281075",
     "account": "PresidenciaCuba",
