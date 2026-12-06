@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-05T23:57:59+01:00",
+ "fetched_at": "2026-12-06T08:06:14+01:00",
  "timezone": "Europe/Madrid",
  "method": "x.search_posts_all, cuentas oficiales, desde 2026-10-01T00:00:00Z, -is:retweet -is:reply",
  "accounts": [
@@ -6857,6 +6857,24 @@
     "lang": "en",
     "role": "tv",
     "scope": "tv"
+   },
+   {
+    "id": "2129471000618455391",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-12-06",
+    "time": "08:00",
+    "text": "#Sonda china #Tianwen2 recoge muestras de #asteroide cercano a la Tierra\n\nLa sonda, lanzada en mayo de 2025, recorrió más de 1000 millones de kilómetros y tras recolectar las muestras, reanudó su vuelo. (jc)\nhttps://t.co/QdwPZ0GgmR",
+    "url": "https://x.com/dw_espanol/status/2129471000618455391"
+   },
+   {
+    "id": "2129362171213541446",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-12-06",
+    "time": "00:47",
+    "text": "Fallecen 26 personas tras incendiarse un camión dentro de un túnel en China\n\nUn camión se incendió en el interior de un túnel de autopista en la provincia china de Fujian y dejó atrapados a los vehículos que circulaban detrás. El accidente causó la muerte de 26 personas. \n\nSegún https://t.co/2WYh257fjm",
+    "url": "https://x.com/dw_espanol/status/2129362171213541446"
    }
   ],
   "india": [
@@ -9862,6 +9880,15 @@
     "url": "https://x.com/BBCWorld/status/2119968072714932598",
     "lang": "",
     "scope": "tv"
+   },
+   {
+    "id": "2129351474626904399",
+    "account": "BBCWorld",
+    "name": "BBC News (World)",
+    "date": "2026-12-06",
+    "time": "00:05",
+    "text": "The Pakistani dramas winning fans in India – despite the divide https://t.co/oSPVGwkJVg",
+    "url": "https://x.com/BBCWorld/status/2129351474626904399"
    }
   ],
   "morocco": [
