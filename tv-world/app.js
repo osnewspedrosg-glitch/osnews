@@ -435,15 +435,19 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
     china: [
+      { id: "1W_qLl3Zpik", title: "Fallecen 26 personas tras incendiarse un camión dentro de un túnel en China", channel: "DW Español", date: "2026-12-06" },
+      { id: "rSXnZuS1R8o", title: "How Chinese EV makers are reshaping Spain's auto industry | DW News", channel: "DW News", date: "2026-12-06" },
       { id: "tTaNElbPQqE", title: "Highway tunnel fire in China kills 26 | DW News", channel: "DW News", date: "2026-12-05" },
       { id: "How7W1ldduY", title: "China's demographic decline is India's biggest opportunity | Mapped Out", channel: "DW News", date: "2026-12-05" },
       { id: "ViSTidtHPcw", title: "China investiga el incendio en un túnel que ha dejado 26 muertos", channel: "euronews (en español)", date: "2026-12-05" },
       { id: "tiRNRYJrIVY", title: "China tunnel fire kills 26 in world's deadliest such blaze in years", channel: "euronews", date: "2026-12-05" },
-      { id: "LjdYTbUt1Gg", title: "Chine : au moins 26 morts dans l'incendie d'un tunnel autoroutier dans le Fujian", channel: "euronews (en français)", date: "2026-12-05" },
+      { id: "KSviX97uO_s", title: "Chine : au moins 26 morts dans l'incendie d'un tunnel autoroutier dans le Fujian", channel: "euronews (en français)", date: "2026-12-05" },
+      { id: "8cUZRkNxOHU", title: "Why the U.S. wants to keep advanced AI chips out of China's hands", channel: "PBS NewsHour", date: "2026-12-05" },
       { id: "mGVuJ-fbhD8", title: "Huang admite que equipos con chips de Nvidia llegan ilegalmente a China", channel: "DW Español", date: "2026-12-04" },
       { id: "-ZuEdWldvPE", title: "Nvidia CEO faces Congress: Is China circumventing US AI chip export controls? | DW News", channel: "DW News", date: "2026-12-04" },
       { id: "0O_1B8ZZsJU", title: "Jensen Huang de Nvidia admite que chips de IA probablemente ingresaron de contrabando a China", channel: "FRANCE 24 Español", date: "2026-12-04" },
-      { id: "9Ga4VCLL3ws", title: "Jensen Huang admitió contrabando de chips de Nvidia a China: \"probablemente llegaron allá\"", channel: "FRANCE 24 Español", date: "2026-12-04" }
+      { id: "9Ga4VCLL3ws", title: "Jensen Huang admitió contrabando de chips de Nvidia a China: \"probablemente llegaron allá\"", channel: "FRANCE 24 Español", date: "2026-12-04" },
+      { id: "LeMFs2GkewM", title: "Why are we seeing so many Chinese cars on UK roads?", channel: "ITV News", date: "2026-12-04" }
     ],
     india: [
       { id: "How7W1ldduY", title: "China's demographic decline is India's biggest opportunity | Mapped Out", channel: "DW News", date: "2026-12-05" },
@@ -463,7 +467,6 @@
       { id: "GTsLlOwBZF0", title: "UNESCO adds zellige mosaic art to heritage list, reigniting Algerian-Moroccan tensions • FRANCE 24", channel: "FRANCE 24 English", date: "2026-12-05" },
       { id: "weblUknbiE8", title: "Líder ultraderechista afirma que España no organizará un Mundial con Marruecos con Ceuta invadida", channel: "DW Español", date: "2026-12-04" },
       { id: "_FfPu0_VeJI", title: "Anger in Morocco as UNESCO adds Algeria's zellige to heritage list • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-12-04" },
-      { id: "zXu1VfMy2GI", title: "CAF Awards 2026 : le Maroc rafle la mise • FRANCE 24", channel: "FRANCE 24", date: "2026-12-04" },
       { id: "H2WY6HBVaDg", title: "Maroc : retour sur le succès du jardin Majorelle à Marrakech • FRANCE 24", channel: "FRANCE 24", date: "2026-11-27" },
       { id: "aBBdB-JI8vY", title: "AFCON: Ten months on, court to rule on 2025 winner • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-11-24" },
       { id: "tojr5Y_SGW4", title: "Senegal reinstated as AFCON champions as Morocco vows to fight on", channel: "euronews", date: "2026-11-24" },
@@ -474,13 +477,13 @@
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
     cuba: [
+      { id: "pINqez5o_UM", title: "Leaflet drop over Havana sparks regime outcry | DW News", channel: "DW News", date: "2026-12-06" },
       { id: "E9rCj62_tPk", title: "Una avioneta lanza sobre La Habana panfletos que piden \"la independencia del pueblo cubano\"", channel: "DW Español", date: "2026-12-05" },
       { id: "9_dTanPYUds", title: "Mystery plane drops 'freedom' leaflets over Havana | DW News", channel: "DW News", date: "2026-12-05" },
       { id: "QQntqYj04yQ", title: "Cuba turtle-poaching spikes as fuel shortage grounds patrol boats", channel: "Reuters", date: "2026-12-05" },
       { id: "kvAJxuqGPIw", title: "Cubans react after plane dropped pamphlets over Havana", channel: "Reuters", date: "2026-12-05" },
       { id: "yGIsWWIYEzg", title: "From wreck to riches? Shipwreck sparks Cuban treasure hunt", channel: "Reuters", date: "2026-12-05" },
       { id: "k9r1zWi_CPc", title: "Pilot’s daring Cuba flyover", channel: "NBC News", date: "2026-12-05" },
-      { id: "_GTVltG6K4U", title: "Why Trump Is Going After Cuba's Doctors | The Global Story", channel: "BBC News", date: "2026-12-04" },
       { id: "YDWDkaWHbBQ", title: "LIVE: View of Havana as unusual low-flying jet spotted over city", channel: "Reuters", date: "2026-12-04" },
       { id: "DLc0SyE75Xc", title: "Low-flying jet speeds over Cuban capital", channel: "Reuters", date: "2026-12-04" },
       { id: "F1EMpD9FWyc", title: "Plane drops leaflets over Havana calling for free elections", channel: "Associated Press", date: "2026-12-04" },
