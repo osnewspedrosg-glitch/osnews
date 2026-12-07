@@ -1,6 +1,34 @@
 {
  "china": [
   {
+   "id": "wlwyLhUBL9s",
+   "title": "Could China's 'boat bridge' be built for a Taiwan invasion? | DW News",
+   "channel": "DW News",
+   "date": "2026-12-07",
+   "lang": "en"
+  },
+  {
+   "id": "EvGAalt8kkI",
+   "title": "\"Justice for Jacky\": Protests after Chinese chef dies in New York subway attack",
+   "channel": "euronews",
+   "date": "2026-12-07",
+   "lang": "en"
+  },
+  {
+   "id": "kY4P2HQA89E",
+   "title": "LIVE: China's Zhuhai Airshow 2026 begins",
+   "channel": "Associated Press",
+   "date": "2026-12-07",
+   "lang": "en"
+  },
+  {
+   "id": "kwucnEr9JcM",
+   "title": "China showcases its military might in massive air show",
+   "channel": "NBC News",
+   "date": "2026-12-07",
+   "lang": "en"
+  },
+  {
    "id": "1W_qLl3Zpik",
    "title": "Fallecen 26 personas tras incendiarse un camión dentro de un túnel en China",
    "channel": "DW Español",
@@ -19,11 +47,18 @@
    "title": "Pakistan unveils Chinese trackless trams, but at what cost? | DW News",
    "channel": "DW News",
    "date": "2026-12-06",
-   "lang": ""
+   "lang": "en"
   },
   {
    "id": "tTaNElbPQqE",
    "title": "Highway tunnel fire in China kills 26 | DW News",
+   "channel": "DW News",
+   "date": "2026-12-05",
+   "lang": "en"
+  },
+  {
+   "id": "How7W1ldduY",
+   "title": "China's demographic decline is India's biggest opportunity | Mapped Out",
    "channel": "DW News",
    "date": "2026-12-05",
    "lang": "en"
@@ -62,43 +97,22 @@
    "channel": "DW Español",
    "date": "2026-12-04",
    "lang": "es"
-  },
-  {
-   "id": "-ZuEdWldvPE",
-   "title": "Nvidia CEO faces Congress: Is China circumventing US AI chip export controls? | DW News",
-   "channel": "DW News",
-   "date": "2026-12-04",
-   "lang": "en"
-  },
-  {
-   "id": "0O_1B8ZZsJU",
-   "title": "Jensen Huang de Nvidia admite que chips de IA probablemente ingresaron de contrabando a China",
-   "channel": "FRANCE 24 Español",
-   "date": "2026-12-04",
-   "lang": "es"
-  },
-  {
-   "id": "9Ga4VCLL3ws",
-   "title": "Jensen Huang admitió contrabando de chips de Nvidia a China: \"probablemente llegaron allá\"",
-   "channel": "FRANCE 24 Español",
-   "date": "2026-12-04",
-   "lang": "es"
-  },
-  {
-   "id": "LeMFs2GkewM",
-   "title": "Why are we seeing so many Chinese cars on UK roads?",
-   "channel": "ITV News",
-   "date": "2026-12-04",
-   "lang": "en"
   }
  ],
  "india": [
   {
-   "id": "b-2oRDlhZRU",
-   "title": "Remains of six Amerindians from Paris 'human zoos' arrive home | DW News",
+   "id": "bGFjFxU_YPg",
+   "title": "Will India and Bangladesh renew the Ganges Water Treaty? | DW News",
    "channel": "DW News",
+   "date": "2026-12-07",
+   "lang": "en"
+  },
+  {
+   "id": "JtuI4tom9vM",
+   "title": "Man-eating tiger escapes Indian zoo, sparking major hunt | BBC News",
+   "channel": "BBC News",
    "date": "2026-12-06",
-   "lang": ""
+   "lang": "en"
   },
   {
    "id": "How7W1ldduY",
