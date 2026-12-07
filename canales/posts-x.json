@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-06T23:57:05+01:00",
+ "fetched_at": "2026-12-07T07:59:44+01:00",
  "timezone": "Europe/Madrid",
  "method": "x.search_posts_all, official politician (government-verified) and official European/US TV-news accounts; start_time 2026-09-01T00:00:00Z (TV China/India/Morocco/Cuba from 2026-10-01T00:00:00Z); -is:retweet -is:reply; literal text only, country must appear in the post",
  "accounts": {
@@ -278,6 +278,78 @@
  },
  "countries": {
   "china": [
+   {
+    "id": "2129716267279962436",
+    "account": "washingtonpost",
+    "name": "The Washington Post",
+    "date": "2026-12-07",
+    "time": "00:15",
+    "text": "A top U.S. military officer expressed surprise over the weekend at the “brazenness” of China over its first use of a space-based weapon. https://t.co/GA7GWeOtpo",
+    "url": "https://x.com/washingtonpost/status/2129716267279962436",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129727775976095956",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-07",
+    "time": "01:00",
+    "text": "Revenue at China military firms turns the corner after corruption crackdown https://t.co/fVdqb0sNNH",
+    "url": "https://x.com/Reuters/status/2129727775976095956",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129748588343234853",
+    "account": "bbcmundo",
+    "name": "BBC News Mundo",
+    "date": "2026-12-07",
+    "time": "02:23",
+    "text": "La indignación en Nueva York por la muerte de un chef chino golpeado por un grupo de adolescentes https://t.co/4popa5E6Gn",
+    "url": "https://x.com/bbcmundo/status/2129748588343234853",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129762868891455799",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-07",
+    "time": "03:20",
+    "text": "Taiwan working with US to investigate transshipment of AI servers to China https://t.co/USvRVQm6XR",
+    "url": "https://x.com/Reuters/status/2129762868891455799",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129775459835519401",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-07",
+    "time": "04:10",
+    "text": "Taiwan expects even greater Chinese pressure in Xi Jinping's fourth term https://t.co/t2omZHpWWQ",
+    "url": "https://x.com/Reuters/status/2129775459835519401",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129825785347203197",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-07",
+    "time": "07:30",
+    "text": "Taiwan working with US to investigate transshipment of AI servers to China https://t.co/OHCsaGCtoE",
+    "url": "https://x.com/Reuters/status/2129825785347203197",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
    {
     "id": "2129697155862384926",
     "account": "CNN",
@@ -10025,6 +10097,30 @@
   ],
   "india": [
    {
+    "id": "2129770409998295147",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-07",
+    "time": "03:50",
+    "text": "EXCLUSIVE: Carney plans to attend Modi rally in Toronto, sources say https://t.co/QUSnatY3Lj",
+    "url": "https://x.com/Reuters/status/2129770409998295147",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129798102026465785",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-07",
+    "time": "05:40",
+    "text": "India supertanker among vessels attacked off UAE over the weekend https://t.co/GElwDLrmqn",
+    "url": "https://x.com/Reuters/status/2129798102026465785",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2129708765641375880",
     "account": "Reuters",
     "name": "Reuters",
@@ -19376,6 +19472,30 @@
    }
   ],
   "cuba": [
+   {
+    "id": "2129765809203605570",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-12-07",
+    "time": "03:31",
+    "text": "La #CIA dice que autores de operación contra Nicolás Maduro trabajan ahora en #Cuba \n\nEl personal de inteligencia y militar que actuó en Venezuela se centra ahora e la isla, reveló el jefe de la agencia, #JohnRatcliffe. (jc)\nhttps://t.co/OOpasaC0ra",
+    "url": "https://x.com/dw_espanol/status/2129765809203605570",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2129808600856248650",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-12-07",
+    "time": "06:21",
+    "text": "Desaparece en los #Everglades el piloto que sobrevoló La Habana\n\nLa avioneta del canadiense #StevenMylrea se perdió en algún punto del parque pantanoso en el sur de #Florida. (jc)\nhttps://t.co/7MAxb0fzU0",
+    "url": "https://x.com/dw_espanol/status/2129808600856248650",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
    {
     "id": "2129563867801870625",
     "account": "BrunoRguezP",
