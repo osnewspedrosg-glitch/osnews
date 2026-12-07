@@ -435,15 +435,21 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
     china: [
+      { id: "-Ma-dmuroeg", title: "German FM says China's trade imbalance 'not sustainable' | DW News", channel: "DW News", date: "2026-12-07" },
+      { id: "2KUmkOVLgME", title: "China's domination threatens the UK economy. This Is Why", channel: "Sky News", date: "2026-12-07" },
+      { id: "uPWAxnoAbHs", title: "Can pressure on China help Germany’s struggling car industry? | DW News", channel: "DW News", date: "2026-12-07" },
+      { id: "Xa8swC81ViY", title: "Le meurtre d’un chef chinois à New York ravive les inquiétudes sur les violences anti-asiatiques", channel: "FRANCE 24", date: "2026-12-07" },
+      { id: "91bw-aIcGAw", title: "La Chine mise sur 100 000 robots humanoïdes pour transformer le quotidien • FRANCE 24", channel: "FRANCE 24", date: "2026-12-07" },
+      { id: "9JzTOLnABNQ", title: "'Sad and angry': Killing of Chinese chef sparks anger in New York and Beijing • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-12-07" },
       { id: "wlwyLhUBL9s", title: "Could China's 'boat bridge' be built for a Taiwan invasion? | DW News", channel: "DW News", date: "2026-12-07" },
       { id: "EvGAalt8kkI", title: "\"Justice for Jacky\": Protests after Chinese chef dies in New York subway attack", channel: "euronews", date: "2026-12-07" },
-      { id: "kY4P2HQA89E", title: "LIVE: China's Zhuhai Airshow 2026 begins", channel: "Associated Press", date: "2026-12-07" },
+      { id: "kY4P2HQA89E", title: "LIVE: China's Zhuhai Airshow 2026", channel: "Associated Press", date: "2026-12-07" },
       { id: "kwucnEr9JcM", title: "China showcases its military might in massive air show", channel: "NBC News", date: "2026-12-07" },
       { id: "1W_qLl3Zpik", title: "Fallecen 26 personas tras incendiarse un camión dentro de un túnel en China", channel: "DW Español", date: "2026-12-06" },
       { id: "rSXnZuS1R8o", title: "How Chinese EV makers are reshaping Spain's auto industry | DW News", channel: "DW News", date: "2026-12-06" },
       { id: "EfIuUuPOuLI", title: "Pakistan unveils Chinese trackless trams, but at what cost? | DW News", channel: "DW News", date: "2026-12-06" },
       { id: "tTaNElbPQqE", title: "Highway tunnel fire in China kills 26 | DW News", channel: "DW News", date: "2026-12-05" },
-      { id: "How7W1ldduY", title: "China's demographic decline is India's biggest opportunity | Mapped Out", channel: "DW News", date: "2026-12-05" },
+      { id: "How7W1ldduY", title: "China is shrinking. Why isn’t India winning yet? | Mapped Out", channel: "DW News", date: "2026-12-05" },
       { id: "ViSTidtHPcw", title: "China investiga el incendio en un túnel que ha dejado 26 muertos", channel: "euronews (en español)", date: "2026-12-05" },
       { id: "tiRNRYJrIVY", title: "China tunnel fire kills 26 in world's deadliest such blaze in years", channel: "euronews", date: "2026-12-05" },
       { id: "KSviX97uO_s", title: "Chine : au moins 26 morts dans l'incendie d'un tunnel autoroutier dans le Fujian", channel: "euronews (en français)", date: "2026-12-05" },
@@ -453,7 +459,7 @@
     india: [
       { id: "bGFjFxU_YPg", title: "Will India and Bangladesh renew the Ganges Water Treaty? | DW News", channel: "DW News", date: "2026-12-07" },
       { id: "JtuI4tom9vM", title: "Man-eating tiger escapes Indian zoo, sparking major hunt | BBC News", channel: "BBC News", date: "2026-12-06" },
-      { id: "How7W1ldduY", title: "China's demographic decline is India's biggest opportunity | Mapped Out", channel: "DW News", date: "2026-12-05" },
+      { id: "How7W1ldduY", title: "China is shrinking. Why isn’t India winning yet? | Mapped Out", channel: "DW News", date: "2026-12-05" },
       { id: "iOWni-T37VE", title: "Why India and Pakistan's latest battle is over Netflix | DW News", channel: "DW News", date: "2026-12-04" },
       { id: "UAc7iKjdY9o", title: "Vins de Bordeaux : l'Inde, un marché à conquérir grâce à la baisse des taxes ? • FRANCE 24", channel: "FRANCE 24", date: "2026-12-02" },
       { id: "HJuDFRAvv0Q", title: "The world is betting on India | DW News", channel: "DW News", date: "2026-11-29" },
@@ -480,6 +486,8 @@
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
     cuba: [
+      { id: "Y7wXF5xS_vY", title: "🟣La CIA dice que los autores de operación contra Maduro trabajan ahora en Cuba", channel: "DW Español", date: "2026-12-07" },
+      { id: "jexHeY4li6o", title: "¿Advertencia o propaganda? Jefe de la CIA amenaza a Cuba con la misma operación militar en Venezuela", channel: "FRANCE 24 Español", date: "2026-12-07" },
       { id: "pINqez5o_UM", title: "Leaflet drop over Havana sparks regime outcry | DW News", channel: "DW News", date: "2026-12-06" },
       { id: "E9rCj62_tPk", title: "Una avioneta lanza sobre La Habana panfletos que piden \"la independencia del pueblo cubano\"", channel: "DW Español", date: "2026-12-05" },
       { id: "9_dTanPYUds", title: "Mystery plane drops 'freedom' leaflets over Havana | DW News", channel: "DW News", date: "2026-12-05" },
@@ -489,7 +497,7 @@
       { id: "k9r1zWi_CPc", title: "Pilot’s daring Cuba flyover", channel: "NBC News", date: "2026-12-05" },
       { id: "YDWDkaWHbBQ", title: "LIVE: View of Havana as unusual low-flying jet spotted over city", channel: "Reuters", date: "2026-12-04" },
       { id: "DLc0SyE75Xc", title: "Low-flying jet speeds over Cuban capital", channel: "Reuters", date: "2026-12-04" },
-      { id: "F1EMpD9FWyc", title: "Plane drops leaflets over Havana calling for free elections", channel: "Associated Press", date: "2026-12-04" },
+      { id: "F1EMpD9FWyc", title: "Plane drops leaflets over Havana calling for free elections in Cuba", channel: "Associated Press", date: "2026-12-04" },
       { id: "fQb27op_WSg", title: "Naufraga un carguero frente a Cuba y los cubanos se apresuran a rescatar lo que encuentran", channel: "DW Español", date: "2026-12-03" },
       { id: "WZKo4oyHodo", title: "Cuban government holds memorial for the 10th anniversary of the death of Fidel Castro", channel: "Associated Press", date: "2026-11-27" }
     ]
