@@ -435,21 +435,24 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
     china: [
+      { id: "wlwyLhUBL9s", title: "Could China's 'boat bridge' be built for a Taiwan invasion? | DW News", channel: "DW News", date: "2026-12-07" },
+      { id: "EvGAalt8kkI", title: "\"Justice for Jacky\": Protests after Chinese chef dies in New York subway attack", channel: "euronews", date: "2026-12-07" },
+      { id: "kY4P2HQA89E", title: "LIVE: China's Zhuhai Airshow 2026 begins", channel: "Associated Press", date: "2026-12-07" },
+      { id: "kwucnEr9JcM", title: "China showcases its military might in massive air show", channel: "NBC News", date: "2026-12-07" },
       { id: "1W_qLl3Zpik", title: "Fallecen 26 personas tras incendiarse un camión dentro de un túnel en China", channel: "DW Español", date: "2026-12-06" },
       { id: "rSXnZuS1R8o", title: "How Chinese EV makers are reshaping Spain's auto industry | DW News", channel: "DW News", date: "2026-12-06" },
+      { id: "EfIuUuPOuLI", title: "Pakistan unveils Chinese trackless trams, but at what cost? | DW News", channel: "DW News", date: "2026-12-06" },
       { id: "tTaNElbPQqE", title: "Highway tunnel fire in China kills 26 | DW News", channel: "DW News", date: "2026-12-05" },
       { id: "How7W1ldduY", title: "China's demographic decline is India's biggest opportunity | Mapped Out", channel: "DW News", date: "2026-12-05" },
       { id: "ViSTidtHPcw", title: "China investiga el incendio en un túnel que ha dejado 26 muertos", channel: "euronews (en español)", date: "2026-12-05" },
       { id: "tiRNRYJrIVY", title: "China tunnel fire kills 26 in world's deadliest such blaze in years", channel: "euronews", date: "2026-12-05" },
       { id: "KSviX97uO_s", title: "Chine : au moins 26 morts dans l'incendie d'un tunnel autoroutier dans le Fujian", channel: "euronews (en français)", date: "2026-12-05" },
       { id: "8cUZRkNxOHU", title: "Why the U.S. wants to keep advanced AI chips out of China's hands", channel: "PBS NewsHour", date: "2026-12-05" },
-      { id: "mGVuJ-fbhD8", title: "Huang admite que equipos con chips de Nvidia llegan ilegalmente a China", channel: "DW Español", date: "2026-12-04" },
-      { id: "-ZuEdWldvPE", title: "Nvidia CEO faces Congress: Is China circumventing US AI chip export controls? | DW News", channel: "DW News", date: "2026-12-04" },
-      { id: "0O_1B8ZZsJU", title: "Jensen Huang de Nvidia admite que chips de IA probablemente ingresaron de contrabando a China", channel: "FRANCE 24 Español", date: "2026-12-04" },
-      { id: "9Ga4VCLL3ws", title: "Jensen Huang admitió contrabando de chips de Nvidia a China: \"probablemente llegaron allá\"", channel: "FRANCE 24 Español", date: "2026-12-04" },
-      { id: "LeMFs2GkewM", title: "Why are we seeing so many Chinese cars on UK roads?", channel: "ITV News", date: "2026-12-04" }
+      { id: "mGVuJ-fbhD8", title: "Huang admite que equipos con chips de Nvidia llegan ilegalmente a China", channel: "DW Español", date: "2026-12-04" }
     ],
     india: [
+      { id: "bGFjFxU_YPg", title: "Will India and Bangladesh renew the Ganges Water Treaty? | DW News", channel: "DW News", date: "2026-12-07" },
+      { id: "JtuI4tom9vM", title: "Man-eating tiger escapes Indian zoo, sparking major hunt | BBC News", channel: "BBC News", date: "2026-12-06" },
       { id: "How7W1ldduY", title: "China's demographic decline is India's biggest opportunity | Mapped Out", channel: "DW News", date: "2026-12-05" },
       { id: "iOWni-T37VE", title: "Why India and Pakistan's latest battle is over Netflix | DW News", channel: "DW News", date: "2026-12-04" },
       { id: "UAc7iKjdY9o", title: "Vins de Bordeaux : l'Inde, un marché à conquérir grâce à la baisse des taxes ? • FRANCE 24", channel: "FRANCE 24", date: "2026-12-02" },
