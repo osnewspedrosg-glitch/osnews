@@ -435,6 +435,9 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
     china: [
+      { id: "Qs7Q4o3fw1U", title: "Sommet États-Unis-Afrique à Maurice, quels enjeux face à l’influence chinoise ? • FRANCE 24", channel: "FRANCE 24", date: "2026-12-08" },
+      { id: "jNc4R3x_3cA", title: "China debuts humanoid military robot at Zhuhai air show", channel: "Reuters", date: "2026-12-08" },
+      { id: "tNzZCUG6QXs", title: "China demands justice after fatal attack on NYC chef", channel: "CNN", date: "2026-12-08" },
       { id: "NqIisvrMOms", title: "Australian police arrest man accused of spying for China", channel: "Reuters", date: "2026-12-08" },
       { id: "kMvcianZqV4", title: "Suspects appear in court over deadly subway beating of Chinese immigrant", channel: "CBS News", date: "2026-12-08" },
       { id: "FP-FRZzVeMw", title: "Beating death of Chinese immigrant chef sparks protests for justice and safer NYC subways", channel: "PBS NewsHour", date: "2026-12-08" },
@@ -461,6 +464,7 @@
       { id: "mGVuJ-fbhD8", title: "Huang admite que equipos con chips de Nvidia llegan ilegalmente a China", channel: "DW Español", date: "2026-12-04" }
     ],
     india: [
+      { id: "gITHaKIWRjU", title: "Google's $15 billion data center puts an Indian coastal city on edge | DW News", channel: "DW News", date: "2026-12-08" },
       { id: "Lry-Eelxff4", title: "India's aging population creates a senior-care market few can afford", channel: "Reuters", date: "2026-12-08" },
       { id: "bGFjFxU_YPg", title: "Will India and Bangladesh renew the Ganges Water Treaty? | DW News", channel: "DW News", date: "2026-12-07" },
       { id: "JtuI4tom9vM", title: "Man-eating tiger escapes Indian zoo, sparking major hunt | BBC News", channel: "BBC News", date: "2026-12-06" },
@@ -491,6 +495,7 @@
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
     cuba: [
+      { id: "KYSU-qdFanA", title: "La CIA dice que autores de operación contra Maduro están ahora en Cuba", channel: "DW Español", date: "2026-12-07" },
       { id: "yDyavuUJ4BE", title: "STEVEN MYLREA: Cronología del piloto que sobrevoló Cuba | EL PAÍS", channel: "EL PAÍS", date: "2026-12-07" },
       { id: "Y7wXF5xS_vY", title: "🟣La CIA dice que los autores de operación contra Maduro trabajan ahora en Cuba", channel: "DW Español", date: "2026-12-07" },
       { id: "jexHeY4li6o", title: "¿Advertencia o propaganda? Jefe de la CIA amenaza a Cuba con la misma operación militar en Venezuela", channel: "FRANCE 24 Español", date: "2026-12-07" },

@@ -1,6 +1,27 @@
 {
  "china": [
   {
+   "id": "Qs7Q4o3fw1U",
+   "title": "Sommet États-Unis-Afrique à Maurice, quels enjeux face à l’influence chinoise ? • FRANCE 24",
+   "channel": "FRANCE 24",
+   "date": "2026-12-08",
+   "lang": "fr"
+  },
+  {
+   "id": "jNc4R3x_3cA",
+   "title": "China debuts humanoid military robot at Zhuhai air show",
+   "channel": "Reuters",
+   "date": "2026-12-08",
+   "lang": "en"
+  },
+  {
+   "id": "tNzZCUG6QXs",
+   "title": "China demands justice after fatal attack on NYC chef",
+   "channel": "CNN",
+   "date": "2026-12-08",
+   "lang": "en"
+  },
+  {
    "id": "NqIisvrMOms",
    "title": "Australian police arrest man accused of spying for China",
    "channel": "Reuters",
@@ -170,6 +191,13 @@
   }
  ],
  "india": [
+  {
+   "id": "gITHaKIWRjU",
+   "title": "Google's $15 billion data center puts an Indian coastal city on edge | DW News",
+   "channel": "DW News",
+   "date": "2026-12-08",
+   "lang": "en"
+  },
   {
    "id": "Lry-Eelxff4",
    "title": "India's aging population creates a senior-care market few can afford",
@@ -356,6 +384,13 @@
   }
  ],
  "cuba": [
+  {
+   "id": "KYSU-qdFanA",
+   "title": "La CIA dice que autores de operación contra Maduro están ahora en Cuba",
+   "channel": "DW Español",
+   "date": "2026-12-07",
+   "lang": "es"
+  },
   {
    "id": "yDyavuUJ4BE",
    "title": "STEVEN MYLREA: Cronología del piloto que sobrevoló Cuba | EL PAÍS",
