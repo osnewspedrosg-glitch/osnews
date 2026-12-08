@@ -435,6 +435,15 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
     china: [
+      { id: "JG-iP5IRAus", title: "Indictment reveals details of alleged scheme to funnel Nvidia’s chips to China", channel: "CNN", date: "2026-12-08" },
+      { id: "ZRdkDst0iAI", title: "US indicts Chinese man for diverting Nvidia chips to China on behalf of Megaspeed • FRANCE 24", channel: "FRANCE 24 English", date: "2026-12-08" },
+      { id: "WohsI3Hy1Hk", title: "DOJ charges Chinese electronics CEO in Nvidia chip diversion case", channel: "CBS News", date: "2026-12-08" },
+      { id: "rvVLr8680uA", title: "Chinese exec smuggled Nvidia AI chips to China, DOJ alleges", channel: "CNN", date: "2026-12-08" },
+      { id: "e8Zvzb0sjOk", title: "'Kill switch', diversification, connected cars: What's in the EU's new China trade package", channel: "euronews", date: "2026-12-08" },
+      { id: "hhz19dW3AVg", title: "Justice Department accuses three people of conspiring to smuggle AI chips to China", channel: "NBC News", date: "2026-12-08" },
+      { id: "VaBVovGHc7A", title: "Wedged between Russia and China, Mongolia pitches itself as an AI data hub", channel: "euronews", date: "2026-12-08" },
+      { id: "mrg4dcQsJAI", title: "Meurtre d’un chef chinois à New York, Trump réclame une peine plus lourde pour le jeune suspect", channel: "FRANCE 24", date: "2026-12-08" },
+      { id: "dug8TbVaxKk", title: "EPP suspends Vučić's SNS over ties with Russia and China", channel: "euronews", date: "2026-12-08" },
       { id: "Qs7Q4o3fw1U", title: "Sommet États-Unis-Afrique à Maurice, quels enjeux face à l’influence chinoise ? • FRANCE 24", channel: "FRANCE 24", date: "2026-12-08" },
       { id: "jNc4R3x_3cA", title: "China debuts humanoid military robot at Zhuhai air show", channel: "Reuters", date: "2026-12-08" },
       { id: "tNzZCUG6QXs", title: "China demands justice after fatal attack on NYC chef", channel: "CNN", date: "2026-12-08" },
