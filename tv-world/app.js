@@ -435,6 +435,10 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
     china: [
+      { id: "NqIisvrMOms", title: "Australian police arrest man accused of spying for China", channel: "Reuters", date: "2026-12-08" },
+      { id: "kMvcianZqV4", title: "Suspects appear in court over deadly subway beating of Chinese immigrant", channel: "CBS News", date: "2026-12-08" },
+      { id: "FP-FRZzVeMw", title: "Beating death of Chinese immigrant chef sparks protests for justice and safer NYC subways", channel: "PBS NewsHour", date: "2026-12-08" },
+      { id: "qJ-2azM2ZJI", title: "Nvidia had \"secret agreement\" with Beijing, hidden from the U.S. until last week", channel: "CBS News", date: "2026-12-07" },
       { id: "-Ma-dmuroeg", title: "German FM says China's trade imbalance 'not sustainable' | DW News", channel: "DW News", date: "2026-12-07" },
       { id: "2KUmkOVLgME", title: "China's domination threatens the UK economy. This Is Why", channel: "Sky News", date: "2026-12-07" },
       { id: "uPWAxnoAbHs", title: "Can pressure on China help Germany’s struggling car industry? | DW News", channel: "DW News", date: "2026-12-07" },
@@ -457,6 +461,7 @@
       { id: "mGVuJ-fbhD8", title: "Huang admite que equipos con chips de Nvidia llegan ilegalmente a China", channel: "DW Español", date: "2026-12-04" }
     ],
     india: [
+      { id: "Lry-Eelxff4", title: "India's aging population creates a senior-care market few can afford", channel: "Reuters", date: "2026-12-08" },
       { id: "bGFjFxU_YPg", title: "Will India and Bangladesh renew the Ganges Water Treaty? | DW News", channel: "DW News", date: "2026-12-07" },
       { id: "JtuI4tom9vM", title: "Man-eating tiger escapes Indian zoo, sparking major hunt | BBC News", channel: "BBC News", date: "2026-12-06" },
       { id: "How7W1ldduY", title: "China is shrinking. Why isn’t India winning yet? | Mapped Out", channel: "DW News", date: "2026-12-05" },
@@ -486,6 +491,7 @@
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
     cuba: [
+      { id: "yDyavuUJ4BE", title: "STEVEN MYLREA: Cronología del piloto que sobrevoló Cuba | EL PAÍS", channel: "EL PAÍS", date: "2026-12-07" },
       { id: "Y7wXF5xS_vY", title: "🟣La CIA dice que los autores de operación contra Maduro trabajan ahora en Cuba", channel: "DW Español", date: "2026-12-07" },
       { id: "jexHeY4li6o", title: "¿Advertencia o propaganda? Jefe de la CIA amenaza a Cuba con la misma operación militar en Venezuela", channel: "FRANCE 24 Español", date: "2026-12-07" },
       { id: "pINqez5o_UM", title: "Leaflet drop over Havana sparks regime outcry | DW News", channel: "DW News", date: "2026-12-06" },

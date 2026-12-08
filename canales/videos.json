@@ -1,6 +1,34 @@
 {
  "china": [
   {
+   "id": "NqIisvrMOms",
+   "title": "Australian police arrest man accused of spying for China",
+   "channel": "Reuters",
+   "date": "2026-12-08",
+   "lang": "en"
+  },
+  {
+   "id": "kMvcianZqV4",
+   "title": "Suspects appear in court over deadly subway beating of Chinese immigrant",
+   "channel": "CBS News",
+   "date": "2026-12-08",
+   "lang": "en"
+  },
+  {
+   "id": "FP-FRZzVeMw",
+   "title": "Beating death of Chinese immigrant chef sparks protests for justice and safer NYC subways",
+   "channel": "PBS NewsHour",
+   "date": "2026-12-08",
+   "lang": "en"
+  },
+  {
+   "id": "qJ-2azM2ZJI",
+   "title": "Nvidia had \"secret agreement\" with Beijing, hidden from the U.S. until last week",
+   "channel": "CBS News",
+   "date": "2026-12-07",
+   "lang": "en"
+  },
+  {
    "id": "-Ma-dmuroeg",
    "title": "German FM says China's trade imbalance 'not sustainable' | DW News",
    "channel": "DW News",
@@ -142,6 +170,13 @@
   }
  ],
  "india": [
+  {
+   "id": "Lry-Eelxff4",
+   "title": "India's aging population creates a senior-care market few can afford",
+   "channel": "Reuters",
+   "date": "2026-12-08",
+   "lang": "en"
+  },
   {
    "id": "bGFjFxU_YPg",
    "title": "Will India and Bangladesh renew the Ganges Water Treaty? | DW News",
@@ -321,6 +356,13 @@
   }
  ],
  "cuba": [
+  {
+   "id": "yDyavuUJ4BE",
+   "title": "STEVEN MYLREA: Cronología del piloto que sobrevoló Cuba | EL PAÍS",
+   "channel": "EL PAÍS",
+   "date": "2026-12-07",
+   "lang": "es"
+  },
   {
    "id": "Y7wXF5xS_vY",
    "title": "🟣La CIA dice que los autores de operación contra Maduro trabajan ahora en Cuba",

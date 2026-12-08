@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T00:16:03+01:00",
+ "fetched_at": "2026-12-08T08:12:03+01:00",
  "timezone": "Europe/Madrid",
  "method": "x.search_posts_all, official politician (government-verified) and official European/US TV-news accounts; start_time 2026-09-01T00:00:00Z (TV China/India/Morocco/Cuba from 2026-10-01T00:00:00Z); -is:retweet -is:reply; literal text only, country must appear in the post",
  "accounts": {
@@ -278,6 +278,222 @@
  },
  "countries": {
   "china": [
+   {
+    "id": "2130188123183436069",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-08",
+    "time": "07:30",
+    "text": "Australian police arrested and charged a man whom they accuse of spying for China, alleging he ‌gathered information on high-level public office holders and hired a private investigator to obtain details about a local pro-Hong Kong democracy activist https://t.co/jMHgGF6MIK https://t.co/ouDeMBJMHB",
+    "url": "https://x.com/Reuters/status/2130188123183436069",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130187797059224047",
+    "account": "CNN",
+    "name": "CNN",
+    "date": "2026-12-08",
+    "time": "07:28",
+    "text": "Global demand for Chinese-made goods continues to soar, with the country inching closer to another record trade surplus in 2026, despite maneuvers by Washington and Brussels to curb Beijing's growing trade dominance. https://t.co/cMX0vU1bzR https://t.co/nakBVC6ces",
+    "url": "https://x.com/CNN/status/2130187797059224047",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130187622316429615",
+    "account": "euronewses",
+    "name": "euronews español",
+    "date": "2026-12-08",
+    "time": "07:28",
+    "text": "Las exportaciones de China se dispararon casi un tercio el mes pasado, según datos del martes, situando al país al borde de otro récord anual de superávit comercial pese a sus problemas económicos internos. https://t.co/rZrGNcoLRD",
+    "url": "https://x.com/euronewses/status/2130187622316429615",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130183131021934844",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-08",
+    "time": "07:10",
+    "text": "New York City teens charged with murder on subway, China protests killing https://t.co/I2UaZsaBqT",
+    "url": "https://x.com/Reuters/status/2130183131021934844",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130178111383757070",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-08",
+    "time": "06:50",
+    "text": "Takeaways from Nvidia lawyer's testimony on China chip sales https://t.co/HzfEPOSO2w",
+    "url": "https://x.com/Reuters/status/2130178111383757070",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130178070359261316",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-08",
+    "time": "06:50",
+    "text": "China has likely overtaken France and Italy in the global gold-reserve rankings, leaving only the US, Germany and the IMF with larger holdings, after official data showed the People's Bank of China extended its bullion-buying streak in November https://t.co/jB1RRxkUjo",
+    "url": "https://x.com/Reuters/status/2130178070359261316",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130143017046876316",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-12-08",
+    "time": "04:30",
+    "text": "La Policía de #Australia  arresta a un supuesto espía de China\n\nEl sospechoso es australiano y es acusado de recabar información para el Ministerio de Seguridad Estatal chino. (mg)\n\nLea el artículo completo haciendo clic en la imagen \nhttps://t.co/bhDnROnPLp",
+    "url": "https://x.com/dw_espanol/status/2130143017046876316",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130140643553124810",
+    "account": "France24_es",
+    "name": "FRANCE 24 Español",
+    "date": "2026-12-08",
+    "time": "04:21",
+    "text": "¿Odio racial?: esto se sabe del asesinato de un chef chino en Nueva York\n➡️ https://t.co/XD7rYDfRFG https://t.co/A38TIDAHXo",
+    "url": "https://x.com/France24_es/status/2130140643553124810",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130138485537575195",
+    "account": "Chinamission2un",
+    "name": "Chinese Mission to UN",
+    "date": "2026-12-08",
+    "time": "04:12",
+    "text": "Rainbow over #Zhuhai!\n\nThe Bayi Aerobatic Team just wowed the crowd at Airshow China with breathtaking aerial displays.\n\nChina’s pilots on full display.\n#AirshowChina #CoolChina https://t.co/KBHgOqdLZY",
+    "url": "https://x.com/Chinamission2un/status/2130138485537575195",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2130137326340771884",
+    "account": "Chinamission2un",
+    "name": "Chinese Mission to UN",
+    "date": "2026-12-08",
+    "time": "04:08",
+    "text": "The world’s longest-span steel arch bridge has completed its main structure in Chongqing!\n\nA new engineering landmark rises in southwest China.\n#CoolChina #Chongqing https://t.co/s1VfJiclp4",
+    "url": "https://x.com/Chinamission2un/status/2130137326340771884",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2130136791156249029",
+    "account": "Chinamission2un",
+    "name": "Chinese Mission to UN",
+    "date": "2026-12-08",
+    "time": "04:06",
+    "text": "Airshow China 2026 is underway in Zhuhai!\n\nThe 16th China International Aviation and Aerospace Exhibition opened Monday, showcasing cutting-edge aircraft and breathtaking aerial performances.\n#AirshowChina https://t.co/28mAohJ2md",
+    "url": "https://x.com/Chinamission2un/status/2130136791156249029",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2130136328163528936",
+    "account": "Chinamission2un",
+    "name": "Chinese Mission to UN",
+    "date": "2026-12-08",
+    "time": "04:04",
+    "text": "Over 200 orders for the C919 at Airshow China!\n\nChina’s first independently developed large passenger aircraft continues to demonstrate its growing competitiveness.\n#C919 #AirshowChina https://t.co/wu5MaY7IfL",
+    "url": "https://x.com/Chinamission2un/status/2130136328163528936",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2130135296012427457",
+    "account": "Chinamission2un",
+    "name": "Chinese Mission to UN",
+    "date": "2026-12-08",
+    "time": "04:00",
+    "text": "Gabonese President Brice Clotaire Oligui Nguema called Gabon’s debut at the China International Import Expo a remarkable success, praising the opportunities created by China’s zero-tariff policy.\n\nHe highlighted the CIIE’s role in advancing mutually beneficial China-Africa cooperation and shared his vision for Gabon’s digital transformation through partnership with China.\n#CIIE #ChinaAfrica",
+    "url": "https://x.com/Chinamission2un/status/2130135296012427457",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2130135022606663723",
+    "account": "Chinamission2un",
+    "name": "Chinese Mission to UN",
+    "date": "2026-12-08",
+    "time": "03:59",
+    "text": "As @UNIDO marks its 60th anniversary, Director General Gerd Mueller thanked China for its longstanding support and looked forward to deeper cooperation on industrial development — especially with countries of the Global South.\n\nChina remains a committed partner in advancing shared prosperity.\n#UNIDO #GlobalSouth #China",
+    "url": "https://x.com/Chinamission2un/status/2130135022606663723",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2130131504940380470",
+    "account": "washingtonpost",
+    "name": "The Washington Post",
+    "date": "2026-12-08",
+    "time": "03:45",
+    "text": "Vice President JD Vance urged Congress to strengthen export controls, days after Nvidia chief executive Jensen Huang faced questioning from lawmakers about the company’s business in China and his personal conduct. https://t.co/KKtQDeNXXd",
+    "url": "https://x.com/washingtonpost/status/2130131504940380470",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130125208879263993",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-08",
+    "time": "03:20",
+    "text": "New York City teenagers face murder charges after assaulting a Chinese man on the subway who later died of his injuries, a case that ​sparked a weekend demonstration, prompted protest from China, and led to calls to ensure safety for the millions of daily riders of the subway in ‌the largest US city https://t.co/VGBGLLSyFt",
+    "url": "https://x.com/Reuters/status/2130125208879263993",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130118833998565480",
+    "account": "FRANCE24",
+    "name": "FRANCE 24",
+    "date": "2026-12-08",
+    "time": "02:54",
+    "text": "Nvidia agreed to undisclosed Chinese conditions to secure key technology\n➡️ https://t.co/pkBuAlC1mP https://t.co/pfoxQlaKSk",
+    "url": "https://x.com/FRANCE24/status/2130118833998565480",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130104362819293601",
+    "account": "MFA_China",
+    "name": "CHINA MFA Spokesperson 中国外交部发言人",
+    "date": "2026-12-08",
+    "time": "01:57",
+    "text": "Xiamen brings back its lake, mangroves, and dolphins—not as separate fixes, but as one connected ecosystem. 🌱\n\nA city’s answer to healing its coast, with insights that travel well beyond China. https://t.co/idCDW6kfOe",
+    "url": "https://x.com/MFA_China/status/2130104362819293601",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
    {
     "id": "2130075524017930586",
     "account": "AP",
@@ -10457,6 +10673,30 @@
   ],
   "india": [
    {
+    "id": "2130156345374683205",
+    "account": "MEAIndia",
+    "name": "Randhir Jaiswal",
+    "date": "2026-12-08",
+    "time": "05:23",
+    "text": "Warm welcome to FM Dr. @MusaliaMudavadi, Prime Cabinet Secretary & Cabinet Secretary for Foreign and Diaspora Affairs of Kenya, as he arrives in New Delhi for the 4th India- Kenya Joint Commission Meeting.\n\nConnected by historic ties, shared maritime heritage and people to people ties, India and Kenya stand together as key partners in the Global South and the Indian Ocean region. 🇮🇳🇰🇪",
+    "url": "https://x.com/MEAIndia/status/2130156345374683205",
+    "lang": "en",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2130095659835396128",
+    "account": "BBCWorld",
+    "name": "BBC News (World)",
+    "date": "2026-12-08",
+    "time": "01:22",
+    "text": "Foreign investors return to India but its economy faces fresh challenges https://t.co/cgTHhAbsYQ",
+    "url": "https://x.com/BBCWorld/status/2130095659835396128",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2130071153553097069",
     "account": "Reuters",
     "name": "Reuters",
@@ -20228,6 +20468,18 @@
    }
   ],
   "cuba": [
+   {
+    "id": "2130137833171976593",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-08",
+    "time": "04:10",
+    "text": "Pilot who dropped leaflets on Havana apparently in Florida Everglades after crash landing https://t.co/z0HIgk0JPM",
+    "url": "https://x.com/Reuters/status/2130137833171976593",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
    {
     "id": "2130075090951790813",
     "account": "Reuters",
