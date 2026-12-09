@@ -435,6 +435,12 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
     china: [
+      { id: "J9bwzJPVU34", title: "DOJ Indictment Outlines Plot to Get Nvidia Chips Into China", channel: "CNN", date: "2026-12-09" },
+      { id: "c4X09at2Hek", title: "Report: Megaspeed Executives Were in Touch With China’s Spy Agency", channel: "CNN", date: "2026-12-09" },
+      { id: "K2utKOQErdA", title: "DOJ charges 3 men with conspiring to divert Nvidia chips to China for Megaspeed", channel: "CBS News", date: "2026-12-09" },
+      { id: "EYg6Nh04Ops", title: "Chinese CEO charged with smuggling Nvidia chips", channel: "NBC News", date: "2026-12-09" },
+      { id: "ResQB3o296Y", title: "As space weapons fuel a new arms race, Chinese test alarms U.S.", channel: "PBS NewsHour", date: "2026-12-09" },
+      { id: "pNzPqWuKmvk", title: "DOJ says Chinese CEO helped Megaspeed smuggle Nvidia chips into China", channel: "PBS NewsHour", date: "2026-12-09" },
       { id: "JG-iP5IRAus", title: "Indictment reveals details of alleged scheme to funnel Nvidia’s chips to China", channel: "CNN", date: "2026-12-08" },
       { id: "ZRdkDst0iAI", title: "US indicts Chinese man for diverting Nvidia chips to China on behalf of Megaspeed • FRANCE 24", channel: "FRANCE 24 English", date: "2026-12-08" },
       { id: "WohsI3Hy1Hk", title: "DOJ charges Chinese electronics CEO in Nvidia chip diversion case", channel: "CBS News", date: "2026-12-08" },
