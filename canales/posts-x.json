@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T08:16:26+01:00",
+ "fetched_at": "2026-12-09T16:15:53+01:00",
  "timezone": "Europe/Madrid",
  "method": "x.search_posts_all, official politician (government-verified) and official European/US TV-news accounts; start_time 2026-09-01T00:00:00Z (TV China/India/Morocco/Cuba from 2026-10-01T00:00:00Z); -is:retweet -is:reply; literal text only, country must appear in the post",
  "accounts": {
@@ -278,6 +278,186 @@
  },
  "countries": {
   "china": [
+   {
+    "id": "2130675398014853547",
+    "account": "euronewses",
+    "name": "euronews español",
+    "date": "2026-12-09",
+    "time": "15:46",
+    "text": "Bruselas prepara un nuevo escudo comercial frente a China\n➡️ https://t.co/PJlBIiltDV https://t.co/eyAM2vI4sz",
+    "url": "https://x.com/euronewses/status/2130675398014853547",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130672580851843375",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-09",
+    "time": "15:35",
+    "text": "China executes former official after rare death sentence in $330 million graft case https://t.co/Dgz2q6mqYL",
+    "url": "https://x.com/Reuters/status/2130672580851843375",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130668242960289865",
+    "account": "euronewses",
+    "name": "euronews español",
+    "date": "2026-12-09",
+    "time": "15:17",
+    "text": "Pekín dice que agencias de espionaje de EE.UU. socavan la competencia, tras un informe que dice que la CIA informa a grandes empresas de IA sobre el trabajo de China.\n➡️ https://t.co/9wnrr6s5Iv https://t.co/txoJF3AVb3",
+    "url": "https://x.com/euronewses/status/2130668242960289865",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130665731213902296",
+    "account": "euronews",
+    "name": "euronews",
+    "date": "2026-12-09",
+    "time": "15:07",
+    "text": "Beijing says US spy agencies are undermining fair competition, after a report said the CIA briefs leading US AI companies on China’s AI work. https://t.co/L78WL4IIss",
+    "url": "https://x.com/euronews/status/2130665731213902296",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130663505657516295",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-09",
+    "time": "14:59",
+    "text": "Nvidia faces intense scrutiny as delayed chip shipment figures loom. CEO Jensen Huang is set to appear before Congress on December 10 over his affair with a suspected Chinese spy and Beijing's access to US AI chips. Listen to Morning Bid for more https://t.co/aPITQcISge https://t.co/MWcosIBPhi",
+    "url": "https://x.com/Reuters/status/2130663505657516295",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130660020618453036",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-09",
+    "time": "14:45",
+    "text": "🔊 China has quietly put an American seismologist on trial, despite repeated requests from President Trump for his release. His family says the espionage charges are baseless. More on the Reuters World News podcast https://t.co/H8UvlNXoLf https://t.co/1jzDNoPMrw",
+    "url": "https://x.com/Reuters/status/2130660020618453036",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130644921484706123",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-09",
+    "time": "13:45",
+    "text": "🔊 A Chinese CEO has been charged with conspiring to funnel Nvidia technology to China. Listen to this episode of the Reuters World News podcast for more https://t.co/RPfSGI8blZ https://t.co/sXTZ6J9nuz",
+    "url": "https://x.com/Reuters/status/2130644921484706123",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130641124444274827",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-09",
+    "time": "13:30",
+    "text": "China displays swarm and strike drones at air show as rivals assess capabilities https://t.co/Yl17La83RM",
+    "url": "https://x.com/Reuters/status/2130641124444274827",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130627632467263893",
+    "account": "AP",
+    "name": "The Associated Press",
+    "date": "2026-12-09",
+    "time": "12:36",
+    "text": "A 17-year-old has been indicted on a murder charge in the beating death of a Chinese chef in a New York City subway station, Brooklyn District Attorney Eric Gonzalez said Monday. Liang Jie Cai, 42, was on a train in Brooklyn around on Nov. 25 when he was approached by three minors and beaten, police said. He suffered severe head trauma and died Friday, more than a week after the attack.",
+    "url": "https://x.com/AP/status/2130627632467263893",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130611161066332607",
+    "account": "el_pais",
+    "name": "EL PAÍS",
+    "date": "2026-12-09",
+    "time": "11:31",
+    "text": "David Dorfman, el actor infantil de ‘The Ring’, es uno de los abogados que interrogó a Jensen Huang por el caso Nvidia. Tras su paso por el cine de terror, ahora es asesor jurídico y subdirector de personal de la Comisión Especial de la Cámara de Representantes sobre China",
+    "url": "https://x.com/el_pais/status/2130611161066332607",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130608948411617357",
+    "account": "euronewses",
+    "name": "euronews español",
+    "date": "2026-12-09",
+    "time": "11:22",
+    "text": "EE.UU. acusa a Megaspeed de desviar chips a China. El Departamento de Justicia de Estados Unidos imputa a un ejecutivo vinculado a Megaspeed por conspirar para enviar ilegalmente a China servidores con tecnología de Nvidia valorados en 2.300 millones de euros\n#Nvidia #Tecnologia https://t.co/JMEXMbl0M1",
+    "url": "https://x.com/euronewses/status/2130608948411617357",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130608424081654017",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-09",
+    "time": "11:20",
+    "text": "From Breakingviews - Breakingviews - COMMENTARY: World will pay price for Chinese drug addiction https://t.co/rTaNltdB3r",
+    "url": "https://x.com/Reuters/status/2130608424081654017",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130600854902227212",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-09",
+    "time": "10:50",
+    "text": "US House set to consider defense bill with new China chip restrictions https://t.co/0yxNwkOMvh",
+    "url": "https://x.com/Reuters/status/2130600854902227212",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130582579740856478",
+    "account": "AP",
+    "name": "The Associated Press",
+    "date": "2026-12-09",
+    "time": "09:37",
+    "text": "North Korea launched an unidentified projectile toward the sea on Wednesday, South Korea’s military said, days after North Korean leader Kim Jong Un wrapped up his state visit to China meant to deepen ties. https://t.co/q4vSJY26mW",
+    "url": "https://x.com/AP/status/2130582579740856478",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130582013434343862",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-12-09",
+    "time": "09:35",
+    "text": "Corea del Norte habría lanzado un misil balístico hacia mar de Japón\n\n#Corea del Norte lanzó al menos un #proyectil no identificado, según informó el Ejército de Corea del Sur, pocos días después de que el líder norcoreano #Kim concluyera su primera visita a #China. (cp).",
+    "url": "https://x.com/dw_espanol/status/2130582013434343862",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
    {
     "id": "2130539203356238159",
     "account": "Reuters",
@@ -11441,6 +11621,114 @@
   ],
   "india": [
    {
+    "id": "2130666303316791612",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-09",
+    "time": "15:10",
+    "text": "Why a Scotch tariff dispute will dominate the UK finance minister's India visit https://t.co/ivRgQOkK1W",
+    "url": "https://x.com/Reuters/status/2130666303316791612",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130657476492099679",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-09",
+    "time": "14:35",
+    "text": "Walmart-backed Indian payments firm PhonePe turns profitable ahead of public debut, filing shows https://t.co/1H8m9X5VVD",
+    "url": "https://x.com/Reuters/status/2130657476492099679",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130636098753704217",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-09",
+    "time": "13:10",
+    "text": "India revives talks with Russia's Rosatom on lithium project in Mali, people say https://t.co/8OoGh2OFqj",
+    "url": "https://x.com/Reuters/status/2130636098753704217",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130635503313834044",
+    "account": "DrSJaishankar",
+    "name": "Dr. S. Jaishankar",
+    "date": "2026-12-09",
+    "time": "13:07",
+    "text": "Delighted to speak today at the Second Aravalli Summit ‘Lokasangraha: India and Remaking of the World Order’ at @JNU_official_50.\n\nMade the following observations:\n\n⭐️ Remaking India & remaking the world order are two sides of the same coin. As economic assumptions were revised and political alternatives emerged, foreign policy too underwent reform.\n\n⭐️ The closed socialist model which India pursued for the first four and half decades after independence failed us. This old economic thinking was an integral part of a larger political philosophy, reflected in our distinct foreign policy preferences.\n \n⭐️ In the early 1990s, domestic political choices, tepid economic growth and a closed mindset shaped our relations with neighbourhood and beyond. We had little to offer to the Global South and were left out of emerging mechanisms.\n\n⭐️ Since 2014, through more resources & greater capability, better organization, clearer strategy, tighter coordination & bigger ambitions, India’s relevance and value to the world have steadily increased.\n\n⭐️ The intangible factors of remaking are equally important. India today projects its history, culture & traditions on the international stage. We bring our distinctive personality to the global discourse.",
+    "url": "https://x.com/DrSJaishankar/status/2130635503313834044",
+    "lang": "en",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2130623525060805100",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-09",
+    "time": "12:20",
+    "text": "India regulator may dilute proposed insurance distribution reforms, industry sources say https://t.co/Guktzg2XFV",
+    "url": "https://x.com/Reuters/status/2130623525060805100",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130617408088129559",
+    "account": "DrSJaishankar",
+    "name": "Dr. S. Jaishankar",
+    "date": "2026-12-09",
+    "time": "11:55",
+    "text": "My remarks at the Second Aravalli Summit organised by the JNU, New Delhi https://t.co/I2O753prMk",
+    "url": "https://x.com/DrSJaishankar/status/2130617408088129559",
+    "lang": "en",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2130605888964550658",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-09",
+    "time": "11:10",
+    "text": "Authorities race to contain spread of Nipah virus in southern India https://t.co/WnHJlJ7ogr",
+    "url": "https://x.com/Reuters/status/2130605888964550658",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130595889936761020",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-09",
+    "time": "10:30",
+    "text": "Walmart-backed Indian payments firm PhonePe turns profitable ahead of public debut, filing shows https://t.co/GAfXkwlRKz",
+    "url": "https://x.com/Reuters/status/2130595889936761020",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130573184856424902",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-09",
+    "time": "09:00",
+    "text": "EXCLUSIVE: India seeks Canada investment pledge in return for market access in trade deal, envoy says https://t.co/jaGfTWv56n",
+    "url": "https://x.com/Reuters/status/2130573184856424902",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2130560146892034493",
     "account": "PMOIndia",
     "name": "PMO India",
@@ -19843,6 +20131,30 @@
   ],
   "morocco": [
    {
+    "id": "2130677875569500521",
+    "account": "MarocDiplomatie",
+    "name": "Maroc Diplomatie 🇲🇦",
+    "date": "2026-12-09",
+    "time": "15:56",
+    "text": "Le Portugal salue la vision de Sa Majesté le Roi Mohammed VI, que Dieu L’assiste, pour la modernisation du Maroc et le développement de l’Afrique.\n\n🔗https://t.co/mXxptOktGe https://t.co/jQwUNgboXA",
+    "url": "https://x.com/MarocDiplomatie/status/2130677875569500521",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2130668378264363024",
+    "account": "MarocDiplomatie",
+    "name": "Maroc Diplomatie 🇲🇦",
+    "date": "2026-12-09",
+    "time": "15:18",
+    "text": "#Sahara_Marocain: la République portugaise \"réaffirme son plein soutien à l’Initiative marocaine d’autonomie dans son intégralité, comme la base la plus sérieuse, crédible et constructive pour le règlement de ce différend.\"\n\n🔗https://t.co/z0BudgVKln https://t.co/vgkr4xA6ir",
+    "url": "https://x.com/MarocDiplomatie/status/2130668378264363024",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
     "id": "2130342187540021450",
     "account": "MarocDiplomatie",
     "name": "Maroc Diplomatie 🇲🇦",
@@ -21740,6 +22052,18 @@
    }
   ],
   "cuba": [
+   {
+    "id": "2130633571740090860",
+    "account": "BrunoRguezP",
+    "name": "Bruno Rodríguez P",
+    "date": "2026-12-09",
+    "time": "13:00",
+    "text": "Hoy, Día Internacional para la Conmemoración y Dignificación de las Víctimas del Crimen de Genocidio, honramos a quienes han sufrido y sufren este flagelo. #Cuba condena en los términos más enérgicos a quienes han cometido y cometen esos crímenes.\n\nDenunciamos el genocidio que Israel comete con total impunidad contra el pueblo palestino, que desconoce los llamados internacionales a poner fin a sus crímenes en Palestina.\n\nDe igual manera, rechazamos la guerra económica que EEUU lleva a cabo contra Cuba, agresión que incluye un bloqueo de combustible que equivale a un bloqueo naval, que es un acto de guerra, un acto de castigo colectivo y de genocidio, proscritos por el Derecho Internacional, que provoca durísimas consecuencias sobre toda la población cubana.",
+    "url": "https://x.com/BrunoRguezP/status/2130633571740090860",
+    "lang": "es",
+    "role": "politician",
+    "scope": "country"
+   },
    {
     "id": "2130506484706357278",
     "account": "BBCWorld",
