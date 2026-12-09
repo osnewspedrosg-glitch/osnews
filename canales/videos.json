@@ -1,6 +1,62 @@
 {
  "china": [
   {
+   "id": "V3fdv5oSaaQ",
+   "title": "Chinese executive worked with Megaspeed to divert Nvidia chips to China, federal indictment alleges",
+   "channel": "CBS News",
+   "date": "2026-12-09",
+   "lang": "en"
+  },
+  {
+   "id": "O9-63baZt4o",
+   "title": "Un robot soldat humanoïde présenté au salon aéronautique de Chine à Zhuhai •",
+   "channel": "FRANCE 24",
+   "date": "2026-12-09",
+   "lang": "fr"
+  },
+  {
+   "id": "VuzYOjBjZqo",
+   "title": "“No podemos aceptarlo”: la rabia del primo del chef chino asesinado en el metro de NY",
+   "channel": "BBC News Mundo",
+   "date": "2026-12-09",
+   "lang": "es"
+  },
+  {
+   "id": "ZfQ0gt8zYpc",
+   "title": "3 Charged For Smuggling Nvidia Chips To China. What You Need To Know - December 9",
+   "channel": "ABC News",
+   "date": "2026-12-09",
+   "lang": "en"
+  },
+  {
+   "id": "dPZ7iE7_LzY",
+   "title": "A ‘community on edge’: Anger deepens over NYC killing of Chinese chef • FRANCE 24 English",
+   "channel": "FRANCE 24 English",
+   "date": "2026-12-09",
+   "lang": "en"
+  },
+  {
+   "id": "rDNscB31FDY",
+   "title": "Un PDG lié à Megaspeed inculpé pour détournement de puces Nvidia vers la Chine",
+   "channel": "euronews (en français)",
+   "date": "2026-12-09",
+   "lang": "fr"
+  },
+  {
+   "id": "T142O8jgM6k",
+   "title": "Un PDG lié à Megaspeed inculpé pour détournement de puces Nvidia vers la Chine",
+   "channel": "euronews (en français)",
+   "date": "2026-12-09",
+   "lang": "fr"
+  },
+  {
+   "id": "KRgm0tZGoUk",
+   "title": "EE.UU. acusa a un ejecutivo de Megaspeed de desviar a China servidores con chips de Nvidia",
+   "channel": "euronews (en español)",
+   "date": "2026-12-09",
+   "lang": "es"
+  },
+  {
    "id": "J9bwzJPVU34",
    "title": "DOJ Indictment Outlines Plot to Get Nvidia Chips Into China",
    "channel": "CNN",
@@ -297,6 +353,20 @@
  ],
  "india": [
   {
+   "id": "zbIREsR0xOs",
+   "title": "India races to curb Nipah virus outbreak • FRANCE 24 English",
+   "channel": "FRANCE 24 English",
+   "date": "2026-12-09",
+   "lang": "en"
+  },
+  {
+   "id": "c04f91x8bxk",
+   "title": "Buscan a un tigre fugado de un zoo en la India #shorts",
+   "channel": "EL PAÍS",
+   "date": "2026-12-09",
+   "lang": "es"
+  },
+  {
    "id": "gITHaKIWRjU",
    "title": "Google's $15 billion data center puts an Indian coastal city on edge | DW News",
    "channel": "DW News",
@@ -489,6 +559,13 @@
   }
  ],
  "cuba": [
+  {
+   "id": "QKVKG265KNA",
+   "title": "Cuba:  el ‘reparto’ conquista la música latinoamericana • FRANCE 24 Español",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-12-09",
+   "lang": "es"
+  },
   {
    "id": "KYSU-qdFanA",
    "title": "La CIA dice que autores de operación contra Maduro están ahora en Cuba",

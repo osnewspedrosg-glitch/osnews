@@ -435,6 +435,14 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
     china: [
+      { id: "V3fdv5oSaaQ", title: "Chinese executive worked with Megaspeed to divert Nvidia chips to China, federal indictment alleges", channel: "CBS News", date: "2026-12-09" },
+      { id: "O9-63baZt4o", title: "Un robot soldat humanoïde présenté au salon aéronautique de Chine à Zhuhai •", channel: "FRANCE 24", date: "2026-12-09" },
+      { id: "VuzYOjBjZqo", title: "“No podemos aceptarlo”: la rabia del primo del chef chino asesinado en el metro de NY", channel: "BBC News Mundo", date: "2026-12-09" },
+      { id: "ZfQ0gt8zYpc", title: "3 Charged For Smuggling Nvidia Chips To China. What You Need To Know - December 9", channel: "ABC News", date: "2026-12-09" },
+      { id: "dPZ7iE7_LzY", title: "A ‘community on edge’: Anger deepens over NYC killing of Chinese chef • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-12-09" },
+      { id: "rDNscB31FDY", title: "Un PDG lié à Megaspeed inculpé pour détournement de puces Nvidia vers la Chine", channel: "euronews (en français)", date: "2026-12-09" },
+      { id: "T142O8jgM6k", title: "Un PDG lié à Megaspeed inculpé pour détournement de puces Nvidia vers la Chine", channel: "euronews (en français)", date: "2026-12-09" },
+      { id: "KRgm0tZGoUk", title: "EE.UU. acusa a un ejecutivo de Megaspeed de desviar a China servidores con chips de Nvidia", channel: "euronews (en español)", date: "2026-12-09" },
       { id: "J9bwzJPVU34", title: "DOJ Indictment Outlines Plot to Get Nvidia Chips Into China", channel: "CNN", date: "2026-12-09" },
       { id: "c4X09at2Hek", title: "Report: Megaspeed Executives Were in Touch With China’s Spy Agency", channel: "CNN", date: "2026-12-09" },
       { id: "K2utKOQErdA", title: "DOJ charges 3 men with conspiring to divert Nvidia chips to China for Megaspeed", channel: "CBS News", date: "2026-12-09" },
@@ -479,6 +487,8 @@
       { id: "mGVuJ-fbhD8", title: "Huang admite que equipos con chips de Nvidia llegan ilegalmente a China", channel: "DW Español", date: "2026-12-04" }
     ],
     india: [
+      { id: "zbIREsR0xOs", title: "India races to curb Nipah virus outbreak • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-12-09" },
+      { id: "c04f91x8bxk", title: "Buscan a un tigre fugado de un zoo en la India #shorts", channel: "EL PAÍS", date: "2026-12-09" },
       { id: "gITHaKIWRjU", title: "Google's $15 billion data center puts an Indian coastal city on edge | DW News", channel: "DW News", date: "2026-12-08" },
       { id: "Lry-Eelxff4", title: "India's aging population creates a senior-care market few can afford", channel: "Reuters", date: "2026-12-08" },
       { id: "bGFjFxU_YPg", title: "Will India and Bangladesh renew the Ganges Water Treaty? | DW News", channel: "DW News", date: "2026-12-07" },
@@ -510,6 +520,7 @@
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
     cuba: [
+      { id: "QKVKG265KNA", title: "Cuba:  el ‘reparto’ conquista la música latinoamericana • FRANCE 24 Español", channel: "FRANCE 24 Español", date: "2026-12-09" },
       { id: "KYSU-qdFanA", title: "La CIA dice que autores de operación contra Maduro están ahora en Cuba", channel: "DW Español", date: "2026-12-07" },
       { id: "yDyavuUJ4BE", title: "STEVEN MYLREA: Cronología del piloto que sobrevoló Cuba | EL PAÍS", channel: "EL PAÍS", date: "2026-12-07" },
       { id: "Y7wXF5xS_vY", title: "🟣La CIA dice que los autores de operación contra Maduro trabajan ahora en Cuba", channel: "DW Español", date: "2026-12-07" },
