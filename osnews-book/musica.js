@@ -391,7 +391,7 @@
             '<h1 class="song-title">' + esc(t.title) + "</h1>" +
             '<div class="letra">' + lyricsHtml(t) + "</div>" +
           "</section>" +
-          '<section class="page page-portada" aria-label="Portada de la canción">' +
+          '<section class="page page-portada" aria-label="Portada de la canción" style="--fondo:url(\'' + esc(t.cover) + '\')">' +
             '<div class="cover-wrap">' +
               '<img src="' + esc(t.cover) + '" alt="Portada de ' + esc(t.title) + '" width="600" height="600">' +
               '<div class="kar" aria-hidden="true"><div class="kar-prev"></div><div class="kar-cur"></div><div class="kar-next"></div></div>' +

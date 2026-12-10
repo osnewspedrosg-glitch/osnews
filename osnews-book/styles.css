@@ -341,3 +341,9 @@ body.mp-on .wrap { padding-bottom: 150px; }
 .cover-wrap.kar-ready.kar-play .pp-big { top: 10px; left: auto; right: 10px; margin: 0; width: 52px; height: 52px; font-size: 1.3rem; border-width: 2px; padding: 0 0 0 3px; }
 .cover-wrap.kar-ready.kar-play .pp-big.is-playing { padding: 0; font-size: 1.1rem; }
 @media (max-width: 520px) { .kar-cur { font-size: clamp(1.05rem, 5vw, 1.35rem); } }
+
+/* Página de la derecha: la portada de la canción, difuminada, de fondo */
+.page-portada { position: relative; isolation: isolate; overflow: hidden; }
+.page-portada::before { content: ""; position: absolute; inset: -16px; z-index: -2; background: var(--fondo) center / cover no-repeat; filter: blur(14px) saturate(1.1); }
+.page-portada::after { content: ""; position: absolute; inset: 0; z-index: -1; background: color-mix(in srgb, var(--paper) 38%, transparent); }
+.page-portada .page-meta { color: var(--text); text-shadow: 0 1px 2px rgba(255,255,255,.4); }
