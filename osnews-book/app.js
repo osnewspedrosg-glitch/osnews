@@ -43,6 +43,7 @@
   function t(lang) { return UI[lang] || UI.es; }
   function libraryHref(lang) { return lang === "en" ? "#/en" : "#/"; }
   function bookHref(book, chapterId) {
+    if (book.kind === "musical") return "#/musica/" + book.id;
     return hrefFor(langOf(book) === "en" ? "book" : "libro", book.id, chapterId);
   }
   var THEME_KEY = "osnews-book-theme";
@@ -63,6 +64,9 @@
   function parseHash() {
     var raw = (location.hash || "#/").replace(/^#/, "");
     var parts = raw.split("/").filter(Boolean);
+    if (parts[0] === "musica" && parts[1]) {
+      return { view: "musica", book: parts[1], song: parts[2] };
+    }
     var isBook = parts[0] === "libro" || parts[0] === "book";
     if (isBook && parts[1] && parts[2]) {
       return { view: "chapter", book: parts[1], chapter: parts[2] };
@@ -284,6 +288,13 @@
         renderError("Ese libro no está en la biblioteca.");
         return;
       }
+      if (state.view === "musica") {
+        if (book.kind !== "musical" || !window.OSNewsMusica) { renderError("Ese libro musical no está en la biblioteca."); return; }
+        setLang("es");
+        await window.OSNewsMusica.render(state, book);
+        return;
+      }
+      if (book.kind === "musical") { location.hash = bookHref(book); return; }
       var index = await loadIndex(book);
       if (state.view === "index") {
         renderIndex(book, index);

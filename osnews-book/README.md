@@ -89,3 +89,14 @@ Luego hay que subir los JSON nuevos (`data/<libro>/chapters.json` y `data/<libro
 - `data/<libro>/chapters.json` — índice de cada libro.
 - `data/<libro>/chapters/*.json` — texto de cada capítulo.
 - `scripts/add-chapter.py` — herramienta para publicar un capítulo más.
+
+## Libro musical: Canciones para los sueños de una princesa
+
+Libro musical del LP de AwyRock (118 canciones, unas 6 h). Se abre en `#/musica/canciones-para-los-suenos-de-una-princesa`.
+
+- Portada con el título, botón **Escuchar todo** (el disco entero seguido), casillas por canción con **Escuchar las marcadas**, **Leer el libreto** (página a página, con anterior/siguiente, flechas del teclado y deslizar con el dedo) y cada título lleva a su página doble.
+- Página doble por canción: a la izquierda la letra (solo 19 canciones tienen letra real; las demás dicen «Letra pendiente», no se inventa nada) y a la derecha la portada de la canción con un ▶ grande que la reproduce o la pausa. En pantallas estrechas se apilan: letra y después portada.
+- Reproductor fijo abajo con título, anterior/siguiente, barra de posición y controles en la pantalla de bloqueo (Media Session).
+- Archivos: `musica.js` (reproductor y vistas), `data/libro-musical-princesa/book.json` (canciones y letras), `assets/musica/princesa/audio/NNN-titulo.mp3` (mp3 de 80 kbps, unos 207 MB en total), `assets/musica/princesa/covers/NNN.jpg` (600 px) y `portada.jpg`.
+- La entrada del catálogo (`data/books.json`) lleva `"kind": "musical"`.
+- Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok. Música creada con Gemini Music.

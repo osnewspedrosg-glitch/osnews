@@ -197,6 +197,18 @@
       "pdf": "assets/pdf/my-life-with-a-taliban-from-texas.pdf",
       "authors": "Authors: Pedro Sánchez Gómez (Mar Menor) and his Grok bot",
       "chaptersIndex": "data/my-life-with-a-taliban-from-texas/chapters.json"
+    },
+    {
+      "id": "canciones-para-los-suenos-de-una-princesa",
+      "kind": "musical",
+      "lang": "es",
+      "title": "Canciones para los sueños de una princesa",
+      "subtitle": "Libro musical · AwyRock",
+      "year": 2026,
+      "blurb": "Todas las canciones de AwyRock en un libro que se lee y se escucha: a la izquierda, la letra; a la derecha, la portada de cada canción con un ▶ para oírla. Escucha el disco entero, solo las canciones que marques, o lee el libreto página a página.",
+      "cover": "assets/musica/princesa/portada.jpg",
+      "authors": "Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok · Música creada con Gemini Music",
+      "musicData": "data/libro-musical-princesa/book.json"
     }
   ]
 }
