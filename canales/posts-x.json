@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10T00:01:37+01:00",
+ "fetched_at": "2026-12-10T08:03:28+01:00",
  "timezone": "Europe/Madrid",
  "method": "x.search_posts_all, official politician (government-verified) and official European/US TV-news accounts; start_time 2026-09-01T00:00:00Z (TV China/India/Morocco/Cuba from 2026-10-01T00:00:00Z); -is:retweet -is:reply; literal text only, country must appear in the post",
  "accounts": {
@@ -279,6 +279,186 @@
  "countries": {
   "china": [
    {
+    "id": "2130917944544608471",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-10",
+    "time": "07:50",
+    "text": "Humanoid robot soldier wows China air show, but combat use may be years away https://t.co/hbUOtMEPUi",
+    "url": "https://x.com/Reuters/status/2130917944544608471",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130872646715715607",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-10",
+    "time": "04:50",
+    "text": "Eight decades after World War Two ended, the Japanese military is again expanding its presence on Chichijima. This time around, Tokyo wants to set up a radar site where troops would monitor Chinese military maneuvers https://t.co/ecvWxMGjMk",
+    "url": "https://x.com/Reuters/status/2130872646715715607",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130869277171585286",
+    "account": "Chinamission2un",
+    "name": "Chinese Mission to UN",
+    "date": "2026-12-10",
+    "time": "04:36",
+    "text": "China presents a pair of “Harmony Vases” (Heyun Meiping) to the International Organization for Mediation in Hong Kong.\n\nA gift that carries a clear message: support for dialogue, peace, and shared solutions.\n#IOMed #HongKong #China https://t.co/4806pemREk",
+    "url": "https://x.com/Chinamission2un/status/2130869277171585286",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2130867617208381947",
+    "account": "CNN",
+    "name": "CNN",
+    "date": "2026-12-10",
+    "time": "04:30",
+    "text": "A vicious attack on a nail salon owner that happened the same day thousands of New Yorkers demanded justice for Chinese chef Liang \"Jacky\" Jie Cai has been classified by the NYPD as a hate crime, Mayor Zohran Mamdani said. https://t.co/y3PlFOCscs",
+    "url": "https://x.com/CNN/status/2130867617208381947",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130862750339641580",
+    "account": "Chinamission2un",
+    "name": "Chinese Mission to UN",
+    "date": "2026-12-10",
+    "time": "04:10",
+    "text": "Long March-4B lifts off from Jiuquan.\n\nSix Yaogan-56 remote sensing satellites successfully enter orbit.\n\nThis is the 684th flight of China’s Long March rocket family.🚀\n#ChinaSpace #LongMarch #SatelliteLaunch https://t.co/bulCRNPdWc",
+    "url": "https://x.com/Chinamission2un/status/2130862750339641580",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2130861980101886016",
+    "account": "Chinamission2un",
+    "name": "Chinese Mission to UN",
+    "date": "2026-12-10",
+    "time": "04:07",
+    "text": "How fast can AI sort flowers?\n\nIn Yunnan, smart machines now recognize, grade and pack 100 fresh-cut flowers per minute.\n\nOne bloom at a time, AI is upgrading China’s flower industry. 🌹\n#AI #TrendyChina #Yunnan https://t.co/4cYk0uDrjB",
+    "url": "https://x.com/Chinamission2un/status/2130861980101886016",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2130861345675358233",
+    "account": "Chinamission2un",
+    "name": "Chinese Mission to UN",
+    "date": "2026-12-10",
+    "time": "04:05",
+    "text": "CCTV: According to the Human Development Report 2026 released by the United Nations Development Programme, China makes debut in the “very high human development” category of the Human Development Index 2025. Commentators say that China’s historic leap is all the more remarkable https://t.co/dGNhzkotR5",
+    "url": "https://x.com/Chinamission2un/status/2130861345675358233",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2130860675396256248",
+    "account": "Chinamission2un",
+    "name": "Chinese Mission to UN",
+    "date": "2026-12-10",
+    "time": "04:02",
+    "text": "25 years after joining the WTO, China’s bet on openness has paid off.\n\nTrade soared from $510 billion to $6.48 trillion.\n\nTariffs fell from 15.3% to 7.3%.\n\nGDP grew from 9.6 to 140 trillion yuan.Openness didn’t just grow the economy — it transformed it.\n#China #WTO #Openness",
+    "url": "https://x.com/Chinamission2un/status/2130860675396256248",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2130860276375556176",
+    "account": "Chinamission2un",
+    "name": "Chinese Mission to UN",
+    "date": "2026-12-10",
+    "time": "04:00",
+    "text": "Indian scholar Alka Acharya on China’s tech rise, its role in BRICS, and why developing countries should learn from each other’s experiences.\n\nA clear-eyed take on cooperation over competition.\n#BRICS #China #GlobalSouth https://t.co/3fqSZZfSxV",
+    "url": "https://x.com/Chinamission2un/status/2130860276375556176",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2130860064403837244",
+    "account": "Chinamission2un",
+    "name": "Chinese Mission to UN",
+    "date": "2026-12-10",
+    "time": "04:00",
+    "text": "Cycling through Chongqing when a metro train suddenly bursts out of the ground…\n\nFeels like you’ve entered a sci-fi movie.\n\nOnly in China.\n#ChinaTravel #Chongqing #SciFiCity https://t.co/NvMFfTKgoO",
+    "url": "https://x.com/Chinamission2un/status/2130860064403837244",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2130859890851668073",
+    "account": "Chinamission2un",
+    "name": "Chinese Mission to UN",
+    "date": "2026-12-10",
+    "time": "03:59",
+    "text": "In the deserts of Xinjiang, 15,697 mirrors chase the sun.\n\nThis molten-salt plant stores heat for up to 8 hours — keeping clean electricity flowing long after dark.\n\nPowering over 80,000 homes.\n#CleanEnergy #SolarPower #China https://t.co/9mmvnPQB8x",
+    "url": "https://x.com/Chinamission2un/status/2130859890851668073",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2130856276758315057",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-10",
+    "time": "03:45",
+    "text": "After storming into Australia, Chinese automakers like BYD have set their sights on the homegrown segment dominated by Ford's Ranger and Toyota's HiLux. Popular for both work and off-roading, utility vehicles or ‘utes’ account for around 20% of new car sales",
+    "url": "https://x.com/Reuters/status/2130856276758315057",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130802189681463791",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-10",
+    "time": "00:10",
+    "text": "Megaspeed says it never authorized Chinese businessman Shuwei Shao to act on its behalf https://t.co/N383qVzDpp",
+    "url": "https://x.com/Reuters/status/2130802189681463791",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130801847916982588",
+    "account": "BBCWorld",
+    "name": "BBC News (World)",
+    "date": "2026-12-10",
+    "time": "00:08",
+    "text": "Can $34,000 buy you a decent job in China? This family thought so https://t.co/LNfLnRX7ID",
+    "url": "https://x.com/BBCWorld/status/2130801847916982588",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130800126448763115",
+    "account": "AP",
+    "name": "The Associated Press",
+    "date": "2026-12-10",
+    "time": "00:01",
+    "text": "Nvidia may face large fines and penalties as lawsuits and investigations into possible Chinese smuggling of its chips proceeds, including its own probe into whether Taiwan shipments broke the law. https://t.co/8FrEw7YBxA",
+    "url": "https://x.com/AP/status/2130800126448763115",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2130799008205463835",
     "account": "BBCWorld",
     "name": "BBC News (World)",
@@ -303,18 +483,6 @@
     "scope": "tv"
    },
    {
-    "id": "2130761937050902963",
-    "account": "washingtonpost",
-    "name": "The Washington Post",
-    "date": "2026-12-09",
-    "time": "21:30",
-    "text": "Megaspeed, the mysterious data center company at the center of the Nvidia scandal, issued a rare statement denying that it authorized a Chinese business executive to divert coveted Nvidia chips to China. https://t.co/G6DhfakZuC",
-    "url": "https://x.com/washingtonpost/status/2130761937050902963",
-    "lang": "",
-    "role": "tv",
-    "scope": "tv"
-   },
-   {
     "id": "2130762034799419788",
     "account": "dw_espanol",
     "name": "DW Español",
@@ -322,6 +490,18 @@
     "time": "21:30",
     "text": "Para Europa y Alemania, China es un socio comercial y tecnológico fundamental, pero también impredecible.https://t.co/rYoB7prJP8",
     "url": "https://x.com/dw_espanol/status/2130762034799419788",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130761937050902963",
+    "account": "washingtonpost",
+    "name": "The Washington Post",
+    "date": "2026-12-09",
+    "time": "21:30",
+    "text": "Megaspeed, the mysterious data center company at the center of the Nvidia scandal, issued a rare statement denying that it authorized a Chinese business executive to divert coveted Nvidia chips to China. https://t.co/G6DhfakZuC",
+    "url": "https://x.com/washingtonpost/status/2130761937050902963",
     "lang": "",
     "role": "tv",
     "scope": "tv"
@@ -11777,6 +11957,54 @@
   ],
   "india": [
    {
+    "id": "2130894030087065827",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-10",
+    "time": "06:15",
+    "text": "One more person died of a Nipah virus infection in southern India, taking the toll to five, prompting two neighboring states to step up surveillance and warn residents against the spread of the deadly virus https://t.co/3TGrG33lVK",
+    "url": "https://x.com/Reuters/status/2130894030087065827",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2130860164622569700",
+    "account": "narendramodi",
+    "name": "Narendra Modi",
+    "date": "2026-12-10",
+    "time": "04:00",
+    "text": "Over the next few days will be attending programmes in:\n\nCzech Republic - bilateral visit focused on trade, investments, tech and more. \n\nCanada - bilateral visit adding key momentum to the India-Canada partnership with emphasis on commerce, energy, critical minerals and a",
+    "url": "https://x.com/narendramodi/status/2130860164622569700",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2130852422843281711",
+    "account": "MEAIndia",
+    "name": "Randhir Jaiswal",
+    "date": "2026-12-10",
+    "time": "03:29",
+    "text": "🎥 As PM @narendramodi is enroute to Prague, watch highlights of the special and deepening India-Czech Republic partnership ⬇️\n\n🇮🇳 🇨🇿 https://t.co/GdWasaW1NY",
+    "url": "https://x.com/MEAIndia/status/2130852422843281711",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2130848300769374636",
+    "account": "MEAIndia",
+    "name": "Randhir Jaiswal",
+    "date": "2026-12-10",
+    "time": "03:13",
+    "text": "Advancing India-Czech Republic ties!\n\nPM @narendramodi has departed for the Czech Republic, the first leg of his four-nation visit. This marks the first visit by an Indian Prime Minister to the Czech Republic.\n\nDuring the visit, PM will hold engagements with the Czech leadership https://t.co/YFfGf61Utf",
+    "url": "https://x.com/MEAIndia/status/2130848300769374636",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
     "id": "2130729213627933119",
     "account": "Reuters",
     "name": "Reuters",
@@ -12509,18 +12737,6 @@
     "scope": "country"
    },
    {
-    "id": "2129936465572626463",
-    "account": "el_pais",
-    "name": "EL PAÍS",
-    "date": "2026-12-07",
-    "time": "14:50",
-    "text": "India Martínez da la bienvenida a su primer hijo: “No sabía que se podía llorar tanto de amor y felicidad” https://t.co/tbLjSJgy0b",
-    "url": "https://x.com/el_pais/status/2129936465572626463",
-    "lang": "",
-    "role": "tv",
-    "scope": "tv"
-   },
-   {
     "id": "2129936711740514801",
     "account": "PMOIndia",
     "name": "PMO India",
@@ -12531,6 +12747,18 @@
     "lang": "",
     "role": "politician",
     "scope": "country"
+   },
+   {
+    "id": "2129936465572626463",
+    "account": "el_pais",
+    "name": "EL PAÍS",
+    "date": "2026-12-07",
+    "time": "14:50",
+    "text": "India Martínez da la bienvenida a su primer hijo: “No sabía que se podía llorar tanto de amor y felicidad” https://t.co/tbLjSJgy0b",
+    "url": "https://x.com/el_pais/status/2129936465572626463",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
    },
    {
     "id": "2129936078270570634",
@@ -13661,18 +13889,6 @@
     "scope": "country"
    },
    {
-    "id": "2128358400132341850",
-    "account": "MEAIndia",
-    "name": "Randhir Jaiswal",
-    "date": "2026-12-03",
-    "time": "06:19",
-    "text": "Bringing our Act East Policy and engagement with ASEAN to West Bengal.\n\nMinistry of External Affairs facilitated visit of a high-level delegation of ASEAN Ambassadors, High Commissioners and senior officials to West Bengal to explore new avenues for strenthening trade, https://t.co/6buT9Qqp6L",
-    "url": "https://x.com/MEAIndia/status/2128358400132341850",
-    "lang": null,
-    "role": "politician",
-    "scope": "country"
-   },
-   {
     "id": "2128358557397778528",
     "account": "MEAIndia",
     "name": "Randhir Jaiswal",
@@ -13680,6 +13896,18 @@
     "time": "06:19",
     "text": "Bringing our Act East Policy and engagement with ASEAN to West Bengal.\n\nMinistry of External Affairs facilitated visit of a high-level delegation of ASEAN Ambassadors, High Commissioners and senior officials to West Bengal to explore new avenues for strenthening trade, https://t.co/qUiaUxYg24",
     "url": "https://x.com/MEAIndia/status/2128358557397778528",
+    "lang": null,
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2128358400132341850",
+    "account": "MEAIndia",
+    "name": "Randhir Jaiswal",
+    "date": "2026-12-03",
+    "time": "06:19",
+    "text": "Bringing our Act East Policy and engagement with ASEAN to West Bengal.\n\nMinistry of External Affairs facilitated visit of a high-level delegation of ASEAN Ambassadors, High Commissioners and senior officials to West Bengal to explore new avenues for strenthening trade, https://t.co/6buT9Qqp6L",
+    "url": "https://x.com/MEAIndia/status/2128358400132341850",
     "lang": null,
     "role": "politician",
     "scope": "country"
@@ -20347,6 +20575,18 @@
   ],
   "morocco": [
    {
+    "id": "2130865107957633026",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-10",
+    "time": "04:20",
+    "text": "Spanish consumer group challenges Ryanair ads portraying Western Sahara city as Moroccan https://t.co/lRLUvtl2VV",
+    "url": "https://x.com/Reuters/status/2130865107957633026",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2130794655876817341",
     "account": "Reuters",
     "name": "Reuters",
@@ -22328,6 +22568,30 @@
    }
   ],
   "cuba": [
+   {
+    "id": "2130815901679202563",
+    "account": "DiazCanelB",
+    "name": "Miguel Díaz-Canel Bermúdez",
+    "date": "2026-12-10",
+    "time": "01:04",
+    "text": "En fraternal encuentro con líderes del Consejo de Iglesias de #Cuba, ratificamos el compromiso de trabajar juntos al servicio del pueblo y en defensa de la unidad. Su labor comunitaria, articulada con el Estado y el Gobierno, confirma cuánto podemos seguir haciendo por la Patria. https://t.co/cJqTrrUuVl",
+    "url": "https://x.com/DiazCanelB/status/2130815901679202563",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2130812223262245262",
+    "account": "BrunoRguezP",
+    "name": "Bruno Rodríguez P",
+    "date": "2026-12-10",
+    "time": "00:49",
+    "text": "Saying that the US does not have a blockade against Cuba is failing to tell the truth. Avoid mentioning the nature and dimension of the US aggression against Cuba is to attempt to deceive others.\n\nThose are the resources the US government and its Secretary of State need to resort https://t.co/LrjAsfSX6B",
+    "url": "https://x.com/BrunoRguezP/status/2130812223262245262",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
    {
     "id": "2130788873261244886",
     "account": "PresidenciaCuba",
