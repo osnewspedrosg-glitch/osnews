@@ -76,6 +76,7 @@
   }
 
   function play(queue, pos, mode) {
+    var prevN = S.cur >= 0 ? S.book.tracks[S.cur].n : 0;
     S.queue = queue;
     S.pos = pos;
     S.mode = mode;
@@ -83,6 +84,10 @@
     var p = audio.play();
     if (p && p.catch) p.catch(function () { sync(); });
     sync();
+    /* En «Escuchar todo» y «marcadas», la página sigue a la canción que suena */
+    if (mode !== "una" && prevN && location.hash === href(S.book, prevN)) {
+      location.hash = href(S.book, S.book.tracks[queue[pos]].n);
+    }
   }
 
   function next(auto) {
@@ -194,17 +199,119 @@
     }
   }
 
+
+  /* ---------- Karaoke: la línea que suena sobre la portada, sincronizada con el audio ---------- */
+  var K = null, raf = 0;
+  function clamp01(x) { return x < 0 ? 0 : x > 1 ? 1 : x; }
+  function wordsOf(line) {
+    if (line.w && line.w.length) return line.w;
+    var parts = line.t.split(/\s+/).filter(Boolean), tot = 0, i;
+    for (i = 0; i < parts.length; i++) tot += parts[i].length + 1;
+    var span = Math.max(0.5, line.e - line.s), acc = 0, out = [];
+    for (i = 0; i < parts.length; i++) {
+      var d = (parts[i].length + 1) / tot * span;
+      out.push([parts[i], line.s + acc, line.s + acc + d]); acc += d;
+    }
+    return out;
+  }
+  function lineHtml(line, withWords) {
+    if (!line) return "";
+    if (!withWords) return esc(line.t);
+    return wordsOf(line).map(function (w) { return '<span class="kw">' + esc(w[0]) + "</span>"; }).join(" ");
+  }
+  async function startKaraoke(book, n) {
+    K = null;
+    var t = book.tracks[n - 1];
+    var wrap = document.querySelector(".cover-wrap");
+    if (!t.timing || !wrap) return;
+    try {
+      var data = await load(t.timing);
+      var sp = document.querySelector(".spread");
+      if (!sp || +sp.getAttribute("data-n") !== n) return;
+      K = {
+        n: n, lines: data.lines, d: -9, wrap: wrap,
+        prev: wrap.querySelector(".kar-prev"), cur: wrap.querySelector(".kar-cur"), next: wrap.querySelector(".kar-next"),
+        left: document.querySelectorAll(".letra .ln"), kw: [], pv: []
+      };
+      wrap.classList.add("kar-ready");
+      karFrame();
+    } catch (e) { K = null; }
+  }
+  function karShow(d) {
+    var L = K.lines;
+    var show = function (el, line) { el.innerHTML = line ? lineHtml(line, false) : ""; };
+    show(K.prev, d > 0 ? L[d - 1] : null);
+    if (d >= 0) {
+      K.cur.innerHTML = lineHtml(L[d], true);
+      K.kw = K.cur.querySelectorAll(".kw"); K.pv = [];
+      show(K.next, L[d + 1]);
+    } else {
+      K.cur.innerHTML = '<span class="nota">♪</span>'; K.kw = []; K.pv = [];
+      show(K.next, d === -1 ? L[K.nextIdx] : null);
+    }
+    for (var i = 0; i < K.left.length; i++) K.left[i].classList.toggle("activa", i === d);
+    if (d >= 0 && K.left[d] && K.wrap.classList.contains("kar-play")) {
+      var r = K.left[d].getBoundingClientRect();
+      if (r.top < 70 || r.bottom > window.innerHeight - 160) {
+        if (window.matchMedia("(min-width: 821px)").matches) K.left[d].scrollIntoView({ block: "center", behavior: "smooth" });
+      }
+    }
+  }
+  function karUpdate(tm) {
+    var L = K.lines, lo = 0, hi = L.length - 1, idx = -1;
+    while (lo <= hi) { var mid = (lo + hi) >> 1; if (L[mid].s - 0.12 <= tm) { idx = mid; lo = mid + 1; } else hi = mid - 1; }
+    var d = idx;
+    if (idx >= 0 && tm > L[idx].e + 3.5) d = -1;
+    if (idx < 0) d = -1;
+    K.nextIdx = Math.min(L.length - 1, idx + 1);
+    if (d !== K.d) { K.d = d; karShow(d); }
+    if (d >= 0 && K.kw.length) {
+      var ws = wordsOf(L[d]);
+      for (var i = 0; i < K.kw.length && i < ws.length; i++) {
+        var p = tm >= ws[i][2] ? 1 : tm <= ws[i][1] ? 0 : (tm - ws[i][1]) / Math.max(0.05, ws[i][2] - ws[i][1]);
+        p = Math.round(clamp01(p) * 20) / 20;
+        if (K.pv[i] !== p) { K.pv[i] = p; K.kw[i].style.setProperty("--p", p); }
+      }
+    }
+  }
+  function karFrame() {
+    raf = 0;
+    if (!K) return;
+    var cur = S.cur >= 0 ? S.book.tracks[S.cur].n : 0;
+    var mine = cur === K.n;
+    K.wrap.classList.toggle("kar-play", mine);
+    if (mine) {
+      karUpdate(audio.currentTime);
+      if (!audio.paused) raf = window.requestAnimationFrame(karFrame);
+    } else if (K.d !== -9) {
+      K.d = -9; K.cur.innerHTML = ""; K.prev.innerHTML = ""; K.next.innerHTML = "";
+      for (var i = 0; i < K.left.length; i++) K.left[i].classList.remove("activa");
+    }
+  }
+  function karKick() { if (K && !raf) raf = window.requestAnimationFrame(karFrame); }
+  audio.addEventListener("play", karKick);
+  audio.addEventListener("playing", karKick);
+  audio.addEventListener("seeked", karKick);
+  audio.addEventListener("pause", karKick);
+  audio.addEventListener("emptied", karKick);
+
   /* ---------- Vistas ---------- */
   function lyricsHtml(t) {
+    if (t.tipo === "instrumental") return '<p class="pendiente">Instrumental</p>';
     if (!t.lyrics) return '<p class="pendiente">Letra pendiente</p>';
-    return t.lyrics.map(function (st) {
-      var html = st.map(function (l) {
+    var k = 0;
+    var html = t.lyrics.map(function (st) {
+      var h = "";
+      st.forEach(function (l, j) {
         var m = /^\[(.+)\]$/.exec(l.trim());
-        if (m) return '<span class="marca">' + esc(m[1]) + "</span>";
-        return esc(l);
-      }).join("<br>").replace(/<\/span><br>/g, "</span>");
-      return "<p>" + html + "</p>";
+        if (m) { h += '<span class="marca">' + esc(m[1]) + "</span>"; return; }
+        h += '<span class="ln" data-i="' + (k++) + '">' + esc(l) + "</span>";
+        if (j < st.length - 1) h += "<br>";
+      });
+      return "<p>" + h + "</p>";
     }).join("");
+    if (t.tipo === "transcrita") html += '<p class="nota-auto">Letra transcrita del audio</p>';
+    return html;
   }
 
   function creditHtml(book) {
@@ -287,6 +394,7 @@
           '<section class="page page-portada" aria-label="Portada de la canción">' +
             '<div class="cover-wrap">' +
               '<img src="' + esc(t.cover) + '" alt="Portada de ' + esc(t.title) + '" width="600" height="600">' +
+              '<div class="kar" aria-hidden="true"><div class="kar-prev"></div><div class="kar-cur"></div><div class="kar-next"></div></div>' +
               '<button type="button" class="pp pp-big" data-act="pp" data-pp="' + n + '" aria-label="Reproducir «' + esc(t.title) + '»">▶</button>' +
             "</div>" +
             '<p class="page-meta">AwyRock · ' + fmt(t.dur) + "</p>" +
@@ -298,6 +406,7 @@
     document.title = t.title + " · " + book.title + " · OSNews Book";
     window.scrollTo(0, 0);
     sync();
+    startKaraoke(book, n);
   }
 
   async function load(path) {
