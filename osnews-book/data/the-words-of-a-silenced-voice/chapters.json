@@ -12,6 +12,12 @@
       "title": "Chapter 2. Yoani speaks clearly and fearlessly about what Cuba really is",
       "file": "chapters/02-yoani-speaks-clearly-and-fearlessly.json",
       "kind": "capitulo"
+    },
+    {
+      "id": "03-the-news-of-the-century-exile-for-the-cuban-regime",
+      "title": "Chapter 3. The news of the century: exile for the Cuban regime",
+      "file": "chapters/03-the-news-of-the-century-exile-for-the-cuban-regime.json",
+      "kind": "capitulo"
     }
   ]
 }

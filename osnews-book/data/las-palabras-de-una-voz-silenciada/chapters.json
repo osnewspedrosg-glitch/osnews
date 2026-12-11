@@ -12,6 +12,12 @@
       "title": "Capítulo 2. Habla Yoani clara y sin miedo de lo que es Cuba de verdad",
       "file": "chapters/02-habla-yoani-clara-y-sin-miedo.json",
       "kind": "capitulo"
+    },
+    {
+      "id": "03-la-noticia-del-siglo-exilio-para-el-regimen-cubano",
+      "title": "Capítulo 3. La noticia del siglo: exilio para el régimen cubano",
+      "file": "chapters/03-la-noticia-del-siglo-exilio-para-el-regimen-cubano.json",
+      "kind": "capitulo"
     }
   ]
 }
