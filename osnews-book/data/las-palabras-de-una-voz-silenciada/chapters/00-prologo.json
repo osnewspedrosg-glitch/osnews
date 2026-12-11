@@ -1,0 +1,47 @@
+{
+  "id": "00-prologo",
+  "title": "Prólogo. Por qué existe este libro gratis",
+  "kind": "prologo",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "*Nota del libro: esto no es una novela. Todo lo que aquí se cuenta como hecho lleva su fecha y su enlace en el texto y en el apartado de fuentes. Las citas son literales. Cuando habla la opinión de Pedro Sánchez Gómez, el libro lo dice: «opinión de Pedro». Las horas de los posts de X van en hora de Madrid y, cuando importa, también en hora de La Habana.*",
+      "html": "<em>Nota del libro: esto no es una novela. Todo lo que aquí se cuenta como hecho lleva su fecha y su enlace en el texto y en el apartado de fuentes. Las citas son literales. Cuando habla la opinión de Pedro Sánchez Gómez, el libro lo dice: «opinión de Pedro». Las horas de los posts de X van en hora de Madrid y, cuando importa, también en hora de La Habana.</em>"
+    },
+    {
+      "type": "p",
+      "text": "Este libro es gratis porque la libertad no se cobra. Existe para denunciar lo que pasa en Cuba: lo que muchos se niegan a ver y lo que otros callan, dentro y fuera de la isla.",
+      "html": "Este libro es gratis porque la libertad no se cobra. Existe para denunciar lo que pasa en Cuba: lo que muchos se niegan a ver y lo que otros callan, dentro y fuera de la isla."
+    },
+    {
+      "type": "p",
+      "text": "Su protagonista no es un personaje inventado. Se llama Yoani Sánchez, nació en La Habana en 1975, estudió Filología y en 2007 abrió un blog llamado *Generación Y* desde un país donde abrir un blog era casi un acto de contrabando. En 2014 fundó *14ymedio*, un diario independiente que hoy dirige desde su casa del Nuevo Vedado, en La Habana. Desde esa casa ha visto, muchas veces, patrullas aparcadas en los bajos de su edificio. Desde esa casa salió el 5 de noviembre de 2026 a comprar al mercado del barrio, y diez minutos después escribió a su redacción cuatro palabras: «Me secuestró la policía» (https://www.14ymedio.com/cuba/yoani-sanchez-secuestrada-policia-politica-habana_1_1132860.html).",
+      "html": "Su protagonista no es un personaje inventado. Se llama Yoani Sánchez, nació en La Habana en 1975, estudió Filología y en 2007 abrió un blog llamado <em>Generación Y</em> desde un país donde abrir un blog era casi un acto de contrabando. En 2014 fundó <em>14ymedio</em>, un diario independiente que hoy dirige desde su casa del Nuevo Vedado, en La Habana. Desde esa casa ha visto, muchas veces, patrullas aparcadas en los bajos de su edificio. Desde esa casa salió el 5 de noviembre de 2026 a comprar al mercado del barrio, y diez minutos después escribió a su redacción cuatro palabras: «Me secuestró la policía» (<a href=\"https://www.14ymedio.com/cuba/yoani-sanchez-secuestrada-policia-politica-habana_1_1132860.html\" rel=\"noopener noreferrer\" target=\"_blank\">https://www.14ymedio.com/cuba/yoani-sanchez-secuestrada-policia-politica-habana_1_1132860.html</a>)."
+    },
+    {
+      "type": "p",
+      "text": "**Opinión de Pedro.** Yoani es una heroína auténtica, una periodista de raza que cree en la libertad y lucha por la libertad de Cuba y por la libertad de prensa jugándose la vida. Contarlo así no es sensacionalismo: es la realidad de vivir bajo una tiranía.",
+      "html": "<strong>Opinión de Pedro.</strong> Yoani es una heroína auténtica, una periodista de raza que cree en la libertad y lucha por la libertad de Cuba y por la libertad de prensa jugándose la vida. Contarlo así no es sensacionalismo: es la realidad de vivir bajo una tiranía."
+    },
+    {
+      "type": "p",
+      "text": "El libro tiene dos orillas. En una está lo que el régimen cubano deja salir, a pesar de sí mismo, por las grietas: los posts de Yoani, los calabozos, las patrullas, los apagones. En la otra está lo que se ha vivido en España con el Gobierno de Pedro Sánchez, el presidente: un estado de alarma que el Tribunal Constitucional anuló parcialmente, un general que habló de «minimizar el clima contrario» al Gobierno, un informe policial filtrado con datos de periodistas. No son lo mismo. España es una democracia y Cuba no. Pero la libertad se aprende mirando las dos orillas.",
+      "html": "El libro tiene dos orillas. En una está lo que el régimen cubano deja salir, a pesar de sí mismo, por las grietas: los posts de Yoani, los calabozos, las patrullas, los apagones. En la otra está lo que se ha vivido en España con el Gobierno de Pedro Sánchez, el presidente: un estado de alarma que el Tribunal Constitucional anuló parcialmente, un general que habló de «minimizar el clima contrario» al Gobierno, un informe policial filtrado con datos de periodistas. No son lo mismo. España es una democracia y Cuba no. Pero la libertad se aprende mirando las dos orillas."
+    },
+    {
+      "type": "p",
+      "text": "El subtítulo, *Fidel aún está en La Habana*, es una metáfora. Fidel Castro murió el 25 de noviembre de 2016. Lo anunció su hermano Raúl en televisión: «hoy 25 de noviembre del 2016 falleció el comandante en jefe de la Revolución cubana» (https://ctxt.es/es/20161123/Politica/9702/fidel-castro-video.htm). El hombre murió. El régimen, no. Por eso, cuando una patrulla se aparca frente a la casa de una periodista, Fidel sigue en La Habana.",
+      "html": "El subtítulo, <em>Fidel aún está en La Habana</em>, es una metáfora. Fidel Castro murió el 25 de noviembre de 2016. Lo anunció su hermano Raúl en televisión: «hoy 25 de noviembre del 2016 falleció el comandante en jefe de la Revolución cubana» (<a href=\"https://ctxt.es/es/20161123/Politica/9702/fidel-castro-video.htm\" rel=\"noopener noreferrer\" target=\"_blank\">https://ctxt.es/es/20161123/Politica/9702/fidel-castro-video.htm</a>). El hombre murió. El régimen, no. Por eso, cuando una patrulla se aparca frente a la casa de una periodista, Fidel sigue en La Habana."
+    },
+    {
+      "type": "p",
+      "text": "**Opinión de Pedro.** Pocos políticos, pocos periodistas, pocos artistas y pocos ciudadanos saben quién es Yoani Sánchez. Este libro quiere que sean más.",
+      "html": "<strong>Opinión de Pedro.</strong> Pocos políticos, pocos periodistas, pocos artistas y pocos ciudadanos saben quién es Yoani Sánchez. Este libro quiere que sean más."
+    },
+    {
+      "type": "p",
+      "text": "La regla de OSNews vale también aquí: todo vale sin violencia ni ataques personales. Se critican políticas, decisiones y regímenes. No se insulta a nadie.",
+      "html": "La regla de OSNews vale también aquí: todo vale sin violencia ni ataques personales. Se critican políticas, decisiones y regímenes. No se insulta a nadie."
+    }
+  ]
+}

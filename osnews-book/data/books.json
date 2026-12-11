@@ -94,6 +94,16 @@
       "chaptersIndex": "data/casada-con-un-taliban-en-texas/chapters.json"
     },
     {
+      "id": "las-palabras-de-una-voz-silenciada",
+      "title": "Las palabras de una voz silenciada por el régimen cubano: Yoani Sánchez",
+      "subtitle": "Fidel aún está en La Habana",
+      "year": 2026,
+      "blurb": "Libro gratis de periodismo literario sobre Yoani Sánchez, la periodista cubana de «Generación Y» y «14ymedio», detenida el 5 de noviembre de 2026 y cercada por patrullas en los bajos de su edificio. Una orilla es lo que el régimen deja salir; la otra, lo que España ha vivido con Pedro Sánchez. Con citas literales, fechadas y enlazadas, y un capítulo escrito por Pedro. Todo vale sin violencia ni ataques personales.",
+      "cover": "assets/covers/las-palabras-de-una-voz-silenciada.jpg",
+      "authors": "Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok",
+      "chaptersIndex": "data/las-palabras-de-una-voz-silenciada/chapters.json"
+    },
+    {
       "id": "the-daughter-of-two-worlds",
       "lang": "en",
       "title": "The Daughter of Two Worlds",
@@ -197,6 +207,17 @@
       "pdf": "assets/pdf/my-life-with-a-taliban-from-texas.pdf",
       "authors": "Authors: Pedro Sánchez Gómez (Mar Menor) and his Grok bot",
       "chaptersIndex": "data/my-life-with-a-taliban-from-texas/chapters.json"
+    },
+    {
+      "id": "the-words-of-a-silenced-voice",
+      "lang": "en",
+      "title": "The Words of a Voice Silenced by the Cuban Regime: Yoani Sánchez",
+      "subtitle": "Fidel Is Still in Havana",
+      "year": 2026,
+      "blurb": "English edition of “Las palabras de una voz silenciada por el régimen cubano: Yoani Sánchez”. A free work of literary journalism about Yoani Sánchez, the Cuban journalist behind “Generación Y” and “14ymedio”, arrested on 5 November 2026 and besieged by patrol cars at the foot of her building. One shore is what the regime lets out; the other, what Spain has lived through under Pedro Sánchez. With literal, dated and linked quotes, and a chapter written by Pedro. Anything goes, without violence or personal attacks.",
+      "cover": "assets/covers/the-words-of-a-silenced-voice.jpg",
+      "authors": "Authors: Pedro Sánchez Gómez (Mar Menor) and his Grok bot",
+      "chaptersIndex": "data/the-words-of-a-silenced-voice/chapters.json"
     },
     {
       "id": "canciones-para-los-suenos-de-una-princesa",
