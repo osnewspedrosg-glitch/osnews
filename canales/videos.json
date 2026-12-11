@@ -1,6 +1,48 @@
 {
  "china": [
   {
+   "id": "naulfXWsdYo",
+   "title": "Jean-Noël Barrot busca en Pekín reducir el déficit comercial de Francia y regular la IA",
+   "channel": "euronews (en español)",
+   "date": "2026-12-11",
+   "lang": "es"
+  },
+  {
+   "id": "-2MPomgwp-o",
+   "title": "Jean-Noël Barrot busca en Pekín reducir el déficit comercial de Francia y regular la IA",
+   "channel": "euronews (en español)",
+   "date": "2026-12-11",
+   "lang": "es"
+  },
+  {
+   "id": "kC_D0ny0tig",
+   "title": "Barrot presses China on EU trade deficit during Beijing visit",
+   "channel": "euronews",
+   "date": "2026-12-11",
+   "lang": "en"
+  },
+  {
+   "id": "_9f3SI54GkI",
+   "title": "Historias de espías y recompensas: así exhibe China su guerra de inteligencia",
+   "channel": "CNN en Español",
+   "date": "2026-12-11",
+   "lang": "es"
+  },
+  {
+   "id": "zjV2VE-HquM",
+   "title": "Can China remain a superpower without more babies? | Mapped Out",
+   "channel": "DW News",
+   "date": "2026-12-11",
+   "lang": "en"
+  },
+  {
+   "id": "XbLd6SyYPJc",
+   "title": "Jensen Huang reduce su salario a 1 dólar tras polémica por presuntos vínculos con espía china",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-12-10",
+   "lang": "es"
+  },
+  {
    "id": "V3fdv5oSaaQ",
    "title": "Chinese executive worked with Megaspeed to divert Nvidia chips to China, federal indictment alleges",
    "channel": "CBS News",
@@ -246,6 +288,13 @@
    "lang": "en"
   },
   {
+   "id": "vFZf1lYneAM",
+   "title": "Huang hearing highlights divided views on China",
+   "channel": "Washington Week PBS",
+   "date": "2026-12-07",
+   "lang": "en"
+  },
+  {
    "id": "qJ-2azM2ZJI",
    "title": "Nvidia had \"secret agreement\" with Beijing, hidden from the U.S. until last week",
    "channel": "CBS News",
@@ -323,13 +372,6 @@
    "lang": "en"
   },
   {
-   "id": "vFZf1lYneAM",
-   "title": "Huang hearing highlights divided views on China",
-   "channel": "PBS NewsHour",
-   "date": "2026-12-07",
-   "lang": "en"
-  },
-  {
    "id": "1W_qLl3Zpik",
    "title": "Fallecen 26 personas tras incendiarse un camión dentro de un túnel en China",
    "channel": "DW Español",
@@ -348,6 +390,13 @@
    "title": "Pakistan unveils Chinese trackless trams, but at what cost? | DW News",
    "channel": "DW News",
    "date": "2026-12-06",
+   "lang": "en"
+  },
+  {
+   "id": "Xjc8WA0ODpk",
+   "title": "How China could use Nvidia's AI chips to bolster its military",
+   "channel": "Washington Week PBS",
+   "date": "2026-12-05",
    "lang": "en"
   },
   {
@@ -370,51 +419,23 @@
    "channel": "euronews (en español)",
    "date": "2026-12-05",
    "lang": "es"
-  },
-  {
-   "id": "tiRNRYJrIVY",
-   "title": "China tunnel fire kills 26 in world's deadliest such blaze in years",
-   "channel": "euronews",
-   "date": "2026-12-05",
-   "lang": "en"
-  },
-  {
-   "id": "KSviX97uO_s",
-   "title": "Chine : au moins 26 morts dans l'incendie d'un tunnel autoroutier dans le Fujian",
-   "channel": "euronews (en français)",
-   "date": "2026-12-05",
-   "lang": "fr"
-  },
-  {
-   "id": "8cUZRkNxOHU",
-   "title": "Why the U.S. wants to keep advanced AI chips out of China's hands",
-   "channel": "PBS NewsHour",
-   "date": "2026-12-05",
-   "lang": "en"
-  },
-  {
-   "id": "Xjc8WA0ODpk",
-   "title": "How China could use Nvidia's AI chips to bolster its military",
-   "channel": "PBS NewsHour",
-   "date": "2026-12-05",
-   "lang": "en"
-  },
-  {
-   "id": "mGVuJ-fbhD8",
-   "title": "Huang admite que equipos con chips de Nvidia llegan ilegalmente a China",
-   "channel": "DW Español",
-   "date": "2026-12-04",
-   "lang": "es"
-  },
-  {
-   "id": "FqVE9nULq7k",
-   "title": "How Nvidia chips get to Russia via China",
-   "channel": "PBS NewsHour",
-   "date": "2026-11-30",
-   "lang": "en"
   }
  ],
  "india": [
+  {
+   "id": "U8H08zxO7-s",
+   "title": "Wildlife officials dart an escaped tiger in India but it evades capture again",
+   "channel": "Associated Press",
+   "date": "2026-12-11",
+   "lang": "en"
+  },
+  {
+   "id": "uGS0XNn0Ioo",
+   "title": "World's largest-selling whisky caught in India-UK trade spat",
+   "channel": "Reuters",
+   "date": "2026-12-11",
+   "lang": "en"
+  },
   {
    "id": "zbIREsR0xOs",
    "title": "India races to curb Nipah virus outbreak • FRANCE 24 English",
