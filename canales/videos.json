@@ -1,6 +1,20 @@
 {
  "china": [
   {
+   "id": "t2pZ1KwpXAI",
+   "title": "Protesters seek justice for Chinese chef killed in subway attack",
+   "channel": "Reuters",
+   "date": "2026-12-11",
+   "lang": "en"
+  },
+  {
+   "id": "7v-RGKEnXjw",
+   "title": "From Brooklyn to Beijing: The death that gripped China | The Global Story",
+   "channel": "BBC News",
+   "date": "2026-12-11",
+   "lang": "en"
+  },
+  {
    "id": "naulfXWsdYo",
    "title": "Jean-Noël Barrot busca en Pekín reducir el déficit comercial de Francia y regular la IA",
    "channel": "euronews (en español)",
@@ -422,6 +436,41 @@
   }
  ],
  "india": [
+  {
+   "id": "PbojP2b92wU",
+   "title": "LIVE: Sikhs in Canada protest ahead of Modi's arrival",
+   "channel": "Reuters",
+   "date": "2026-12-11",
+   "lang": "en"
+  },
+  {
+   "id": "OquQTaaP-4A",
+   "title": "Massive hunt underway for killer tiger in India",
+   "channel": "ABC News",
+   "date": "2026-12-11",
+   "lang": "en"
+  },
+  {
+   "id": "-14PK93xWMM",
+   "title": "India brings in elephant to hunt for escaped tiger",
+   "channel": "Reuters",
+   "date": "2026-12-11",
+   "lang": "en"
+  },
+  {
+   "id": "JHgN7umfoR0",
+   "title": "India brings in elephant to hunt for escaped tiger",
+   "channel": "Reuters",
+   "date": "2026-12-11",
+   "lang": "en"
+  },
+  {
+   "id": "hMdu3tKXMpk",
+   "title": "Escaped tiger evades recapture by drones, elephants and troops in India",
+   "channel": "Guardian News",
+   "date": "2026-12-11",
+   "lang": "en"
+  },
   {
    "id": "U8H08zxO7-s",
    "title": "Wildlife officials dart an escaped tiger in India but it evades capture again",

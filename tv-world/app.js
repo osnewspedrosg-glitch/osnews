@@ -435,6 +435,8 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
     china: [
+      { id: "t2pZ1KwpXAI", title: "Protesters seek justice for Chinese chef killed in subway attack", channel: "Reuters", date: "2026-12-11" },
+      { id: "7v-RGKEnXjw", title: "From Brooklyn to Beijing: The death that gripped China | The Global Story", channel: "BBC News", date: "2026-12-11" },
       { id: "naulfXWsdYo", title: "Jean-Noël Barrot busca en Pekín reducir el déficit comercial de Francia y regular la IA", channel: "euronews (en español)", date: "2026-12-11" },
       { id: "-2MPomgwp-o", title: "Jean-Noël Barrot busca en Pekín reducir el déficit comercial de Francia y regular la IA", channel: "euronews (en español)", date: "2026-12-11" },
       { id: "kC_D0ny0tig", title: "Barrot presses China on EU trade deficit during Beijing visit", channel: "euronews", date: "2026-12-11" },
@@ -497,6 +499,11 @@
       { id: "ViSTidtHPcw", title: "China investiga el incendio en un túnel que ha dejado 26 muertos", channel: "euronews (en español)", date: "2026-12-05" }
     ],
     india: [
+      { id: "PbojP2b92wU", title: "LIVE: Sikhs in Canada protest ahead of Modi's arrival", channel: "Reuters", date: "2026-12-11" },
+      { id: "OquQTaaP-4A", title: "Massive hunt underway for killer tiger in India", channel: "ABC News", date: "2026-12-11" },
+      { id: "-14PK93xWMM", title: "India brings in elephant to hunt for escaped tiger", channel: "Reuters", date: "2026-12-11" },
+      { id: "JHgN7umfoR0", title: "India brings in elephant to hunt for escaped tiger", channel: "Reuters", date: "2026-12-11" },
+      { id: "hMdu3tKXMpk", title: "Escaped tiger evades recapture by drones, elephants and troops in India", channel: "Guardian News", date: "2026-12-11" },
       { id: "U8H08zxO7-s", title: "Wildlife officials dart an escaped tiger in India but it evades capture again", channel: "Associated Press", date: "2026-12-11" },
       { id: "uGS0XNn0Ioo", title: "World's largest-selling whisky caught in India-UK trade spat", channel: "Reuters", date: "2026-12-11" },
       { id: "zbIREsR0xOs", title: "India races to curb Nipah virus outbreak • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-12-09" },
