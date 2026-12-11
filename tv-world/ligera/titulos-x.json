@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10T23:59:38+01:00",
+ "fetched_at": "2026-12-11T08:02:11+01:00",
  "timezone": "Europe/Madrid",
  "method": "x.search_posts_all, cuentas oficiales, desde 2026-10-01T00:00:00Z, -is:retweet -is:reply",
  "accounts": [
@@ -27,6 +27,150 @@
  ],
  "countries": {
   "china": [
+   {
+    "id": "2131187273433481570",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-11",
+    "time": "01:40",
+    "text": "EXCLUSIVE: Megaspeed disavowed indicted Chinese exec, but records show business dealings https://t.co/oqFsA0iyd0",
+    "url": "https://x.com/Reuters/status/2131187273433481570",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2131198121745248707",
+    "account": "FRANCE24",
+    "name": "FRANCE 24",
+    "date": "2026-12-11",
+    "time": "02:23",
+    "text": "Nvidia's Huang pledges new safeguards to prevent chip smuggling to China\n➡️ https://t.co/lh8Jomycg4 https://t.co/TvRmk4kT7C",
+    "url": "https://x.com/FRANCE24/status/2131198121745248707",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2131212389408219321",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-11",
+    "time": "03:20",
+    "text": "EXCLUSIVE: US Air Force restricts software delivery platform after Chinese code discovery, sources say https://t.co/5GOlSLtmMh",
+    "url": "https://x.com/Reuters/status/2131212389408219321",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2131221158058213872",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-11",
+    "time": "03:54",
+    "text": "Nvidia CEO Jensen Huang unveiled new measures aimed at preventing the company's AI chips from being diverted to China, but lawmakers emerging from a classified hearing expressed outrage over what they described as security failures by Huang and the US government https://t.co/jTNYFIIWwi",
+    "url": "https://x.com/Reuters/status/2131221158058213872",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2131222459659542593",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-11",
+    "time": "04:00",
+    "text": "Exclusive: The US Air Force has restricted access to its flagship software delivery platform, Platform One, after an AI firm discovered Chinese-made code inside some of its programs https://t.co/CI08AN3M7V",
+    "url": "https://x.com/Reuters/status/2131222459659542593",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2131236280696438970",
+    "account": "euronewses",
+    "name": "euronews español",
+    "date": "2026-12-11",
+    "time": "04:55",
+    "text": "Hollywood mira a China: la IA que amenaza el dominio de Silicon Valley https://t.co/eqrTqZsT4r",
+    "url": "https://x.com/euronewses/status/2131236280696438970",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2131236890279866616",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-12-11",
+    "time": "04:57",
+    "text": "China tomará \"medidas\" si EE.UU. restringe exportación de chips\n\nEl gobierno de Pekín calificó de \"sumamente nociva\" la naturaleza de leyes pendientes de aprobación en Washington. (gs)\nhttps://t.co/7903wq6QQM",
+    "url": "https://x.com/dw_espanol/status/2131236890279866616",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2131238042572652772",
+    "account": "CNN",
+    "name": "CNN",
+    "date": "2026-12-11",
+    "time": "05:02",
+    "text": "New York City Mayor Zohran Mamdani said he declined the Trump administration's offer to send federal National Guard troops into the city's subway system as local leaders try to beef up security amid growing outrage and fear after the fatal beating of a Chinese chef. https://t.co/Vwb9H3Wkj3",
+    "url": "https://x.com/CNN/status/2131238042572652772",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2131238145140424950",
+    "account": "FRANCE24",
+    "name": "FRANCE 24",
+    "date": "2026-12-11",
+    "time": "05:02",
+    "text": "Live: French FM calls on China to help avoid Ukraine war escalation\n➡️ https://t.co/gRpdllbLFb https://t.co/K4fjPGEmJN",
+    "url": "https://x.com/FRANCE24/status/2131238145140424950",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2131240077384659133",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-11",
+    "time": "05:10",
+    "text": "Republican senator blocks fast-track approval of US Chinese car ban https://t.co/71V8Lq84y8",
+    "url": "https://x.com/Reuters/status/2131240077384659133",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2131250140354580629",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-11",
+    "time": "05:50",
+    "text": "EXCLUSIVE: Megaspeed disavowed indicted Chinese exec, but records show business dealings https://t.co/SSa8hN4Vnl",
+    "url": "https://x.com/Reuters/status/2131250140354580629",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2131173164856078725",
+    "account": "BBCWorld",
+    "name": "BBC News (World)",
+    "date": "2026-12-11",
+    "time": "00:44",
+    "text": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef https://t.co/TzJOTNygrW",
+    "url": "https://x.com/BBCWorld/status/2131173164856078725",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
    {
     "id": "2131158283993895102",
     "account": "Reuters",
@@ -9267,6 +9411,54 @@
   ],
   "india": [
    {
+    "id": "2131265507122700792",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-11",
+    "time": "06:51",
+    "text": "India has deployed drones, elephants and special forces to hunt down a tiger that escaped from a rescue center near one of its largest cities, also cordoning off parts of the urban center and surrounding villages as it tries to nab the deadly animal, officials said https://t.co/B9BLjLLmJ4",
+    "url": "https://x.com/Reuters/status/2131265507122700792",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2131282882446381427",
+    "account": "CNN",
+    "name": "CNN",
+    "date": "2026-12-11",
+    "time": "08:00",
+    "text": "What began as an urgent search for a killer tiger which escaped a zoo in India has transformed into a nearly week-long national obsession, complete with round-the-clock television coverage, memes and a never-ending stream of AI-generated advertisements. https://t.co/v41fOvNerd https://t.co/BVFpvCR2w5",
+    "url": "https://x.com/CNN/status/2131282882446381427",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2131282951509868932",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-11",
+    "time": "08:00",
+    "text": "Indian shares muted as lower crude offsets US rate woes; AI unwind drags Asia https://t.co/Fi3Uxxp9mM",
+    "url": "https://x.com/Reuters/status/2131282951509868932",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2131188459234549909",
+    "account": "BBCWorld",
+    "name": "BBC News (World)",
+    "date": "2026-12-11",
+    "time": "01:44",
+    "text": "India-Bangladesh water treaty set to expire with no deal in sight https://t.co/oBS8q086RU",
+    "url": "https://x.com/BBCWorld/status/2131188459234549909",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2131110461609263194",
     "account": "Reuters",
     "name": "Reuters",
@@ -14907,6 +15099,30 @@
    }
   ],
   "cuba": [
+   {
+    "id": "2131202491039592847",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-12-11",
+    "time": "02:40",
+    "text": "Estados Unidos anuncia el fin de los programas de reunificación familiar para siete países\n\nEl gobierno estadounidense anunció este jueves que pondrá fin a los programas de reunificación familiar que permiten la entrada temporal en Estados Unidos de ciudadanos de Colombia, Cuba, https://t.co/SN3BtDWZsX",
+    "url": "https://x.com/dw_espanol/status/2131202491039592847",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2131199796056563889",
+    "account": "washingtonpost",
+    "name": "The Washington Post",
+    "date": "2026-12-11",
+    "time": "02:30",
+    "text": "Secretary of State Marco Rubio has two lifelong dreams: becoming president of the U.S. and toppling Cuba’s communist government.\n\nHe faces a choice between launching his campaign or accelerating the Trump administration’s economic pressure on Havana. https://t.co/3fdF1WKGeR",
+    "url": "https://x.com/washingtonpost/status/2131199796056563889",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
    {
     "id": "2131094095179424100",
     "account": "BrunoRguezP",
