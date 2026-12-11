@@ -1,0 +1,83 @@
+{
+  "bookId": "las-palabras-de-una-voz-silenciada",
+  "chapters": [
+    {
+      "id": "00-prologo",
+      "title": "Prólogo. Por qué existe este libro gratis",
+      "file": "chapters/00-prologo.json",
+      "kind": "prologo"
+    },
+    {
+      "id": "01-una-voz-en-el-nuevo-vedado",
+      "title": "Capítulo 1. Una voz en el Nuevo Vedado",
+      "file": "chapters/01-una-voz-en-el-nuevo-vedado.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "02-cuatro-palabras",
+      "title": "Capítulo 2. Cuatro palabras: «Me secuestró la policía»",
+      "file": "chapters/02-cuatro-palabras.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "03-patrullas-en-los-bajos",
+      "title": "Capítulo 3. Patrullas en los bajos del edificio",
+      "file": "chapters/03-patrullas-en-los-bajos.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "04-entre-la-espera-y-la-esperanza-cubalibre",
+      "title": "Capítulo 4. Entre la espera y la esperanza: Cubalibre",
+      "file": "chapters/04-entre-la-espera-y-la-esperanza-cubalibre.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "05-lo-que-el-regimen-deja-salir",
+      "title": "Capítulo 5. Lo que el régimen deja salir",
+      "file": "chapters/05-lo-que-el-regimen-deja-salir.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "06-fidel-aun-esta-en-la-habana",
+      "title": "Capítulo 6. Fidel aún está en La Habana",
+      "file": "chapters/06-fidel-aun-esta-en-la-habana.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "07-espana-el-derecho-a-caminar",
+      "title": "Capítulo 7. España: el derecho a caminar",
+      "file": "chapters/07-espana-el-derecho-a-caminar.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "08-la-prensa-que-no-se-vende",
+      "title": "Capítulo 8. La prensa que no se vende",
+      "file": "chapters/08-la-prensa-que-no-se-vende.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "09-los-que-aplauden-desde-lejos",
+      "title": "Capítulo 9. Los que aplauden desde lejos",
+      "file": "chapters/09-los-que-aplauden-desde-lejos.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "10-ministros-con-billete-a-la-luna",
+      "title": "Capítulo 10. Ministros con billete a la Luna",
+      "file": "chapters/10-ministros-con-billete-a-la-luna.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "11-epilogo",
+      "title": "Epílogo. Denunciar en silencio, cantando",
+      "file": "chapters/11-epilogo.json",
+      "kind": "epilogo"
+    },
+    {
+      "id": "12-fuentes",
+      "title": "Fuentes",
+      "file": "chapters/12-fuentes.json",
+      "kind": "capitulo"
+    }
+  ]
+}

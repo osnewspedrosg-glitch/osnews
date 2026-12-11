@@ -1,0 +1,42 @@
+{
+  "id": "10-ministros-con-billete-a-la-luna",
+  "title": "Capítulo 10. Ministros con billete a la Luna",
+  "kind": "capitulo",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "El 29 de noviembre de 2026 hubo elecciones generales en España. Ganó el bloque de la derecha (El HuffPost, 10 de diciembre de 2026, https://www.huffingtonpost.es/politica/miembros-gobierno-f202612.html), y el Gobierno de Pedro Sánchez pasó a estar en funciones. Sánchez dimitió como secretario general del PSOE y tiene previsto pedir su incorporación al Consejo de Estado, que reserva una plaza a los expresidentes (El Periódico, 9 de diciembre de 2026, https://www.elperiodico.com/es/politica/20261209/futuro-ministros-sanchez-congreso-indemnizacion-137291560).",
+      "html": "El 29 de noviembre de 2026 hubo elecciones generales en España. Ganó el bloque de la derecha (El HuffPost, 10 de diciembre de 2026, <a href=\"https://www.huffingtonpost.es/politica/miembros-gobierno-f202612.html\" rel=\"noopener noreferrer\" target=\"_blank\">https://www.huffingtonpost.es/politica/miembros-gobierno-f202612.html</a>), y el Gobierno de Pedro Sánchez pasó a estar en funciones. Sánchez dimitió como secretario general del PSOE y tiene previsto pedir su incorporación al Consejo de Estado, que reserva una plaza a los expresidentes (El Periódico, 9 de diciembre de 2026, <a href=\"https://www.elperiodico.com/es/politica/20261209/futuro-ministros-sanchez-congreso-indemnizacion-137291560\" rel=\"noopener noreferrer\" target=\"_blank\">https://www.elperiodico.com/es/politica/20261209/futuro-ministros-sanchez-congreso-indemnizacion-137291560</a>)."
+    },
+    {
+      "type": "p",
+      "text": "¿Y sus ministros? Según El Periódico, «la mayoría de los ministros del Gobierno saliente de Pedro Sánchez seguirá en la política institucional»: una decena de los once que iban en las listas en puestos de salida tiene previsto recoger su acta de diputado, y otros cuatro serán candidatos en las elecciones autonómicas del 23 de mayo (mismo artículo). Fernando Grande-Marlaska renuncia a su escaño y vuelve a la carrera judicial; Carlos Cuerpo pedirá la indemnización y deja la política.",
+      "html": "¿Y sus ministros? Según El Periódico, «la mayoría de los ministros del Gobierno saliente de Pedro Sánchez seguirá en la política institucional»: una decena de los once que iban en las listas en puestos de salida tiene previsto recoger su acta de diputado, y otros cuatro serán candidatos en las elecciones autonómicas del 23 de mayo (mismo artículo). Fernando Grande-Marlaska renuncia a su escaño y vuelve a la carrera judicial; Carlos Cuerpo pedirá la indemnización y deja la política."
+    },
+    {
+      "type": "p",
+      "text": "**Opinión de Pedro (con ironía).** Los ministros de Sánchez abandonan el barco y dejan sus puestos para convertirse en nuevos diputados, como si les esperase una nave de Elon Musk para la Luna.",
+      "html": "<strong>Opinión de Pedro (con ironía).</strong> Los ministros de Sánchez abandonan el barco y dejan sus puestos para convertirse en nuevos diputados, como si les esperase una nave de Elon Musk para la Luna."
+    },
+    {
+      "type": "p",
+      "text": "La ironía no es un insulto. Es la forma que tiene Pedro de decir que, en una democracia, perder el Gobierno no deja a nadie en la calle. En Cuba, en cambio, perder el favor del poder puede dejarte en un calabozo de la calle Infanta.",
+      "html": "La ironía no es un insulto. Es la forma que tiene Pedro de decir que, en una democracia, perder el Gobierno no deja a nadie en la calle. En Cuba, en cambio, perder el favor del poder puede dejarte en un calabozo de la calle Infanta."
+    },
+    {
+      "type": "h2",
+      "text": "La puerta de entrada",
+      "html": "La puerta de entrada"
+    },
+    {
+      "type": "p",
+      "text": "**Opinión de Pedro.** La inmigración ilegal es un negocio para algunas ONG, para Sánchez y para los nacionalistas antiespañoles. A su juicio, no quieren a los latinoamericanos, que hablan español y son mayoritariamente católicos, y en cambio sí aceptan a norteafricanos y subsaharianos.",
+      "html": "<strong>Opinión de Pedro.</strong> La inmigración ilegal es un negocio para algunas ONG, para Sánchez y para los nacionalistas antiespañoles. A su juicio, no quieren a los latinoamericanos, que hablan español y son mayoritariamente católicos, y en cambio sí aceptan a norteafricanos y subsaharianos."
+    },
+    {
+      "type": "p",
+      "text": "Es una opinión de Pedro, no un hecho comprobado por este libro, y se expone con respeto: ninguna persona, venga de donde venga, es culpable por haber nacido en otro sitio. Lo que Pedro critica es una política, no a la gente.",
+      "html": "Es una opinión de Pedro, no un hecho comprobado por este libro, y se expone con respeto: ninguna persona, venga de donde venga, es culpable por haber nacido en otro sitio. Lo que Pedro critica es una política, no a la gente."
+    }
+  ]
+}
