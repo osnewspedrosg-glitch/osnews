@@ -1,0 +1,11 @@
+{
+  "bookId": "las-palabras-de-una-voz-silenciada",
+  "chapters": [
+    {
+      "id": "01-entre-la-espera-y-la-esperanza-de-una-cubalibre",
+      "title": "Capítulo 1. Entre la espera y la esperanza de una Cubalibre",
+      "file": "chapters/01-entre-la-espera-y-la-esperanza-de-una-cubalibre.json",
+      "kind": "capitulo"
+    }
+  ]
+}

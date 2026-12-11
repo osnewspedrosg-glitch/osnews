@@ -94,6 +94,16 @@
       "chaptersIndex": "data/casada-con-un-taliban-en-texas/chapters.json"
     },
     {
+      "id": "las-palabras-de-una-voz-silenciada",
+      "title": "Las palabras de una voz silenciada por el régimen cubano: Yoani Sánchez",
+      "subtitle": "Fidel aún está en La Habana",
+      "year": 2026,
+      "blurb": "",
+      "cover": "assets/covers/las-palabras-de-una-voz-silenciada.jpg",
+      "authors": "Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok",
+      "chaptersIndex": "data/las-palabras-de-una-voz-silenciada/chapters.json"
+    },
+    {
       "id": "the-daughter-of-two-worlds",
       "lang": "en",
       "title": "The Daughter of Two Worlds",
@@ -197,6 +207,17 @@
       "pdf": "assets/pdf/my-life-with-a-taliban-from-texas.pdf",
       "authors": "Authors: Pedro Sánchez Gómez (Mar Menor) and his Grok bot",
       "chaptersIndex": "data/my-life-with-a-taliban-from-texas/chapters.json"
+    },
+    {
+      "id": "the-words-of-a-silenced-voice",
+      "lang": "en",
+      "title": "The Words of a Voice Silenced by the Cuban Regime: Yoani Sánchez",
+      "subtitle": "Fidel Is Still in Havana",
+      "year": 2026,
+      "blurb": "",
+      "cover": "assets/covers/the-words-of-a-silenced-voice.jpg",
+      "authors": "Authors: Pedro Sánchez Gómez (Mar Menor) and his Grok bot",
+      "chaptersIndex": "data/the-words-of-a-silenced-voice/chapters.json"
     },
     {
       "id": "canciones-para-los-suenos-de-una-princesa",

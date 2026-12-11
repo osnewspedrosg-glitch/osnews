@@ -1,0 +1,11 @@
+{
+  "bookId": "the-words-of-a-silenced-voice",
+  "chapters": [
+    {
+      "id": "01-between-waiting-and-hope-for-a-free-cuba",
+      "title": "Chapter 1. Between waiting and hope for a free Cuba",
+      "file": "chapters/01-between-waiting-and-hope-for-a-free-cuba.json",
+      "kind": "capitulo"
+    }
+  ]
+}
