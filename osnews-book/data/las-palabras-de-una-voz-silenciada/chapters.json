@@ -6,6 +6,12 @@
       "title": "Capítulo 1. Entre la espera y la esperanza de una Cubalibre",
       "file": "chapters/01-entre-la-espera-y-la-esperanza-de-una-cubalibre.json",
       "kind": "capitulo"
+    },
+    {
+      "id": "02-habla-yoani-clara-y-sin-miedo",
+      "title": "Capítulo 2. Habla Yoani clara y sin miedo de lo que es Cuba de verdad",
+      "file": "chapters/02-habla-yoani-clara-y-sin-miedo.json",
+      "kind": "capitulo"
     }
   ]
 }
