@@ -435,6 +435,12 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
     china: [
+      { id: "naulfXWsdYo", title: "Jean-Noël Barrot busca en Pekín reducir el déficit comercial de Francia y regular la IA", channel: "euronews (en español)", date: "2026-12-11" },
+      { id: "-2MPomgwp-o", title: "Jean-Noël Barrot busca en Pekín reducir el déficit comercial de Francia y regular la IA", channel: "euronews (en español)", date: "2026-12-11" },
+      { id: "kC_D0ny0tig", title: "Barrot presses China on EU trade deficit during Beijing visit", channel: "euronews", date: "2026-12-11" },
+      { id: "_9f3SI54GkI", title: "Historias de espías y recompensas: así exhibe China su guerra de inteligencia", channel: "CNN en Español", date: "2026-12-11" },
+      { id: "zjV2VE-HquM", title: "Can China remain a superpower without more babies? | Mapped Out", channel: "DW News", date: "2026-12-11" },
+      { id: "XbLd6SyYPJc", title: "Jensen Huang reduce su salario a 1 dólar tras polémica por presuntos vínculos con espía china", channel: "FRANCE 24 Español", date: "2026-12-10" },
       { id: "V3fdv5oSaaQ", title: "Chinese executive worked with Megaspeed to divert Nvidia chips to China, federal indictment alleges", channel: "CBS News", date: "2026-12-09" },
       { id: "O9-63baZt4o", title: "Un robot soldat humanoïde présenté au salon aéronautique de Chine à Zhuhai •", channel: "FRANCE 24", date: "2026-12-09" },
       { id: "VuzYOjBjZqo", title: "“No podemos aceptarlo”: la rabia del primo del chef chino asesinado en el metro de NY", channel: "BBC News Mundo", date: "2026-12-09" },
@@ -470,6 +476,7 @@
       { id: "NqIisvrMOms", title: "Australian police arrest man accused of spying for China", channel: "Reuters", date: "2026-12-08" },
       { id: "kMvcianZqV4", title: "Suspects appear in court over deadly subway beating of Chinese immigrant", channel: "CBS News", date: "2026-12-08" },
       { id: "FP-FRZzVeMw", title: "Beating death of Chinese immigrant chef sparks protests for justice and safer NYC subways", channel: "PBS NewsHour", date: "2026-12-08" },
+      { id: "vFZf1lYneAM", title: "Huang hearing highlights divided views on China", channel: "Washington Week PBS", date: "2026-12-07" },
       { id: "qJ-2azM2ZJI", title: "Nvidia had \"secret agreement\" with Beijing, hidden from the U.S. until last week", channel: "CBS News", date: "2026-12-07" },
       { id: "-Ma-dmuroeg", title: "German FM says China's trade imbalance 'not sustainable' | DW News", channel: "DW News", date: "2026-12-07" },
       { id: "2KUmkOVLgME", title: "China's domination threatens the UK economy. This Is Why", channel: "Sky News", date: "2026-12-07" },
@@ -481,21 +488,17 @@
       { id: "EvGAalt8kkI", title: "\"Justice for Jacky\": Protests after Chinese chef dies in New York subway attack", channel: "euronews", date: "2026-12-07" },
       { id: "kY4P2HQA89E", title: "LIVE: China's Zhuhai Airshow 2026", channel: "Associated Press", date: "2026-12-07" },
       { id: "kwucnEr9JcM", title: "China showcases its military might in massive air show", channel: "NBC News", date: "2026-12-07" },
-      { id: "vFZf1lYneAM", title: "Huang hearing highlights divided views on China", channel: "PBS NewsHour", date: "2026-12-07" },
       { id: "1W_qLl3Zpik", title: "Fallecen 26 personas tras incendiarse un camión dentro de un túnel en China", channel: "DW Español", date: "2026-12-06" },
       { id: "rSXnZuS1R8o", title: "How Chinese EV makers are reshaping Spain's auto industry | DW News", channel: "DW News", date: "2026-12-06" },
       { id: "EfIuUuPOuLI", title: "Pakistan unveils Chinese trackless trams, but at what cost? | DW News", channel: "DW News", date: "2026-12-06" },
+      { id: "Xjc8WA0ODpk", title: "How China could use Nvidia's AI chips to bolster its military", channel: "Washington Week PBS", date: "2026-12-05" },
       { id: "tTaNElbPQqE", title: "Highway tunnel fire in China kills 26 | DW News", channel: "DW News", date: "2026-12-05" },
       { id: "How7W1ldduY", title: "China is shrinking. Why isn’t India winning yet? | Mapped Out", channel: "DW News", date: "2026-12-05" },
-      { id: "ViSTidtHPcw", title: "China investiga el incendio en un túnel que ha dejado 26 muertos", channel: "euronews (en español)", date: "2026-12-05" },
-      { id: "tiRNRYJrIVY", title: "China tunnel fire kills 26 in world's deadliest such blaze in years", channel: "euronews", date: "2026-12-05" },
-      { id: "KSviX97uO_s", title: "Chine : au moins 26 morts dans l'incendie d'un tunnel autoroutier dans le Fujian", channel: "euronews (en français)", date: "2026-12-05" },
-      { id: "8cUZRkNxOHU", title: "Why the U.S. wants to keep advanced AI chips out of China's hands", channel: "PBS NewsHour", date: "2026-12-05" },
-      { id: "Xjc8WA0ODpk", title: "How China could use Nvidia's AI chips to bolster its military", channel: "PBS NewsHour", date: "2026-12-05" },
-      { id: "mGVuJ-fbhD8", title: "Huang admite que equipos con chips de Nvidia llegan ilegalmente a China", channel: "DW Español", date: "2026-12-04" },
-      { id: "FqVE9nULq7k", title: "How Nvidia chips get to Russia via China", channel: "PBS NewsHour", date: "2026-11-30" }
+      { id: "ViSTidtHPcw", title: "China investiga el incendio en un túnel que ha dejado 26 muertos", channel: "euronews (en español)", date: "2026-12-05" }
     ],
     india: [
+      { id: "U8H08zxO7-s", title: "Wildlife officials dart an escaped tiger in India but it evades capture again", channel: "Associated Press", date: "2026-12-11" },
+      { id: "uGS0XNn0Ioo", title: "World's largest-selling whisky caught in India-UK trade spat", channel: "Reuters", date: "2026-12-11" },
       { id: "zbIREsR0xOs", title: "India races to curb Nipah virus outbreak • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-12-09" },
       { id: "c04f91x8bxk", title: "Buscan a un tigre fugado de un zoo en la India #shorts", channel: "EL PAÍS", date: "2026-12-09" },
       { id: "lkwZ4bXn3DA", title: "A tiger on the run and elephants on its trail in India • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-12-09" },
