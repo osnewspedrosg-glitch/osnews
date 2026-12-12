@@ -1,6 +1,20 @@
 {
  "china": [
   {
+   "id": "cPUVW0WlxYs",
+   "title": "Why Trump wants to sell China chips",
+   "channel": "PBS NewsHour",
+   "date": "2026-12-12",
+   "lang": "en"
+  },
+  {
+   "id": "Qmhs3QJawpI",
+   "title": "The issues China's Xi will face in the coming months",
+   "channel": "PBS NewsHour",
+   "date": "2026-12-12",
+   "lang": "en"
+  },
+  {
    "id": "C3UibAxVH5U",
    "title": "Inside China's Battery-Swapping Truck Boom",
    "channel": "Bloomberg Television",
@@ -289,6 +303,13 @@
   }
  ],
  "india": [
+  {
+   "id": "XbCIy8ljQf4",
+   "title": "India's Gen Z girls are going the extra mile for education | DW News",
+   "channel": "DW News",
+   "date": "2026-12-12",
+   "lang": "en"
+  },
   {
    "id": "tlp5iyyhjQY",
    "title": "Narendra Modi to meet Carney on Saturday",

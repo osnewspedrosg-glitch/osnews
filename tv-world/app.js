@@ -435,6 +435,8 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
     china: [
+      { id: "cPUVW0WlxYs", title: "Why Trump wants to sell China chips", channel: "PBS NewsHour", date: "2026-12-12" },
+      { id: "Qmhs3QJawpI", title: "The issues China's Xi will face in the coming months", channel: "PBS NewsHour", date: "2026-12-12" },
       { id: "C3UibAxVH5U", title: "Inside China's Battery-Swapping Truck Boom", channel: "Bloomberg Television", date: "2026-12-12" },
       { id: "ESoXHUm4p0Q", title: "Is Trump pressuring or placating China?", channel: "PBS NewsHour", date: "2026-12-12" },
       { id: "t2pZ1KwpXAI", title: "Protesters seek justice for Chinese chef killed in subway attack", channel: "Reuters", date: "2026-12-11" },
@@ -478,6 +480,7 @@
       { id: "dug8TbVaxKk", title: "EPP suspends Vučić's SNS over ties with Russia and China", channel: "euronews", date: "2026-12-08" }
     ],
     india: [
+      { id: "XbCIy8ljQf4", title: "India's Gen Z girls are going the extra mile for education | DW News", channel: "DW News", date: "2026-12-12" },
       { id: "tlp5iyyhjQY", title: "Narendra Modi to meet Carney on Saturday", channel: "FRANCE 24 English", date: "2026-12-12" },
       { id: "VO69NcJFvrk", title: "What happens if India and Bangladesh can't agree on water sharing? | DW News", channel: "DW News", date: "2026-12-12" },
       { id: "PbojP2b92wU", title: "LIVE: Sikhs in Canada protest ahead of Modi's arrival", channel: "Reuters", date: "2026-12-11" },
