@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-12T07:59:21+01:00",
+ "fetched_at": "2026-12-12T16:04:19+01:00",
  "timezone": "Europe/Madrid",
  "method": "x.search_posts_all, official politician (government-verified) and official European/US TV-news accounts; start_time 2026-09-01T00:00:00Z (TV China/India/Morocco/Cuba from 2026-10-01T00:00:00Z); -is:retweet -is:reply; literal text only, country must appear in the post",
  "accounts": {
@@ -279,6 +279,126 @@
  "countries": {
   "china": [
    {
+    "id": "2131755968232910911",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-12",
+    "time": "15:20",
+    "text": "EXCLUSIVE: Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well. https://t.co/r9fhQptMmS",
+    "url": "https://x.com/Reuters/status/2131755968232910911",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2131743401200468255",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-12",
+    "time": "14:30",
+    "text": "Once cancelled, Malaysia's $18-billion China-backed rail link takes maiden trip https://t.co/3s9O3zr8Kx",
+    "url": "https://x.com/Reuters/status/2131743401200468255",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2131715696702668931",
+    "account": "CNN",
+    "name": "CNN",
+    "date": "2026-12-12",
+    "time": "12:40",
+    "text": "Scores of people are expected to gather across the Unites States and abroad this weekend to highlight safety concerns among Asian American communities and to demand justice for Chinese immigrant Liang Jie Cai, known as \"Jacky,\" who was fatally beaten on the New York City subway last month. https://t.co/SXAfR0ntvC",
+    "url": "https://x.com/CNN/status/2131715696702668931",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2131715708497039533",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-12",
+    "time": "12:40",
+    "text": "China summons GM, other US automakers over connected-vehicle security bill https://t.co/4ErAarTBOH",
+    "url": "https://x.com/Reuters/status/2131715708497039533",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2131701873866404142",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-12",
+    "time": "11:45",
+    "text": "The loneliness of power in Xi's China https://t.co/zPdh3BIAjA",
+    "url": "https://x.com/Reuters/status/2131701873866404142",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2131698951656968396",
+    "account": "euronews",
+    "name": "euronews",
+    "date": "2026-12-12",
+    "time": "11:33",
+    "text": "'Stop being obsessed with US-China,' says former Google China boss https://t.co/lzGjzIc1zl",
+    "url": "https://x.com/euronews/status/2131698951656968396",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2131693061574885554",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-12",
+    "time": "11:10",
+    "text": "EXCLUSIVE: Alice 'Boss Huang' ran a Megaspeed-linked Chinese firm for months after her official departure. It didn't end well. https://t.co/YY3v2Zgkny",
+    "url": "https://x.com/Reuters/status/2131693061574885554",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2131688006700704186",
+    "account": "el_pais",
+    "name": "EL PAÍS",
+    "date": "2026-12-12",
+    "time": "10:50",
+    "text": "La muerte a golpes en una estación de Brooklyn de Liang Jie Cai, un cocinero chino de 42 años que había emigrado a Estados Unidos en busca de una vida mejor, ha devuelto al primer plano un problema que en realidad nunca había desaparecido: la seguridad en el metro. https://t.co/3CPPT9JZUz",
+    "url": "https://x.com/el_pais/status/2131688006700704186",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2131685338842280105",
+    "account": "euronewses",
+    "name": "euronews español",
+    "date": "2026-12-12",
+    "time": "10:39",
+    "text": "El Dr. Kai-Fu Lee, fundador de https://t.co/B1jLWWklpv y ex presidente de Google China, dijo en el Foro de Doha que los países deben desarrollar su propia IA, no copiar a EEUU ni a China. https://t.co/dcT7nLaQOP",
+    "url": "https://x.com/euronewses/status/2131685338842280105",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2131680480458109211",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-12",
+    "time": "10:20",
+    "text": "Once cancelled, Malaysia's $18-billion China-backed rail link takes maiden trip https://t.co/NgDeOPWecn",
+    "url": "https://x.com/Reuters/status/2131680480458109211",
+    "lang": "en",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2131640225495462208",
     "account": "Reuters",
     "name": "Reuters",
@@ -454,6 +574,18 @@
     "time": "21:43",
     "text": "Beijing just wrapped the annual Central Economic Work Conference—and set the economic playbook for next year.\n\nKey signals, policy shifts, and top takeaways inside. #CentralEconomicWorkConference #ChinaEconomy https://t.co/ZoFn2B6gGs",
     "url": "https://x.com/Chinamission2un/status/2131490163196846225",
+    "lang": null,
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2131489529710129498",
+    "account": "Chinamission2un",
+    "name": "Chinese Mission to UN",
+    "date": "2026-12-11",
+    "time": "21:41",
+    "text": "In 2001, signing onto the #WTO meant accepting harsh terms and an uphill battle for #China.\n\n25 years later, keeping its doors open paid off: China is now a top trading partner for 160+ countries and regions worldwide.\n #ChinaWTO25 https://t.co/d5UQqBfaxR",
+    "url": "https://x.com/Chinamission2un/status/2131489529710129498",
     "lang": null,
     "role": "politician",
     "scope": "country"
@@ -22603,6 +22735,18 @@
   ],
   "morocco": [
    {
+    "id": "2131668993836515420",
+    "account": "euronews",
+    "name": "euronews",
+    "date": "2026-12-12",
+    "time": "09:34",
+    "text": "Moroccan, Tunisian and Libyan Jewish heritage in Israel’s new cabinet\n➡️ https://t.co/Txk2y4ouxt https://t.co/t5APAE0Was",
+    "url": "https://x.com/euronews/status/2131668993836515420",
+    "lang": null,
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2131460083955683588",
     "account": "MarocDiplomatie",
     "name": "Maroc Diplomatie 🇲🇦",
@@ -24740,6 +24884,66 @@
    }
   ],
   "cuba": [
+   {
+    "id": "2131766326628597833",
+    "account": "BrunoRguezP",
+    "name": "Bruno Rodríguez P",
+    "date": "2026-12-12",
+    "time": "16:01",
+    "text": "Continuamos participando en el XII Pleno del Comité Central del @PartidoPCC.\n\nEs de suma importancia analizar los objetivos y metas de la economía para 2027, los resultados alcanzados en 2026, así como el plan y presupuesto del Estado para el 2027.\n\nNuestra prioridad seguirá https://t.co/ACl0nU9hhC",
+    "url": "https://x.com/BrunoRguezP/status/2131766326628597833",
+    "lang": null,
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2131756367384138216",
+    "account": "PresidenciaCuba",
+    "name": "Presidencia Cuba 🇨🇺",
+    "date": "2026-12-12",
+    "time": "15:21",
+    "text": "🇨🇺| En su segundo día de debates, el XII Pleno del Comité Central del Partido, encabezado por su Primer Secretario, @DiazCanelB, evalúa la implementación de las Transformaciones Económicas y Sociales.\n\nTambién analiza el Plan de la Economía y el Presupuesto del Estado para 2027. https://t.co/qtZYpkJmUA",
+    "url": "https://x.com/PresidenciaCuba/status/2131756367384138216",
+    "lang": null,
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2131746583373127956",
+    "account": "PresidenciaCuba",
+    "name": "Presidencia Cuba 🇨🇺",
+    "date": "2026-12-12",
+    "time": "14:42",
+    "text": "🇨🇺| Hoy la primera prioridad es la defensa de la Patria.\n\nEl XII Pleno del Comité Central del Partido analizó los informes de las FAR y el Minint sobre el cumplimiento de las actividades para la defensa, la seguridad y el orden interior durante 2026.\n\n🔗| https://t.co/krXJ43YQbE https://t.co/QVXhKNgVrM",
+    "url": "https://x.com/PresidenciaCuba/status/2131746583373127956",
+    "lang": null,
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2131718205542637639",
+    "account": "el_pais",
+    "name": "EL PAÍS",
+    "date": "2026-12-12",
+    "time": "12:50",
+    "text": "En medio del mayor cerco económico de Washington hacia La Habana y de una fuerte escalada de sanciones y presiones, la Administración de Donald Trump le ha puesto un ultimátum a la cúpula castrista https://t.co/3UTvh2TJN4",
+    "url": "https://x.com/el_pais/status/2131718205542637639",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2131660160779399417",
+    "account": "el_pais",
+    "name": "EL PAÍS",
+    "date": "2026-12-12",
+    "time": "08:59",
+    "text": "⏱️EL PAÍS Exprés  | ¿Tienes siete minutos? Los 8 temas del día: del ultimátum de Trump a Cuba al portazo al bulo del pucherazo o los mejores libros del año https://t.co/Xa0ml6wbIS https://t.co/cRQvnELAH8",
+    "url": "https://x.com/el_pais/status/2131660160779399417",
+    "lang": "es",
+    "role": "tv",
+    "scope": "tv"
+   },
    {
     "id": "2131629925866373607",
     "account": "dw_espanol",
