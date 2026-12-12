@@ -435,6 +435,7 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
     china: [
+      { id: "ESoXHUm4p0Q", title: "Is Trump pressuring or placating China?", channel: "PBS NewsHour", date: "2026-12-12" },
       { id: "t2pZ1KwpXAI", title: "Protesters seek justice for Chinese chef killed in subway attack", channel: "Reuters", date: "2026-12-11" },
       { id: "7v-RGKEnXjw", title: "From Brooklyn to Beijing: The death that gripped China | The Global Story", channel: "BBC News", date: "2026-12-11" },
       { id: "naulfXWsdYo", title: "Jean-Noël Barrot busca en Pekín reducir el déficit comercial de Francia y regular la IA", channel: "euronews (en español)", date: "2026-12-11" },
@@ -442,6 +443,8 @@
       { id: "kC_D0ny0tig", title: "Barrot presses China on EU trade deficit during Beijing visit", channel: "euronews", date: "2026-12-11" },
       { id: "_9f3SI54GkI", title: "Historias de espías y recompensas: así exhibe China su guerra de inteligencia", channel: "CNN en Español", date: "2026-12-11" },
       { id: "zjV2VE-HquM", title: "Can China remain a superpower without more babies? | Mapped Out", channel: "DW News", date: "2026-12-11" },
+      { id: "e4GTY6_cp2M", title: "Barrot presses China on EU trade deficit during Beijing visit", channel: "euronews", date: "2026-12-11" },
+      { id: "QpMnla9g8go", title: "الصين: صناعة السينما.. وجوه مسروقة في زمن الذكاء الاصطناعي", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2026-12-11" },
       { id: "XbLd6SyYPJc", title: "Jensen Huang reduce su salario a 1 dólar tras polémica por presuntos vínculos con espía china", channel: "FRANCE 24 Español", date: "2026-12-10" },
       { id: "V3fdv5oSaaQ", title: "Chinese executive worked with Megaspeed to divert Nvidia chips to China, federal indictment alleges", channel: "CBS News", date: "2026-12-09" },
       { id: "O9-63baZt4o", title: "Un robot soldat humanoïde présenté au salon aéronautique de Chine à Zhuhai •", channel: "FRANCE 24", date: "2026-12-09" },
@@ -471,34 +474,10 @@
       { id: "hhz19dW3AVg", title: "Justice Department accuses three people of conspiring to smuggle AI chips to China", channel: "NBC News", date: "2026-12-08" },
       { id: "VaBVovGHc7A", title: "Wedged between Russia and China, Mongolia pitches itself as an AI data hub", channel: "euronews", date: "2026-12-08" },
       { id: "mrg4dcQsJAI", title: "Meurtre d’un chef chinois à New York, Trump réclame une peine plus lourde pour le jeune suspect", channel: "FRANCE 24", date: "2026-12-08" },
-      { id: "dug8TbVaxKk", title: "EPP suspends Vučić's SNS over ties with Russia and China", channel: "euronews", date: "2026-12-08" },
-      { id: "Qs7Q4o3fw1U", title: "Sommet États-Unis-Afrique à Maurice, quels enjeux face à l’influence chinoise ? • FRANCE 24", channel: "FRANCE 24", date: "2026-12-08" },
-      { id: "jNc4R3x_3cA", title: "China debuts humanoid military robot at Zhuhai air show", channel: "Reuters", date: "2026-12-08" },
-      { id: "tNzZCUG6QXs", title: "China demands justice after fatal attack on NYC chef", channel: "CNN", date: "2026-12-08" },
-      { id: "NqIisvrMOms", title: "Australian police arrest man accused of spying for China", channel: "Reuters", date: "2026-12-08" },
-      { id: "kMvcianZqV4", title: "Suspects appear in court over deadly subway beating of Chinese immigrant", channel: "CBS News", date: "2026-12-08" },
-      { id: "FP-FRZzVeMw", title: "Beating death of Chinese immigrant chef sparks protests for justice and safer NYC subways", channel: "PBS NewsHour", date: "2026-12-08" },
-      { id: "vFZf1lYneAM", title: "Huang hearing highlights divided views on China", channel: "Washington Week PBS", date: "2026-12-07" },
-      { id: "qJ-2azM2ZJI", title: "Nvidia had \"secret agreement\" with Beijing, hidden from the U.S. until last week", channel: "CBS News", date: "2026-12-07" },
-      { id: "-Ma-dmuroeg", title: "German FM says China's trade imbalance 'not sustainable' | DW News", channel: "DW News", date: "2026-12-07" },
-      { id: "2KUmkOVLgME", title: "China's domination threatens the UK economy. This Is Why", channel: "Sky News", date: "2026-12-07" },
-      { id: "uPWAxnoAbHs", title: "Can pressure on China help Germany’s struggling car industry? | DW News", channel: "DW News", date: "2026-12-07" },
-      { id: "Xa8swC81ViY", title: "Le meurtre d’un chef chinois à New York ravive les inquiétudes sur les violences anti-asiatiques", channel: "FRANCE 24", date: "2026-12-07" },
-      { id: "91bw-aIcGAw", title: "La Chine mise sur 100 000 robots humanoïdes pour transformer le quotidien • FRANCE 24", channel: "FRANCE 24", date: "2026-12-07" },
-      { id: "9JzTOLnABNQ", title: "'Sad and angry': Killing of Chinese chef sparks anger in New York and Beijing • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-12-07" },
-      { id: "wlwyLhUBL9s", title: "Could China's 'boat bridge' be built for a Taiwan invasion? | DW News", channel: "DW News", date: "2026-12-07" },
-      { id: "EvGAalt8kkI", title: "\"Justice for Jacky\": Protests after Chinese chef dies in New York subway attack", channel: "euronews", date: "2026-12-07" },
-      { id: "kY4P2HQA89E", title: "LIVE: China's Zhuhai Airshow 2026", channel: "Associated Press", date: "2026-12-07" },
-      { id: "kwucnEr9JcM", title: "China showcases its military might in massive air show", channel: "NBC News", date: "2026-12-07" },
-      { id: "1W_qLl3Zpik", title: "Fallecen 26 personas tras incendiarse un camión dentro de un túnel en China", channel: "DW Español", date: "2026-12-06" },
-      { id: "rSXnZuS1R8o", title: "How Chinese EV makers are reshaping Spain's auto industry | DW News", channel: "DW News", date: "2026-12-06" },
-      { id: "EfIuUuPOuLI", title: "Pakistan unveils Chinese trackless trams, but at what cost? | DW News", channel: "DW News", date: "2026-12-06" },
-      { id: "Xjc8WA0ODpk", title: "How China could use Nvidia's AI chips to bolster its military", channel: "Washington Week PBS", date: "2026-12-05" },
-      { id: "tTaNElbPQqE", title: "Highway tunnel fire in China kills 26 | DW News", channel: "DW News", date: "2026-12-05" },
-      { id: "How7W1ldduY", title: "China is shrinking. Why isn’t India winning yet? | Mapped Out", channel: "DW News", date: "2026-12-05" },
-      { id: "ViSTidtHPcw", title: "China investiga el incendio en un túnel que ha dejado 26 muertos", channel: "euronews (en español)", date: "2026-12-05" }
+      { id: "dug8TbVaxKk", title: "EPP suspends Vučić's SNS over ties with Russia and China", channel: "euronews", date: "2026-12-08" }
     ],
     india: [
+      { id: "VO69NcJFvrk", title: "What happens if India and Bangladesh can't agree on water sharing? | DW News", channel: "DW News", date: "2026-12-12" },
       { id: "PbojP2b92wU", title: "LIVE: Sikhs in Canada protest ahead of Modi's arrival", channel: "Reuters", date: "2026-12-11" },
       { id: "OquQTaaP-4A", title: "Massive hunt underway for killer tiger in India", channel: "ABC News", date: "2026-12-11" },
       { id: "-14PK93xWMM", title: "India brings in elephant to hunt for escaped tiger", channel: "Reuters", date: "2026-12-11" },
@@ -527,6 +506,7 @@
       { id: "1MQ0WnDAKls", title: "Indian man jailed for over 19 years for failed plot to kill Sikh leader | DW News", channel: "DW News", date: "2026-11-21" }
     ],
     morocco: [
+      { id: "fgUVG4qWkRQ", title: "المغرب: بعد اعتداء جديد، الحكومة تقترب من الإعلان عن إطار قانوني لسائقي التطبيقات", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2026-12-11" },
       { id: "GTsLlOwBZF0", title: "UNESCO adds zellige mosaic art to heritage list, reigniting Algerian-Moroccan tensions • FRANCE 24", channel: "FRANCE 24 English", date: "2026-12-05" },
       { id: "weblUknbiE8", title: "Líder ultraderechista afirma que España no organizará un Mundial con Marruecos con Ceuta invadida", channel: "DW Español", date: "2026-12-04" },
       { id: "_FfPu0_VeJI", title: "Anger in Morocco as UNESCO adds Algeria's zellige to heritage list • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-12-04" },
@@ -540,6 +520,7 @@
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
     cuba: [
+      { id: "G3odBSLDAUo", title: "EE. UU. presiona a líderes cubanos para exiliarse en Turquía bajo amenaza de invasión, según 'NYT'", channel: "FRANCE 24 Español", date: "2026-12-12" },
       { id: "QKVKG265KNA", title: "Cuba:  el ‘reparto’ conquista la música latinoamericana • FRANCE 24 Español", channel: "FRANCE 24 Español", date: "2026-12-09" },
       { id: "dginCR9R9vU", title: "MARCO RUBIO revela qué espera ESTADOS UNIDOS para el futuro de CUBA #shorts", channel: "EL PAÍS", date: "2026-12-09" },
       { id: "KYSU-qdFanA", title: "La CIA dice que autores de operación contra Maduro están ahora en Cuba", channel: "DW Español", date: "2026-12-07" },
@@ -560,6 +541,7 @@
       { id: "WZKo4oyHodo", title: "Cuban government holds memorial for the 10th anniversary of the death of Fidel Castro", channel: "Associated Press", date: "2026-11-27" }
     ]
   };
+
 
 
   const BBC_LANG = {
