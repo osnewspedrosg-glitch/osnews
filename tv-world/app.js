@@ -435,6 +435,7 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
     china: [
+      { id: "8cOT4B0nzIw", title: "Are the U.S. and China heading for a space race?", channel: "PBS NewsHour", date: "2026-12-13" },
       { id: "n7a-eCckgz8", title: "Demonstrators rally across the US to honor Chinese American chef killed in subway attack", channel: "Guardian News", date: "2026-12-13" },
       { id: "5a0j1eMX-nY", title: "Muerte del chef chino Jacky Liang desata protestas en todo EE.UU.", channel: "euronews (en español)", date: "2026-12-13" },
       { id: "uhrUNgiZKWY", title: "États-Unis : la mort du chef chinois Liang à New York déclenche des marches nationales", channel: "euronews (en français)", date: "2026-12-13" },
@@ -485,6 +486,10 @@
       { id: "dug8TbVaxKk", title: "EPP suspends Vučić's SNS over ties with Russia and China", channel: "euronews", date: "2026-12-08" }
     ],
     india: [
+      { id: "Bv0ttMTbdu4", title: "Rescuers capture an elusive tiger after frustrating 8-day search in southern India", channel: "euronews", date: "2026-12-13" },
+      { id: "Rwrsq0YPizg", title: "Rescuers capture an elusive tiger after frustrating 8-day search in southern India", channel: "euronews", date: "2026-12-13" },
+      { id: "ELU1p6Ch5wg", title: "Inde : un tigre retrouvé après plus d'une semaine de cavale", channel: "euronews (en français)", date: "2026-12-13" },
+      { id: "15DzLHCRowA", title: "Inde : un tigre retrouvé après plus d'une semaine de cavale", channel: "euronews (en français)", date: "2026-12-13" },
       { id: "-hsbuo3Wipk", title: "Escaped tiger recaptured after eight-day search in India | DW News", channel: "DW News", date: "2026-12-13" },
       { id: "yYfwY4LOjbw", title: "Escaped tiger in India captured after large-scale search", channel: "Guardian News", date: "2026-12-13" },
       { id: "mJp2rV3I2Sk", title: "Le Canada et l'Inde scellent leur réconciliation avec un accord de libre-échange • FRANCE 24", channel: "FRANCE 24", date: "2026-12-13" },
