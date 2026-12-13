@@ -1,6 +1,41 @@
 {
  "china": [
   {
+   "id": "n7a-eCckgz8",
+   "title": "Demonstrators rally across the US to honor Chinese American chef killed in subway attack",
+   "channel": "Guardian News",
+   "date": "2026-12-13",
+   "lang": "en"
+  },
+  {
+   "id": "5a0j1eMX-nY",
+   "title": "Muerte del chef chino Jacky Liang desata protestas en todo EE.UU.",
+   "channel": "euronews (en español)",
+   "date": "2026-12-13",
+   "lang": "es"
+  },
+  {
+   "id": "uhrUNgiZKWY",
+   "title": "États-Unis : la mort du chef chinois Liang à New York déclenche des marches nationales",
+   "channel": "euronews (en français)",
+   "date": "2026-12-13",
+   "lang": "fr"
+  },
+  {
+   "id": "8h0mBXQVEO4",
+   "title": "What German carmakers are learning from China | The Dip Podcast",
+   "channel": "DW News",
+   "date": "2026-12-13",
+   "lang": "en"
+  },
+  {
+   "id": "AlFMAt4iATI",
+   "title": "Chinese carmakers are coming to Europe | The Dip Podcast",
+   "channel": "DW News",
+   "date": "2026-12-13",
+   "lang": "en"
+  },
+  {
    "id": "cPUVW0WlxYs",
    "title": "Why Trump wants to sell China chips",
    "channel": "PBS NewsHour",
@@ -304,6 +339,27 @@
  ],
  "india": [
   {
+   "id": "-hsbuo3Wipk",
+   "title": "Escaped tiger recaptured after eight-day search in India | DW News",
+   "channel": "DW News",
+   "date": "2026-12-13",
+   "lang": "en"
+  },
+  {
+   "id": "yYfwY4LOjbw",
+   "title": "Escaped tiger in India captured after large-scale search",
+   "channel": "Guardian News",
+   "date": "2026-12-13",
+   "lang": "en"
+  },
+  {
+   "id": "mJp2rV3I2Sk",
+   "title": "Le Canada et l'Inde scellent leur réconciliation avec un accord de libre-échange • FRANCE 24",
+   "channel": "FRANCE 24",
+   "date": "2026-12-13",
+   "lang": "fr"
+  },
+  {
    "id": "XbCIy8ljQf4",
    "title": "India's Gen Z girls are going the extra mile for education | DW News",
    "channel": "DW News",
@@ -594,6 +650,27 @@
   }
  ],
  "cuba": [
+  {
+   "id": "D-vBp71GdhM",
+   "title": "CUBA | Trump afirma que el país está en una \"situación desesperada\" | EL PAÍS",
+   "channel": "EL PAÍS",
+   "date": "2026-12-13",
+   "lang": "es"
+  },
+  {
+   "id": "3SKRIJr3GOk",
+   "title": "Donald Trump sobre intervención en Cuba Vertical",
+   "channel": "EL PAÍS",
+   "date": "2026-12-13",
+   "lang": "es"
+  },
+  {
+   "id": "jHcsMLrWXGA",
+   "title": "CUBA | Miguel Díaz-Canel reacciona ante el plan de intervención de Estados Unidos en Cuba | EL PAÍS",
+   "channel": "EL PAÍS",
+   "date": "2026-12-13",
+   "lang": "es"
+  },
   {
    "id": "G3odBSLDAUo",
    "title": "EE. UU. presiona a líderes cubanos para exiliarse en Turquía bajo amenaza de invasión, según 'NYT'",
