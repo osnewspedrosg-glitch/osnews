@@ -435,6 +435,11 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
     china: [
+      { id: "n7a-eCckgz8", title: "Demonstrators rally across the US to honor Chinese American chef killed in subway attack", channel: "Guardian News", date: "2026-12-13" },
+      { id: "5a0j1eMX-nY", title: "Muerte del chef chino Jacky Liang desata protestas en todo EE.UU.", channel: "euronews (en español)", date: "2026-12-13" },
+      { id: "uhrUNgiZKWY", title: "États-Unis : la mort du chef chinois Liang à New York déclenche des marches nationales", channel: "euronews (en français)", date: "2026-12-13" },
+      { id: "8h0mBXQVEO4", title: "What German carmakers are learning from China | The Dip Podcast", channel: "DW News", date: "2026-12-13" },
+      { id: "AlFMAt4iATI", title: "Chinese carmakers are coming to Europe | The Dip Podcast", channel: "DW News", date: "2026-12-13" },
       { id: "cPUVW0WlxYs", title: "Why Trump wants to sell China chips", channel: "PBS NewsHour", date: "2026-12-12" },
       { id: "Qmhs3QJawpI", title: "The issues China's Xi will face in the coming months", channel: "PBS NewsHour", date: "2026-12-12" },
       { id: "C3UibAxVH5U", title: "Inside China's Battery-Swapping Truck Boom", channel: "Bloomberg Television", date: "2026-12-12" },
@@ -480,6 +485,9 @@
       { id: "dug8TbVaxKk", title: "EPP suspends Vučić's SNS over ties with Russia and China", channel: "euronews", date: "2026-12-08" }
     ],
     india: [
+      { id: "-hsbuo3Wipk", title: "Escaped tiger recaptured after eight-day search in India | DW News", channel: "DW News", date: "2026-12-13" },
+      { id: "yYfwY4LOjbw", title: "Escaped tiger in India captured after large-scale search", channel: "Guardian News", date: "2026-12-13" },
+      { id: "mJp2rV3I2Sk", title: "Le Canada et l'Inde scellent leur réconciliation avec un accord de libre-échange • FRANCE 24", channel: "FRANCE 24", date: "2026-12-13" },
       { id: "XbCIy8ljQf4", title: "India's Gen Z girls are going the extra mile for education | DW News", channel: "DW News", date: "2026-12-12" },
       { id: "tlp5iyyhjQY", title: "Narendra Modi to meet Carney on Saturday", channel: "FRANCE 24 English", date: "2026-12-12" },
       { id: "VO69NcJFvrk", title: "What happens if India and Bangladesh can't agree on water sharing? | DW News", channel: "DW News", date: "2026-12-12" },
@@ -525,6 +533,9 @@
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
     cuba: [
+      { id: "D-vBp71GdhM", title: "CUBA | Trump afirma que el país está en una \"situación desesperada\" | EL PAÍS", channel: "EL PAÍS", date: "2026-12-13" },
+      { id: "3SKRIJr3GOk", title: "Donald Trump sobre intervención en Cuba Vertical", channel: "EL PAÍS", date: "2026-12-13" },
+      { id: "jHcsMLrWXGA", title: "CUBA | Miguel Díaz-Canel reacciona ante el plan de intervención de Estados Unidos en Cuba | EL PAÍS", channel: "EL PAÍS", date: "2026-12-13" },
       { id: "G3odBSLDAUo", title: "EE. UU. presiona a líderes cubanos para exiliarse en Turquía bajo amenaza de invasión, según 'NYT'", channel: "FRANCE 24 Español", date: "2026-12-12" },
       { id: "QKVKG265KNA", title: "Cuba:  el ‘reparto’ conquista la música latinoamericana • FRANCE 24 Español", channel: "FRANCE 24 Español", date: "2026-12-09" },
       { id: "dginCR9R9vU", title: "MARCO RUBIO revela qué espera ESTADOS UNIDOS para el futuro de CUBA #shorts", channel: "EL PAÍS", date: "2026-12-09" },
