@@ -1,0 +1,14 @@
+{
+  "name": "Pregunta a Grok · OSNews",
+  "short_name": "Pregunta a Grok",
+  "description": "Pregunta a Grok con tu propia cuenta. OSNews no ve las respuestas.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#071422",
+  "theme_color": "#071422",
+  "lang": "es",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

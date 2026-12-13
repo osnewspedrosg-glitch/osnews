@@ -1,0 +1,136 @@
+:root {
+  --bg: #071422;
+  --card: #0c1c2e;
+  --tx: #e8f4ff;
+  --mu: #8aa3bf;
+  --c1: #00e5ff;
+  --c2: #ff3d7f;
+  --ok: #7cffc4;
+  --danger: #ff8fa3;
+  --line: #00e5ff2e;
+  --radius: 16px;
+}
+* { box-sizing: border-box; }
+html { color-scheme: dark; }
+body {
+  overflow-x: hidden;
+  margin: 0 auto;
+  max-width: 720px;
+  padding: 20px 16px 48px;
+  background: radial-gradient(1200px 500px at 50% -10%, #0b2a4a 0, var(--bg) 55%) fixed;
+  color: var(--tx);
+  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+.saltar {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  clip-path: inset(50%);
+  border: 0;
+  white-space: nowrap;
+}
+.saltar:focus, .saltar:focus-visible {
+  position: fixed;
+  left: 8px;
+  top: 8px;
+  z-index: 5;
+  width: auto;
+  height: auto;
+  margin: 0;
+  padding: 8px 12px;
+  clip: auto;
+  clip-path: none;
+  overflow: visible;
+  white-space: normal;
+  background: var(--c1);
+  color: #001018;
+  border-radius: 8px;
+}
+.cab { display: flex; gap: 14px; align-items: center; margin-bottom: 10px; }
+.logo { flex: none; border-radius: 14px; background: #041018; }
+.marca { margin: 0; letter-spacing: .16em; text-transform: uppercase; font-size: 12px; color: var(--c1); font-weight: 700; }
+h1 { margin: 2px 0 4px; font-size: 1.55rem; line-height: 1.2; }
+.sub, .nota, .tiny, .ayuda { color: var(--mu); }
+.sub { margin: 0; }
+.ruta { margin: 0 0 14px; color: var(--mu); font-size: 14px; }
+a { color: var(--c1); }
+.ayuda { font-size: 14px; margin: 0 0 16px; }
+.tarjeta {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px 16px 14px;
+  margin: 0 0 14px;
+}
+h2 { margin: 0 0 10px; font-size: 1.1rem; color: var(--c1); }
+.may-fila { display: flex; gap: 12px; align-items: flex-start; }
+.may-foto { border-radius: 50%; border: 2px solid var(--c1); background: #041018; }
+.aviso {
+  background: #0a2233;
+  border: 1px solid #00e5ff44;
+  border-radius: 12px;
+  padding: 10px 12px;
+  margin: 0 0 14px;
+  font-size: 14px;
+}
+.aviso.salud { border-color: #ff3d7f55; background: #1a1020; }
+.langs, .lista-cuentas, .temas, .botones { display: flex; flex-wrap: wrap; gap: 8px; }
+button, .file {
+  font: inherit;
+  cursor: pointer;
+  border-radius: 12px;
+  border: 1px solid #00e5ff44;
+  background: #0a1828;
+  color: var(--tx);
+  padding: 8px 12px;
+}
+button.on, .lang.on, .cuenta.on { background: #00e5ff22; border-color: var(--c1); color: var(--c1); }
+button.prim, .grande.prim {
+  background: linear-gradient(90deg, var(--c1), #7cf3ff);
+  color: #001018;
+  border: 0;
+  font-weight: 700;
+}
+button.grande { padding: 12px 16px; font-weight: 700; }
+button.peligro { border-color: #ff3d7f66; color: var(--danger); }
+button:disabled { opacity: .55; cursor: not-allowed; }
+button.sec.on#btnVoz { background: #ff3d7f33; border-color: var(--c2); color: #fff; }
+.file { display: inline-flex; align-items: center; }
+.campo { display: block; margin: 8px 0; font-weight: 600; }
+.campo input, .campo textarea {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  font: inherit;
+  color: var(--tx);
+  background: #061018;
+  border: 1px solid #00e5ff33;
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+.campo textarea { resize: vertical; min-height: 8em; }
+.wrap { margin-top: 10px; }
+.voz-fila { align-items: center; }
+.historial { list-style: none; margin: 0; padding: 0; }
+.historial li {
+  border-top: 1px solid var(--line);
+  padding: 10px 0;
+}
+.historial li:first-child { border-top: 0; }
+.historial p { margin: 0 0 6px; white-space: pre-wrap; }
+.historial .meta { font-size: 12px; color: var(--mu); }
+.vacio { color: var(--mu); }
+.msg { margin: 12px 0 0; font-size: 14px; }
+.msg.ok { color: var(--ok); }
+.msg.error, .error { color: var(--danger); }
+.msg.aviso { color: #ffd58a; }
+.contadores, .autores { color: var(--mu); }
+.autores { font-weight: 600; color: var(--tx); }
+footer { margin-top: 8px; font-size: 14px; }
+.otras { line-height: 1.8; }
+[dir="rtl"] body { text-align: right; }
+[dir="rtl"] .may-fila, [dir="rtl"] .cab { flex-direction: row-reverse; }

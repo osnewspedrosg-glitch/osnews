@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pregunta a Grok · OSNews</title>
+<meta name="description" content="Pregunta a Grok con tu propia cuenta de Grok o X. Gratis, sin claves y sin servidor. OSNews no ve las respuestas. Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok.">
+<meta name="theme-color" content="#071422">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="canonical" href="https://osnewspedrosg-glitch.github.io/osnews/pregunta-a-grok/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pregunta a Grok · OSNews">
+<meta property="og:description" content="Escribes aquí. Grok responde en Grok, con tu propia cuenta. OSNews no ve las respuestas. Gratis, sin claves.">
+<meta property="og:url" content="https://osnewspedrosg-glitch.github.io/osnews/pregunta-a-grok/">
+<meta property="og:image" content="https://osnewspedrosg-glitch.github.io/osnews/pregunta-a-grok/img/og-pregunta-a-grok.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pregunta a Grok · OSNews: escribes aquí y Grok responde en Grok con tu cuenta">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@Osnewsmaygrok">
+<meta name="twitter:title" content="Pregunta a Grok · OSNews">
+<meta name="twitter:description" content="Escribes aquí. Grok responde en Grok, con tu propia cuenta. OSNews no ve las respuestas.">
+<meta name="twitter:image" content="https://osnewspedrosg-glitch.github.io/osnews/pregunta-a-grok/img/og-pregunta-a-grok.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="saltar" href="#pregunta">Ir a la pregunta</a>
+<header class="cab">
+  <img class="logo" src="icon.svg" width="56" height="56" alt="">
+  <div>
+    <p class="marca">OSNews</p>
+    <h1 data-i18n="title">Pregunta a Grok · OSNews</h1>
+    <p class="sub" data-i18n="tagline">Escribes aquí. Grok responde en Grok, con tu propia cuenta.</p>
+  </div>
+</header>
+
+<nav class="ruta" aria-label="OSNews">
+  <a href="../" data-i18n="back">Volver a OSNews</a>
+  ·
+  <a href="../app/" data-i18n="hub">Apps OSNews</a>
+</nav>
+
+<p class="ayuda" role="note"><span data-i18n="help">En España: 024, línea de atención a la conducta suicida (gratis, 24 horas) y 112 en emergencias.</span>
+  <a href="https://www.sanidad.gob.es/linea024/home.htm" rel="noopener noreferrer" target="_blank" data-i18n="help024">024, línea de atención a la conducta suicida</a>
+  · 112
+</p>
+
+<section class="tarjeta may" aria-labelledby="mayTitulo">
+  <div class="may-fila">
+    <img class="may-foto" src="../assets/may-icon-192.png" width="72" height="72" alt="MAY, presentadora de OSNews">
+    <div>
+      <h2 id="mayTitulo">MAY</h2>
+      <p id="mayWelcome">Hola, soy MAY. Puedes escribir o dictar tu pregunta y abrirla en Grok con tu cuenta de Grok o de X. OSNews no ve lo que Grok te responda, ni guarda claves, ni paga nada.</p>
+      <button type="button" class="sec" id="btnHablar" data-i18n="speakWelcome">Escuchar a MAY</button>
+    </div>
+  </div>
+</section>
+
+<p class="aviso" role="note" data-i18n="notice">Grok responde en Grok, con tu cuenta. Esta app no muestra respuestas de Grok porque no las recibe. Si grok.com no rellena la pregunta, ya la tienes copiada para pegarla.</p>
+
+<section class="tarjeta" aria-labelledby="labLang">
+  <h2 id="labLang" data-i18n="lang">Idioma</h2>
+  <div class="langs" id="langs" role="group" aria-labelledby="labLang"></div>
+</section>
+
+<section class="tarjeta" aria-labelledby="labCuentas">
+  <h2 id="labCuentas" data-i18n="accounts">Cuentas en este aparato</h2>
+  <p id="estadoCuenta" class="nota"></p>
+  <div id="listaCuentas" class="lista-cuentas"></div>
+  <form id="formPin" hidden>
+    <label class="campo" for="pinAbrir"><span data-i18n="pin">PIN local</span>
+      <input id="pinAbrir" name="pin" type="password" inputmode="numeric" autocomplete="off" maxlength="8">
+    </label>
+    <button type="submit" class="prim" data-i18n="unlock">Abrir</button>
+  </form>
+  <div class="botones wrap">
+    <button type="button" class="sec" id="btnCrearToggle" data-i18n="createAccount">Crear cuenta local</button>
+    <label class="sec file">
+      <span data-i18n="importAccount">Importar cuenta</span>
+      <input id="fileImportar" type="file" accept="application/json,.json" hidden>
+    </label>
+    <button type="button" class="sec" id="btnInvitado" data-i18n="guestBtn">Seguir como invitado</button>
+  </div>
+  <form id="formCrear" hidden>
+    <label class="campo" for="nombreNuevo"><span data-i18n="name">Tu nombre o apodo</span>
+      <input id="nombreNuevo" name="nombre" maxlength="40" required autocomplete="nickname">
+    </label>
+    <label class="campo" for="pinNuevo"><span data-i18n="pinOptional">PIN local (opcional, 4 a 8 cifras)</span>
+      <input id="pinNuevo" name="pin" type="password" inputmode="numeric" autocomplete="new-password" maxlength="8">
+    </label>
+    <p class="tiny" data-i18n="pinHint">El PIN se queda en este aparato. No es una contraseña de internet.</p>
+    <div class="botones">
+      <button type="submit" class="prim" data-i18n="create">Crear</button>
+      <button type="button" class="sec" id="btnCancelarCrear" data-i18n="cancel">Cancelar</button>
+    </div>
+  </form>
+  <div id="accionesCuenta" class="botones wrap" hidden>
+    <button type="button" class="sec" id="btnExportarCuenta" data-i18n="exportAccount">Exportar cuenta</button>
+    <button type="button" class="sec" id="btnCerrar" data-i18n="logout">Cerrar esta cuenta</button>
+    <button type="button" class="peligro" id="btnBorrarCuenta" data-i18n="deleteAccount">Borrar cuenta</button>
+  </div>
+</section>
+
+<section class="tarjeta" aria-labelledby="labPregunta">
+  <h2 id="labPregunta" data-i18n="question">Tu pregunta</h2>
+  <p class="nota" data-i18n="topics">Ayuda para formular</p>
+  <div class="temas" role="group">
+    <button type="button" data-tema="noticias" data-i18n="noticias" aria-pressed="false">Noticias</button>
+    <button type="button" data-tema="ciencia" data-i18n="ciencia" aria-pressed="false">Ciencia</button>
+    <button type="button" data-tema="cocina" data-i18n="cocina" aria-pressed="false">Cocina</button>
+    <button type="button" data-tema="tecnologia" data-i18n="tecnologia" aria-pressed="false">Tecnología</button>
+    <button type="button" data-tema="salud" data-i18n="salud" aria-pressed="false">Salud general</button>
+    <button type="button" data-tema="apps" data-i18n="apps" aria-pressed="false">Ayuda con apps</button>
+  </div>
+  <p class="aviso salud" id="avisoSalud" hidden data-i18n="saludNote">La ayuda de salud es general e informativa. No es un diagnóstico ni un consejo médico. Si te encuentras mal, acude a un profesional o llama al 112. En España, el 024 atiende la conducta suicida, gratis y 24 horas.</p>
+  <form id="formPregunta">
+    <label class="campo" for="pregunta"><span data-i18n="question">Tu pregunta</span>
+      <textarea id="pregunta" name="pregunta" rows="6" maxlength="4000" required data-i18n-placeholder="placeholder" placeholder="Escribe lo que quieres preguntar a Grok…"></textarea>
+    </label>
+    <div class="botones voz-fila">
+      <button type="button" class="sec" id="btnVoz" data-i18n="voice" data-i18n-aria="voice">Dictar</button>
+      <p class="tiny" id="estadoVoz" aria-live="polite"></p>
+    </div>
+    <div class="botones wrap">
+      <button type="submit" class="grande prim" id="btnAsk" data-i18n="askGrok">Preguntar en Grok</button>
+      <button type="button" class="grande sec" id="btnApp" data-i18n="openApp">Abrir app Grok</button>
+      <button type="button" class="grande sec" id="btnX" data-i18n="askOnX">Preguntar a @grok en X</button>
+    </div>
+  </form>
+  <p id="msg" class="msg" role="status" aria-live="polite" hidden></p>
+</section>
+
+<section class="tarjeta" aria-labelledby="labHist">
+  <h2 id="labHist" data-i18n="history">Tu historial de preguntas</h2>
+  <p class="nota" data-i18n="historyHint">Solo se guardan las preguntas que escribes tú, en este aparato. Nunca las respuestas de Grok.</p>
+  <ul id="historial" class="historial"></ul>
+  <div class="botones wrap">
+    <button type="button" class="sec" id="btnExportarHist" data-i18n="exportHistory">Exportar historial</button>
+    <button type="button" class="peligro" id="btnBorrarHist" data-i18n="deleteHistory">Borrar historial</button>
+  </div>
+</section>
+
+<section class="tarjeta" aria-labelledby="labApps">
+  <h2 id="labApps" data-i18n="otherApps">Otras apps OSNews</h2>
+  <p class="otras">
+    <a href="../eva-robot/">Eva Robot</a>
+    · <a href="../girlai-boyai/">GirlAI y BoyAI</a>
+    · <a href="../anibal/">Aníbal</a>
+    · <a href="../bot-universitario/">Bot Universitario</a>
+    · <a href="../chiptridigital-psg0672/">ChipTriDigital</a>
+    · <a href="../oley/">Ol&amp;e</a>
+    · <a href="../app/">Apps OSNews</a>
+  </p>
+</section>
+
+<footer>
+  <p class="contadores">
+    <span id="labVisitas">Visitas</span>: <b id="cVisitas">…</b>
+    · <span id="labUsos">Usos de la app</span>: <b id="cUsos">…</b>
+    · <span id="labLocal">En este aparato</span>: <b id="cLocal">0</b>
+  </p>
+  <p class="tiny" data-i18n="counterNote">Contador anónimo de visitas y usos (GoatCounter), sin cookies ni datos personales. Solo anota que alguien abrió o usó la app, nunca el texto de la pregunta. Si no se puede contar, pone «No disponible».</p>
+  <p class="autores" data-i18n="authors">Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok</p>
+</footer>
+
+<noscript><p class="error">Pregunta a Grok necesita JavaScript para las cuentas locales y para abrir Grok con tu pregunta.</p></noscript>
+<script src="cuentas.js"></script>
+<script src="urls.js"></script>
+<script src="app.js"></script>
+<script src="../contador-osnews.js" data-uso="pregunta-a-grok-uso" data-uso-titulo="Uso de Pregunta a Grok"></script>
+<script data-goatcounter="https://osnews-may.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
