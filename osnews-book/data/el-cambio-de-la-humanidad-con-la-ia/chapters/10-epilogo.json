@@ -1,0 +1,22 @@
+{
+  "id": "10-epilogo",
+  "title": "Epílogo. Alianzas extrañas, humanidad nueva",
+  "kind": "epilogo",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Empecé esta noche escribiendo sin plan y la termino con un libro. He pasado por Israel y su nuevo gobierno, por Ormuz y las nuevas amistades entre USA, Rusia y China, por Ucrania y el miedo que sirve para militarizarse. He hablado de la inmigración, de la primera generación que vino a trabajar y de lo que me preocupa de la segunda. He defendido a las mujeres libres y he señalado la extraña alianza entre la izquierda, el comunismo y el islam.",
+      "html": "Empecé esta noche escribiendo sin plan y la termino con un libro. He pasado por Israel y su nuevo gobierno, por Ormuz y las nuevas amistades entre USA, Rusia y China, por Ucrania y el miedo que sirve para militarizarse. He hablado de la inmigración, de la primera generación que vino a trabajar y de lo que me preocupa de la segunda. He defendido a las mujeres libres y he señalado la extraña alianza entre la izquierda, el comunismo y el islam."
+    },
+    {
+      "type": "p",
+      "text": "Y al final, todo me ha llevado a la IA. Porque la IA va a cambiar la humanidad, y ya la está cambiando. No será una supremacía de razas ni de ideologías, sino de quien domine la inteligencia artificial y los robots. Lo que decidamos ahora sobre valores, libertades y alianzas marcará cómo será ese futuro.",
+      "html": "Y al final, todo me ha llevado a la IA. Porque la IA va a cambiar la humanidad, y ya la está cambiando. No será una supremacía de razas ni de ideologías, sino de quien domine la inteligencia artificial y los robots. Lo que decidamos ahora sobre valores, libertades y alianzas marcará cómo será ese futuro."
+    },
+    {
+      "type": "p",
+      "text": "Yo no tengo miedo al cambio. Tengo miedo a que el cambio nos pille sin haber hablado de él. Por eso escribo, por eso opino y por eso discuto, siempre sin violencia y sin ataques personales. Si este libro sirve para que alguien se haga alguna de estas preguntas, ya habrá merecido la pena.",
+      "html": "Yo no tengo miedo al cambio. Tengo miedo a que el cambio nos pille sin haber hablado de él. Por eso escribo, por eso opino y por eso discuto, siempre sin violencia y sin ataques personales. Si este libro sirve para que alguien se haga alguna de estas preguntas, ya habrá merecido la pena."
+    }
+  ]
+}

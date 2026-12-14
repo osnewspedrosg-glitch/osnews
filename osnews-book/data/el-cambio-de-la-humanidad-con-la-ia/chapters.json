@@ -1,0 +1,77 @@
+{
+  "bookId": "el-cambio-de-la-humanidad-con-la-ia",
+  "chapters": [
+    {
+      "id": "00-prologo",
+      "title": "Prólogo. La noche en que escribí un libro sin saberlo",
+      "file": "chapters/00-prologo.json",
+      "kind": "prologo"
+    },
+    {
+      "id": "01-capitulo-1-israel-y-el-nuevo-gobierno-la-paz-no-se-hereda",
+      "title": "Capítulo 1. Israel y el nuevo gobierno: la paz no se hereda",
+      "file": "chapters/01-capitulo-1-israel-y-el-nuevo-gobierno-la-paz-no-se-hereda.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "02-capitulo-2-ormuz-y-ucrania-alianzas-que-se-mueven",
+      "title": "Capítulo 2. Ormuz y Ucrania: alianzas que se mueven",
+      "file": "chapters/02-capitulo-2-ormuz-y-ucrania-alianzas-que-se-mueven.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "03-capitulo-3-la-primera-generacion-vino-a-trabajar",
+      "title": "Capítulo 3. La primera generación vino a trabajar",
+      "file": "chapters/03-capitulo-3-la-primera-generacion-vino-a-trabajar.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "04-capitulo-4-un-millon-de-inmigrantes-y-dos-millones-de-parado",
+      "title": "Capítulo 4. Un millón de inmigrantes y dos millones de parados",
+      "file": "chapters/04-capitulo-4-un-millon-de-inmigrantes-y-dos-millones-de-parado.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "05-capitulo-5-mujeres-libres-sin-pedir-permiso",
+      "title": "Capítulo 5. Mujeres libres, sin pedir permiso",
+      "file": "chapters/05-capitulo-5-mujeres-libres-sin-pedir-permiso.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "06-capitulo-6-extranas-alianzas-el-comunismo-y-el-islam",
+      "title": "Capítulo 6. Extrañas alianzas: el comunismo y el islam",
+      "file": "chapters/06-capitulo-6-extranas-alianzas-el-comunismo-y-el-islam.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "07-capitulo-7-coches-electricos-luz-solar-y-starlink-el-bolsill",
+      "title": "Capítulo 7. Coches eléctricos, luz solar y Starlink: el bolsillo ante el cambio",
+      "file": "chapters/07-capitulo-7-coches-electricos-luz-solar-y-starlink-el-bolsill.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "08-capitulo-8-la-supremacia-sobre-la-ia-quien-gobernara-el-mund",
+      "title": "Capítulo 8. La supremacía sobre la IA: quién gobernará el mundo",
+      "file": "chapters/08-capitulo-8-la-supremacia-sobre-la-ia-quien-gobernara-el-mund.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "09-capitulo-9-el-tiempo-corre-mas-deprisa-con-la-ia-mientras-la",
+      "title": "Capítulo 9. El tiempo corre más deprisa con la IA mientras la vida se ralentiza",
+      "file": "chapters/09-capitulo-9-el-tiempo-corre-mas-deprisa-con-la-ia-mientras-la.json",
+      "kind": "capitulo"
+    },
+    {
+      "id": "10-epilogo",
+      "title": "Epílogo. Alianzas extrañas, humanidad nueva",
+      "file": "chapters/10-epilogo.json",
+      "kind": "epilogo"
+    },
+    {
+      "id": "11-epilogo-2",
+      "title": "Epílogo II. Lo que opinan Gemini, Grok y Eva",
+      "file": "chapters/11-epilogo-2.json",
+      "kind": "epilogo-2"
+    }
+  ]
+}

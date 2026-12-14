@@ -104,6 +104,16 @@
       "chaptersIndex": "data/las-palabras-de-una-voz-silenciada/chapters.json"
     },
     {
+      "id": "el-cambio-de-la-humanidad-con-la-ia",
+      "title": "El cambio de la humanidad con la IA: extrañas alianzas por el futuro de la IA",
+      "subtitle": "Ensayo",
+      "year": 2026,
+      "blurb": "Un ensayo en la voz de Pedro Sánchez Gómez, nacido de una noche escribiendo en X: Israel y su nuevo gobierno, Ormuz y Ucrania, la inmigración, las mujeres libres, el comunismo y el islam, los coches eléctricos, la luz solar y Starlink, y la supremacía sobre la IA. Sus posts literales van citados con fecha, hora y enlace. Cierran dos epílogos, el segundo con las opiniones de Gemini, Grok y Eva. Gratis, para leer en la biblioteca.",
+      "cover": "assets/covers/el-cambio-de-la-humanidad-con-la-ia.jpg",
+      "authors": "Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok",
+      "chaptersIndex": "data/el-cambio-de-la-humanidad-con-la-ia/chapters.json"
+    },
+    {
       "id": "the-daughter-of-two-worlds",
       "lang": "en",
       "title": "The Daughter of Two Worlds",
