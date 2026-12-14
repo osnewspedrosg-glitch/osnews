@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T07:59:36+01:00",
-  "x_fetched_at": "2026-12-14T07:59:36+01:00",
+  "generated_at": "2026-12-14T15:59:46+01:00",
+  "x_fetched_at": "2026-12-14T15:59:42+01:00",
   "errors": [],
   "counts": {
     "es": {
@@ -10,8 +10,8 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 120,
-        "decl_tv_all": 792,
-        "local": 195
+        "decl_tv_all": 813,
+        "local": 200
       },
       "india": {
         "news": 8,
@@ -19,26 +19,26 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 76,
-        "decl_tv_all": 346,
-        "local": 455
+        "decl_tv_all": 360,
+        "local": 458
       },
       "morocco": {
-        "news": 5,
+        "news": 7,
         "videos": 6,
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 16,
-        "decl_tv_all": 79,
+        "decl_tv_all": 82,
         "local": 84
       },
       "cuba": {
-        "news": 8,
+        "news": 7,
         "videos": 6,
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 41,
         "decl_tv_all": 108,
-        "local": 244
+        "local": 248
       }
     },
     "en": {
@@ -48,8 +48,8 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 120,
-        "decl_tv_all": 792,
-        "local": 195
+        "decl_tv_all": 813,
+        "local": 200
       },
       "india": {
         "news": 8,
@@ -57,26 +57,26 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 76,
-        "decl_tv_all": 346,
-        "local": 455
+        "decl_tv_all": 360,
+        "local": 458
       },
       "morocco": {
-        "news": 5,
+        "news": 7,
         "videos": 6,
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 16,
-        "decl_tv_all": 79,
+        "decl_tv_all": 82,
         "local": 84
       },
       "cuba": {
-        "news": 8,
+        "news": 7,
         "videos": 6,
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 41,
         "decl_tv_all": 108,
-        "local": 244
+        "local": 248
       }
     },
     "fr": {
@@ -86,8 +86,8 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 120,
-        "decl_tv_all": 792,
-        "local": 195
+        "decl_tv_all": 813,
+        "local": 200
       },
       "india": {
         "news": 8,
@@ -95,26 +95,26 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 76,
-        "decl_tv_all": 346,
-        "local": 455
+        "decl_tv_all": 360,
+        "local": 458
       },
       "morocco": {
-        "news": 5,
+        "news": 7,
         "videos": 6,
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 16,
-        "decl_tv_all": 79,
+        "decl_tv_all": 82,
         "local": 84
       },
       "cuba": {
-        "news": 8,
+        "news": 7,
         "videos": 6,
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 41,
         "decl_tv_all": 108,
-        "local": 244
+        "local": 248
       }
     },
     "de": {
@@ -124,8 +124,8 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 120,
-        "decl_tv_all": 792,
-        "local": 195
+        "decl_tv_all": 813,
+        "local": 200
       },
       "india": {
         "news": 8,
@@ -133,26 +133,26 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 76,
-        "decl_tv_all": 346,
-        "local": 455
+        "decl_tv_all": 360,
+        "local": 458
       },
       "morocco": {
-        "news": 5,
+        "news": 7,
         "videos": 6,
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 16,
-        "decl_tv_all": 79,
+        "decl_tv_all": 82,
         "local": 84
       },
       "cuba": {
-        "news": 8,
+        "news": 7,
         "videos": 6,
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 41,
         "decl_tv_all": 108,
-        "local": 244
+        "local": 248
       }
     },
     "pt": {
@@ -162,8 +162,8 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 120,
-        "decl_tv_all": 792,
-        "local": 195
+        "decl_tv_all": 813,
+        "local": 200
       },
       "india": {
         "news": 8,
@@ -171,26 +171,26 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 76,
-        "decl_tv_all": 346,
-        "local": 455
+        "decl_tv_all": 360,
+        "local": 458
       },
       "morocco": {
-        "news": 5,
+        "news": 7,
         "videos": 6,
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 16,
-        "decl_tv_all": 79,
+        "decl_tv_all": 82,
         "local": 84
       },
       "cuba": {
-        "news": 8,
+        "news": 7,
         "videos": 6,
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 41,
         "decl_tv_all": 108,
-        "local": 244
+        "local": 248
       }
     },
     "it": {
@@ -200,8 +200,8 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 120,
-        "decl_tv_all": 792,
-        "local": 195
+        "decl_tv_all": 813,
+        "local": 200
       },
       "india": {
         "news": 8,
@@ -209,26 +209,26 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 76,
-        "decl_tv_all": 346,
-        "local": 455
+        "decl_tv_all": 360,
+        "local": 458
       },
       "morocco": {
-        "news": 5,
+        "news": 7,
         "videos": 6,
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 16,
-        "decl_tv_all": 79,
+        "decl_tv_all": 82,
         "local": 84
       },
       "cuba": {
-        "news": 8,
+        "news": 7,
         "videos": 6,
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 41,
         "decl_tv_all": 108,
-        "local": 244
+        "local": 248
       }
     },
     "ar": {
@@ -238,8 +238,8 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 120,
-        "decl_tv_all": 792,
-        "local": 195
+        "decl_tv_all": 813,
+        "local": 200
       },
       "india": {
         "news": 8,
@@ -247,26 +247,26 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 76,
-        "decl_tv_all": 346,
-        "local": 455
+        "decl_tv_all": 360,
+        "local": 458
       },
       "morocco": {
-        "news": 5,
+        "news": 7,
         "videos": 6,
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 16,
-        "decl_tv_all": 79,
+        "decl_tv_all": 82,
         "local": 84
       },
       "cuba": {
-        "news": 8,
+        "news": 7,
         "videos": 6,
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 41,
         "decl_tv_all": 108,
-        "local": 244
+        "local": 248
       }
     },
     "zh": {
@@ -276,8 +276,8 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 120,
-        "decl_tv_all": 792,
-        "local": 195
+        "decl_tv_all": 813,
+        "local": 200
       },
       "india": {
         "news": 8,
@@ -285,26 +285,26 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 76,
-        "decl_tv_all": 346,
-        "local": 455
+        "decl_tv_all": 360,
+        "local": 458
       },
       "morocco": {
-        "news": 5,
+        "news": 7,
         "videos": 6,
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 16,
-        "decl_tv_all": 79,
+        "decl_tv_all": 82,
         "local": 84
       },
       "cuba": {
-        "news": 8,
+        "news": 7,
         "videos": 6,
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 41,
         "decl_tv_all": 108,
-        "local": 244
+        "local": 248
       }
     }
   }
