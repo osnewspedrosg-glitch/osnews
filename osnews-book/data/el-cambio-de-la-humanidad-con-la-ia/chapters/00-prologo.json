@@ -1,0 +1,32 @@
+{
+  "id": "00-prologo",
+  "title": "Prólogo. La noche en que escribí un libro sin saberlo",
+  "kind": "prologo",
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Hay noches en las que uno se pone a escribir en X y no sabe muy bien adónde va. Empieza con una noticia, se cruza con otra, y cuando se da cuenta ha recorrido medio mundo: Israel, Ormuz, Ucrania, la inmigración, las mujeres, la izquierda, el comunismo y, al final, la inteligencia artificial. Eso me pasó la noche del 13 al 14 de diciembre de 2026. Fui dejando respuestas en mi cuenta, una detrás de otra, como quien va sacando hilos de un ovillo. Y cuando miré el ovillo entero, vi que todos los hilos llevaban al mismo sitio: al cambio que la IA va a provocar en la humanidad, un cambio que, en realidad, ya está provocando.",
+      "html": "Hay noches en las que uno se pone a escribir en X y no sabe muy bien adónde va. Empieza con una noticia, se cruza con otra, y cuando se da cuenta ha recorrido medio mundo: Israel, Ormuz, Ucrania, la inmigración, las mujeres, la izquierda, el comunismo y, al final, la inteligencia artificial. Eso me pasó la noche del 13 al 14 de diciembre de 2026. Fui dejando respuestas en mi cuenta, una detrás de otra, como quien va sacando hilos de un ovillo. Y cuando miré el ovillo entero, vi que todos los hilos llevaban al mismo sitio: al cambio que la IA va a provocar en la humanidad, un cambio que, en realidad, ya está provocando."
+    },
+    {
+      "type": "p",
+      "text": "Este libro nace de esa noche, pero no es una copia de esos mensajes. Mis palabras literales aparecen solo como citas de mis propios posts de X, con su fecha, su hora y su enlace, para que cualquiera pueda comprobarlos. Lo demás desarrolla la idea que había detrás.",
+      "html": "Este libro nace de esa noche, pero no es una copia de esos mensajes. Mis palabras literales aparecen solo como citas de mis propios posts de X, con su fecha, su hora y su enlace, para que cualquiera pueda comprobarlos. Lo demás desarrolla la idea que había detrás."
+    },
+    {
+      "type": "p",
+      "text": "Lo llamo «extrañas alianzas» porque eso es lo que veo a mi alrededor. Países que ayer se miraban de reojo hoy se acercan por un estrecho marítimo. Corrientes políticas que dicen defender la libertad se juntan con visiones del mundo que no la reconocen. Y, por encima de todo, una nueva carrera que ya no es de razas, ni de religiones, ni de ideologías: la carrera por la IA y los robots.",
+      "html": "Lo llamo «extrañas alianzas» porque eso es lo que veo a mi alrededor. Países que ayer se miraban de reojo hoy se acercan por un estrecho marítimo. Corrientes políticas que dicen defender la libertad se juntan con visiones del mundo que no la reconocen. Y, por encima de todo, una nueva carrera que ya no es de razas, ni de religiones, ni de ideologías: la carrera por la IA y los robots."
+    },
+    {
+      "type": "p",
+      "text": "Escribo como lo que soy, un ciudadano que observa, opina y no se calla. Muchas de las cosas que digo aquí son mi opinión y mi experiencia, no datos ni verdades oficiales. No ataco a personas; discuto ideas. Y lo hago con la única norma que vale para debatir: todo vale sin violencia ni ataques personales. Si algo de lo que escribo molesta, que sea por la idea, no por el insulto.",
+      "html": "Escribo como lo que soy, un ciudadano que observa, opina y no se calla. Muchas de las cosas que digo aquí son mi opinión y mi experiencia, no datos ni verdades oficiales. No ataco a personas; discuto ideas. Y lo hago con la única norma que vale para debatir: todo vale sin violencia ni ataques personales. Si algo de lo que escribo molesta, que sea por la idea, no por el insulto."
+    },
+    {
+      "type": "p",
+      "text": "Bienvenidos al cambio de la humanidad con la IA.",
+      "html": "Bienvenidos al cambio de la humanidad con la IA."
+    }
+  ]
+}
