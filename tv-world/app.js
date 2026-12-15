@@ -435,6 +435,11 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
     china: [
+      { id: "By9enqwc4Sk", title: "WATCH: ‘If they’re going to do guardrails, we’re going to do guardrails,’ Trump says of China and AI", channel: "PBS NewsHour", date: "2026-12-15" },
+      { id: "S0nkNI-GQ_E", title: "Terremoto en China: alta concentración de nieve dificulta las labores de rescate • FRANCE 24", channel: "FRANCE 24 Español", date: "2026-12-15" },
+      { id: "dcDCpxHJD6k", title: "Trump y Xi Jinping se reunirán en medio de tensiones comerciales entre Estados Unidos y China", channel: "FRANCE 24 Español", date: "2026-12-15" },
+      { id: "Q_kI7yo9Pdk", title: "WATCH LIVE: Trump hosts bilateral dinner with China’s Xi at G20 summit", channel: "PBS NewsHour", date: "2026-12-15" },
+      { id: "e1vZ0l3PrkQ", title: "Surveillance video shows confrontation before Chinese chef Jie Cai Liang's fatal New York...", channel: "euronews", date: "2026-12-15" },
       { id: "j0RItBElgXE", title: "Nvidia suspends China deliveries of more AI chips: sources", channel: "Reuters", date: "2026-12-15" },
       { id: "DUuB8LY3d0Y", title: "Oracle earnings, Nvidia China chip sales and Trump-Xi G20 | Morning Bid", channel: "Reuters", date: "2026-12-15" },
       { id: "XDj8wkNvjNs", title: "China: los supervivientes del seísmo luchan por mantenerse calientes", channel: "euronews (en español)", date: "2026-12-15" },
@@ -525,6 +530,9 @@
       { id: "dug8TbVaxKk", title: "EPP suspends Vučić's SNS over ties with Russia and China", channel: "euronews", date: "2026-12-08" }
     ],
     india: [
+      { id: "V-zd74sqjEk", title: "Toxic gases complicate rescue efforts after India mine blast", channel: "Reuters", date: "2026-12-15" },
+      { id: "vds0LWBbJsk", title: "The operation to save Indian coal miners trapped after an explosion | BBC News", channel: "BBC News", date: "2026-12-15" },
+      { id: "bd7wRxnOHWA", title: "Toxic gases complicate rescue efforts after India mine blast", channel: "Reuters", date: "2026-12-15" },
       { id: "VOf4r7EBHRw", title: "Race to find survivors as dozens still trapped in India coal mine. #BBCNews", channel: "BBC News", date: "2026-12-15" },
       { id: "00ZGva6FOkY", title: "US and India strike enormous trade deal | DW News", channel: "DW News", date: "2026-12-15" },
       { id: "CVAOUkHVPgo", title: "Man rescued after being dragged by train in India", channel: "NBC News", date: "2026-12-15" },
@@ -575,6 +583,7 @@
       { id: "1MQ0WnDAKls", title: "Indian man jailed for over 19 years for failed plot to kill Sikh leader | DW News", channel: "DW News", date: "2026-11-21" }
     ],
     morocco: [
+      { id: "jFDw8tWMbEs", title: "Israël accueille la première ambassadrice du Maroc, une nouvelle étape dans leurs relations", channel: "FRANCE 24", date: "2026-12-15" },
       { id: "G-ul2I9jL8Y", title: "خطوة تاريخية في العلاقات الثنائية... المغرب يعيّن أول سفيرة له لدى إسرائيل", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2026-12-15" },
       { id: "GRce6effwyc", title: "المغرب: تعيين ملكي لسفيرة في إسرائيل لأول مرة؟", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2026-12-14" },
       { id: "fgUVG4qWkRQ", title: "المغرب: بعد اعتداء جديد، الحكومة تقترب من الإعلان عن إطار قانوني لسائقي التطبيقات", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2026-12-11" },
@@ -591,6 +600,10 @@
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
     cuba: [
+      { id: "qaH79lA91UY", title: "LIVE: UN briefing on humanitarian situation in Cuba", channel: "Reuters", date: "2026-12-15" },
+      { id: "k4OykA6kw-U", title: "Abelardo de la Espriella exige salida inmediata del embajador de Cuba en Colombia • FRANCE 24", channel: "FRANCE 24 Español", date: "2026-12-15" },
+      { id: "GdcoqY1-Tc8", title: "De la Espriella anuncia la ruptura formal de relaciones de Colombia con Cuba y Nicaragua", channel: "DW Español", date: "2026-12-15" },
+      { id: "o73QqSrYOE0", title: "Colombia anuncia la ruptura de relaciones diplomáticas con Cuba y Nicaragua", channel: "FRANCE 24 Español", date: "2026-12-15" },
       { id: "tuGCCNBGn4U", title: "Trump descarta por ahora intervención en Cuba", channel: "DW Español", date: "2026-12-14" },
       { id: "JVO9dgZplyE", title: "El presidente de Cuba reconoce “ineficiencia interna” en el país", channel: "CNN en Español", date: "2026-12-14" },
       { id: "c7q_HwVK4VQ", title: "🟣 EE. UU. tiene lista una operación militar en Cuba, según medios estadounidenses", channel: "DW Español", date: "2026-12-14" },
