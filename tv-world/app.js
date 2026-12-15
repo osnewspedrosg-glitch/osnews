@@ -435,6 +435,14 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
     china: [
+      { id: "j0RItBElgXE", title: "Nvidia suspends China deliveries of more AI chips: sources", channel: "Reuters", date: "2026-12-15" },
+      { id: "DUuB8LY3d0Y", title: "Oracle earnings, Nvidia China chip sales and Trump-Xi G20 | Morning Bid", channel: "Reuters", date: "2026-12-15" },
+      { id: "XDj8wkNvjNs", title: "China: los supervivientes del seísmo luchan por mantenerse calientes", channel: "euronews (en español)", date: "2026-12-15" },
+      { id: "455an6uJk9Q", title: "El terremoto en Gansu (China) deja miles de desplazados bajo condiciones extremas de frío", channel: "euronews (en español)", date: "2026-12-15" },
+      { id: "MtCQ1SjXcjw", title: "El terremoto en Gansu (China) deja miles de desplazados bajo condiciones extremas de frío", channel: "euronews (en español)", date: "2026-12-15" },
+      { id: "G_NYfJQf_rM", title: "Chine : après le séisme, les sinistrés confrontés à des températures glaciales", channel: "euronews (en français)", date: "2026-12-15" },
+      { id: "7BXTf2-OoaM", title: "Chine : après le séisme, les sinistrés confrontés à des températures glaciales", channel: "euronews (en français)", date: "2026-12-15" },
+      { id: "iZq7lECJP3o", title: "Séisme en Chine : la course s’intensifie pour sauver les sinistrés", channel: "euronews (en français)", date: "2026-12-15" },
       { id: "hDB85Bmqq6c", title: "“Trump tiene una postura contradictoria con China”: experto qué esperar de la cumbre del G20", channel: "CNN en Español", date: "2026-12-14" },
       { id: "pzjPwjB1jmo", title: "China earthquake kills 61 as rescuers rush aid to survivors in sub-zero weather. #BBCNews", channel: "BBC News", date: "2026-12-14" },
       { id: "HeLuI6SxsEs", title: "Un terremoto en China deja decenas de víctimas #shorts", channel: "EL PAÍS", date: "2026-12-14" },
@@ -456,6 +464,14 @@
       { id: "8DK6JJ9NSjQ", title: "Chine : au moins 61 morts dans un séisme de magnitude 5,8 au Gansu, dans le nord-ouest du pays", channel: "euronews (en français)", date: "2026-12-14" },
       { id: "CwReiEZE9MI", title: "Un terremoto de magnitud 5,8 deja al menos 61 muertos en Gansu, en el noroeste de China", channel: "euronews (en español)", date: "2026-12-14" },
       { id: "_zHxM7C-crk", title: "Video shows the moment an earthquake strikes China", channel: "NBC News", date: "2026-12-14" },
+      { id: "F6TUkzOyS8Y", title: "Deadly earthquake strikes northwest China, leaving widespread destruction | DW News", channel: "DW News", date: "2026-12-14" },
+      { id: "Jebq9CVHj8k", title: "🟢 Brasil amplía lazos con China y ya es el primer país de América Latina que emite deuda en yuanes", channel: "DW Español", date: "2026-12-14" },
+      { id: "T0pqqQ5PhAg", title: "Decenas de muertos en China tras un terremoto de magnitud 5,8", channel: "DW Español", date: "2026-12-14" },
+      { id: "rJrjpyVH4DE", title: "Earthquake in northwestern China kills scores • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-12-14" },
+      { id: "fmd7s-JEmDw", title: "الصين: زلزال في شمال غرب البلاد يسفر عن مقتل العشرات", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2026-12-14" },
+      { id: "0V3mRzs3b-k", title: "China earthquake kills scores as rescuers race to find survivors in sub-zero temperatures", channel: "Guardian News", date: "2026-12-14" },
+      { id: "y58EBKb8iuY", title: "Rescuers race to find survivors after 5.4 magnitude earthquake in China", channel: "Guardian News", date: "2026-12-14" },
+      { id: "tBB8AZQFRBo", title: "New bill from Sen. Hawley would bar AI exports to China", channel: "CBS News", date: "2026-12-14" },
       { id: "8cOT4B0nzIw", title: "Are the U.S. and China heading for a space race?", channel: "PBS NewsHour", date: "2026-12-13" },
       { id: "n7a-eCckgz8", title: "Demonstrators rally across the US to honor Chinese American chef killed in subway attack", channel: "Guardian News", date: "2026-12-13" },
       { id: "5a0j1eMX-nY", title: "Muerte del chef chino Jacky Liang desata protestas en todo EE.UU.", channel: "euronews (en español)", date: "2026-12-13" },
@@ -509,8 +525,15 @@
       { id: "dug8TbVaxKk", title: "EPP suspends Vučić's SNS over ties with Russia and China", channel: "euronews", date: "2026-12-08" }
     ],
     india: [
+      { id: "VOf4r7EBHRw", title: "Race to find survivors as dozens still trapped in India coal mine. #BBCNews", channel: "BBC News", date: "2026-12-15" },
+      { id: "00ZGva6FOkY", title: "US and India strike enormous trade deal | DW News", channel: "DW News", date: "2026-12-15" },
+      { id: "CVAOUkHVPgo", title: "Man rescued after being dragged by train in India", channel: "NBC News", date: "2026-12-15" },
+      { id: "FR7SuYwG1N0", title: "50 workers trapped in Indian coal mine", channel: "Reuters", date: "2026-12-15" },
+      { id: "UuqivmE2fuk", title: "LIVE: People gather near site of trapped miners in India", channel: "Reuters", date: "2026-12-15" },
       { id: "_C6N-Nq-1CI", title: "Deadly mine collapse traps workers in eastern India | DW News", channel: "DW News", date: "2026-12-14" },
       { id: "Iy49bI_8vNI", title: "India's IndiGo cancels 230 flights due to Microsoft outage", channel: "Reuters", date: "2026-12-14" },
+      { id: "j07tbyKMrbQ", title: "India coal mine explosion: Toxic gas hampers rescue of 50 workers | DW News", channel: "DW News", date: "2026-12-14" },
+      { id: "YzZofXzFif4", title: "India claims historic victory after 35 years of Kashmir insurgency | DW News", channel: "DW News", date: "2026-12-14" },
       { id: "Bv0ttMTbdu4", title: "Rescuers capture an elusive tiger after frustrating 8-day search in southern India", channel: "euronews", date: "2026-12-13" },
       { id: "Rwrsq0YPizg", title: "Rescuers capture an elusive tiger after frustrating 8-day search in southern India", channel: "euronews", date: "2026-12-13" },
       { id: "ELU1p6Ch5wg", title: "Inde : un tigre retrouvé après plus d'une semaine de cavale", channel: "euronews (en français)", date: "2026-12-13" },
@@ -552,6 +575,8 @@
       { id: "1MQ0WnDAKls", title: "Indian man jailed for over 19 years for failed plot to kill Sikh leader | DW News", channel: "DW News", date: "2026-11-21" }
     ],
     morocco: [
+      { id: "G-ul2I9jL8Y", title: "خطوة تاريخية في العلاقات الثنائية... المغرب يعيّن أول سفيرة له لدى إسرائيل", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2026-12-15" },
+      { id: "GRce6effwyc", title: "المغرب: تعيين ملكي لسفيرة في إسرائيل لأول مرة؟", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2026-12-14" },
       { id: "fgUVG4qWkRQ", title: "المغرب: بعد اعتداء جديد، الحكومة تقترب من الإعلان عن إطار قانوني لسائقي التطبيقات", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2026-12-11" },
       { id: "GTsLlOwBZF0", title: "UNESCO adds zellige mosaic art to heritage list, reigniting Algerian-Moroccan tensions • FRANCE 24", channel: "FRANCE 24 English", date: "2026-12-05" },
       { id: "weblUknbiE8", title: "Líder ultraderechista afirma que España no organizará un Mundial con Marruecos con Ceuta invadida", channel: "DW Español", date: "2026-12-04" },
@@ -568,6 +593,7 @@
     cuba: [
       { id: "tuGCCNBGn4U", title: "Trump descarta por ahora intervención en Cuba", channel: "DW Español", date: "2026-12-14" },
       { id: "JVO9dgZplyE", title: "El presidente de Cuba reconoce “ineficiencia interna” en el país", channel: "CNN en Español", date: "2026-12-14" },
+      { id: "c7q_HwVK4VQ", title: "🟣 EE. UU. tiene lista una operación militar en Cuba, según medios estadounidenses", channel: "DW Español", date: "2026-12-14" },
       { id: "D-vBp71GdhM", title: "CUBA | Trump afirma que el país está en una \"situación desesperada\" | EL PAÍS", channel: "EL PAÍS", date: "2026-12-13" },
       { id: "3SKRIJr3GOk", title: "Donald Trump sobre intervención en Cuba Vertical", channel: "EL PAÍS", date: "2026-12-13" },
       { id: "jHcsMLrWXGA", title: "CUBA | Miguel Díaz-Canel reacciona ante el plan de intervención de Estados Unidos en Cuba | EL PAÍS", channel: "EL PAÍS", date: "2026-12-13" },
