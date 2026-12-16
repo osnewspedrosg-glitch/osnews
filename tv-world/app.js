@@ -435,6 +435,16 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
     china: [
+      { id: "Fz90ZyOTMhA", title: "Key takeaways from Trump's dinner with Xi Jinping at G20 as global fears about AI fester", channel: "CBS News", date: "2026-12-16" },
+      { id: "xs3XeW3_CCk", title: "Time to invest in European production', says Polish MEP on rise of Chinese car competition", channel: "euronews", date: "2026-12-16" },
+      { id: "23274e6d3wk", title: "US-China trade tensions run high as tariff truce deadline looms • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-12-16" },
+      { id: "Zoty8x4oMsQ", title: "China-Erdbeben: Helfer kämpfen gegen Zeit und Schnee", channel: "euronews (deutsch)", date: "2026-12-15" },
+      { id: "492Td2fSxIY", title: "China: frio rigoroso dificulta operações de busca por sobreviventes do terramoto em Gansu", channel: "Euronews em Português", date: "2026-12-15" },
+      { id: "_dL_oe48ruU", title: "China: sobreviventes de terramoto lutam para manterem-se quentes em abrigos de emergência", channel: "Euronews em Português", date: "2026-12-15" },
+      { id: "Q6MIG7SOO30", title: "China: Nach Erdbeben kämpfen Überlebende in Notlagern gegen eisige Kälte", channel: "euronews (deutsch)", date: "2026-12-15" },
+      { id: "c2_AheOJUzM", title: "Cina nord-occidentale, corsa ai rifugi dopo il sisma: almeno 62 morti e 150 feriti", channel: "euronews (in Italiano)", date: "2026-12-15" },
+      { id: "GjW6GZxsuD8", title: "China races to rescue earthquake victims | Global News Podcast", channel: "BBC News", date: "2026-12-14" },
+      { id: "UFI8XJVDKrI", title: "Indien oder China: Wer beherrscht die Zukunft? | Mapped Out", channel: "DW Deutsch", date: "2026-12-14" },
       { id: "iRqXaPE6Sjk", title: "Trump says he may set up AI guardrails with China's Xi", channel: "Reuters", date: "2026-12-16" },
       { id: "ZO8I458VKwM", title: "Does China still control Tiktok's algorithm in the U.S.?", channel: "CBS News", date: "2026-12-16" },
       { id: "0j-KKnSXbvk", title: "What to expect as Trump dines with China's Xi Jinping after G20", channel: "CBS News", date: "2026-12-16" },
@@ -540,6 +550,23 @@
       { id: "dug8TbVaxKk", title: "EPP suspends Vučić's SNS over ties with Russia and China", channel: "euronews", date: "2026-12-08" }
     ],
     india: [
+      { id: "LFpzFGi5r6g", title: "Modi a Bruxelles per firmare lo storico accordo di libero scambio UE-India", channel: "euronews (in Italiano)", date: "2026-12-16" },
+      { id: "FZqsk1N5i54", title: "Ex-ministro indiano dos Negócios Estrangeiros vê acordo comercial UE-Índia como “vantagem mútua”", channel: "Euronews em Português", date: "2026-12-16" },
+      { id: "2BeHZRNxm1g", title: "Death toll in India coal mine blast rises to 18 as hopes of survivors fade • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-12-16" },
+      { id: "0m8BXKUZxRU", title: "India opens to free trade with the West in policy pivot", channel: "Reuters", date: "2026-12-16" },
+      { id: "qLm2OODnjBc", title: "India's Modi set to sign massive EU trade deal • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-12-16" },
+      { id: "JbNodjm_Bkw", title: "Former Indian FM: EU-India trade deal a ‘win-win’ for both sides", channel: "euronews", date: "2026-12-16" },
+      { id: "YX_Q00TGEM8", title: "Inde : Narendra Modi signe un traité de libre-échange majeur avec l'Union Européenne", channel: "FRANCE 24", date: "2026-12-16" },
+      { id: "qPtUtkMSd00", title: "Accord commercial UE-Inde, la 'mère de tous les deals', pour 2 milliards de personnes", channel: "euronews (en français)", date: "2026-12-16" },
+      { id: "ep0dXUXt078", title: "Modi a Bruxelles per firmare l'accordo commerciale India-Ue", channel: "euronews (in Italiano)", date: "2026-12-16" },
+      { id: "pyMLwDaL3yU", title: "Indiens Premier Modi in Brüssel: EU und Indien besiegeln „Mutter aller Handelsdeals“", channel: "euronews (deutsch)", date: "2026-12-16" },
+      { id: "bMlmE0-K1Rg", title: "Modi está en Bruselas para firmar la \"madre de todos los acuerdos comerciales\" entre la UE e India", channel: "euronews (en español)", date: "2026-12-16" },
+      { id: "bLyWFmK8yQc", title: "Bernd Lange: EU-India trade deal a 'strategic victory for Europe'", channel: "euronews", date: "2026-12-16" },
+      { id: "lxutpOBd2tk", title: "India and EU trade deal: What is at stake", channel: "euronews", date: "2026-12-16" },
+      { id: "cA1A-2RAX64", title: "EU and India to sign biggest trade ever struck by either side.", channel: "euronews", date: "2026-12-16" },
+      { id: "WSRYE9OjlDs", title: "US, India sign trade deal Trump says is worth $500 billion", channel: "Reuters", date: "2026-12-15" },
+      { id: "qYjfH2AVXqM", title: "WATCH: U.S. and India sign trade deal at G20 summit", channel: "PBS NewsHour", date: "2026-12-14" },
+      { id: "kSk58dKAZDw", title: "WATCH: Trump gathers with Xi, Modi and other world leaders for G20 group photo", channel: "PBS NewsHour", date: "2026-12-14" },
       { id: "_tZVQdw1k3I", title: "Who is really behind the massive EU-India trade deal? | DW News", channel: "DW News", date: "2026-12-16" },
       { id: "V-zd74sqjEk", title: "Toxic gases complicate rescue efforts after India mine blast", channel: "Reuters", date: "2026-12-15" },
       { id: "vds0LWBbJsk", title: "The operation to save Indian coal miners trapped after an explosion | BBC News", channel: "BBC News", date: "2026-12-15" },
@@ -611,6 +638,7 @@
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
     cuba: [
+      { id: "Xv8xKLPLQHY", title: "Growing concerns that Trump could be planning operations in Cuba", channel: "CBS News", date: "2026-12-16" },
       { id: "Zrts4uje_5k", title: "U.S. military plans to send troops to Guantanamo Bay in Cuba", channel: "NBC News", date: "2026-12-16" },
       { id: "IQtgoofSk4Q", title: "WATCH: Trump says he predicts ‘something’s going to happen with Cuba’ in the next 2 years", channel: "PBS NewsHour", date: "2026-12-16" },
       { id: "1-Vr5hMbtcs", title: "Trump's U.S.-Cuba talks collapsed over \"extortion\" demands, USA Today reports", channel: "CBS News", date: "2026-12-15" },
