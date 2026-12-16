@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T23:58:56+01:00",
+  "fetched_at": "2026-12-16T08:02:26+01:00",
   "timezone": "Europe/Madrid",
   "method": "x.search_posts_all, cuentas oficiales, desde 2026-10-01T00:00:00Z, -is:retweet -is:reply",
   "accounts": [
@@ -31,6 +31,174 @@
   ],
   "countries": {
     "china": [
+      {
+        "id": "2133094793496441078",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-16",
+        "time": "08:00",
+        "text": "US President Donald Trump said that he talked to Chinese President Xi Jinping about the allegations against Nvidia CEO Jensen Huang, adding the controversy surrounding the chipmaker's chief executive had hurt the US ⁠economy https://t.co/GfnQ9ZZY7k",
+        "url": "https://x.com/Reuters/status/2133094793496441078",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2133094786332856452",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-16",
+        "time": "08:00",
+        "text": "President Trump said after the G20 summit in Florida that Nvidia's situation had hurt the economy and that he hopes Jensen Huang can 'go back to making his chips' following US-China talks https://t.co/kmA36EfXaP https://t.co/calbfecmyA",
+        "url": "https://x.com/Reuters/status/2133094786332856452",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2133087229438263360",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-16",
+        "time": "07:30",
+        "text": "President Trump says AI guardrails could be the most important topic at his dinner with Chinese President Xi Jinping after the G20 summit in Florida https://t.co/SLdWNrv4jF https://t.co/gI8cVGcKdg",
+        "url": "https://x.com/Reuters/status/2133087229438263360",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2133077191168602329",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-16",
+        "time": "06:50",
+        "text": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner https://t.co/BSLoZuZSOj",
+        "url": "https://x.com/Reuters/status/2133077191168602329",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2133075930201329964",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-16",
+        "time": "06:45",
+        "text": "US President Donald Trump hosted world leaders at his Florida golf resort for a second day, discussing artificial intelligence before meeting Chinese President Xi Jinping over dinner, their fourth meeting this year. Here are takeaways from the G20 summit https://t.co/8U3KlEkveQ",
+        "url": "https://x.com/Reuters/status/2133075930201329964",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2133064547372339548",
+        "account": "dw_espanol",
+        "name": "DW Español",
+        "date": "2026-12-16",
+        "time": "05:59",
+        "text": "#Trump dice que podría establecer límites a la #IA si #China lo hace\n\n\"Si ellos van a tener medidas de control, nosotros lo haremos\", declaró el mandatario estadounidense antes de una cena privada con su homólogo chino Xi Jinping. (jc)\nhttps://t.co/UGVesABOV0",
+        "url": "https://x.com/dw_espanol/status/2133064547372339548",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2133059080470008272",
+        "account": "euronews",
+        "name": "euronews",
+        "date": "2026-12-16",
+        "time": "05:38",
+        "text": "Trump says he is open to having AI guardrails talks with China https://t.co/diOzW3kfxo",
+        "url": "https://x.com/euronews/status/2133059080470008272",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2133052031195627644",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-16",
+        "time": "05:10",
+        "text": "North Korea's Kim opens factory and shopping mall near Chinese border https://t.co/18RvTr7X1C",
+        "url": "https://x.com/Reuters/status/2133052031195627644",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2133023701801308326",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-16",
+        "time": "03:17",
+        "text": "President Trump rejected international oversight of artificial intelligence at the G20 summit but left open the possibility of agreeing on safeguards with China, as Beijing and European leaders pressed for broader cooperation to control the rapidly advancing technology https://t.co/vvorbE7Pvj",
+        "url": "https://x.com/Reuters/status/2133023701801308326",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2133014316081184883",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-16",
+        "time": "02:40",
+        "text": "US trade chief eyes short-term China truce extension ahead of Trump-Xi dinner https://t.co/FwNh4Ps6le",
+        "url": "https://x.com/Reuters/status/2133014316081184883",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2133010183668293732",
+        "account": "FRANCE24",
+        "name": "FRANCE 24",
+        "date": "2026-12-16",
+        "time": "02:23",
+        "text": "Trump ‘totally rejects’ global AI rules, favours US-China approach\n➡️ https://t.co/CJxYcw21B5 https://t.co/4dVT6F2gqy",
+        "url": "https://x.com/FRANCE24/status/2133010183668293732",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2133009212133323239",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-16",
+        "time": "02:20",
+        "text": "Trump rejected calls for global AI regulation at the G20, highlighting divisions with China and European leaders pushing for international safeguards against the technology's risks https://t.co/FQetwzHFYS https://t.co/rcl8gls4d4",
+        "url": "https://x.com/Reuters/status/2133009212133323239",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2133002928168251683",
+        "account": "CNNEE",
+        "name": "CNN en Español",
+        "date": "2026-12-16",
+        "time": "01:55",
+        "text": "Un panda gigante y otros animales disfrutan de la nieve en China https://t.co/pXqFqK6RM4",
+        "url": "https://x.com/CNNEE/status/2133002928168251683",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2132974016591708415",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-16",
+        "time": "00:00",
+        "text": "Nigeria's Tinubu says NNPC, Chinese partners sign deal to revive state oil refineries https://t.co/2lJTehH8QT",
+        "url": "https://x.com/Reuters/status/2132974016591708415",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2132961906465931360",
         "account": "CNNEE",
@@ -11502,6 +11670,54 @@
       }
     ],
     "india": [
+      {
+        "id": "2133090198216970566",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-16",
+        "time": "07:41",
+        "text": "Rescue operations at the site of a coal mine explosion in India https://t.co/6t3jXkYtS5",
+        "url": "https://x.com/Reuters/status/2133090198216970566",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2133057236284928032",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-16",
+        "time": "05:30",
+        "text": "The death toll from an explosion in eastern India that trapped at least 50 miners underground rose to 18, officials said, in what could be the country's worst coal mine tragedy in two decades https://t.co/3bHeYsQsCe",
+        "url": "https://x.com/Reuters/status/2133057236284928032",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2133000972343382306",
+        "account": "BBCWorld",
+        "name": "BBC News (World)",
+        "date": "2026-12-16",
+        "time": "01:47",
+        "text": "India-US trade deal: What do both sides gain from the $500bn pact? https://t.co/B1TQ5y1rym",
+        "url": "https://x.com/BBCWorld/status/2133000972343382306",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2132984082057371973",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-16",
+        "time": "00:40",
+        "text": "Maruti Suzuki India to raise prices by up to 30,000 rupees from January 2027 https://t.co/ydoCIYRT8N",
+        "url": "https://x.com/Reuters/status/2132984082057371973",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2132951395468812652",
         "account": "Reuters",

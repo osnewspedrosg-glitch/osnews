@@ -435,6 +435,16 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
     china: [
+      { id: "iRqXaPE6Sjk", title: "Trump says he may set up AI guardrails with China's Xi", channel: "Reuters", date: "2026-12-16" },
+      { id: "ZO8I458VKwM", title: "Does China still control Tiktok's algorithm in the U.S.?", channel: "CBS News", date: "2026-12-16" },
+      { id: "0j-KKnSXbvk", title: "What to expect as Trump dines with China's Xi Jinping after G20", channel: "CBS News", date: "2026-12-16" },
+      { id: "yg5JifCS_4g", title: "Gina Raimondo says Lutnick 'unwound' safeguards against AI chip exports to China", channel: "PBS NewsHour", date: "2026-12-16" },
+      { id: "bXW8S0YZ9H4", title: "Trump says the US 'will be talking' to China about AI guardrails", channel: "Associated Press", date: "2026-12-16" },
+      { id: "1Ww38PH5qEc", title: "Banned Nvidia chips now powering several Chinese defense projects", channel: "CBS News", date: "2026-12-15" },
+      { id: "vvg98tUQNjQ", title: "Trump on Russia-Ukraine war, \"good relationship\" with China's Xi, path forward with Iran", channel: "CBS News", date: "2026-12-15" },
+      { id: "rKXWsLJrc1A", title: "What to expect from Howard Lutnick's testimony on Nvidia chip smuggling to China", channel: "CBS News", date: "2026-12-15" },
+      { id: "WQJv8OhaKn8", title: "People displaced by deadly quake in China face freezing temperatures", channel: "euronews", date: "2026-12-15" },
+      { id: "d9kDbZZbtjc", title: "Thousands displaced by an earthquake in China face freezing temperatures", channel: "Associated Press", date: "2026-12-15" },
       { id: "By9enqwc4Sk", title: "WATCH: ‘If they’re going to do guardrails, we’re going to do guardrails,’ Trump says of China and AI", channel: "PBS NewsHour", date: "2026-12-15" },
       { id: "S0nkNI-GQ_E", title: "Terremoto en China: alta concentración de nieve dificulta las labores de rescate • FRANCE 24", channel: "FRANCE 24 Español", date: "2026-12-15" },
       { id: "dcDCpxHJD6k", title: "Trump y Xi Jinping se reunirán en medio de tensiones comerciales entre Estados Unidos y China", channel: "FRANCE 24 Español", date: "2026-12-15" },
@@ -530,6 +540,7 @@
       { id: "dug8TbVaxKk", title: "EPP suspends Vučić's SNS over ties with Russia and China", channel: "euronews", date: "2026-12-08" }
     ],
     india: [
+      { id: "_tZVQdw1k3I", title: "Who is really behind the massive EU-India trade deal? | DW News", channel: "DW News", date: "2026-12-16" },
       { id: "V-zd74sqjEk", title: "Toxic gases complicate rescue efforts after India mine blast", channel: "Reuters", date: "2026-12-15" },
       { id: "vds0LWBbJsk", title: "The operation to save Indian coal miners trapped after an explosion | BBC News", channel: "BBC News", date: "2026-12-15" },
       { id: "bd7wRxnOHWA", title: "Toxic gases complicate rescue efforts after India mine blast", channel: "Reuters", date: "2026-12-15" },
@@ -600,6 +611,10 @@
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
     cuba: [
+      { id: "Zrts4uje_5k", title: "U.S. military plans to send troops to Guantanamo Bay in Cuba", channel: "NBC News", date: "2026-12-16" },
+      { id: "IQtgoofSk4Q", title: "WATCH: Trump says he predicts ‘something’s going to happen with Cuba’ in the next 2 years", channel: "PBS NewsHour", date: "2026-12-16" },
+      { id: "1-Vr5hMbtcs", title: "Trump's U.S.-Cuba talks collapsed over \"extortion\" demands, USA Today reports", channel: "CBS News", date: "2026-12-15" },
+      { id: "LDN44GGLuaQ", title: "U.S. military action could shake up Cuba before 2027, The Atlantic reports", channel: "CBS News", date: "2026-12-15" },
       { id: "qaH79lA91UY", title: "LIVE: UN briefing on humanitarian situation in Cuba", channel: "Reuters", date: "2026-12-15" },
       { id: "k4OykA6kw-U", title: "Abelardo de la Espriella exige salida inmediata del embajador de Cuba en Colombia • FRANCE 24", channel: "FRANCE 24 Español", date: "2026-12-15" },
       { id: "GdcoqY1-Tc8", title: "De la Espriella anuncia la ruptura formal de relaciones de Colombia con Cuba y Nicaragua", channel: "DW Español", date: "2026-12-15" },
