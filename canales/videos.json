@@ -1,6 +1,34 @@
 {
  "china": [
   {
+   "id": "-glz1WzIdW8",
+   "title": "Les deux derniers pandas hébergés en France ont quitté le zoo de Beauval pour rejoindre la Chine",
+   "channel": "euronews (en français)",
+   "date": "2026-12-17",
+   "lang": "fr"
+  },
+  {
+   "id": "ug7ouUGQTCI",
+   "title": "El senado de EE UU aprueba la prohibición de AUTOMÓVILES CHINOS, vigente hasta 2042 | EL PAÍS",
+   "channel": "EL PAÍS",
+   "date": "2026-12-17",
+   "lang": "es"
+  },
+  {
+   "id": "NO3dxJsDX5A",
+   "title": "Senators grill Lutnick on Nvidia, China and Megaspeed",
+   "channel": "CNN",
+   "date": "2026-12-17",
+   "lang": "en"
+  },
+  {
+   "id": "mbPvl2vGFiA",
+   "title": "Tras la cumbre del G20, China dice que la cooperación con la UE pesa más que la competencia",
+   "channel": "euronews (en español)",
+   "date": "2026-12-17",
+   "lang": "es"
+  },
+  {
    "id": "n7a-eCckgz8",
    "title": "Demonstrators rally across the US to honor Chinese American chef killed in subway attack",
    "channel": "Guardian News",
@@ -339,6 +367,34 @@
  ],
  "india": [
   {
+   "id": "iMGx3ORHzGA",
+   "title": "La Unión Europea e India sellan su acuerdo de libre comercio tras 19 años de negociación",
+   "channel": "DW Español",
+   "date": "2026-12-17",
+   "lang": "es"
+  },
+  {
+   "id": "6zeiNELOHGc",
+   "title": "Lento rescate de personas atrapadas en una mina en India tras una enorme explosión",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-12-17",
+   "lang": "es"
+  },
+  {
+   "id": "1q8OYntPUoM",
+   "title": "India coal mine rescue grows grimmer; mine safety concerns rise",
+   "channel": "Reuters",
+   "date": "2026-12-17",
+   "lang": "en"
+  },
+  {
+   "id": "lrJop1Zu0Os",
+   "title": "Why Modi and Merz have a Gen Z problem | DW News",
+   "channel": "DW News",
+   "date": "2026-12-17",
+   "lang": "en"
+  },
+  {
    "id": "-hsbuo3Wipk",
    "title": "Escaped tiger recaptured after eight-day search in India | DW News",
    "channel": "DW News",
@@ -650,6 +706,13 @@
   }
  ],
  "cuba": [
+  {
+   "id": "Hq1JiHfdq_M",
+   "title": "Varios condenados por cuestiones políticas en Cuba celebran su libertad tras indulto",
+   "channel": "DW Español",
+   "date": "2026-12-17",
+   "lang": "es"
+  },
   {
    "id": "D-vBp71GdhM",
    "title": "CUBA | Trump afirma que el país está en una \"situación desesperada\" | EL PAÍS",
