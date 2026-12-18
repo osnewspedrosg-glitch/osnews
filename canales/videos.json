@@ -36,6 +36,27 @@
    "lang": "en"
   },
   {
+   "id": "gF1K2KSO2xE",
+   "title": "Nvidia chips reaching China: US Commerce Secretary grilled in Senate | DW News",
+   "channel": "DW News",
+   "date": "2026-12-18",
+   "lang": "en"
+  },
+  {
+   "id": "DS3Ar8hilI4",
+   "title": "Dominomics: Can China break the dollar’s grip on oil? | DW News",
+   "channel": "DW News",
+   "date": "2026-12-18",
+   "lang": "en"
+  },
+  {
+   "id": "JB2k3AO4HLY",
+   "title": "الصين.. افتتاح أكبر مدينة ملاه جليدية في العالم",
+   "channel": "فرانس 24 / FRANCE 24 Arabic",
+   "date": "2026-12-18",
+   "lang": "en"
+  },
+  {
    "id": "-glz1WzIdW8",
    "title": "Les deux derniers pandas hébergés en France ont quitté le zoo de Beauval pour rejoindre la Chine",
    "channel": "euronews (en français)",
@@ -188,6 +209,76 @@
    "channel": "ABC News",
    "date": "2026-12-17",
    "lang": "en"
+  },
+  {
+   "id": "ROcBCrHptnY",
+   "title": "Muñecos de nieve gigantes ataren a visitantes en China | BBC Mundo",
+   "channel": "BBC News Mundo",
+   "date": "2026-12-17",
+   "lang": "es"
+  },
+  {
+   "id": "brYvHexCoa4",
+   "title": "EN VIVO | Adolescentes acusados ​​de atacar a un inmigrante chino comparecen en tribunal | EL PAÍS",
+   "channel": "EL PAÍS",
+   "date": "2026-12-17",
+   "lang": "es"
+  },
+  {
+   "id": "N96cv3VPfKk",
+   "title": "WATCH LIVE: Lutnick faces Senate questioning on oversight of Nvidia AI chip exports to China",
+   "channel": "PBS NewsHour",
+   "date": "2026-12-17",
+   "lang": "en"
+  },
+  {
+   "id": "gZN7O7jGvSA",
+   "title": "LIVE: Secretary Lutnick faces questions over how Nvidia chips allegedly ended up in China",
+   "channel": "ABC News",
+   "date": "2026-12-17",
+   "lang": "en"
+  },
+  {
+   "id": "JoI5vjh_pO0",
+   "title": "🟢 Trump dice que pondrá límites a la IA si lo hace China",
+   "channel": "DW Español",
+   "date": "2026-12-16",
+   "lang": "es"
+  },
+  {
+   "id": "nJ0HSYaWtEM",
+   "title": "Is the US loosening its grip on AI chip exports to China? | DW News",
+   "channel": "DW News",
+   "date": "2026-12-16",
+   "lang": "en"
+  },
+  {
+   "id": "c_xxm6cYgWk",
+   "title": "What's next for the US-China trade rivalry? | Global News Podcast",
+   "channel": "BBC News",
+   "date": "2026-12-16",
+   "lang": "en"
+  },
+  {
+   "id": "pj1Ztu75hj8",
+   "title": "LIVE: Kevin McCarthy and Jake Sullivan testify at a House hearing on US-China competition",
+   "channel": "Associated Press",
+   "date": "2026-12-16",
+   "lang": "en"
+  },
+  {
+   "id": "8PWVhnydL24",
+   "title": "WATCH LIVE: Kevin McCarthy, former national security advisor Sullivan testify on China competition",
+   "channel": "PBS NewsHour",
+   "date": "2026-12-16",
+   "lang": "en"
+  },
+  {
+   "id": "SZcOmOTuMrQ",
+   "title": "EN VIVO | Trump y Xi Jinping se reúnen en una cena tras la cumbre del G20 | EL PAÍS",
+   "channel": "EL PAÍS",
+   "date": "2026-12-15",
+   "lang": "es"
   },
   {
    "id": "n7a-eCckgz8",
@@ -535,6 +626,13 @@
    "lang": "en"
   },
   {
+   "id": "cEXHRlwsaRg",
+   "title": "LIVE: Rescuers race to reach Indian miners",
+   "channel": "Reuters",
+   "date": "2026-12-18",
+   "lang": "en"
+  },
+  {
    "id": "iMGx3ORHzGA",
    "title": "La Unión Europea e India sellan su acuerdo de libre comercio tras 19 años de negociación",
    "channel": "DW Español",
@@ -582,6 +680,48 @@
    "channel": "euronews (en français)",
    "date": "2026-12-17",
    "lang": "fr"
+  },
+  {
+   "id": "9mJsXYdC30Y",
+   "title": "LIVE: Rescue operations continue at a coal mine in India",
+   "channel": "Reuters",
+   "date": "2026-12-17",
+   "lang": "en"
+  },
+  {
+   "id": "_I1Hdf83Ryo",
+   "title": "EU and India seal historic trade deal covering nearly 2 billion people | DW News",
+   "channel": "DW News",
+   "date": "2026-12-16",
+   "lang": "en"
+  },
+  {
+   "id": "F4Zy26bpgk8",
+   "title": "Watch #EuropeTonight Live: EU seals landmark India trade deal as Zelenskyy offers to step down",
+   "channel": "euronews",
+   "date": "2026-12-16",
+   "lang": "en"
+  },
+  {
+   "id": "Ud5onfY9lkM",
+   "title": "LIVE: India's Modi in Brussels to sign 'mother of all trade deals'| Europe Today S2 E23",
+   "channel": "euronews",
+   "date": "2026-12-16",
+   "lang": "en"
+  },
+  {
+   "id": "3tgf4OzvIxs",
+   "title": "India and the EU sign the 'mother of all deals' after 20 years of talks",
+   "channel": "Associated Press",
+   "date": "2026-12-16",
+   "lang": "en"
+  },
+  {
+   "id": "liCeYyD0QoM",
+   "title": "LIVE: Modi attends the EU-India summit in Brussels",
+   "channel": "Associated Press",
+   "date": "2026-12-16",
+   "lang": "en"
   },
   {
    "id": "-hsbuo3Wipk",
@@ -896,10 +1036,52 @@
  ],
  "cuba": [
   {
+   "id": "aBtyUvek66I",
+   "title": "CUBA se prepara para POSIBLES ATAQUES de ESTADOS UNIDOS ante tensiones con TRUMP | EL PAÍS",
+   "channel": "EL PAÍS",
+   "date": "2026-12-18",
+   "lang": "es"
+  },
+  {
+   "id": "qXJrojCLiGk",
+   "title": "Miles de peregrinos honran a San Lázaro en Cuba",
+   "channel": "euronews (en español)",
+   "date": "2026-12-18",
+   "lang": "es"
+  },
+  {
+   "id": "5A0seYQY8l4",
+   "title": "Miles de peregrinos cubanos se arrastran hasta el santuario de San Lázaro",
+   "channel": "euronews (en español)",
+   "date": "2026-12-18",
+   "lang": "es"
+  },
+  {
    "id": "Hq1JiHfdq_M",
    "title": "Varios condenados por cuestiones políticas en Cuba celebran su libertad tras indulto",
    "channel": "DW Español",
    "date": "2026-12-17",
+   "lang": "es"
+  },
+  {
+   "id": "AdKi2AoF_C0",
+   "title": "🟣 Cuba también indulta a cientos de presos bajo la presión de Estados Unidos",
+   "channel": "DW Español",
+   "date": "2026-12-16",
+   "lang": "es"
+  },
+  {
+   "id": "53WgLzbOoHY",
+   "title": "Trump ramps up pressure on Cuba’s leaders | DW News",
+   "channel": "DW News",
+   "date": "2026-12-16",
+   "lang": "en"
+  },
+  {
+   "id": "mFu7yOl6CNo",
+   "title": "Cuba reconoce una “ineficiencia interna” mientras Trump continúa presionando a la isla",
+   "channel": "CNN en Español",
+   "date": "2026-12-14",
    "lang": "es"
   },
   {
@@ -943,6 +1125,13 @@
    "channel": "EL PAÍS",
    "date": "2026-12-09",
    "lang": "es"
+  },
+  {
+   "id": "VYsv2PTsrQk",
+   "title": "Rubio lays out US plans for Iran, Cuba, and Venezuela in 2027",
+   "channel": "CNN",
+   "date": "2026-12-09",
+   "lang": "en"
   },
   {
    "id": "KYSU-qdFanA",
