@@ -434,7 +434,7 @@
 
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
-    china: [
+china: [
       { id: "uzj5hxUVa3M", title: "How the US and China pushed Europe towards India | Berlin Briefing Podcast", channel: "DW News", date: "2026-12-18" },
       { id: "062trecpJwM", title: "US states take AI giants to court over safety fears as US and China race for AI dominance | DW News", channel: "DW News", date: "2026-12-18" },
       { id: "0WrbEXa5B4Y", title: "U.S. can no longer trust corporations to keep AI chips out of China, GOP Sen. Banks says", channel: "PBS NewsHour", date: "2026-12-18" },
@@ -443,6 +443,11 @@
       { id: "gF1K2KSO2xE", title: "Nvidia chips reaching China: US Commerce Secretary grilled in Senate | DW News", channel: "DW News", date: "2026-12-18" },
       { id: "DS3Ar8hilI4", title: "Dominomics: Can China break the dollar’s grip on oil? | DW News", channel: "DW News", date: "2026-12-18" },
       { id: "JB2k3AO4HLY", title: "الصين.. افتتاح أكبر مدينة ملاه جليدية في العالم", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2026-12-18" },
+      { id: "4ouniztqSn0", title: "🟢 EE. UU. aprueba una ley que prohíbe importar y vender vehículos hechos o diseñados en China", channel: "DW Español", date: "2026-12-18" },
+      { id: "qmvSLXOIyw0", title: "États-Unis : émotion aux obsèques du cuisinier chinois tué dans le métro de New York", channel: "FRANCE 24", date: "2026-12-18" },
+      { id: "6L29UORVzEM", title: "Congress passes a bill banning Chinese vehicles for at least 15 years", channel: "Associated Press", date: "2026-12-18" },
+      { id: "RgTCpwVl2Xs", title: "Taiwan receives 3 more F-16V fighter jets from the US", channel: "Associated Press", date: "2026-12-18" },
+      { id: "T3-ScK18Rzo", title: "Mourners gather to honor Chinese immigrant chef killed on New York subway platform", channel: "NBC News", date: "2026-12-18" },
       { id: "-glz1WzIdW8", title: "Les deux derniers pandas hébergés en France ont quitté le zoo de Beauval pour rejoindre la Chine", channel: "euronews (en français)", date: "2026-12-17" },
       { id: "ug7ouUGQTCI", title: "El senado de EE UU aprueba la prohibición de AUTOMÓVILES CHINOS, vigente hasta 2042 | EL PAÍS", channel: "EL PAÍS", date: "2026-12-17" },
       { id: "NO3dxJsDX5A", title: "Senators grill Lutnick on Nvidia, China and Megaspeed", channel: "CNN", date: "2026-12-17" },
@@ -469,6 +474,8 @@
       { id: "brYvHexCoa4", title: "EN VIVO | Adolescentes acusados ​​de atacar a un inmigrante chino comparecen en tribunal | EL PAÍS", channel: "EL PAÍS", date: "2026-12-17" },
       { id: "N96cv3VPfKk", title: "WATCH LIVE: Lutnick faces Senate questioning on oversight of Nvidia AI chip exports to China", channel: "PBS NewsHour", date: "2026-12-17" },
       { id: "gZN7O7jGvSA", title: "LIVE: Secretary Lutnick faces questions over how Nvidia chips allegedly ended up in China", channel: "ABC News", date: "2026-12-17" },
+      { id: "UFMXGbqrnUY", title: "Tras la cumbre del G20, China dice que la cooperación con la UE pesa más que la competencia", channel: "euronews (en español)", date: "2026-12-17" },
+      { id: "pspIjpNUmzY", title: "LIVE: Secretary Lutnick faces questions over how Nvidia chips allegedly ended up in China", channel: "ABC News", date: "2026-12-17" },
       { id: "Fz90ZyOTMhA", title: "Key takeaways from Trump's dinner with Xi Jinping at G20 as global fears about AI fester", channel: "CBS News", date: "2026-12-16" },
       { id: "xs3XeW3_CCk", title: "Time to invest in European production', says Polish MEP on rise of Chinese car competition", channel: "euronews", date: "2026-12-16" },
       { id: "23274e6d3wk", title: "US-China trade tensions run high as tariff truce deadline looms • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-12-16" },
@@ -588,9 +595,11 @@
       { id: "mrg4dcQsJAI", title: "Meurtre d’un chef chinois à New York, Trump réclame une peine plus lourde pour le jeune suspect", channel: "FRANCE 24", date: "2026-12-08" },
       { id: "dug8TbVaxKk", title: "EPP suspends Vučić's SNS over ties with Russia and China", channel: "euronews", date: "2026-12-08" }
     ],
-    india: [
+india: [
       { id: "uzj5hxUVa3M", title: "How the US and China pushed Europe towards India | Berlin Briefing Podcast", channel: "DW News", date: "2026-12-18" },
       { id: "cEXHRlwsaRg", title: "LIVE: Rescuers race to reach Indian miners", channel: "Reuters", date: "2026-12-18" },
+      { id: "ehavxGzut8E", title: "Families wait for news after a coal mine explosion kills at least 42 in India", channel: "Associated Press", date: "2026-12-18" },
+      { id: "MdJ8xchYies", title: "The Week in Numbers: US-India trade bonanza, TikTok's EU trouble", channel: "Reuters", date: "2026-12-18" },
       { id: "iMGx3ORHzGA", title: "La Unión Europea e India sellan su acuerdo de libre comercio tras 19 años de negociación", channel: "DW Español", date: "2026-12-17" },
       { id: "6zeiNELOHGc", title: "Lento rescate de personas atrapadas en una mina en India tras una enorme explosión", channel: "FRANCE 24 Español", date: "2026-12-17" },
       { id: "1q8OYntPUoM", title: "India coal mine rescue grows grimmer; mine safety concerns rise", channel: "Reuters", date: "2026-12-17" },
@@ -674,7 +683,7 @@
       { id: "BGxVljhvdM0", title: "Protesters storm Meta office building in India", channel: "CNN", date: "2026-11-22" },
       { id: "1MQ0WnDAKls", title: "Indian man jailed for over 19 years for failed plot to kill Sikh leader | DW News", channel: "DW News", date: "2026-11-21" }
     ],
-    morocco: [
+morocco: [
       { id: "jFDw8tWMbEs", title: "Israël accueille la première ambassadrice du Maroc, une nouvelle étape dans leurs relations", channel: "FRANCE 24", date: "2026-12-15" },
       { id: "G-ul2I9jL8Y", title: "خطوة تاريخية في العلاقات الثنائية... المغرب يعيّن أول سفيرة له لدى إسرائيل", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2026-12-15" },
       { id: "GRce6effwyc", title: "المغرب: تعيين ملكي لسفيرة في إسرائيل لأول مرة؟", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2026-12-14" },
@@ -691,10 +700,11 @@
       { id: "hYeCvxESM1k", title: "Así es el insólito parque de esculturas marroquí", channel: "euronews (en español)", date: "2026-11-23" },
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
-    cuba: [
+cuba: [
       { id: "aBtyUvek66I", title: "CUBA se prepara para POSIBLES ATAQUES de ESTADOS UNIDOS ante tensiones con TRUMP | EL PAÍS", channel: "EL PAÍS", date: "2026-12-18" },
       { id: "qXJrojCLiGk", title: "Miles de peregrinos honran a San Lázaro en Cuba", channel: "euronews (en español)", date: "2026-12-18" },
       { id: "5A0seYQY8l4", title: "Miles de peregrinos cubanos se arrastran hasta el santuario de San Lázaro", channel: "euronews (en español)", date: "2026-12-18" },
+      { id: "Zc_GpqPSJbs", title: "US military preparing for potential operation in Cuba: Report", channel: "CNN", date: "2026-12-18" },
       { id: "Hq1JiHfdq_M", title: "Varios condenados por cuestiones políticas en Cuba celebran su libertad tras indulto", channel: "DW Español", date: "2026-12-17" },
       { id: "Xv8xKLPLQHY", title: "Growing concerns that Trump could be planning operations in Cuba", channel: "CBS News", date: "2026-12-16" },
       { id: "Zrts4uje_5k", title: "U.S. military plans to send troops to Guantanamo Bay in Cuba", channel: "NBC News", date: "2026-12-16" },
