@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-19T16:05:34+01:00",
+ "fetched_at": "2026-12-20T00:04:01+01:00",
  "timezone": "Europe/Madrid",
  "method": "x.search_posts_all, cuentas oficiales, desde 2026-10-01T00:00:00Z, -is:retweet -is:reply",
  "accounts": [
@@ -45,6 +45,54 @@
  ],
  "countries": {
   "china": [
+   {
+    "id": "2134422389861601380",
+    "account": "CNNEE",
+    "name": "CNN en Español",
+    "date": "2026-12-19",
+    "time": "23:55",
+    "text": "¿Acaba de decir Trump que Taiwán forma parte de China? https://t.co/Z0uaND3WTh",
+    "url": "https://x.com/CNNEE/status/2134422389861601380",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2134366957440807315",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-19",
+    "time": "20:15",
+    "text": "🔊Hundreds gathered in Brooklyn to mourn a Chinese immigrant chef who died in an attack on a subway platform in November. Hear more in the Reuters World News podcast https://t.co/y9lo8Y4XB3 https://t.co/TWGxommy08",
+    "url": "https://x.com/Reuters/status/2134366957440807315",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2134325068268261463",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-12-19",
+    "time": "17:28",
+    "text": "China advierte a Japón sobre las líneas rojas en Taiwán\n\nDesde noviembre de 2025 China y Japón mantienen una disputa diplomática luego de que la primera ministra nipona, Sanae Takaichi, advirtiera sobre los peligros que implicaría un ataque chino contra Taiwán. (mn)",
+    "url": "https://x.com/dw_espanol/status/2134325068268261463",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2134315318658900196",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-19",
+    "time": "16:50",
+    "text": "Until recently, it was almost unheard of to find a Chinese label among the European houses like Hermès and Chanel that dominated China’s luxury malls. Now, landlords are competing to land homegrown brands which have become powerful draws for shoppers https://t.co/3GHgKaoKo6 https://t.co/TCZInGLZvs",
+    "url": "https://x.com/Reuters/status/2134315318658900196",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
    {
     "id": "2134292690732826707",
     "account": "Reuters",
@@ -13653,6 +13701,78 @@
   ],
   "india": [
    {
+    "id": "2134400928308486404",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-19",
+    "time": "22:30",
+    "text": "India coal mine disaster prompts review of private mining contract, safety audits https://t.co/MumhQDvTNR",
+    "url": "https://x.com/Reuters/status/2134400928308486404",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2134398159027945810",
+    "account": "MEAIndia",
+    "name": "Randhir Jaiswal",
+    "date": "2026-12-19",
+    "time": "22:19",
+    "text": "We thank @bahdiplomatic for the sympathies and solidarity extended to  the people of India in the wake of the mine tragedy in West Bengal. Your sentiments are appreciated. https://t.co/9cOIJvuZ5T",
+    "url": "https://x.com/MEAIndia/status/2134398159027945810",
+    "lang": "en",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2134389577452282317",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-19",
+    "time": "21:45",
+    "text": "India coal mine death toll rises to 50, eight still missing https://t.co/1pADNR4Kza",
+    "url": "https://x.com/Reuters/status/2134389577452282317",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2134338012448264380",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-19",
+    "time": "18:20",
+    "text": "India coal mine disaster prompts review of private mining contract, safety audits https://t.co/krH86BKSc9",
+    "url": "https://x.com/Reuters/status/2134338012448264380",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2134330498860380602",
+    "account": "MEAIndia",
+    "name": "Randhir Jaiswal",
+    "date": "2026-12-19",
+    "time": "17:50",
+    "text": "We thank @mofauae for the sympathies and solidarity extended to  the people of India in the wake of the mine tragedy in West Bengal. Your sentiments are appreciated. https://t.co/SamiySjtzt",
+    "url": "https://x.com/MEAIndia/status/2134330498860380602",
+    "lang": "en",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2134310407221194929",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-19",
+    "time": "16:30",
+    "text": "India coal mine death toll rises to 50, eight still missing https://t.co/qoF34r78Bc",
+    "url": "https://x.com/Reuters/status/2134310407221194929",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2134281361020051514",
     "account": "Reuters",
     "name": "Reuters",
@@ -24069,6 +24189,102 @@
    }
   ],
   "cuba": [
+   {
+    "id": "2134396674202046493",
+    "account": "PresidenciaCuba",
+    "name": "Presidencia Cuba 🇨🇺",
+    "date": "2026-12-19",
+    "time": "22:13",
+    "text": "🇨🇺| Presidente @DiazCanelB en @AsambleaCuba:\n\n\"Estamos y estaremos en #Cuba porque aquí nacimos, aquí crecimos y aquí moriremos cuando corresponda: combatiendo o por ley de la vida\".\n\n#CubaRevoluciónViva ❤️ https://t.co/ZHkyWcjf5P",
+    "url": "https://x.com/PresidenciaCuba/status/2134396674202046493",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2134392374793056411",
+    "account": "PresidenciaCuba",
+    "name": "Presidencia Cuba 🇨🇺",
+    "date": "2026-12-19",
+    "time": "21:56",
+    "text": "🇨🇺| Presidente @DiazCanelB en @AsambleaCuba:\n\n\"Prepárense los aspirantes a agresores de esta noble y brava isla a recoger el polvo de nuestro suelo anegado en sangre si es que no perecen todos en la contienda. #Cuba es de los cubanos dispuestos a morir por ella\". https://t.co/V2WGQvFhHj",
+    "url": "https://x.com/PresidenciaCuba/status/2134392374793056411",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2134391195631534234",
+    "account": "PresidenciaCuba",
+    "name": "Presidencia Cuba 🇨🇺",
+    "date": "2026-12-19",
+    "time": "21:51",
+    "text": "🇨🇺| Presidente @DiazCanelB en @AsambleaCuba:\n\n\"Cuba no desea la confrontación con EE.UU como ha manifestado durante casi siete décadas. Ha habido en este año comunicación directa con el gobierno de los EE.UU.\"\n\n#CubaNoEsUnaAmenaza https://t.co/D5ytAdjKyR",
+    "url": "https://x.com/PresidenciaCuba/status/2134391195631534234",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2134383702713201086",
+    "account": "PresidenciaCuba",
+    "name": "Presidencia Cuba 🇨🇺",
+    "date": "2026-12-19",
+    "time": "21:21",
+    "text": "🇨🇺| El Parlamento cubano aprobó el cronograma legislativo para 2027:  son 13 leyes y cuatro decretos-leyes. La Asamblea Nacional del Poder Popular da continuidad a su ejercicio legislativo. \n\n🔗| Los detalles en el enlace:\n\nhttps://t.co/3bP2geDjqj https://t.co/Ezxo9HImpw",
+    "url": "https://x.com/PresidenciaCuba/status/2134383702713201086",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2134383478317674698",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-12-19",
+    "time": "21:20",
+    "text": "A la falta de medicamentos en Cuba se suma el aumento de problemas de salud mental\n\nEl bloqueo de Estados Unidos está poniendo a prueba la salud mental de los cubanos. La farmacéutica estatal BioCubaFarma se ha visto lastrada por la falta de combustible y ha dejado de producir el https://t.co/Mb0Lg5DqTJ",
+    "url": "https://x.com/dw_espanol/status/2134383478317674698",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2134381575144165442",
+    "account": "PresidenciaCuba",
+    "name": "Presidencia Cuba 🇨🇺",
+    "date": "2026-12-19",
+    "time": "21:13",
+    "text": "🇨🇺| Aprueba Parlamento cubano Ley de Educación: una norma en defensa del alma patria.\n\n🔗| Toda la información en el enlace:\n\nhttps://t.co/7y0gtq5Gf9 https://t.co/O0d44k2B2P",
+    "url": "https://x.com/PresidenciaCuba/status/2134381575144165442",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2134373156294951036",
+    "account": "BrunoRguezP",
+    "name": "Bruno Rodríguez P",
+    "date": "2026-12-19",
+    "time": "20:39",
+    "text": "Presidente @DiazCanelB en @AsambleaCuba:\n\n\"Apreciamos altamente las muestras de respaldo a nuestro pueblo y de condena a quienes nos agreden, por parte de líderes políticos de Nuestra América, personalidades, grupos parlamentarios, religiosos, fraternales de Cuba y el exterior\". https://t.co/WwkTTQmqPw",
+    "url": "https://x.com/BrunoRguezP/status/2134373156294951036",
+    "lang": "",
+    "role": "politician",
+    "scope": "country"
+   },
+   {
+    "id": "2134372850643444129",
+    "account": "CNNEE",
+    "name": "CNN en Español",
+    "date": "2026-12-19",
+    "time": "20:38",
+    "text": "¿Podría EE.UU. llevar a cabo una operación militar en Cuba? https://t.co/Lmjzq6FCXU",
+    "url": "https://x.com/CNNEE/status/2134372850643444129",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
    {
     "id": "2134292278709485814",
     "account": "France24_es",
