@@ -1,4 +1,39 @@
-[... earlier output omitted: 36 lines, 1807 characters dropped from the start ...]
+/* OSNews TV World — solo reproductores oficiales / enlaces oficiales. Sin reenvío de streams. */
+(function () {
+  const LANGS = ["es", "en", "fr", "de", "pt", "it", "ar", "zh"];
+  const YT_CC = { es: "es", en: "en", fr: "fr", de: "de", pt: "pt", it: "it", ar: "ar", zh: "zh" };
+
+  const I18N = {
+    es: {
+      tagline: "Debates de OSNews y directos oficiales, con el reproductor permitido.",
+      back: "Volver a OSNews",
+      lite: "Versión ligera (solo texto)",
+      canales: "Canales OSNews",
+      language: "Idioma",
+      live: "Directos oficiales",
+      osnews: "Debates OSNews",
+      osnewsChannel: "Canal de YouTube OSNews",
+      chinaLive: "CGTN / CCTV",
+      indiaLive: "Índia · DD India, WION, NDTV, India Today",
+      chinaLive: "CGTN / CCTV",
+      indiaLive: "India · DD India, WION, NDTV, India Today",
+      countries: "Noticias por país",
+      china: "China", india: "India", morocco: "Marruecos", cuba: "Cuba",
+      cnnbbc: "CNN y BBC",
+      watchOfficial: "Ver en la web oficial",
+      watchYoutube: "Ver en YouTube oficial",
+      listenBbc: "Escuchar BBC World Service (oficial)",
+      bbcLanguages: "Servicios de la BBC por idioma",
+      bbcAllLanguages: "Todas las lenguas de la BBC",
+      choose: "Elige un canal o un vídeo para verlo aquí.",
+      playing: "Reproduciendo",
+      source: "Fuente",
+      published: "Publicado",
+      timezone: "Europe/Madrid",
+      captions:
+        "En los reproductores de YouTube pedimos subtítulos (cc_load_policy=1) en el idioma elegido (cc_lang_pref y hl). La traducción automática depende de YouTube: solo aparece si hay pista o si el usuario la activa en el menú CC, y en los directos las leyendas automáticas suelen estar solo en inglés.",
+      missingTitle: "Debates que aún no están en YouTube",
+      missingIntro:
         "Los archivos locales en 8 idiomas son demasiado grandes para este alojamiento (más de 3 GB). En YouTube están, de momento, estas versiones oficiales (casi todas en español), con inserción comprobada. Faltan aún, entre otros:",
       missingItems: [
         "La «particularidad»",
