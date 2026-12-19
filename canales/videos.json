@@ -1,6 +1,24 @@
 {
  "china": [
   {
+   "id": "qILKmLQNKlM",
+   "title": "Trump says ‘good chance’ he’ll create AI guardrails with China",
+   "channel": "NBC News",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "5aox63nexrY",
+   "title": "Young Africans hired to play video games for Chinese players. #Gaming #BBCNews",
+   "channel": "BBC News",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "a12O1ghTXIE",
+   "title": "\"Dune 3\" : la première en Chine annulée après une controverse autour d’un costume • FRANCE 24",
+   "channel": "FRANCE 24",
+   "date": "2026-12-19"
+  },
+  {
    "id": "uzj5hxUVa3M",
    "title": "How the US and China pushed Europe towards India | Berlin Briefing Podcast",
    "channel": "DW News",
@@ -90,6 +108,18 @@
    "channel": "NBC News",
    "date": "2026-12-18",
    "lang": "en"
+  },
+  {
+   "id": "PnkFJW7JySg",
+   "title": "Could Europe and China team up to revive Europe’s car industry? | Dw News",
+   "channel": "DW News",
+   "date": "2026-12-18"
+  },
+  {
+   "id": "XLadBitsBbo",
+   "title": "Así sería un ciberataque chino a la infraestructura de EE.UU.",
+   "channel": "CNN en Español",
+   "date": "2026-12-18"
   },
   {
    "id": "-glz1WzIdW8",
@@ -668,6 +698,24 @@
  ],
  "india": [
   {
+   "id": "EIfjavTIrfk",
+   "title": "India mine blast toll rises above 40 | DW News",
+   "channel": "DW News",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "INGt_93yIxc",
+   "title": "How India became a chess superpower | Meanwhile in Asia",
+   "channel": "CNN",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "byFZWeySc-I",
+   "title": "Modi's India: Friends with everyone, allies with no one? | Berlin Briefing",
+   "channel": "DW News",
+   "date": "2026-12-19"
+  },
+  {
    "id": "uzj5hxUVa3M",
    "title": "How the US and China pushed Europe towards India | Berlin Briefing Podcast",
    "channel": "DW News",
@@ -1098,6 +1146,48 @@
   }
  ],
  "cuba": [
+  {
+   "id": "n6ZbwPWbySY",
+   "title": "Trump vuelve a amenazar a Cuba mientras colapsa la economía de la isla",
+   "channel": "DW Español",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "RhCMtFKR8Jo",
+   "title": "Could the US military target Cuba?",
+   "channel": "CNN",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "R1Ek9xwIS_c",
+   "title": "MAGA turns on Trump, US military plans for Cuba & more | CNN Primetime Roundup",
+   "channel": "CNN",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "WGlInEqIlGY",
+   "title": "Mike Waltz says if U.S. decides to intervene in Cuba, its people \"will be far better for it\"",
+   "channel": "CBS News",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "NijYu9GQ5D4",
+   "title": "In Cuba, solar power drive accelerates in face of US oil blockade • FRANCE 24 English",
+   "channel": "FRANCE 24 English",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "CNkNfNLO_Vc",
+   "title": "Cuba: ciudadanos buscan alternativas ante los apagones y las restricciones petroleras de EE. UU.",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-12-19"
+  },
+  {
+   "id": "NglcIwJThJg",
+   "title": "Cuba calls for dialogue amid what it calls US ‘aggression' & other stories",
+   "channel": "ABC News",
+   "date": "2026-12-19"
+  },
   {
    "id": "aBtyUvek66I",
    "title": "CUBA se prepara para POSIBLES ATAQUES de ESTADOS UNIDOS ante tensiones con TRUMP | EL PAÍS",

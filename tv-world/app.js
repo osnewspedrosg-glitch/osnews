@@ -435,8 +435,10 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
 china: [
-      { id: "PnkFJW7JySg", title: "Could Europe and China team up to revive Europe’s car industry? | Dw News", channel: "DW News", date: "2026-12-18" },
       { id: "qILKmLQNKlM", title: "Trump says ‘good chance’ he’ll create AI guardrails with China", channel: "NBC News", date: "2026-12-19" },
+      { id: "5aox63nexrY", title: "Young Africans hired to play video games for Chinese players. #Gaming #BBCNews", channel: "BBC News", date: "2026-12-19" },
+      { id: "a12O1ghTXIE", title: "\"Dune 3\" : la première en Chine annulée après une controverse autour d’un costume • FRANCE 24", channel: "FRANCE 24", date: "2026-12-19" },
+      { id: "PnkFJW7JySg", title: "Could Europe and China team up to revive Europe’s car industry? | Dw News", channel: "DW News", date: "2026-12-18" },
       { id: "uzj5hxUVa3M", title: "How the US and China pushed Europe towards India | Berlin Briefing Podcast", channel: "DW News", date: "2026-12-18" },
       { id: "062trecpJwM", title: "US states take AI giants to court over safety fears as US and China race for AI dominance | DW News", channel: "DW News", date: "2026-12-18" },
       { id: "0WrbEXa5B4Y", title: "U.S. can no longer trust corporations to keep AI chips out of China, GOP Sen. Banks says", channel: "PBS NewsHour", date: "2026-12-18" },
@@ -450,6 +452,7 @@ china: [
       { id: "6L29UORVzEM", title: "Congress passes a bill banning Chinese vehicles for at least 15 years", channel: "Associated Press", date: "2026-12-18" },
       { id: "RgTCpwVl2Xs", title: "Taiwan receives 3 more F-16V fighter jets from the US", channel: "Associated Press", date: "2026-12-18" },
       { id: "T3-ScK18Rzo", title: "Mourners gather to honor Chinese immigrant chef killed on New York subway platform", channel: "NBC News", date: "2026-12-18" },
+      { id: "XLadBitsBbo", title: "Así sería un ciberataque chino a la infraestructura de EE.UU.", channel: "CNN en Español", date: "2026-12-18" },
       { id: "-glz1WzIdW8", title: "Les deux derniers pandas hébergés en France ont quitté le zoo de Beauval pour rejoindre la Chine", channel: "euronews (en français)", date: "2026-12-17" },
       { id: "ug7ouUGQTCI", title: "El senado de EE UU aprueba la prohibición de AUTOMÓVILES CHINOS, vigente hasta 2042 | EL PAÍS", channel: "EL PAÍS", date: "2026-12-17" },
       { id: "NO3dxJsDX5A", title: "Senators grill Lutnick on Nvidia, China and Megaspeed", channel: "CNN", date: "2026-12-17" },
@@ -599,6 +602,8 @@ china: [
     ],
 india: [
       { id: "EIfjavTIrfk", title: "India mine blast toll rises above 40 | DW News", channel: "DW News", date: "2026-12-19" },
+      { id: "INGt_93yIxc", title: "How India became a chess superpower | Meanwhile in Asia", channel: "CNN", date: "2026-12-19" },
+      { id: "byFZWeySc-I", title: "Modi's India: Friends with everyone, allies with no one? | Berlin Briefing", channel: "DW News", date: "2026-12-19" },
       { id: "uzj5hxUVa3M", title: "How the US and China pushed Europe towards India | Berlin Briefing Podcast", channel: "DW News", date: "2026-12-18" },
       { id: "cEXHRlwsaRg", title: "LIVE: Rescuers race to reach Indian miners", channel: "Reuters", date: "2026-12-18" },
       { id: "ehavxGzut8E", title: "Families wait for news after a coal mine explosion kills at least 42 in India", channel: "Associated Press", date: "2026-12-18" },
@@ -708,6 +713,9 @@ cuba: [
       { id: "RhCMtFKR8Jo", title: "Could the US military target Cuba?", channel: "CNN", date: "2026-12-19" },
       { id: "R1Ek9xwIS_c", title: "MAGA turns on Trump, US military plans for Cuba & more | CNN Primetime Roundup", channel: "CNN", date: "2026-12-19" },
       { id: "WGlInEqIlGY", title: "Mike Waltz says if U.S. decides to intervene in Cuba, its people \"will be far better for it\"", channel: "CBS News", date: "2026-12-19" },
+      { id: "NijYu9GQ5D4", title: "In Cuba, solar power drive accelerates in face of US oil blockade • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-12-19" },
+      { id: "CNkNfNLO_Vc", title: "Cuba: ciudadanos buscan alternativas ante los apagones y las restricciones petroleras de EE. UU.", channel: "FRANCE 24 Español", date: "2026-12-19" },
+      { id: "NglcIwJThJg", title: "Cuba calls for dialogue amid what it calls US ‘aggression' & other stories", channel: "ABC News", date: "2026-12-19" },
       { id: "aBtyUvek66I", title: "CUBA se prepara para POSIBLES ATAQUES de ESTADOS UNIDOS ante tensiones con TRUMP | EL PAÍS", channel: "EL PAÍS", date: "2026-12-18" },
       { id: "qXJrojCLiGk", title: "Miles de peregrinos honran a San Lázaro en Cuba", channel: "euronews (en español)", date: "2026-12-18" },
       { id: "5A0seYQY8l4", title: "Miles de peregrinos cubanos se arrastran hasta el santuario de San Lázaro", channel: "euronews (en español)", date: "2026-12-18" },
