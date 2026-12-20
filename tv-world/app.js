@@ -435,6 +435,7 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
 china: [
+      { id: "VwajrlkY3AM", title: "China cancela proyección de la tercera película de 'Dune' por vestuario inspirado en el Dalai Lama", channel: "FRANCE 24 Español", date: "2026-12-20" },
       { id: "qILKmLQNKlM", title: "Trump says ‘good chance’ he’ll create AI guardrails with China", channel: "NBC News", date: "2026-12-19" },
       { id: "5aox63nexrY", title: "Young Africans hired to play video games for Chinese players. #Gaming #BBCNews", channel: "BBC News", date: "2026-12-19" },
       { id: "a12O1ghTXIE", title: "\"Dune 3\" : la première en Chine annulée après une controverse autour d’un costume • FRANCE 24", channel: "FRANCE 24", date: "2026-12-19" },
@@ -606,6 +607,7 @@ china: [
       { id: "dug8TbVaxKk", title: "EPP suspends Vučić's SNS over ties with Russia and China", channel: "euronews", date: "2026-12-08" }
     ],
 india: [
+      { id: "eVS4hAynvqk", title: "How India became a chess superpower", channel: "CNN", date: "2026-12-20" },
       { id: "EIfjavTIrfk", title: "India mine blast toll rises above 40 | DW News", channel: "DW News", date: "2026-12-19" },
       { id: "INGt_93yIxc", title: "How India became a chess superpower | Meanwhile in Asia", channel: "CNN", date: "2026-12-19" },
       { id: "byFZWeySc-I", title: "Modi's India: Friends with everyone, allies with no one? | Berlin Briefing", channel: "DW News", date: "2026-12-19" },
@@ -714,6 +716,10 @@ morocco: [
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
 cuba: [
+      { id: "xocXqy5zvgE", title: "Cuba vows ‘hell on Earth’ for invaders as US plans potential military operation", channel: "CNN", date: "2026-12-20" },
+      { id: "fMzmhyohRPw", title: "Cuba y EE.UU. enfrentan su momento más tenso en años", channel: "CNN en Español", date: "2026-12-20" },
+      { id: "EwwQ7E6H6Fw", title: "“Están equivocadamente equiparando a Cuba con Venezuela”, dice experto", channel: "CNN en Español", date: "2026-12-20" },
+      { id: "gKRqhwIm0o8", title: "رئيس كوبا يتوعد المعتدين \"بالجحيم\" بعد تهديدات ترامب", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2026-12-20" },
       { id: "n6ZbwPWbySY", title: "Trump vuelve a amenazar a Cuba mientras colapsa la economía de la isla", channel: "DW Español", date: "2026-12-19" },
       { id: "RhCMtFKR8Jo", title: "Could the US military target Cuba?", channel: "CNN", date: "2026-12-19" },
       { id: "R1Ek9xwIS_c", title: "MAGA turns on Trump, US military plans for Cuba & more | CNN Primetime Roundup", channel: "CNN", date: "2026-12-19" },
