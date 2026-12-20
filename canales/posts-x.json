@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T16:01:05+01:00",
+  "fetched_at": "2026-12-21T00:07:10+01:00",
   "timezone": "Europe/Madrid",
   "method": "x.search_posts_all, official politician (government-verified) and official European/US TV-news accounts; start_time 2026-09-01T00:00:00Z (TV China/India/Morocco/Cuba from 2026-10-01T00:00:00Z); -is:retweet -is:reply; literal text only, country must appear in the post",
   "accounts": {
@@ -16877,6 +16877,78 @@
     ],
     "india": [
       {
+        "id": "2134743157556248947",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-20",
+        "time": "21:10",
+        "text": "Indian federation owes $5.61 million in unpaid dues from international friendlies, president says https://t.co/8yV9AOekb6",
+        "url": "https://x.com/Reuters/status/2134743157556248947",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2134705476231471215",
+        "account": "DrSJaishankar",
+        "name": "Dr. S. Jaishankar",
+        "date": "2026-12-20",
+        "time": "18:40",
+        "text": "A nation transformed over the last 12 years is engaging its international partners confidently. The world is betting on India’s growth and predictability. New opportunities await us as a result of trade deals and trusted partnerships. \n\nInspiring address by PM @narendramodi ji at the conclusion of the @BJP4India #BJPNationalExecutiveMeet this evening.",
+        "url": "https://x.com/DrSJaishankar/status/2134705476231471215",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2134697063426527348",
+        "account": "narendramodi",
+        "name": "Narendra Modi",
+        "date": "2026-12-20",
+        "time": "18:06",
+        "text": "A shoe made in Agra.\n\nA football made in Jalandhar.\n\nA diamond polished in Surat.\n\nA garment stitched in Tiruppur.\n\nA piece of jewellery crafted in Jaipur.\n\nBehind each of these products are the dreams and aspirations of countless Indians.\n\nOur three recent trade agreements have opened up new opportunities in global markets that import goods worth more than Rs. 1000 lakh crore every year.\n\nOur trade agreements are about the aspirations of our people finding new avenues.\n\nFrom every district of India to every corner of the world!",
+        "url": "https://x.com/narendramodi/status/2134697063426527348",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2134683897179132277",
+        "account": "narendramodi",
+        "name": "Narendra Modi",
+        "date": "2026-12-20",
+        "time": "17:14",
+        "text": "What links a biscuit from Kashi to India’s foreign policy. \n\nClue- It's all in the trade deals. https://t.co/SpaVnBn9dd",
+        "url": "https://x.com/narendramodi/status/2134683897179132277",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2134680398869266818",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-20",
+        "time": "17:00",
+        "text": "Indian federation owes $5.61 million in unpaid dues from international friendlies, president says https://t.co/e7DWSnGmww",
+        "url": "https://x.com/Reuters/status/2134680398869266818",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2134671415181734316",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-20",
+        "time": "16:25",
+        "text": "Indian authorities urged families of miners missing a week after an explosion at a coal mine to prepare for the worst as army divers joined the recovery. Three executives from the mine's operator are in custody https://t.co/jflpbRejUT https://t.co/6IxAbjRFjt",
+        "url": "https://x.com/Reuters/status/2134671415181734316",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
         "id": "2134665190918472043",
         "account": "Reuters",
         "name": "Reuters",
@@ -16947,6 +17019,18 @@
         "lang": "en",
         "role": "tv",
         "scope": "tv"
+      },
+      {
+        "id": "2134599467424997778",
+        "account": "narendramodi",
+        "name": "Narendra Modi",
+        "date": "2026-12-20",
+        "time": "11:39",
+        "text": "Warm greetings to all Sashastra Seema Bal personnel on their Raising Day. \n\nOur nation takes immense pride in the courage and commitment with which they safeguard our borders. Their steadfast resolve in the face of the most challenging circumstances is truly commendable. \n\nTheir spirit of service is laudatory. Wishing them every success in the times ahead.\n\n@SSB_INDIA",
+        "url": "https://x.com/narendramodi/status/2134599467424997778",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
       },
       {
         "id": "2134576958218617131",
@@ -32840,6 +32924,78 @@
       }
     ],
     "cuba": [
+      {
+        "id": "2134748890280734995",
+        "account": "BrunoRguezP",
+        "name": "Bruno Rodríguez P",
+        "date": "2026-12-20",
+        "time": "21:32",
+        "text": "Felicitamos a Audo Araújo Faleiro por su designación como nuevo Canciller de #Brasil.\n\nLe ratificamos la voluntad de #Cuba de continuar fortaleciendo los lazos de amistad y cooperación entre ambos gobiernos y pueblos. https://t.co/cVZYdklWdf",
+        "url": "https://x.com/BrunoRguezP/status/2134748890280734995",
+        "lang": "es",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2134712558816813259",
+        "account": "dw_espanol",
+        "name": "DW Español",
+        "date": "2026-12-20",
+        "time": "19:08",
+        "text": "🟣 Trump amenaza a Cuba: ¿intervención militar o cambio de régimen negociado?\n\nDonald Trump amenaza con provocar cambios drásticos en Cuba y la prensa estadounidense revela preparativos para una posible operación militar destinada a apartar del poder a la cúpula dirigente. Pero, https://t.co/dZmFbJ7xfd",
+        "url": "https://x.com/dw_espanol/status/2134712558816813259",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2134702889649971697",
+        "account": "washingtonpost",
+        "name": "The Washington Post",
+        "date": "2026-12-20",
+        "time": "18:30",
+        "text": "Secretary of State Marco Rubio has branded Cuba a “failed state,” saying Washington will do everything it can to accelerate political change in the communist country.\n\nCuba’s economy worsened after the administration imposed an oil blockade in January. https://t.co/VOcjkJHXGS",
+        "url": "https://x.com/washingtonpost/status/2134702889649971697",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2134694469572157876",
+        "account": "BrunoRguezP",
+        "name": "Bruno Rodríguez P",
+        "date": "2026-12-20",
+        "time": "17:56",
+        "text": "Presidente @DiazCanelB:\n\n\"Este año quedará inscrito en la historia como uno de los más terribles, si no el que más, por el cúmulo de amenazas y agresiones de los muy poderosos Estados Unidos contra la pequeña y mil veces heroica Cuba.  Hemos enfrentado, hasta este mismo minuto en que les hablo, feroces ataques dentro de una sexagenaria guerra económica que solo puede catalogarse como genocida.\n\nLa palabra puede sonar fuerte, pero la realidad es peor.  Muchas vidas se pierden o están en peligro de perderse por actos tan criminales como el cerco energético que cínicamente han pretendido negar los autores intelectuales de las medidas de persecución a petroleros, de las amenazas con subir aranceles y otros castigos a los países que se atrevan a suministrarnos combustible; de las cientos de medidas coercitivas unilaterales que se anuncian casi semanalmente y que ya también incluyen al sector no estatal, o la infame fabricación de cargos contra el General de Ejército Raúl Castro Ruz, una acción política, sin basamento jurídico, que solo busca erigirse como pretexto para escalar en la confrontación\".\n\n#CubaNoEsUnaAmenaza El Bloqueo Sí",
+        "url": "https://x.com/BrunoRguezP/status/2134694469572157876",
+        "lang": "es",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2134680994187751491",
+        "account": "BrunoRguezP",
+        "name": "Bruno Rodríguez P",
+        "date": "2026-12-20",
+        "time": "17:03",
+        "text": "Presidente @DiazCanelB en @AsambleaCuba:\n\n\"Los patriotas cubanos, mujeres y hombres que alguna vez tuvieron el privilegio extraordinario de luchar por su patria nos legaron un patrimonio de dignidad demasiado grande y demasiado hermoso para traicionarlo.  ¡Somos hijos orgullosos de un pueblo de Patria o Muerte!\"\n\n#CubaRevoluciónViva",
+        "url": "https://x.com/BrunoRguezP/status/2134680994187751491",
+        "lang": "es",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2134668236981428359",
+        "account": "France24_es",
+        "name": "FRANCE 24 Español",
+        "date": "2026-12-20",
+        "time": "16:12",
+        "text": "Juan Miguel Pérez: \"#Cuba se encuentra en una vulnerabilidad inédita por los bloqueos de EE. UU.\"\nhttps://t.co/jGkqniiMqm",
+        "url": "https://x.com/France24_es/status/2134668236981428359",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2134648326045774134",
         "account": "BrunoRguezP",

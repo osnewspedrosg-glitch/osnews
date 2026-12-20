@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T16:01:05+01:00",
+  "fetched_at": "2026-12-21T00:07:10+01:00",
   "timezone": "Europe/Madrid",
   "method": "x.search_posts_all, cuentas oficiales, desde 2026-10-01T00:00:00Z, -is:retweet -is:reply",
   "accounts": [
@@ -10552,6 +10552,18 @@
         "scope": "tv"
       },
       {
+        "id": "2126820172753514670",
+        "account": "WhiteHouse",
+        "name": "The White House",
+        "date": "2026-11-29",
+        "time": "00:26",
+        "text": "Postcards from a historic trip to the Philippines and China. 🌏\n\nSecuring trade deals, advancing peace, and putting America First on the world stage. 🇺🇸 https://t.co/w9Ud8p0ia3",
+        "url": "https://x.com/WhiteHouse/status/2126820172753514670",
+        "lang": "",
+        "role": "politician",
+        "scope": "us_eu"
+      },
+      {
         "id": "2126774379233345714",
         "account": "Reuters",
         "name": "Reuters",
@@ -11647,6 +11659,18 @@
         "scope": "tv"
       },
       {
+        "id": "2125194573626343593",
+        "account": "EU_Commission",
+        "name": "European Commission",
+        "date": "2026-11-24",
+        "time": "12:47",
+        "text": "We have to restore a level playing field that has been distorted by global overcapacity.\n\nThat is why from 1 December import quotas will set a maximum number of hybrid vehicles that can enter the EU.\n\nThis implements the understanding reached with China in October to moderate its https://t.co/PDaC1B4tOF",
+        "url": "https://x.com/EU_Commission/status/2125194573626343593",
+        "lang": "",
+        "role": "politician",
+        "scope": "us_eu"
+      },
+      {
         "id": "2124994345107353999",
         "account": "dw_espanol",
         "name": "DW Español",
@@ -12043,6 +12067,18 @@
         "scope": "tv"
       },
       {
+        "id": "2123845886350663730",
+        "account": "WhiteHouse",
+        "name": "The White House",
+        "date": "2026-11-20",
+        "time": "19:28",
+        "text": "The United States, Russia and China possess the overwhelming majority of nuclear weapons on this planet.\n\nThe idea that these three nations shouldn't engage on a regular basis is absurd and dangerous. @SecRubio https://t.co/M1QYJh2tI5",
+        "url": "https://x.com/WhiteHouse/status/2123845886350663730",
+        "lang": "",
+        "role": "politician",
+        "scope": "us_eu"
+      },
+      {
         "id": "2123844070409679248",
         "account": "dw_espanol",
         "name": "DW Español",
@@ -12053,6 +12089,18 @@
         "lang": "",
         "role": "tv",
         "scope": "tv"
+      },
+      {
+        "id": "2123843366530031766",
+        "account": "StateDept",
+        "name": "Department of State",
+        "date": "2026-11-20",
+        "time": "19:18",
+        "text": "SECRETARY RUBIO: The United States, Russia, and China, between these 3 countries, possess the overwhelming majority of nuclear weapons on this planet. The idea that these 3 leaders should not engage on a regular basis is not just absurd, it is dangerous. https://t.co/axWGzKNFvu",
+        "url": "https://x.com/StateDept/status/2123843366530031766",
+        "lang": "",
+        "role": "politician",
+        "scope": "us_eu"
       },
       {
         "id": "2123835027423182985",
@@ -12523,6 +12571,18 @@
         "scope": "tv"
       },
       {
+        "id": "2123438604353458199",
+        "account": "WhiteHouse",
+        "name": "The White House",
+        "date": "2026-11-19",
+        "time": "16:29",
+        "text": "President Trump departs China after a historic trip.\n\n- Secured $17 billion for U.S. companies.\n- Met with the world's most important leaders and nations, including President Xi, President Putin, and President Marcos.\n- Delivered key remarks at both the ASEAN and APEC Summits. https://t.co/YVqOqnABEY",
+        "url": "https://x.com/WhiteHouse/status/2123438604353458199",
+        "lang": "",
+        "role": "politician",
+        "scope": "us_eu"
+      },
+      {
         "id": "2123422780217508085",
         "account": "CNNEE",
         "name": "CNN en Español",
@@ -12533,6 +12593,18 @@
         "lang": "es",
         "role": "tv",
         "scope": "tv"
+      },
+      {
+        "id": "2123420037373460620",
+        "account": "WhiteHouse",
+        "name": "The White House",
+        "date": "2026-11-19",
+        "time": "15:16",
+        "text": "A historic first on the world stage. \n\nPresident Donald J. Trump, President Xi, and President Putin hold trilateral talks in China. https://t.co/w2qDiJo8W5",
+        "url": "https://x.com/WhiteHouse/status/2123420037373460620",
+        "lang": "",
+        "role": "politician",
+        "scope": "us_eu"
       },
       {
         "id": "2123415817203155112",
@@ -12569,6 +12641,18 @@
         "lang": "fr",
         "role": "tv",
         "scope": "tv"
+      },
+      {
+        "id": "2123401811327619388",
+        "account": "WhiteHouse",
+        "name": "The White House",
+        "date": "2026-11-19",
+        "time": "14:03",
+        "text": "President Donald J. Trump Addresses Historic Trilateral Meeting with Chinese President Xi and Russian President Putin.\n\n\"We have a special responsibility to maintain open, respectful, &amp; productive dialogue on issues impacting not just our people, but the entire planet.\" - @POTUS https://t.co/6dLHVlAl1a",
+        "url": "https://x.com/WhiteHouse/status/2123401811327619388",
+        "lang": "",
+        "role": "politician",
+        "scope": "us_eu"
       },
       {
         "id": "2123400505170796595",
@@ -12823,6 +12907,54 @@
         "scope": "tv"
       },
       {
+        "id": "2123287507634888825",
+        "account": "WhiteHouse",
+        "name": "The White House",
+        "date": "2026-11-19",
+        "time": "06:29",
+        "text": "President Donald J. Trump meets with Russian President Vladimir Putin at the APEC Summit in Shenzhen, China. https://t.co/VzcAZfG4ro",
+        "url": "https://x.com/WhiteHouse/status/2123287507634888825",
+        "lang": "",
+        "role": "politician",
+        "scope": "us_eu"
+      },
+      {
+        "id": "2123274614210166931",
+        "account": "WhiteHouse",
+        "name": "The White House",
+        "date": "2026-11-19",
+        "time": "05:38",
+        "text": "JUST NOW: President Donald J. Trump and Russian President Vladimir Putin meet in China.\n\n“We've known each other for a long time, and I think a lot of wonderful things can come out of this — or at least start.” https://t.co/PqaoFaSa1C",
+        "url": "https://x.com/WhiteHouse/status/2123274614210166931",
+        "lang": "",
+        "role": "politician",
+        "scope": "us_eu"
+      },
+      {
+        "id": "2123238264186482880",
+        "account": "WhiteHouse",
+        "name": "The White House",
+        "date": "2026-11-19",
+        "time": "03:13",
+        "text": "President Donald J. Trump greets Chinese President Xi Jinping as he arrives at the APEC Summit in Shenzhen. https://t.co/En2EK0FX7s",
+        "url": "https://x.com/WhiteHouse/status/2123238264186482880",
+        "lang": "",
+        "role": "politician",
+        "scope": "us_eu"
+      },
+      {
+        "id": "2123101748810436684",
+        "account": "WhiteHouse",
+        "name": "The White House",
+        "date": "2026-11-18",
+        "time": "18:11",
+        "text": "President Donald J. Trump arrives in Shenzhen, China, where he'll participate in the APEC Summit and historic meetings with world leaders. 🇺🇸 https://t.co/al4Exu09XD",
+        "url": "https://x.com/WhiteHouse/status/2123101748810436684",
+        "lang": "",
+        "role": "politician",
+        "scope": "us_eu"
+      },
+      {
         "id": "2123063913960919518",
         "account": "euronews",
         "name": "euronews",
@@ -13073,6 +13205,18 @@
         "lang": "es",
         "role": "tv",
         "scope": "tv"
+      },
+      {
+        "id": "2123029314765484131",
+        "account": "WhiteHouse",
+        "name": "The White House",
+        "date": "2026-11-18",
+        "time": "13:23",
+        "text": "President Donald J. Trump arrives in Shenzhen, China, where he is greeted by President Xi ahead of the APEC Summit. 🇺🇸 https://t.co/xNdfGyEk3X",
+        "url": "https://x.com/WhiteHouse/status/2123029314765484131",
+        "lang": "",
+        "role": "politician",
+        "scope": "us_eu"
       },
       {
         "id": "2123028483496350039",
@@ -13809,6 +13953,78 @@
     ],
     "india": [
       {
+        "id": "2134743157556248947",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-20",
+        "time": "21:10",
+        "text": "Indian federation owes $5.61 million in unpaid dues from international friendlies, president says https://t.co/8yV9AOekb6",
+        "url": "https://x.com/Reuters/status/2134743157556248947",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2134705476231471215",
+        "account": "DrSJaishankar",
+        "name": "Dr. S. Jaishankar",
+        "date": "2026-12-20",
+        "time": "18:40",
+        "text": "A nation transformed over the last 12 years is engaging its international partners confidently. The world is betting on India’s growth and predictability. New opportunities await us as a result of trade deals and trusted partnerships. \n\nInspiring address by PM @narendramodi ji at the conclusion of the @BJP4India #BJPNationalExecutiveMeet this evening.",
+        "url": "https://x.com/DrSJaishankar/status/2134705476231471215",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2134697063426527348",
+        "account": "narendramodi",
+        "name": "Narendra Modi",
+        "date": "2026-12-20",
+        "time": "18:06",
+        "text": "A shoe made in Agra.\n\nA football made in Jalandhar.\n\nA diamond polished in Surat.\n\nA garment stitched in Tiruppur.\n\nA piece of jewellery crafted in Jaipur.\n\nBehind each of these products are the dreams and aspirations of countless Indians.\n\nOur three recent trade agreements have opened up new opportunities in global markets that import goods worth more than Rs. 1000 lakh crore every year.\n\nOur trade agreements are about the aspirations of our people finding new avenues.\n\nFrom every district of India to every corner of the world!",
+        "url": "https://x.com/narendramodi/status/2134697063426527348",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2134683897179132277",
+        "account": "narendramodi",
+        "name": "Narendra Modi",
+        "date": "2026-12-20",
+        "time": "17:14",
+        "text": "What links a biscuit from Kashi to India’s foreign policy. \n\nClue- It's all in the trade deals. https://t.co/SpaVnBn9dd",
+        "url": "https://x.com/narendramodi/status/2134683897179132277",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2134680398869266818",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-20",
+        "time": "17:00",
+        "text": "Indian federation owes $5.61 million in unpaid dues from international friendlies, president says https://t.co/e7DWSnGmww",
+        "url": "https://x.com/Reuters/status/2134680398869266818",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2134671415181734316",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-20",
+        "time": "16:25",
+        "text": "Indian authorities urged families of miners missing a week after an explosion at a coal mine to prepare for the worst as army divers joined the recovery. Three executives from the mine's operator are in custody https://t.co/jflpbRejUT https://t.co/6IxAbjRFjt",
+        "url": "https://x.com/Reuters/status/2134671415181734316",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
         "id": "2134665190918472043",
         "account": "Reuters",
         "name": "Reuters",
@@ -13879,6 +14095,18 @@
         "lang": "en",
         "role": "tv",
         "scope": "tv"
+      },
+      {
+        "id": "2134599467424997778",
+        "account": "narendramodi",
+        "name": "Narendra Modi",
+        "date": "2026-12-20",
+        "time": "11:39",
+        "text": "Warm greetings to all Sashastra Seema Bal personnel on their Raising Day. \n\nOur nation takes immense pride in the courage and commitment with which they safeguard our borders. Their steadfast resolve in the face of the most challenging circumstances is truly commendable. \n\nTheir spirit of service is laudatory. Wishing them every success in the times ahead.\n\n@SSB_INDIA",
+        "url": "https://x.com/narendramodi/status/2134599467424997778",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
       },
       {
         "id": "2134576958218617131",
@@ -24200,6 +24428,18 @@
         "scope": "tv"
       },
       {
+        "id": "2123433041452204295",
+        "account": "USAmbUN",
+        "name": "Ambassador Mike Waltz",
+        "date": "2026-11-19",
+        "time": "16:07",
+        "text": "So pleased to meet the Head of Government &amp; Mayor of Marrakesh Fatima Ezzahra El Mansouri—the first EVER Arab woman in her role. \n\nShe has a long history of combating radical Islam, common sense policies, and will be a fantastic leader for Morocco! https://t.co/saVo7SDKkL",
+        "url": "https://x.com/USAmbUN/status/2123433041452204295",
+        "lang": "en",
+        "role": "politician",
+        "scope": "us_eu"
+      },
+      {
         "id": "2123300157068603669",
         "account": "FRANCE24",
         "name": "FRANCE24",
@@ -24210,6 +24450,42 @@
         "lang": "",
         "role": "tv",
         "scope": "tv"
+      },
+      {
+        "id": "2123207475805458798",
+        "account": "USAmbUN",
+        "name": "Ambassador Mike Waltz",
+        "date": "2026-11-19",
+        "time": "01:11",
+        "text": "Productive discussions with Moroccan Foreign Minister Nasser Bourita on next steps on the Abraham Accords; Morocco’s training contribution to Gazan police, the US AI stack , and the safe withdrawal of 158 observers in MINURSO. \n\nAmerica stands firmly behind Morocco’s autonomy plan as the realistic path to resolving the Western Sahara dispute.\n\nWe call on all parties to honor the ceasefire and refrain from violence.",
+        "url": "https://x.com/USAmbUN/status/2123207475805458798",
+        "lang": "en",
+        "role": "politician",
+        "scope": "us_eu"
+      },
+      {
+        "id": "2123205990367576482",
+        "account": "USAmbUN",
+        "name": "Ambassador Mike Waltz",
+        "date": "2026-11-19",
+        "time": "01:05",
+        "text": "Productive discussions with Moroccan Foreign Minister Nasser Bourita on next steps on the Abraham Accords; Moroccos training contribution to Gazan police, the US AI stack , and the safe withdrawal of 158 observers in MINURSO. \n\nAmerica stands firmly behind Morocco’s autonomy plan as the realistic path to resolving the Western Sahara dispute.\n\nWe call on all parties to honor the ceasefire and refrain from violence.",
+        "url": "https://x.com/USAmbUN/status/2123205990367576482",
+        "lang": "en",
+        "role": "politician",
+        "scope": "us_eu"
+      },
+      {
+        "id": "2123189896458158571",
+        "account": "USAmbUN",
+        "name": "Ambassador Mike Waltz",
+        "date": "2026-11-19",
+        "time": "00:01",
+        "text": "From Beirut to Rabat, always an honor to spend time with U.S. Marines guarding our embassies around the world. \n\nSemper Fi 🇺🇸 De Oppresso Liber! https://t.co/pRj0adv5UP",
+        "url": "https://x.com/USAmbUN/status/2123189896458158571",
+        "lang": "en",
+        "role": "politician",
+        "scope": "us_eu"
       },
       {
         "id": "2123050187430011339",
@@ -24462,9 +24738,141 @@
         "lang": "",
         "role": "tv",
         "scope": "tv"
+      },
+      {
+        "id": "2100605501616611799",
+        "account": "USAmbUN",
+        "name": "Ambassador Mike Waltz",
+        "date": "2026-09-17",
+        "time": "17:19",
+        "text": "Six years in, President Trump’s historic Abraham Accords continue to replace old grievances in the Middle East with strong new economic ties and opportunity. \n\nGreat to host the foreign ministers of Israel and Morocco yesterday to strengthen their ties further. https://t.co/tYfsFOmcJX",
+        "url": "https://x.com/USAmbUN/status/2100605501616611799",
+        "lang": "en",
+        "role": "politician",
+        "scope": "us_eu"
+      },
+      {
+        "id": "2100593283672002802",
+        "account": "Europarl_EN",
+        "name": "European Parliament",
+        "date": "2026-09-17",
+        "time": "16:30",
+        "text": "Parliament condemns the mass irregular crossings into Ceuta and calls for increased EU support, cooperation with Morocco and the return of persons with no right to stay. https://t.co/N523CVKAuw",
+        "url": "https://x.com/Europarl_EN/status/2100593283672002802",
+        "lang": "en",
+        "role": "politician",
+        "scope": "us_eu"
+      },
+      {
+        "id": "2100569871549342054",
+        "account": "Europarl_ES",
+        "name": "Parlamento Europeo en España",
+        "date": "2026-09-17",
+        "time": "14:57",
+        "text": "El Parlamento Europeo condena los cruces irregulares masivos a Ceuta y reclama más apoyo de la Unión Europea, cooperación con Marruecos y el retorno de quienes no tienen derecho a permanecer en territorio comunitario.\n\nNota de prensa: https://t.co/fYT1KAxUmr https://t.co/b84BWLutIB",
+        "url": "https://x.com/Europarl_ES/status/2100569871549342054",
+        "lang": "es",
+        "role": "politician",
+        "scope": "us_eu"
+      },
+      {
+        "id": "2100402515409793107",
+        "account": "USAmbUN",
+        "name": "Ambassador Mike Waltz",
+        "date": "2026-09-17",
+        "time": "03:52",
+        "text": "The naysayers were wrong. Six years in, the Abraham Accords have withstood every test—and today in NY, we proved it again.\n\nMoroccan Foreign Minister Bourita & Israeli Foreign Minister Sa'ar agreed to advance their relationship on  security, trade, and regional integration:\n\n✅ Direct flights resuming by end of year\n✅ Upgrading to full embassies\n✅ Finalizing trade & investment pacts by 2026\n✅ Reaffirming US recognition of Moroccan sovereignty over Western Sahara",
+        "url": "https://x.com/USAmbUN/status/2100402515409793107",
+        "lang": "en",
+        "role": "politician",
+        "scope": "us_eu"
+      },
+      {
+        "id": "2100400702191288801",
+        "account": "USAmbUN",
+        "name": "Ambassador Mike Waltz",
+        "date": "2026-09-17",
+        "time": "03:45",
+        "text": "Happy 6th birthday, Abraham Accords.  \n\nFantastic to celebrate President Trump’s historic diplomatic breakthrough with Foriegn Ministers, Ambassadors and business leaders from the US, UAE, Bahrain, Israel, Kazakhstan and Morocco. 🇺🇸🇦🇪🇧🇭🇮🇱🇰🇿🇲🇦 https://t.co/TdvudcDSTV",
+        "url": "https://x.com/USAmbUN/status/2100400702191288801",
+        "lang": "en",
+        "role": "politician",
+        "scope": "us_eu"
       }
     ],
     "cuba": [
+      {
+        "id": "2134748890280734995",
+        "account": "BrunoRguezP",
+        "name": "Bruno Rodríguez P",
+        "date": "2026-12-20",
+        "time": "21:32",
+        "text": "Felicitamos a Audo Araújo Faleiro por su designación como nuevo Canciller de #Brasil.\n\nLe ratificamos la voluntad de #Cuba de continuar fortaleciendo los lazos de amistad y cooperación entre ambos gobiernos y pueblos. https://t.co/cVZYdklWdf",
+        "url": "https://x.com/BrunoRguezP/status/2134748890280734995",
+        "lang": "es",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2134712558816813259",
+        "account": "dw_espanol",
+        "name": "DW Español",
+        "date": "2026-12-20",
+        "time": "19:08",
+        "text": "🟣 Trump amenaza a Cuba: ¿intervención militar o cambio de régimen negociado?\n\nDonald Trump amenaza con provocar cambios drásticos en Cuba y la prensa estadounidense revela preparativos para una posible operación militar destinada a apartar del poder a la cúpula dirigente. Pero, https://t.co/dZmFbJ7xfd",
+        "url": "https://x.com/dw_espanol/status/2134712558816813259",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2134702889649971697",
+        "account": "washingtonpost",
+        "name": "The Washington Post",
+        "date": "2026-12-20",
+        "time": "18:30",
+        "text": "Secretary of State Marco Rubio has branded Cuba a “failed state,” saying Washington will do everything it can to accelerate political change in the communist country.\n\nCuba’s economy worsened after the administration imposed an oil blockade in January. https://t.co/VOcjkJHXGS",
+        "url": "https://x.com/washingtonpost/status/2134702889649971697",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2134694469572157876",
+        "account": "BrunoRguezP",
+        "name": "Bruno Rodríguez P",
+        "date": "2026-12-20",
+        "time": "17:56",
+        "text": "Presidente @DiazCanelB:\n\n\"Este año quedará inscrito en la historia como uno de los más terribles, si no el que más, por el cúmulo de amenazas y agresiones de los muy poderosos Estados Unidos contra la pequeña y mil veces heroica Cuba.  Hemos enfrentado, hasta este mismo minuto en que les hablo, feroces ataques dentro de una sexagenaria guerra económica que solo puede catalogarse como genocida.\n\nLa palabra puede sonar fuerte, pero la realidad es peor.  Muchas vidas se pierden o están en peligro de perderse por actos tan criminales como el cerco energético que cínicamente han pretendido negar los autores intelectuales de las medidas de persecución a petroleros, de las amenazas con subir aranceles y otros castigos a los países que se atrevan a suministrarnos combustible; de las cientos de medidas coercitivas unilaterales que se anuncian casi semanalmente y que ya también incluyen al sector no estatal, o la infame fabricación de cargos contra el General de Ejército Raúl Castro Ruz, una acción política, sin basamento jurídico, que solo busca erigirse como pretexto para escalar en la confrontación\".\n\n#CubaNoEsUnaAmenaza El Bloqueo Sí",
+        "url": "https://x.com/BrunoRguezP/status/2134694469572157876",
+        "lang": "es",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2134680994187751491",
+        "account": "BrunoRguezP",
+        "name": "Bruno Rodríguez P",
+        "date": "2026-12-20",
+        "time": "17:03",
+        "text": "Presidente @DiazCanelB en @AsambleaCuba:\n\n\"Los patriotas cubanos, mujeres y hombres que alguna vez tuvieron el privilegio extraordinario de luchar por su patria nos legaron un patrimonio de dignidad demasiado grande y demasiado hermoso para traicionarlo.  ¡Somos hijos orgullosos de un pueblo de Patria o Muerte!\"\n\n#CubaRevoluciónViva",
+        "url": "https://x.com/BrunoRguezP/status/2134680994187751491",
+        "lang": "es",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2134668236981428359",
+        "account": "France24_es",
+        "name": "FRANCE 24 Español",
+        "date": "2026-12-20",
+        "time": "16:12",
+        "text": "Juan Miguel Pérez: \"#Cuba se encuentra en una vulnerabilidad inédita por los bloqueos de EE. UU.\"\nhttps://t.co/jGkqniiMqm",
+        "url": "https://x.com/France24_es/status/2134668236981428359",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2134648326045774134",
         "account": "BrunoRguezP",
@@ -27787,6 +28195,30 @@
         "scope": "tv"
       },
       {
+        "id": "2123951832963620992",
+        "account": "USAmbUN",
+        "name": "Ambassador Mike Waltz",
+        "date": "2026-11-21",
+        "time": "02:29",
+        "text": "Welcome home, Alina López Miyares. After nearly a decade of arbitrary detention by the corrupt Cuban regime—and with no concessions or prisoner swaps made—she is finally back on American soil. \n\nWe will never stop fighting for our citizens unjustly held abroad. Cuba Libre\n\nhttps://t.co/JmeQ8z6N8D",
+        "url": "https://x.com/USAmbUN/status/2123951832963620992",
+        "lang": "en",
+        "role": "politician",
+        "scope": "us_eu"
+      },
+      {
+        "id": "2123951592105992254",
+        "account": "USAmbUN",
+        "name": "Ambassador Mike Waltz",
+        "date": "2026-11-21",
+        "time": "02:28",
+        "text": "Welcome home, Alina López Miyares. After nearly a decade of arbitrary detention by the corrupt Cuban regime—and with no concessions or prisoner swaps made—she is finally back on American soil. \n\nWe will never stop fighting for our citizens unjustly held abroad. Cuba Libre https://t.co/LBso8z3Vyk",
+        "url": "https://x.com/USAmbUN/status/2123951592105992254",
+        "lang": "en",
+        "role": "politician",
+        "scope": "us_eu"
+      },
+      {
         "id": "2123947121489362944",
         "account": "France24_es",
         "name": "FRANCE 24 Español",
@@ -27835,6 +28267,18 @@
         "scope": "tv"
       },
       {
+        "id": "2123538362472800434",
+        "account": "USAmbUN",
+        "name": "Ambassador Mike Waltz",
+        "date": "2026-11-19",
+        "time": "23:06",
+        "text": "When I confronted the Cuban regime at the UN about their stolen billions, luxury yachts, and political prisoners, they tried to silence us as if we were in Havana—and had ZERO answers.\n \nThe world is waking up to Havana's lies. The Cuban people WILL be free. https://t.co/1GcdlRKOFD",
+        "url": "https://x.com/USAmbUN/status/2123538362472800434",
+        "lang": "en",
+        "role": "politician",
+        "scope": "us_eu"
+      },
+      {
         "id": "2122725254405542348",
         "account": "CNNEE",
         "name": "CNN en Español",
@@ -27845,6 +28289,18 @@
         "lang": "es",
         "role": "tv",
         "scope": "tv"
+      },
+      {
+        "id": "2120985972716478685",
+        "account": "StateDept",
+        "name": "Department of State",
+        "date": "2026-11-12",
+        "time": "22:03",
+        "text": "PRESIDENT TRUMP: I want to get Cuba done before I leave, yeah. We have a very good, talented guy for Cuba named Marco. https://t.co/BLJILtcsAl",
+        "url": "https://x.com/StateDept/status/2120985972716478685",
+        "lang": "en",
+        "role": "politician",
+        "scope": "us_eu"
       },
       {
         "id": "2120580321619894656",
@@ -27895,6 +28351,18 @@
         "scope": "tv"
       },
       {
+        "id": "2119883039774003275",
+        "account": "StateDept",
+        "name": "Department of State",
+        "date": "2026-11-09",
+        "time": "21:01",
+        "text": "SECRETARY RUBIO on CUBA: Ultimately, our goal is for Cuba to have a better future. We're going to do everything we can to help put it on that path, but in the end, it will require them to wake up and realize that there is no future on the path they are on right now. https://t.co/icAiN9o62W",
+        "url": "https://x.com/StateDept/status/2119883039774003275",
+        "lang": "en",
+        "role": "politician",
+        "scope": "us_eu"
+      },
+      {
         "id": "2119052296889798883",
         "account": "CNNEE",
         "name": "CNN en Español",
@@ -27907,6 +28375,18 @@
         "scope": "tv"
       },
       {
+        "id": "2118714472932220991",
+        "account": "StateDept",
+        "name": "Department of State",
+        "date": "2026-11-06",
+        "time": "15:37",
+        "text": "THE HILL: Rubio places additional sanctions on Cuba, targeting ‘illicit’ shipping network https://t.co/W2SkgyQH9z",
+        "url": "https://x.com/StateDept/status/2118714472932220991",
+        "lang": "en",
+        "role": "politician",
+        "scope": "us_eu"
+      },
+      {
         "id": "2118543998122127428",
         "account": "dw_espanol",
         "name": "DW Español",
@@ -27917,6 +28397,30 @@
         "url": "https://x.com/dw_espanol/status/2118543998122127428",
         "lang": "es",
         "scope": "tv"
+      },
+      {
+        "id": "2118456535320027284",
+        "account": "StateDept",
+        "name": "Department of State",
+        "date": "2026-11-05",
+        "time": "22:32",
+        "text": "The Trump Administration will not stand by while the Cuban regime funnels the island’s resources to its military elite, while regime insiders and their family members profit from opaque offshore networks, and while Cuba continues to serve as a staging ground for a global coalition of hostile anti-American actors to threaten, spy on, and plot against the United States and its interests. https://t.co/m1skDKvsFn",
+        "url": "https://x.com/StateDept/status/2118456535320027284",
+        "lang": "en",
+        "role": "politician",
+        "scope": "us_eu"
+      },
+      {
+        "id": "2118452363174261203",
+        "account": "SecRubio",
+        "name": "Secretary Marco Rubio",
+        "date": "2026-11-05",
+        "time": "22:16",
+        "text": "The United States will not tolerate subversive communist networks in our hemisphere. \n\nThe Marxist Cuban regime relies on a web of state-owned enterprises, joint ventures, and offshore intermediaries to keep its systems running, and its foreign backers supply the military equipment that helps sustain the regime’s military forces and enables persistent threats to the American homeland. \n\nToday, I'm sanctioning eight entities and two individuals associated with the regime’s financial and shipping network, state-owned import and technical-support entities, and China-based suppliers of the regime's military forces.\nhttps://t.co/qDWCDAMtO8",
+        "url": "https://x.com/SecRubio/status/2118452363174261203",
+        "lang": "en",
+        "role": "politician",
+        "scope": "us_eu"
       },
       {
         "id": "2118438199920124092",
@@ -27989,6 +28493,30 @@
         "url": "https://x.com/Reuters/status/2115564389830914411",
         "lang": "en",
         "scope": "tv"
+      },
+      {
+        "id": "2115549395941032405",
+        "account": "USAmbUN",
+        "name": "Ambassador Mike Waltz",
+        "date": "2026-10-28",
+        "time": "22:00",
+        "text": "Former Cuban political prisoner José Daniel Ferrer asks exactly the right question: \n\nHow can the regime’s officials justify being so fat while their political prisoners waste away in confinement? https://t.co/eCchjWfuhN",
+        "url": "https://x.com/USAmbUN/status/2115549395941032405",
+        "lang": "en",
+        "role": "politician",
+        "scope": "us_eu"
+      },
+      {
+        "id": "2115548603255230974",
+        "account": "USAmbUN",
+        "name": "Ambassador Mike Waltz",
+        "date": "2026-10-28",
+        "time": "21:57",
+        "text": "It’s very clear what the Cuban regime must do. Don’t take it from me—hear what brave Cuban dissidents José Daniel Ferrer and Orlando Gutierrez-Boronat say: \n\nThe regime simply has to free all political prisoners, legalize civil society, and schedule free and fair elections. https://t.co/m0yZ7L0aK6",
+        "url": "https://x.com/USAmbUN/status/2115548603255230974",
+        "lang": "en",
+        "role": "politician",
+        "scope": "us_eu"
       },
       {
         "id": "2115503251428876532",
