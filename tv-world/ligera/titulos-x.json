@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-20T00:04:01+01:00",
+ "fetched_at": "2026-12-20T08:00:02+01:00",
  "timezone": "Europe/Madrid",
  "method": "x.search_posts_all, cuentas oficiales, desde 2026-10-01T00:00:00Z, -is:retweet -is:reply",
  "accounts": [
@@ -45,6 +45,42 @@
  ],
  "countries": {
   "china": [
+   {
+    "id": "2134524061829267793",
+    "account": "France24_es",
+    "name": "FRANCE 24 Español",
+    "date": "2026-12-20",
+    "time": "06:39",
+    "text": "China cancela proyección de la tercera película de '#Dune' por vestuario inspirado en el Dalai Lama\nhttps://t.co/VHG3Nqvf4h",
+    "url": "https://x.com/France24_es/status/2134524061829267793",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2134499085465817434",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-20",
+    "time": "05:00",
+    "text": "Trump says he wants group probing alleged China interference to work longer https://t.co/fJLXRcoPjz",
+    "url": "https://x.com/Reuters/status/2134499085465817434",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2134436140979462311",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-20",
+    "time": "00:50",
+    "text": "Trump says he wants group probing alleged China interference to work longer https://t.co/5uM9Y3MqMa",
+    "url": "https://x.com/Reuters/status/2134436140979462311",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
    {
     "id": "2134422389861601380",
     "account": "CNNEE",
@@ -13701,6 +13737,30 @@
   ],
   "india": [
    {
+    "id": "2134506641831649480",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-20",
+    "time": "05:30",
+    "text": "Army divers join India coal mine rescue, scant hope of survivors a week on https://t.co/bclPAzPmnV",
+    "url": "https://x.com/Reuters/status/2134506641831649480",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2134442444179530223",
+    "account": "Reuters",
+    "name": "Reuters",
+    "date": "2026-12-20",
+    "time": "01:15",
+    "text": "🔊In India, entry-level IT recruitment has fallen as much as 50%. Reuters' Global Economics Correspondent Stephen Eisenhammer explains the research showing AI is taking young people's jobs. Now on the Reuters World News podcast https://t.co/inEpjHytgq https://t.co/OS4k91IS22",
+    "url": "https://x.com/Reuters/status/2134442444179530223",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
     "id": "2134400928308486404",
     "account": "Reuters",
     "name": "Reuters",
@@ -24189,6 +24249,30 @@
    }
   ],
   "cuba": [
+   {
+    "id": "2134493227965087860",
+    "account": "dw_espanol",
+    "name": "DW Español",
+    "date": "2026-12-20",
+    "time": "04:36",
+    "text": "Díaz-Canel promete \"el infierno en la tierra\" ante eventual agresión a Cuba\n\n El mandatario cubano afirmó que no hay \"ningún fundamento\" que justifique una intervención militar en la isla. (gs)\nhttps://t.co/LPTa5sXb9F",
+    "url": "https://x.com/dw_espanol/status/2134493227965087860",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
+   {
+    "id": "2134491322195353924",
+    "account": "France24_es",
+    "name": "FRANCE 24 Español",
+    "date": "2026-12-20",
+    "time": "04:29",
+    "text": "🇨🇺 #Cuba enfrenta una profunda crisis energética y económica, agravada por las restricciones petroleras de Estados Unidos ⤵️\nhttps://t.co/X5LMYwY3Q4",
+    "url": "https://x.com/France24_es/status/2134491322195353924",
+    "lang": "",
+    "role": "tv",
+    "scope": "tv"
+   },
    {
     "id": "2134396674202046493",
     "account": "PresidenciaCuba",
