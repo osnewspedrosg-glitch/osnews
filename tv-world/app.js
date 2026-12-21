@@ -435,6 +435,13 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
 china: [
+      { id: "1RO9REKIT4s", title: "China cancels screenings of Dune: Part Three. #BBCNews", channel: "BBC News", date: "2026-12-21" },
+      { id: "t3cIDj3gv7g", title: "Se están cancelando las proyecciones de “Dune 3” en China. ¿Por qué?", channel: "CNN en Español", date: "2026-12-21" },
+      { id: "AcgOAje30cw", title: "US-China chip war: How Europe could get caught in the crossfire | DW News", channel: "DW News", date: "2026-12-21" },
+      { id: "lnpKxC_Io7I", title: "Europe got tough on China in 2026. But is it ready to pay the price?", channel: "euronews", date: "2026-12-21" },
+      { id: "ZjS1OSlfBWM", title: "Why ‘Dune’ event cancellations highlight the Dalai Lama’s significance in China", channel: "Associated Press", date: "2026-12-21" },
+      { id: "LiNT_sQWX4s", title: "Piragüistas desafían los potentes rápidos del río Nujiang en China", channel: "euronews (en español)", date: "2026-12-21" },
+      { id: "qMlf6CpC-8k", title: "Les kayakistes affrontent les puissants rapides du Nujiang en Chine", channel: "euronews (en français)", date: "2026-12-21" },
       { id: "VwajrlkY3AM", title: "China cancela proyección de la tercera película de 'Dune' por vestuario inspirado en el Dalai Lama", channel: "FRANCE 24 Español", date: "2026-12-20" },
       { id: "zRu1uYR5D8Q", title: "‘Dune: Part Three’ screenings are being canceled in China. Why?", channel: "CNN", date: "2026-12-20" },
       { id: "Sj9EXMJsmfY", title: "The State of US Foreign Policy, Israel’s Next Steps, China’s View on Chips", channel: "CNN", date: "2026-12-20" },
@@ -609,6 +616,9 @@ china: [
       { id: "dug8TbVaxKk", title: "EPP suspends Vučić's SNS over ties with Russia and China", channel: "euronews", date: "2026-12-08" }
     ],
 india: [
+      { id: "S94vBUj9zBY", title: "Drones carrying drugs leave India’s Punjab in grip of fear and addiction | BBC News", channel: "BBC News", date: "2026-12-21" },
+      { id: "igiOoCr7acw", title: "Drugs and drones spark fear in India. #India #Punjab #Pakistan #SouthAsia #BBCNews", channel: "BBC News", date: "2026-12-21" },
+      { id: "MYR8O8z8Q2Y", title: "Families of trapped Indian miners clash with police", channel: "Reuters", date: "2026-12-21" },
       { id: "eVS4hAynvqk", title: "How India became a chess superpower", channel: "CNN", date: "2026-12-20" },
       { id: "VQCkMKFAzdk", title: "Mine executives in custody over deadly India blast", channel: "Reuters", date: "2026-12-20" },
       { id: "EIfjavTIrfk", title: "India mine blast toll rises above 40 | DW News", channel: "DW News", date: "2026-12-19" },
@@ -720,6 +730,12 @@ morocco: [
     ],
 cuba: [
       { id: "MBzNyyb1m9k", title: "Mounting US pressure on Cuban government", channel: "ABC News", date: "2026-12-21" },
+      { id: "O7GRLhD-IBo", title: "Díaz-Canel promete el “infierno en la tierra para cualquier invasor”", channel: "CNN en Español", date: "2026-12-21" },
+      { id: "XcO1mRjyrrg", title: "🔴 DW Noticias 20 diciembre: Cuba promete \"el infierno en la tierra\" si es invadida", channel: "DW Español", date: "2026-12-21" },
+      { id: "8PY35xJxZek", title: "Cuba riposte aux menaces de Donald Trump en promettant \"l'enfer sur terre\" à tout agresseur", channel: "FRANCE 24", date: "2026-12-21" },
+      { id: "OGJ6ltiOdsc", title: "¿Qué tan probable es una intervención militar estadounidense en Cuba? • FRANCE 24 Español", channel: "FRANCE 24 Español", date: "2026-12-21" },
+      { id: "-pXcMT0N2zw", title: "White House ramps pressure to ‘accelerate’ change in Cuba", channel: "NBC News", date: "2026-12-21" },
+      { id: "fbqxEWYgiFY", title: "Pressure on Cuba grows", channel: "ABC News", date: "2026-12-21" },
       { id: "xocXqy5zvgE", title: "Cuba vows ‘hell on Earth’ for invaders as US plans potential military operation", channel: "CNN", date: "2026-12-20" },
       { id: "fMzmhyohRPw", title: "Cuba y EE.UU. enfrentan su momento más tenso en años", channel: "CNN en Español", date: "2026-12-20" },
       { id: "EwwQ7E6H6Fw", title: "“Están equivocadamente equiparando a Cuba con Venezuela”, dice experto", channel: "CNN en Español", date: "2026-12-20" },
