@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T00:07:10+01:00",
+  "fetched_at": "2026-12-21T08:02:09+01:00",
   "timezone": "Europe/Madrid",
   "method": "x.search_posts_all, official politician (government-verified) and official European/US TV-news accounts; start_time 2026-09-01T00:00:00Z (TV China/India/Morocco/Cuba from 2026-10-01T00:00:00Z); -is:retweet -is:reply; literal text only, country must appear in the post",
   "accounts": {
@@ -291,6 +291,78 @@
   "countries": {
     "china": [
       {
+        "id": "2134902679990055245",
+        "account": "euronews",
+        "name": "euronews",
+        "date": "2026-12-21",
+        "time": "07:43",
+        "text": "Europe got tough on China in 2026. But is it ready to pay the price? https://t.co/8Xtkt3eqju",
+        "url": "https://x.com/euronews/status/2134902679990055245",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2134894153519473113",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-21",
+        "time": "07:10",
+        "text": "China holds lending benchmarks in December for 19th successive month https://t.co/1VzN4onkif",
+        "url": "https://x.com/Reuters/status/2134894153519473113",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2134878957195378902",
+        "account": "BBCWorld",
+        "name": "BBC News (World)",
+        "date": "2026-12-21",
+        "time": "06:09",
+        "text": "China detains 60 people in diseased pork scandal https://t.co/IATdYtc1Xo",
+        "url": "https://x.com/BBCWorld/status/2134878957195378902",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2134835497948037589",
+        "account": "CNNEE",
+        "name": "CNN en Español",
+        "date": "2026-12-21",
+        "time": "03:17",
+        "text": "Se están cancelando las proyecciones de “Dune 3” en China. ¿Por qué? https://t.co/k6romUjeOp",
+        "url": "https://x.com/CNNEE/status/2134835497948037589",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2134827527449296963",
+        "account": "CNNEE",
+        "name": "CNN en Español",
+        "date": "2026-12-21",
+        "time": "02:45",
+        "text": "China confirma los primeros casos de MERS desde 2015; hay al menos una persona muerta https://t.co/abNZyiinc6",
+        "url": "https://x.com/CNNEE/status/2134827527449296963",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2134789731338588659",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-21",
+        "time": "00:15",
+        "text": "🔊 A costume reportedly inspired by the Dalai Lama threw the Chinese release of ‘Dune: Part Three’ into doubt after Beijing canceled the film's premiere and early screenings. More on Reuters World News https://t.co/rnTgdXAL6j https://t.co/HpVKHJB49w",
+        "url": "https://x.com/Reuters/status/2134789731338588659",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
         "id": "2134652540918595920",
         "account": "el_pais",
         "name": "EL PAÍS",
@@ -313,6 +385,18 @@
         "lang": "en",
         "role": "tv",
         "scope": "tv"
+      },
+      {
+        "id": "2134613434377585017",
+        "account": "MEAIndia",
+        "name": "Randhir Jaiswal",
+        "date": "2026-12-20",
+        "time": "12:34",
+        "text": "Bringing India's BRICS Chairship 2026 to a close!\nThe Fourth Meeting of BRICS Sherpas and Sous-Sherpas concluded in Jaipur, with BRICS Members appreciating India's leadership and contributions throughout the year. India formally handed over the BRICS Chairship to China for 2027, https://t.co/gSIIMojpSi",
+        "url": "https://x.com/MEAIndia/status/2134613434377585017",
+        "lang": "",
+        "role": "politician",
+        "scope": "country"
       },
       {
         "id": "2134600964652831042",
@@ -697,6 +781,18 @@
         "lang": "",
         "role": "tv",
         "scope": "tv"
+      },
+      {
+        "id": "2134029652146495969",
+        "account": "SecRubio",
+        "name": "Secretary Marco Rubio",
+        "date": "2026-12-18",
+        "time": "21:54",
+        "text": "The Cuban regime relies on a web of financial facilitators and state-owned enterprises to fund its repression while the Cuban people suffer.\n\nToday, I’m sanctioning five individuals and 11 entities across Cuba’s financial services, manufacturing, and energy sectors. These include a bank majority-owned by Cuba’s Central Bank and its leadership, Cuban financial advisory firms, state-owned heavy industry manufacturers, a Cuban entity facilitating Russian investment in Cuba’s energy sector, and an energy joint venture with a China-based company.\n\nhttps://t.co/nswTeWQPyV",
+        "url": "https://x.com/SecRubio/status/2134029652146495969",
+        "lang": "en",
+        "role": "politician",
+        "scope": "us_eu"
       },
       {
         "id": "2134025943312142380",
@@ -16877,6 +16973,54 @@
     ],
     "india": [
       {
+        "id": "2134904219438125322",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-21",
+        "time": "07:50",
+        "text": "Indian shares fall tracking higher crude; state banks, pharma drag https://t.co/817X4yfXTm",
+        "url": "https://x.com/Reuters/status/2134904219438125322",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2134880104610509157",
+        "account": "PMOIndia",
+        "name": "PMO India",
+        "date": "2026-12-21",
+        "time": "06:14",
+        "text": "India has amazed the world with its achievements in both 'Loktantra' and the 'Arthtantra': PM @narendramodi at the start of the Winter Session of Parliament",
+        "url": "https://x.com/PMOIndia/status/2134880104610509157",
+        "lang": "",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2134856402023714859",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-21",
+        "time": "04:40",
+        "text": "Pernod Ricard's Indian subsidiary confidentially files for IPO, ad shows https://t.co/ZuAWyPvAsm",
+        "url": "https://x.com/Reuters/status/2134856402023714859",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2134793555231088917",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-21",
+        "time": "00:30",
+        "text": "Pernod Ricard India confidentially files for IPO https://t.co/jy1vsDFpHH",
+        "url": "https://x.com/Reuters/status/2134793555231088917",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
         "id": "2134743157556248947",
         "account": "Reuters",
         "name": "Reuters",
@@ -17247,6 +17391,30 @@
         "lang": "",
         "role": "tv",
         "scope": "tv"
+      },
+      {
+        "id": "2134214298469810359",
+        "account": "MEAIndia",
+        "name": "Randhir Jaiswal",
+        "date": "2026-12-19",
+        "time": "10:08",
+        "text": "⏳ Just 2 days to go!\n\nTest your knowledge of India with the Pravasi Bhartiya Divas special Bharat Ko Janiye Quiz and celebrate your connection with India through the #IndiaInMe Reel Contest.\n\nParticipate by 20 December for a chance to win a trip to India! 🇮🇳\n\n🔗 https://t.co/uAhlKYPVEV",
+        "url": "https://x.com/MEAIndia/status/2134214298469810359",
+        "lang": "",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2134210371300872679",
+        "account": "narendramodi",
+        "name": "Narendra Modi",
+        "date": "2026-12-19",
+        "time": "09:52",
+        "text": "Heartiest congratulations to Prime Minister Roosevelt Skerrit on his re-election. \n\nI fondly recall our interactions and his deep affection for India. India cherishes its close friendship with the Commonwealth of Dominica. \n\nI look forward to working together to bring our peoples",
+        "url": "https://x.com/narendramodi/status/2134210371300872679",
+        "lang": "",
+        "role": "politician",
+        "scope": "country"
       },
       {
         "id": "2134204639473992031",
@@ -32924,6 +33092,18 @@
       }
     ],
     "cuba": [
+      {
+        "id": "2134805309440868789",
+        "account": "dw_espanol",
+        "name": "DW Español",
+        "date": "2026-12-21",
+        "time": "01:17",
+        "text": "🔴 DW Noticias 20 diciembre: Cuba promete \"el infierno en la tierra\" si es invadida\n\nLas tensiones entre La Habana y Washington crecen. El presidente de la isla, Miguel Díaz Canel, asegura que no quiere una confrontación militar con Estados Unidos, pero ha advertido de que Cuba está preparada para defenderse. Esto luego de que Donald Trump dijera que pronto ocurrirá \"algo muy dramático y positivo\" en Cuba.",
+        "url": "https://x.com/dw_espanol/status/2134805309440868789",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2134748890280734995",
         "account": "BrunoRguezP",

@@ -719,6 +719,7 @@ morocco: [
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
 cuba: [
+      { id: "MBzNyyb1m9k", title: "Mounting US pressure on Cuban government", channel: "ABC News", date: "2026-12-21" },
       { id: "xocXqy5zvgE", title: "Cuba vows ‘hell on Earth’ for invaders as US plans potential military operation", channel: "CNN", date: "2026-12-20" },
       { id: "fMzmhyohRPw", title: "Cuba y EE.UU. enfrentan su momento más tenso en años", channel: "CNN en Español", date: "2026-12-20" },
       { id: "EwwQ7E6H6Fw", title: "“Están equivocadamente equiparando a Cuba con Venezuela”, dice experto", channel: "CNN en Español", date: "2026-12-20" },
