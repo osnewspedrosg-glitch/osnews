@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T16:07:49+01:00",
+  "fetched_at": "2026-12-22T00:08:03+01:00",
   "timezone": "Europe/Madrid",
   "method": "x.search_posts_all, official politician (government-verified) and official European/US TV-news accounts; start_time 2026-09-01T00:00:00Z (TV China/India/Morocco/Cuba from 2026-10-01T00:00:00Z); -is:retweet -is:reply; literal text only, country must appear in the post",
   "accounts": {
@@ -290,6 +290,174 @@
   },
   "countries": {
     "china": [
+      {
+        "id": "2135129102374027718",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-21",
+        "time": "22:43",
+        "text": "JUST IN: The US House of Representatives voted to approve semiconductor chips export-control legislation after pressure increased on lawmakers to crackdown on Chinese access to sensitive American technology amid mounting questions about Nvidia and its CEO https://t.co/BvC5ODdmdc https://t.co/q8HkkeWDyp",
+        "url": "https://x.com/Reuters/status/2135129102374027718",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135125661668769837",
+        "account": "el_pais",
+        "name": "EL PAÍS",
+        "date": "2026-12-21",
+        "time": "22:30",
+        "text": "La OMS vigila la aparición en China de tres casos de coronavirus MERS, uno de ellos fallecido. Las autoridades desconocen el origen de las infecciones y no han identificado ningún vínculo epidemiológico directo entre los afectados https://t.co/drjXyrBMdc",
+        "url": "https://x.com/el_pais/status/2135125661668769837",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135103412526109017",
+        "account": "France24_fr",
+        "name": "FRANCE 24 Français",
+        "date": "2026-12-21",
+        "time": "21:01",
+        "text": "🍞 Le pain d'épices, c'est un incontournable de la saison hivernale.\n\n➡️ Mais savez-vous que cette préparation vient de loin, très loin ? @culture_prime vous raconte\n\n#CulturePrime #PainDÉpices #Noël #Hiver #Chine https://t.co/3bREHHfhWg",
+        "url": "https://x.com/France24_fr/status/2135103412526109017",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135095478068879726",
+        "account": "washingtonpost",
+        "name": "The Washington Post",
+        "date": "2026-12-21",
+        "time": "20:30",
+        "text": "Singapore said it has widened its investigation into Megaspeed, increasing pressure on a company alleged to have diverted Nvidia AI chips to China.\n\nThe ministry said it appointed an inspector to investigate Megaspeed and three other companies. https://t.co/lKKACXxuYm",
+        "url": "https://x.com/washingtonpost/status/2135095478068879726",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135093006931738888",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-21",
+        "time": "20:20",
+        "text": "GSK and Chongqing Zhifei to end cooperation on shingles vaccine sales in China early https://t.co/LnsJ1c4Z72",
+        "url": "https://x.com/Reuters/status/2135093006931738888",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135089703044956321",
+        "account": "SecRubio",
+        "name": "Secretary Marco Rubio",
+        "date": "2026-12-21",
+        "time": "20:07",
+        "text": "The Trump Administration rejects China’s efforts to coerce our regional partners in ways that undermine the security and stability of our hemisphere.  \n\nWe’ve imposed visa restrictions against corrupt individuals acting on behalf of the Chinese Communist Party to undermine U.S. interests in Belize, Jamaica, Panama, and Trinidad and Tobago.",
+        "url": "https://x.com/SecRubio/status/2135089703044956321",
+        "lang": "en",
+        "role": "politician",
+        "scope": "us_eu"
+      },
+      {
+        "id": "2135089167873065470",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-21",
+        "time": "20:05",
+        "text": "China has canceled the premiere and early screenings of ‘Dune: Part Three’ after the film's costume designer Jacqueline West said in an interview that an outfit for the character played by Timothee Chalamet was inspired by the Dalai Lama https://t.co/hvoCqsXw0q https://t.co/Q9RI9qtO35",
+        "url": "https://x.com/Reuters/status/2135089167873065470",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135073068431380853",
+        "account": "euronewses",
+        "name": "euronews español",
+        "date": "2026-12-21",
+        "time": "19:01",
+        "text": "🇪🇺🇨🇳Tras años de divisiones sobre China, la UE halló en 2026 una posición común para enfrentar las prácticas comerciales de Pekín. La prueba en 2027 será si Europa puede mantenerse unida cuando se hagan visibles los costes económicos de plantar cara a China.\n#UE #China #Bruselas https://t.co/GFnLXVVbUs",
+        "url": "https://x.com/euronewses/status/2135073068431380853",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135071556070166633",
+        "account": "nytimes",
+        "name": "The New York Times",
+        "date": "2026-12-21",
+        "time": "18:55",
+        "text": "China has confirmed three cases of Middle East respiratory syndrome in the northwestern region of Xinjiang, marking the country’s first known MERS cases since 2015. One of the patients, a 79-year-old woman, has died. https://t.co/ngEM1FW2Us",
+        "url": "https://x.com/nytimes/status/2135071556070166633",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135065303381934392",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-21",
+        "time": "18:30",
+        "text": "Foreign films blocked or censored in China https://t.co/opRNRQR5dQ",
+        "url": "https://x.com/Reuters/status/2135065303381934392",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135064550982799694",
+        "account": "France24_fr",
+        "name": "FRANCE 24 Français",
+        "date": "2026-12-21",
+        "time": "18:27",
+        "text": "🇨🇳🎥 Les annulations de diffusion de #Dune3 s'enchaînent en #Chine. En cause : la créatrice de costumes du film a affirmé s'être inspirée \"d'un modèle porté par le dalaï-lama\" pour la robe de #TimothéeChalamet. https://t.co/GBcC1Suxss",
+        "url": "https://x.com/France24_fr/status/2135064550982799694",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135061070779736118",
+        "account": "CNNEE",
+        "name": "CNN en Español",
+        "date": "2026-12-21",
+        "time": "18:13",
+        "text": "Fuerzas Armadas de EE.UU. adquirieron software de fabricación china con una grave falla de seguridad, afirman investigadores https://t.co/0lufLokoEP",
+        "url": "https://x.com/CNNEE/status/2135061070779736118",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135034388618641575",
+        "account": "euronews",
+        "name": "euronews",
+        "date": "2026-12-21",
+        "time": "16:27",
+        "text": "Chinese premiere of 'Dune: Part Three' cancelled after costume designer credits Dalai Lama https://t.co/YZyfRawwrc",
+        "url": "https://x.com/euronews/status/2135034388618641575",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135031798719463484",
+        "account": "CNN",
+        "name": "CNN",
+        "date": "2026-12-21",
+        "time": "16:17",
+        "text": "A vulnerability in Chinese-made software has been discovered buried in the IT supply chain of a US military service branch, according to a cybersecurity contractor who reviewed the software and spoke exclusively to CNN. https://t.co/CcMTqvJDyI",
+        "url": "https://x.com/CNN/status/2135031798719463484",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2135024814222102626",
         "account": "France24_es",
@@ -17165,6 +17333,18 @@
     ],
     "india": [
       {
+        "id": "2135144774285828166",
+        "account": "euronews",
+        "name": "euronews",
+        "date": "2026-12-21",
+        "time": "23:45",
+        "text": "Indian media reports say the number of missing miners could be higher than initially estimated because some workers may have entered the mine without registering. https://t.co/nQOgGrT9YP",
+        "url": "https://x.com/euronews/status/2135144774285828166",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
         "id": "2135028026949976270",
         "account": "DrSJaishankar",
         "name": "Dr. S. Jaishankar",
@@ -30967,6 +31147,18 @@
     ],
     "morocco": [
       {
+        "id": "2135067019959484693",
+        "account": "MarocDiplomatie",
+        "name": "Maroc Diplomatie 🇲🇦",
+        "date": "2026-12-21",
+        "time": "18:36",
+        "text": "L'Ambassadeur, Directeur Général des Affaires Politiques Internationales, M. @YazourhF , a coprésidé avec Mme @Ani_Avetisyann , Vice-ministre des @MFAofArmenia , la première session des consultations politiques entre les deux pays à Rabat.\n🔗https://t.co/xErAeIJ38v https://t.co/CNCr6FjVON",
+        "url": "https://x.com/MarocDiplomatie/status/2135067019959484693",
+        "lang": "fr",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
         "id": "2134995659530875175",
         "account": "FRANCE24",
         "name": "FRANCE 24",
@@ -33405,6 +33597,126 @@
     ],
     "cuba": [
       {
+        "id": "2135139453186216314",
+        "account": "euronewses",
+        "name": "euronews español",
+        "date": "2026-12-21",
+        "time": "23:24",
+        "text": "La presidenta mexicana defiende que los cubanos decidan su futuro y advierte de que las intervenciones militares \"nunca conducen a nada bueno\", mientras Trump vuelve a amenazar al Gobierno de La Habana. https://t.co/nG5PfNfHtt",
+        "url": "https://x.com/euronewses/status/2135139453186216314",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135133010039128169",
+        "account": "CNNEE",
+        "name": "CNN en Español",
+        "date": "2026-12-21",
+        "time": "22:59",
+        "text": "\"Que no haya intervención militar en Cuba\", pide Sheinbaum, en medio de la tensión con EE.UU. https://t.co/mlkn9lgDlG",
+        "url": "https://x.com/CNNEE/status/2135133010039128169",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135105533308719435",
+        "account": "dw_espanol",
+        "name": "DW Español",
+        "date": "2026-12-21",
+        "time": "21:10",
+        "text": "Sheinbaum rechaza cualquier intervención militar en Cuba\n\nLa presidenta de México afirma en su rueda de prensa diaria que \"las intervenciones no llevan a nada bueno, nunca\" y que \"quien define el futuro de Cuba son los cubanos\" (lgc)\n\nhttps://t.co/IHG25LiRtO",
+        "url": "https://x.com/dw_espanol/status/2135105533308719435",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135105094299562468",
+        "account": "dw_espanol",
+        "name": "DW Español",
+        "date": "2026-12-21",
+        "time": "21:08",
+        "text": "Cubanos acuden en masa al Santuario de San Lázaro para cumplir promesas y pedir bendiciones\n\nCuba vive una de sus peores crisis en décadas, lo que no ha impedido un año más a los fieles de San Lázaro acudir a su santuario para agradecer los ruegos concedidos o pedir por sus seres más queridos. Algunos devotos recorren incluso largas distancias, autoimponiéndose penitencias extremas en su recorrido hasta el templo. San Lázaro también es venerado por los creyentes de los orishas y la santería bajo el nombre de Babalú Ayé. Su figura es una de las más populares de la isla caribeña.",
+        "url": "https://x.com/dw_espanol/status/2135105094299562468",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135088485811822594",
+        "account": "CNNEE",
+        "name": "CNN en Español",
+        "date": "2026-12-21",
+        "time": "20:02",
+        "text": "Aumentan las tensiones entre Cuba y EE.UU. ante informes de una posible invasión a la isla https://t.co/7XAiXFiwIz",
+        "url": "https://x.com/CNNEE/status/2135088485811822594",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135069513825620259",
+        "account": "CNNEE",
+        "name": "CNN en Español",
+        "date": "2026-12-21",
+        "time": "18:46",
+        "text": "ANÁLISIS | Ante la posibilidad de una invasión a Cuba planteada por Trump, surgen señales de cautela — incluso por parte de Rubio— https://t.co/L2gGhnxAfA",
+        "url": "https://x.com/CNNEE/status/2135069513825620259",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135068607633576174",
+        "account": "dw_espanol",
+        "name": "DW Español",
+        "date": "2026-12-21",
+        "time": "18:43",
+        "text": "El papel de la Iglesia católica en \"la noche de Cuba\" \n\n\"Los paños tibios no bastan\" ante la crisis, advierten los obispos cubanos. ¿Qué pide, qué ha hecho y qué más puede hacer la propia Iglesia católica para cambiar la cada vez más deteriorada situación de Cuba? https://t.co/QvsGof7Q7v (rml)",
+        "url": "https://x.com/dw_espanol/status/2135068607633576174",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135068235644952739",
+        "account": "dw_espanol",
+        "name": "DW Español",
+        "date": "2026-12-21",
+        "time": "18:41",
+        "text": "Cuba amenaza con el \"infierno en la tierra\" si es invadida.\n\nAltos cargos del Pentágono revisaron planes para una posible operación militar contra Cuba, según medios estadounidenses. La Habana denuncia más vuelos de reconocimiento de EE. UU. alrededor de la isla. https://t.co/TbDVLLxIx0",
+        "url": "https://x.com/dw_espanol/status/2135068235644952739",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135055598026686782",
+        "account": "CNNEE",
+        "name": "CNN en Español",
+        "date": "2026-12-21",
+        "time": "17:51",
+        "text": "Sheinbaum pide \"que no haya intervención militar en Cuba\" en medio de la creciente presión de EE.UU. https://t.co/saBBD2FrzJ",
+        "url": "https://x.com/CNNEE/status/2135055598026686782",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135055233768444129",
+        "account": "PresidenciaCuba",
+        "name": "Presidencia Cuba 🇨🇺",
+        "date": "2026-12-21",
+        "time": "17:50",
+        "text": "🇨🇺| Presidente @DiazCanelB:\n\nSobre #Cuba se ciernen las más serias amenazas registradas en casi 70 años de Revolución, solo comparables con periodos tan críticos como la Crisis de Octubre o la invasión por Playa Girón.\n\n🔗| Veálo en YouTube:\n\nhttps://t.co/lhZZpqcm2U",
+        "url": "https://x.com/PresidenciaCuba/status/2135055233768444129",
+        "lang": "es",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
         "id": "2134993660970516928",
         "account": "France24_es",
         "name": "FRANCE 24 Español",
@@ -33415,6 +33727,18 @@
         "lang": "",
         "role": "tv",
         "scope": "tv"
+      },
+      {
+        "id": "2134982219559301625",
+        "account": "BrunoRguezP",
+        "name": "Bruno Rodríguez P",
+        "date": "2026-12-21",
+        "time": "13:00",
+        "text": "Presidente @DiazCanelB en la @AsambleaCuba:\n\n\"Estoy seguro de que remontaremos este momento difícil que ha vuelto a colocarnos en el centro de la atención mundial.  Aquí se está decidiendo un debate crucial para el futuro de la humanidad: si pueden los pueblos pequeños construir su destino soberanamente, sin injerencias y sin amenazas.\n\nHoy podemos repetir, con José Martí, aquella idea que dignificó nuestra resistencia mientras se derrumbaban otros: 'Quien se levanta hoy con Cuba se levanta para todos los tiempos'\".\n\n#CubaRevoluciónViva",
+        "url": "https://x.com/BrunoRguezP/status/2134982219559301625",
+        "lang": "es",
+        "role": "politician",
+        "scope": "country"
       },
       {
         "id": "2134967124518973594",
