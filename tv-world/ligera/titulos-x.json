@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T00:08:03+01:00",
+  "fetched_at": "2026-12-22T08:00:10+01:00",
   "timezone": "Europe/Madrid",
   "method": "x.search_posts_all, cuentas oficiales, desde 2026-10-01T00:00:00Z, -is:retweet -is:reply",
   "accounts": [
@@ -45,6 +45,90 @@
   ],
   "countries": {
     "china": [
+      {
+        "id": "2135267661546189101",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-22",
+        "time": "07:54",
+        "text": "Exclusive: Intel has won major purchase commitments for its new artificial intelligence chips in China, seizing an opening created by rival Nvidia's deepening troubles in the world's second-largest economy https://t.co/XxBzjSFwPz",
+        "url": "https://x.com/Reuters/status/2135267661546189101",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135254034109895061",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-22",
+        "time": "07:00",
+        "text": "Fans of the ‘Dune’ movie trilogy in China are hoping they will still get to see the last instalment of the popular sci-fi series after initial screenings were axed over the film's reported links to the Dalai Lama https://t.co/pUGpq33bNy",
+        "url": "https://x.com/Reuters/status/2135254034109895061",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135242607722664406",
+        "account": "France24_fr",
+        "name": "FRANCE 24 Français",
+        "date": "2026-12-22",
+        "time": "06:14",
+        "text": "Dans la presse - \"Dune\" en Chine:\"Pourquoi flatter un dirigeant qui a peur d'un moine?\"\n➡️ https://t.co/USefZ5rYCc https://t.co/l9VDVmzNfT",
+        "url": "https://x.com/France24_fr/status/2135242607722664406",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135239141281407448",
+        "account": "euronewses",
+        "name": "euronews español",
+        "date": "2026-12-22",
+        "time": "06:00",
+        "text": "🛶Piragüistas de 26 países desafiaron los potentes rápidos del río Nujiang en el Tiger Leaping Challenge.\nEl recorrido natural de aguas bravas presenta bloques de roca dispersos, piedras sumergidas y numerosos remolinos. \n#NoComment #AguasBravas #Piragüismo #China #Yunnan https://t.co/xa8tWGM9Kr",
+        "url": "https://x.com/euronewses/status/2135239141281407448",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135238913396502928",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-22",
+        "time": "06:00",
+        "text": "The US House of Representatives voted 331 to 0 to approve broad export-control legislation after pressure increased on lawmakers to crack down on Chinese access to sensitive American technology amid mounting questions about Nvidia and its CEO https://t.co/8esRTPPuTc https://t.co/lQSO96T9U2",
+        "url": "https://x.com/Reuters/status/2135238913396502928",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135171439817031976",
+        "account": "FRANCE24",
+        "name": "FRANCE 24",
+        "date": "2026-12-22",
+        "time": "01:31",
+        "text": "US lawmakers pass bill tightening AI chip exports to China\n➡️ https://t.co/CtqzDYFJWZ https://t.co/QDXavVpJOF",
+        "url": "https://x.com/FRANCE24/status/2135171439817031976",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135155902466396460",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-22",
+        "time": "00:30",
+        "text": "GSK and Chongqing Zhifei to end cooperation on shingles vaccine sales in China early https://t.co/cjppWer29O",
+        "url": "https://x.com/Reuters/status/2135155902466396460",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2135129102374027718",
         "account": "Reuters",
@@ -14421,6 +14505,30 @@
     ],
     "india": [
       {
+        "id": "2135254900225593843",
+        "account": "DrSJaishankar",
+        "name": "Dr. S. Jaishankar",
+        "date": "2026-12-22",
+        "time": "07:03",
+        "text": "Pleased to meet former Bhutan PM &amp; Governor of Gelephu Mindfulness City Dr. Lotay Tshering this morning. \n\nWelcome hearing from him about the progress on the GMC project. India is always supportive of Bhutan’s national priorities and aspirations. \n\n🇮🇳 🇧🇹 https://t.co/9cI6wFtAiU",
+        "url": "https://x.com/DrSJaishankar/status/2135254900225593843",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2135227394835263624",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-22",
+        "time": "05:14",
+        "text": "Rescuers in eastern India struggled to recover the bodies of dozens of workers killed in a coal mine disaster, sparking clashes with grieving families angered by the delays and alleged cuts in compensation https://t.co/OsHrixuCxk",
+        "url": "https://x.com/Reuters/status/2135227394835263624",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
         "id": "2135144774285828166",
         "account": "euronews",
         "name": "euronews",
@@ -25485,6 +25593,54 @@
       }
     ],
     "cuba": [
+      {
+        "id": "2135267892790735311",
+        "account": "CNN",
+        "name": "CNN",
+        "date": "2026-12-22",
+        "time": "07:55",
+        "text": "The US military is conducting a series of training events in the Caribbean, including near Cuba and the US naval base at Guantanamo Bay, a spokesperson for US Southern Command told CNN. https://t.co/Fpr7lhY6QV https://t.co/m4Xwq6sN6M",
+        "url": "https://x.com/CNN/status/2135267892790735311",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135236608647467129",
+        "account": "BBCNews",
+        "name": "BBC News (UK)",
+        "date": "2026-12-22",
+        "time": "05:50",
+        "text": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster' https://t.co/3gnNnuEZmw",
+        "url": "https://x.com/BBCNews/status/2135236608647467129",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135220012906426588",
+        "account": "dw_espanol",
+        "name": "DW Español",
+        "date": "2026-12-22",
+        "time": "04:44",
+        "text": "Acusan a #Trump  de \"conspirar\" para lanzar operación militar en #Cuba \n\nGregory Meeks criticó duramente a Donald Trump, a quien acusó de \"redoblar\" una campaña de presión contra Cuba \"que lleva 65 años fracasando\". (mg)\n\nLea el artículo completo haciendo clic en la imagen.",
+        "url": "https://x.com/dw_espanol/status/2135220012906426588",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135156253739397148",
+        "account": "BBCWorld",
+        "name": "BBC News (World)",
+        "date": "2026-12-22",
+        "time": "00:31",
+        "text": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster' https://t.co/qQrEpV6hPt",
+        "url": "https://x.com/BBCWorld/status/2135156253739397148",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2135139453186216314",
         "account": "euronewses",
