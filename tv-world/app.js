@@ -435,6 +435,11 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
 china: [
+      { id: "m9JuIMykBHo", title: "ASML: New US chip law targets Dutch firm's China business | DW News", channel: "DW News", date: "2026-12-22" },
+      { id: "Kjlggezo-94", title: "Germany in 2026: The far-right AfD, China and Europe's security shift | Berlin Briefing Podcast", channel: "DW News", date: "2026-12-22" },
+      { id: "Jg0wG9Ktjoo", title: "IA: actores chinos denuncian el uso de sus rostros sin consentimiento • FRANCE 24 Español", channel: "FRANCE 24 Español", date: "2026-12-22" },
+      { id: "Wq9zWz6iTQU", title: "China threatens retaliation after Congress passes bill tightening AI chip export controls", channel: "CBS News", date: "2026-12-22" },
+      { id: "gNdHqS7N_gs", title: "Why US Congress unanimously voted to restrict AI chip exports to China | BBC News", channel: "BBC News", date: "2026-12-22" },
       { id: "1RO9REKIT4s", title: "China cancels screenings of Dune: Part Three. #BBCNews", channel: "BBC News", date: "2026-12-21" },
       { id: "t3cIDj3gv7g", title: "Se están cancelando las proyecciones de “Dune 3” en China. ¿Por qué?", channel: "CNN en Español", date: "2026-12-21" },
       { id: "AcgOAje30cw", title: "US-China chip war: How Europe could get caught in the crossfire | DW News", channel: "DW News", date: "2026-12-21" },
@@ -623,6 +628,8 @@ china: [
       { id: "dug8TbVaxKk", title: "EPP suspends Vučić's SNS over ties with Russia and China", channel: "euronews", date: "2026-12-08" }
     ],
 india: [
+      { id: "aAuXKedp9Q0", title: "How India is betting on its young workforce to gain global influence | DW News", channel: "DW News", date: "2026-12-22" },
+      { id: "1e532cD5-_Q", title: "Singapore jails man who punched passenger for reclining seat on flight. #India #Singapore #BBCNews", channel: "BBC News", date: "2026-12-22" },
       { id: "S94vBUj9zBY", title: "Drones carrying drugs leave India’s Punjab in grip of fear and addiction | BBC News", channel: "BBC News", date: "2026-12-21" },
       { id: "igiOoCr7acw", title: "Drugs and drones spark fear in India. #India #Punjab #Pakistan #SouthAsia #BBCNews", channel: "BBC News", date: "2026-12-21" },
       { id: "MYR8O8z8Q2Y", title: "Families of trapped Indian miners clash with police", channel: "Reuters", date: "2026-12-21" },
@@ -740,6 +747,7 @@ morocco: [
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
 cuba: [
+      { id: "cBeaH_wQwg4", title: "WATCH: Illinois Rep. Jackson urges Trump administration not to invade Cuba", channel: "PBS NewsHour", date: "2026-12-22" },
       { id: "MBzNyyb1m9k", title: "Mounting US pressure on Cuban government", channel: "ABC News", date: "2026-12-21" },
       { id: "O7GRLhD-IBo", title: "Díaz-Canel promete el “infierno en la tierra para cualquier invasor”", channel: "CNN en Español", date: "2026-12-21" },
       { id: "XcO1mRjyrrg", title: "🔴 DW Noticias 20 diciembre: Cuba promete \"el infierno en la tierra\" si es invadida", channel: "DW Español", date: "2026-12-21" },
