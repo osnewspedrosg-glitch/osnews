@@ -1,22 +1,109 @@
 {
  "china": [
   {
+   "id": "6VMqIQunueM",
+   "title": "U.S. and China extend trade truce",
+   "channel": "NBC News",
+   "date": "2026-12-23",
+   "lang": "en"
+  },
+  {
+   "id": "nk9LHB0bcTc",
+   "title": "Trump administration says the US and China have agreed to extend their trade truce for 6 months",
+   "channel": "Associated Press",
+   "date": "2026-12-23",
+   "lang": "en"
+  },
+  {
+   "id": "zm1AD3S-L4s",
+   "title": "Why the US-China Trade Truce Was Extended by Six Months",
+   "channel": "Bloomberg Television",
+   "date": "2026-12-23",
+   "lang": "en"
+  },
+  {
+   "id": "XvbetVhnQjA",
+   "title": "Trump's Options on the Curbing Chips to China Bill",
+   "channel": "Bloomberg Television",
+   "date": "2026-12-23",
+   "lang": "en"
+  },
+  {
+   "id": "ldINfbihVLI",
+   "title": "China's pursuit of $500 million in Nvidia chips hid in plain sight, corporate filings reveal",
+   "channel": "CBS News",
+   "date": "2026-12-23",
+   "lang": "en"
+  },
+  {
+   "id": "2HJoH2lCuxk",
+   "title": "Trump In a Bind Over Chip Exports to China",
+   "channel": "Bloomberg Television",
+   "date": "2026-12-23",
+   "lang": "en"
+  },
+  {
+   "id": "GEVBZtdPSvU",
+   "title": "Peluche qui parle, robot : l'IA gagne les rayons de jouets en Chine • FRANCE 24",
+   "channel": "FRANCE 24",
+   "date": "2026-12-23",
+   "lang": "fr"
+  },
+  {
+   "id": "q25B1smYk3M",
+   "title": "China threatens retaliation as US lawmakers tighten AI chip export controls | DW News",
+   "channel": "DW News",
+   "date": "2026-12-23",
+   "lang": "en"
+  },
+  {
+   "id": "QReUwi3aFsA",
+   "title": "What a new bill to restrict AI chip exports means for the U.S. and China",
+   "channel": "PBS NewsHour",
+   "date": "2026-12-23",
+   "lang": "en"
+  },
+  {
+   "id": "J0L6xs0vr2Y",
+   "title": "Could the US and China be headed back to a trade war over AI chips? | Global News Podcast",
+   "channel": "BBC News",
+   "date": "2026-12-23",
+   "lang": "en"
+  },
+  {
+   "id": "_tR3zamjVc4",
+   "title": "Chinese doctors warn of MERS reemergence",
+   "channel": "CBS News",
+   "date": "2026-12-23",
+   "lang": "en"
+  },
+  {
+   "id": "m9JuIMykBHo",
+   "title": "ASML: New US chip law targets Dutch firm's China business | DW News",
+   "channel": "DW News",
+   "date": "2026-12-22",
+   "lang": "en"
+  },
+  {
    "id": "qILKmLQNKlM",
    "title": "Trump says ‘good chance’ he’ll create AI guardrails with China",
    "channel": "NBC News",
-   "date": "2026-12-19"
+   "date": "2026-12-19",
+   "lang": "en"
   },
   {
    "id": "5aox63nexrY",
    "title": "Young Africans hired to play video games for Chinese players. #Gaming #BBCNews",
    "channel": "BBC News",
-   "date": "2026-12-19"
+   "date": "2026-12-19",
+   "lang": "en"
   },
   {
    "id": "a12O1ghTXIE",
    "title": "\"Dune 3\" : la première en Chine annulée après une controverse autour d’un costume • FRANCE 24",
    "channel": "FRANCE 24",
-   "date": "2026-12-19"
+   "date": "2026-12-19",
+   "lang": "fr"
   },
   {
    "id": "uzj5hxUVa3M",
@@ -113,13 +200,15 @@
    "id": "PnkFJW7JySg",
    "title": "Could Europe and China team up to revive Europe’s car industry? | Dw News",
    "channel": "DW News",
-   "date": "2026-12-18"
+   "date": "2026-12-18",
+   "lang": "en"
   },
   {
    "id": "XLadBitsBbo",
    "title": "Así sería un ciberataque chino a la infraestructura de EE.UU.",
    "channel": "CNN en Español",
-   "date": "2026-12-18"
+   "date": "2026-12-18",
+   "lang": "es"
   },
   {
    "id": "-glz1WzIdW8",
@@ -698,22 +787,102 @@
  ],
  "india": [
   {
+   "id": "RBcjiNVRqYw",
+   "title": "What is India’s dilemma with AI data centres? | BBC News India",
+   "channel": "BBC News India",
+   "date": "2026-12-22",
+   "lang": "en"
+  },
+  {
+   "id": "aAuXKedp9Q0",
+   "title": "How India is betting on its young workforce to gain global influence | DW News",
+   "channel": "DW News",
+   "date": "2026-12-22",
+   "lang": "en"
+  },
+  {
+   "id": "1e532cD5-_Q",
+   "title": "Singapore jails man who punched passenger for reclining seat on flight. #India #Singapore #BBCNews",
+   "channel": "BBC News",
+   "date": "2026-12-22",
+   "lang": "en"
+  },
+  {
+   "id": "S94vBUj9zBY",
+   "title": "Drones carrying drugs leave India’s Punjab in grip of fear and addiction | BBC News",
+   "channel": "BBC News",
+   "date": "2026-12-21",
+   "lang": "en"
+  },
+  {
+   "id": "igiOoCr7acw",
+   "title": "Drugs and drones spark fear in India. #India #Punjab #Pakistan #SouthAsia #BBCNews",
+   "channel": "BBC News",
+   "date": "2026-12-21",
+   "lang": "en"
+  },
+  {
+   "id": "MYR8O8z8Q2Y",
+   "title": "Families of trapped Indian miners clash with police",
+   "channel": "Reuters",
+   "date": "2026-12-21",
+   "lang": "en"
+  },
+  {
+   "id": "VxNKJvZk7aA",
+   "title": "Families of missing miners clash with police in India | DW News",
+   "channel": "DW News",
+   "date": "2026-12-21",
+   "lang": "en"
+  },
+  {
+   "id": "rG3DTvefTgo",
+   "title": "Europe Tonight: EU seals landmark India trade deal as Zelenskyy offers to step down",
+   "channel": "euronews",
+   "date": "2026-12-21",
+   "lang": "en"
+  },
+  {
+   "id": "mBQ7gTrTQyQ",
+   "title": "Avalanche strikes India’s Sonamarg valley",
+   "channel": "NBC News",
+   "date": "2026-12-21",
+   "lang": "en"
+  },
+  {
+   "id": "eVS4hAynvqk",
+   "title": "How India became a chess superpower",
+   "channel": "CNN",
+   "date": "2026-12-20",
+   "lang": "en"
+  },
+  {
+   "id": "VQCkMKFAzdk",
+   "title": "Mine executives in custody over deadly India blast",
+   "channel": "Reuters",
+   "date": "2026-12-20",
+   "lang": "en"
+  },
+  {
    "id": "EIfjavTIrfk",
    "title": "India mine blast toll rises above 40 | DW News",
    "channel": "DW News",
-   "date": "2026-12-19"
+   "date": "2026-12-19",
+   "lang": "en"
   },
   {
    "id": "INGt_93yIxc",
    "title": "How India became a chess superpower | Meanwhile in Asia",
    "channel": "CNN",
-   "date": "2026-12-19"
+   "date": "2026-12-19",
+   "lang": "en"
   },
   {
    "id": "byFZWeySc-I",
    "title": "Modi's India: Friends with everyone, allies with no one? | Berlin Briefing",
    "channel": "DW News",
-   "date": "2026-12-19"
+   "date": "2026-12-19",
+   "lang": "en"
   },
   {
    "id": "uzj5hxUVa3M",
@@ -756,13 +925,6 @@
    "channel": "FRANCE 24 Español",
    "date": "2026-12-17",
    "lang": "es"
-  },
-  {
-   "id": "1q8OYntPUoM",
-   "title": "India coal mine rescue grows grimmer; mine safety concerns rise",
-   "channel": "Reuters",
-   "date": "2026-12-17",
-   "lang": "en"
   },
   {
    "id": "lrJop1Zu0Os",
@@ -1061,11 +1223,46 @@
  ],
  "morocco": [
   {
+   "id": "8BKpVvx78eE",
+   "title": "El jardín de Marrakech cobra vida con el arte",
+   "channel": "euronews (en español)",
+   "date": "2026-12-23",
+   "lang": "es"
+  },
+  {
+   "id": "drOf8n4uS_o",
+   "title": "إسرائيل تسمي أول سفير لها في المغرب بعد خطوة مماثلة قامت بها المملكة",
+   "channel": "فرانس 24 / FRANCE 24 Arabic",
+   "date": "2026-12-21",
+   "lang": "ar"
+  },
+  {
+   "id": "jFDw8tWMbEs",
+   "title": "Israël accueille la première ambassadrice du Maroc, une nouvelle étape dans leurs relations",
+   "channel": "FRANCE 24",
+   "date": "2026-12-15",
+   "lang": "fr"
+  },
+  {
+   "id": "G-ul2I9jL8Y",
+   "title": "خطوة تاريخية في العلاقات الثنائية... المغرب يعيّن أول سفيرة له لدى إسرائيل",
+   "channel": "فرانس 24 / FRANCE 24 Arabic",
+   "date": "2026-12-15",
+   "lang": "ar"
+  },
+  {
+   "id": "GRce6effwyc",
+   "title": "المغرب: تعيين ملكي لسفيرة في إسرائيل لأول مرة؟",
+   "channel": "فرانس 24 / FRANCE 24 Arabic",
+   "date": "2026-12-14",
+   "lang": "ar"
+  },
+  {
    "id": "fgUVG4qWkRQ",
    "title": "المغرب: بعد اعتداء جديد، الحكومة تقترب من الإعلان عن إطار قانوني لسائقي التطبيقات",
    "channel": "فرانس 24 / FRANCE 24 Arabic",
    "date": "2026-12-11",
-   "lang": "en"
+   "lang": "ar"
   },
   {
    "id": "GTsLlOwBZF0",
@@ -1147,46 +1344,137 @@
  ],
  "cuba": [
   {
+   "id": "-Ug3nyIDEdE",
+   "title": "U.S. increasing military activity near Cuba, sources say",
+   "channel": "CBS News",
+   "date": "2026-12-23",
+   "lang": "en"
+  },
+  {
+   "id": "gOER179hckI",
+   "title": "Trump no descarta una acción militar contra Cuba",
+   "channel": "CNN en Español",
+   "date": "2026-12-23",
+   "lang": "es"
+  },
+  {
+   "id": "LMTWOfQ_WuU",
+   "title": "Why are tensions high between the US and Cuba right now? #BBCNews",
+   "channel": "BBC News",
+   "date": "2026-12-23",
+   "lang": "en"
+  },
+  {
+   "id": "tuvLZlvQ1cM",
+   "title": "Alarma por maniobras militares de EE.UU. cerca de Cuba",
+   "channel": "CNN en Español",
+   "date": "2026-12-23",
+   "lang": "es"
+  },
+  {
+   "id": "bZGaxtVV-m0",
+   "title": "Las claves de las crecientes tensiones entre EE.UU y Cuba",
+   "channel": "BBC News Mundo",
+   "date": "2026-12-23",
+   "lang": "es"
+  },
+  {
+   "id": "CcODPAG43dM",
+   "title": "كوبا في مرمى التصعيد الأمريكي: تدريبات قرب الجزيرة وواشنطن تلوح بخيارات عسكرية",
+   "channel": "فرانس 24 / FRANCE 24 Arabic",
+   "date": "2026-12-23",
+   "lang": "ar"
+  },
+  {
+   "id": "tJvKSpCkRCY",
+   "title": "US forces stage exercises near Cuba • FRANCE 24 English",
+   "channel": "FRANCE 24 English",
+   "date": "2026-12-23",
+   "lang": "en"
+  },
+  {
+   "id": "WA9CoofwoUU",
+   "title": "“Sería un desastre”: la advertencia de un senador demócrata sobre una invasión de EE.UU. a Cuba",
+   "channel": "BBC News Mundo",
+   "date": "2026-12-22",
+   "lang": "es"
+  },
+  {
+   "id": "tCY5CDO6sNo",
+   "title": "Cuba defiant in face of US intervention threats | DW News",
+   "channel": "DW News",
+   "date": "2026-12-21",
+   "lang": "en"
+  },
+  {
+   "id": "cBeaH_wQwg4",
+   "title": "WATCH: Illinois Rep. Jackson urges Trump administration not to invade Cuba",
+   "channel": "PBS NewsHour",
+   "date": "2026-12-22",
+   "lang": "en"
+  },
+  {
+   "id": "MBzNyyb1m9k",
+   "title": "Mounting US pressure on Cuban government",
+   "channel": "ABC News",
+   "date": "2026-12-21",
+   "lang": "en"
+  },
+  {
+   "id": "O7GRLhD-IBo",
+   "title": "Díaz-Canel promete el “infierno en la tierra para cualquier invasor”",
+   "channel": "CNN en Español",
+   "date": "2026-12-21",
+   "lang": "es"
+  },
+  {
    "id": "n6ZbwPWbySY",
    "title": "Trump vuelve a amenazar a Cuba mientras colapsa la economía de la isla",
    "channel": "DW Español",
-   "date": "2026-12-19"
+   "date": "2026-12-19",
+   "lang": "es"
   },
   {
    "id": "RhCMtFKR8Jo",
    "title": "Could the US military target Cuba?",
    "channel": "CNN",
-   "date": "2026-12-19"
+   "date": "2026-12-19",
+   "lang": "en"
   },
   {
    "id": "R1Ek9xwIS_c",
    "title": "MAGA turns on Trump, US military plans for Cuba & more | CNN Primetime Roundup",
    "channel": "CNN",
-   "date": "2026-12-19"
+   "date": "2026-12-19",
+   "lang": "en"
   },
   {
    "id": "WGlInEqIlGY",
    "title": "Mike Waltz says if U.S. decides to intervene in Cuba, its people \"will be far better for it\"",
    "channel": "CBS News",
-   "date": "2026-12-19"
+   "date": "2026-12-19",
+   "lang": "en"
   },
   {
    "id": "NijYu9GQ5D4",
    "title": "In Cuba, solar power drive accelerates in face of US oil blockade • FRANCE 24 English",
    "channel": "FRANCE 24 English",
-   "date": "2026-12-19"
+   "date": "2026-12-19",
+   "lang": "en"
   },
   {
    "id": "CNkNfNLO_Vc",
    "title": "Cuba: ciudadanos buscan alternativas ante los apagones y las restricciones petroleras de EE. UU.",
    "channel": "FRANCE 24 Español",
-   "date": "2026-12-19"
+   "date": "2026-12-19",
+   "lang": "es"
   },
   {
    "id": "NglcIwJThJg",
    "title": "Cuba calls for dialogue amid what it calls US ‘aggression' & other stories",
    "channel": "ABC News",
-   "date": "2026-12-19"
+   "date": "2026-12-19",
+   "lang": "en"
   },
   {
    "id": "aBtyUvek66I",

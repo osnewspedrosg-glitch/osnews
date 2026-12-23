@@ -435,6 +435,15 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
 china: [
+      { id: "6VMqIQunueM", title: "U.S. and China extend trade truce", channel: "NBC News", date: "2026-12-23" },
+      { id: "nk9LHB0bcTc", title: "Trump administration says the US and China have agreed to extend their trade truce for 6 months", channel: "Associated Press", date: "2026-12-23" },
+      { id: "zm1AD3S-L4s", title: "Why the US-China Trade Truce Was Extended by Six Months", channel: "Bloomberg Television", date: "2026-12-23" },
+      { id: "XvbetVhnQjA", title: "Trump's Options on the Curbing Chips to China Bill", channel: "Bloomberg Television", date: "2026-12-23" },
+      { id: "ldINfbihVLI", title: "China's pursuit of $500 million in Nvidia chips hid in plain sight, corporate filings reveal", channel: "CBS News", date: "2026-12-23" },
+      { id: "2HJoH2lCuxk", title: "Trump In a Bind Over Chip Exports to China", channel: "Bloomberg Television", date: "2026-12-23" },
+      { id: "GEVBZtdPSvU", title: "Peluche qui parle, robot : l'IA gagne les rayons de jouets en Chine • FRANCE 24", channel: "FRANCE 24", date: "2026-12-23" },
+      { id: "q25B1smYk3M", title: "China threatens retaliation as US lawmakers tighten AI chip export controls | DW News", channel: "DW News", date: "2026-12-23" },
+      { id: "QReUwi3aFsA", title: "What a new bill to restrict AI chip exports means for the U.S. and China", channel: "PBS NewsHour", date: "2026-12-23" },
       { id: "J0L6xs0vr2Y", title: "Could the US and China be headed back to a trade war over AI chips? | Global News Podcast", channel: "BBC News", date: "2026-12-23" },
       { id: "_tR3zamjVc4", title: "Chinese doctors warn of MERS reemergence", channel: "CBS News", date: "2026-12-23" },
       { id: "m9JuIMykBHo", title: "ASML: New US chip law targets Dutch firm's China business | DW News", channel: "DW News", date: "2026-12-22" },
@@ -630,6 +639,7 @@ china: [
       { id: "dug8TbVaxKk", title: "EPP suspends Vučić's SNS over ties with Russia and China", channel: "euronews", date: "2026-12-08" }
     ],
 india: [
+      { id: "RBcjiNVRqYw", title: "What is India’s dilemma with AI data centres? | BBC News India", channel: "BBC News India", date: "2026-12-22" },
       { id: "aAuXKedp9Q0", title: "How India is betting on its young workforce to gain global influence | DW News", channel: "DW News", date: "2026-12-22" },
       { id: "1e532cD5-_Q", title: "Singapore jails man who punched passenger for reclining seat on flight. #India #Singapore #BBCNews", channel: "BBC News", date: "2026-12-22" },
       { id: "S94vBUj9zBY", title: "Drones carrying drugs leave India’s Punjab in grip of fear and addiction | BBC News", channel: "BBC News", date: "2026-12-21" },
@@ -649,7 +659,6 @@ india: [
       { id: "MdJ8xchYies", title: "The Week in Numbers: US-India trade bonanza, TikTok's EU trouble", channel: "Reuters", date: "2026-12-18" },
       { id: "iMGx3ORHzGA", title: "La Unión Europea e India sellan su acuerdo de libre comercio tras 19 años de negociación", channel: "DW Español", date: "2026-12-17" },
       { id: "6zeiNELOHGc", title: "Lento rescate de personas atrapadas en una mina en India tras una enorme explosión", channel: "FRANCE 24 Español", date: "2026-12-17" },
-      { id: "1q8OYntPUoM", title: "India coal mine rescue grows grimmer; mine safety concerns rise", channel: "Reuters", date: "2026-12-17" },
       { id: "lrJop1Zu0Os", title: "Why Modi and Merz have a Gen Z problem | DW News", channel: "DW News", date: "2026-12-17" },
       { id: "w8TtuLc-DEk", title: "Why is Modi finally embracing free trade? | DW News", channel: "DW News", date: "2026-12-17" },
       { id: "JWzy13PunN4", title: "EU will struggle to compete on cars, India’s Trade Minister says", channel: "euronews", date: "2026-12-17" },
@@ -731,6 +740,7 @@ india: [
       { id: "1MQ0WnDAKls", title: "Indian man jailed for over 19 years for failed plot to kill Sikh leader | DW News", channel: "DW News", date: "2026-11-21" }
     ],
 morocco: [
+      { id: "8BKpVvx78eE", title: "El jardín de Marrakech cobra vida con el arte", channel: "euronews (en español)", date: "2026-12-23" },
       { id: "drOf8n4uS_o", title: "إسرائيل تسمي أول سفير لها في المغرب بعد خطوة مماثلة قامت بها المملكة", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2026-12-21" },
       { id: "jFDw8tWMbEs", title: "Israël accueille la première ambassadrice du Maroc, une nouvelle étape dans leurs relations", channel: "FRANCE 24", date: "2026-12-15" },
       { id: "G-ul2I9jL8Y", title: "خطوة تاريخية في العلاقات الثنائية... المغرب يعيّن أول سفيرة له لدى إسرائيل", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2026-12-15" },
@@ -749,7 +759,16 @@ morocco: [
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
 cuba: [
+      { id: "-Ug3nyIDEdE", title: "U.S. increasing military activity near Cuba, sources say", channel: "CBS News", date: "2026-12-23" },
+      { id: "gOER179hckI", title: "Trump no descarta una acción militar contra Cuba", channel: "CNN en Español", date: "2026-12-23" },
+      { id: "LMTWOfQ_WuU", title: "Why are tensions high between the US and Cuba right now? #BBCNews", channel: "BBC News", date: "2026-12-23" },
+      { id: "tuvLZlvQ1cM", title: "Alarma por maniobras militares de EE.UU. cerca de Cuba", channel: "CNN en Español", date: "2026-12-23" },
+      { id: "bZGaxtVV-m0", title: "Las claves de las crecientes tensiones entre EE.UU y Cuba", channel: "BBC News Mundo", date: "2026-12-23" },
+      { id: "CcODPAG43dM", title: "كوبا في مرمى التصعيد الأمريكي: تدريبات قرب الجزيرة وواشنطن تلوح بخيارات عسكرية", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2026-12-23" },
+      { id: "tJvKSpCkRCY", title: "US forces stage exercises near Cuba • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-12-23" },
+      { id: "WA9CoofwoUU", title: "“Sería un desastre”: la advertencia de un senador demócrata sobre una invasión de EE.UU. a Cuba", channel: "BBC News Mundo", date: "2026-12-22" },
       { id: "cBeaH_wQwg4", title: "WATCH: Illinois Rep. Jackson urges Trump administration not to invade Cuba", channel: "PBS NewsHour", date: "2026-12-22" },
+      { id: "tCY5CDO6sNo", title: "Cuba defiant in face of US intervention threats | DW News", channel: "DW News", date: "2026-12-21" },
       { id: "MBzNyyb1m9k", title: "Mounting US pressure on Cuban government", channel: "ABC News", date: "2026-12-21" },
       { id: "O7GRLhD-IBo", title: "Díaz-Canel promete el “infierno en la tierra para cualquier invasor”", channel: "CNN en Español", date: "2026-12-21" },
       { id: "XcO1mRjyrrg", title: "🔴 DW Noticias 20 diciembre: Cuba promete \"el infierno en la tierra\" si es invadida", channel: "DW Español", date: "2026-12-21" },
