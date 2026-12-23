@@ -435,6 +435,8 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
 china: [
+      { id: "J0L6xs0vr2Y", title: "Could the US and China be headed back to a trade war over AI chips? | Global News Podcast", channel: "BBC News", date: "2026-12-23" },
+      { id: "_tR3zamjVc4", title: "Chinese doctors warn of MERS reemergence", channel: "CBS News", date: "2026-12-23" },
       { id: "m9JuIMykBHo", title: "ASML: New US chip law targets Dutch firm's China business | DW News", channel: "DW News", date: "2026-12-22" },
       { id: "Kjlggezo-94", title: "Germany in 2026: The far-right AfD, China and Europe's security shift | Berlin Briefing Podcast", channel: "DW News", date: "2026-12-22" },
       { id: "Jg0wG9Ktjoo", title: "IA: actores chinos denuncian el uso de sus rostros sin consentimiento • FRANCE 24 Español", channel: "FRANCE 24 Español", date: "2026-12-22" },
