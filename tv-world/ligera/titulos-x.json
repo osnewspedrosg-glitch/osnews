@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T00:04:26+01:00",
+  "fetched_at": "2026-12-23T08:05:00+01:00",
   "timezone": "Europe/Madrid",
   "method": "x.search_posts_all, cuentas oficiales, desde 2026-10-01T00:00:00Z, -is:retweet -is:reply",
   "accounts": [
@@ -45,6 +45,30 @@
   ],
   "countries": {
     "china": [
+      {
+        "id": "2135588745256611882",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-23",
+        "time": "05:10",
+        "text": "Major chip-gear makers facing revenue risks from tighter US curbs on China https://t.co/qmIfJNb8G5",
+        "url": "https://x.com/Reuters/status/2135588745256611882",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135533363167473787",
+        "account": "washingtonpost",
+        "name": "The Washington Post",
+        "date": "2026-12-23",
+        "time": "01:30",
+        "text": "Sweeping U.S. legislation aimed at restricting China’s access to advanced chips used in AI is drawing threats of retaliation from Beijing and rebukes from key U.S. allies, who accused Washington of overstepping its authority. https://t.co/tRp0Z6B0Jq",
+        "url": "https://x.com/washingtonpost/status/2135533363167473787",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2135508107086438580",
         "account": "euronewses",
@@ -14913,6 +14937,30 @@
     ],
     "india": [
       {
+        "id": "2135629413156888724",
+        "account": "BBCNews",
+        "name": "BBC News (UK)",
+        "date": "2026-12-23",
+        "time": "07:51",
+        "text": "India-Bangladesh tensions simmer as Hasina signals bid to return https://t.co/2A8SkPfpWm",
+        "url": "https://x.com/BBCNews/status/2135629413156888724",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135546154393784774",
+        "account": "BBCWorld",
+        "name": "BBC News (World)",
+        "date": "2026-12-23",
+        "time": "02:20",
+        "text": "Tensions mount on India-Bangladesh border as Sheikh Hasina vows return https://t.co/2N3sOOkI0G",
+        "url": "https://x.com/BBCWorld/status/2135546154393784774",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
         "id": "2135409714511163892",
         "account": "MEAIndia",
         "name": "Randhir Jaiswal",
@@ -26085,6 +26133,94 @@
       }
     ],
     "cuba": [
+      {
+        "id": "2135619452754440431",
+        "account": "CNNEE",
+        "name": "CNN en Español",
+        "date": "2026-12-23",
+        "time": "07:12",
+        "text": "El intento de Trump de lograr una nueva “victoria” pone a Cuba en una situación delicada (Análisis)\nhttps://t.co/MnZZP2obfZ",
+        "url": "https://x.com/CNNEE/status/2135619452754440431",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135563254051332340",
+        "account": "FRANCE24",
+        "name": "FRANCE 24",
+        "date": "2026-12-23",
+        "time": "03:28",
+        "text": "US forces conduct military exercises near Cuba as pressure mounts on Havana\n➡️ https://t.co/qiFaC2azUn https://t.co/A1LtauU8Cg",
+        "url": "https://x.com/FRANCE24/status/2135563254051332340",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135562361771630941",
+        "account": "CNNEE",
+        "name": "CNN en Español",
+        "date": "2026-12-23",
+        "time": "03:25",
+        "text": "Trump deja la puerta abierta a posible acción militar en Cuba, pero dice que no hay una “situación inmediata” que lo requiera https://t.co/emX80bonUl",
+        "url": "https://x.com/CNNEE/status/2135562361771630941",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135553476977725570",
+        "account": "France24_fr",
+        "name": "FRANCE 24 Français",
+        "date": "2026-12-23",
+        "time": "02:50",
+        "text": "Les États-Unis annoncent mener des exercices militaires près de Cuba\n➡️ https://t.co/zzUG5qIKak https://t.co/tYJtBnr432",
+        "url": "https://x.com/France24_fr/status/2135553476977725570",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135538054266028518",
+        "account": "France24_es",
+        "name": "FRANCE 24 Español",
+        "date": "2026-12-23",
+        "time": "01:48",
+        "text": "¿La Casa Blanca acelera los planes para atacar Cuba? NYT reporta el despliegue de marines en Guantánamo\n➡️ https://t.co/tCdkJSKCcR https://t.co/XSVoMsa6Jj",
+        "url": "https://x.com/France24_es/status/2135538054266028518",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135524072247234692",
+        "account": "bbcmundo",
+        "name": "BBC News Mundo",
+        "date": "2026-12-23",
+        "time": "00:53",
+        "text": "4 claves para entender la creciente tensión entre EE.UU. y Cuba mientras Washington realiza ejercicios militares cerca de la isla https://t.co/Q12OT6qKap",
+        "url": "https://x.com/bbcmundo/status/2135524072247234692",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135523394007203921",
+        "account": "France24_es",
+        "name": "FRANCE 24 Español",
+        "date": "2026-12-23",
+        "time": "00:50",
+        "text": "¿Es suficiente la \"Guerra de Todo el Pueblo\"?  La estrategia de Cuba frente a un eventual ataque de EE. UU.\n➡️ https://t.co/b5HcxSG5XA https://t.co/B6mXh0WbFL",
+        "url": "https://x.com/France24_es/status/2135523394007203921",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135517427135844673",
+        "account": "dw_espanol",
+        "name": "DW Español",
+        "date": "2026-12-23",
+        "time": "00:26",
+        "text": "La presión de EE. UU. asfixia la economía cubana\n\nEl bloqueo energético impuesto por Estados Unidos y las amenazas de intervención militar aumentan la presión sobre la Cuba. La crisis golpea al turismo, uno de sus principales motores económicos. Varadero y La Habana, antaño https://t.co/LbEt5hreuj",
+        "url": "https://x.com/dw_espanol/status/2135517427135844673",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2135504738133426240",
         "account": "euronewses",
