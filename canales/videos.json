@@ -1,6 +1,48 @@
 {
  "china": [
   {
+   "id": "UcK86khtALM",
+   "title": "Estados Unidos y China prorrogan su tregua arancelaria hasta julio de 2027",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-12-24",
+   "lang": "es"
+  },
+  {
+   "id": "_uxkXe05C20",
+   "title": "Christmas Eve: U.S.-China Trade Truce & Ukraine Ceasefire",
+   "channel": "Bloomberg Television",
+   "date": "2026-12-24",
+   "lang": "en"
+  },
+  {
+   "id": "_T8ApARogXk",
+   "title": "Trump administration says the US and China have agreed to extend their trade truce for 6 months",
+   "channel": "Associated Press",
+   "date": "2026-12-24",
+   "lang": "en"
+  },
+  {
+   "id": "gv04_aSCzGs",
+   "title": "Stocks edge higher following US-China trade truce extension",
+   "channel": "Bloomberg Television",
+   "date": "2026-12-24",
+   "lang": "en"
+  },
+  {
+   "id": "USYQzvKAVXM",
+   "title": "América Latina gira a la derecha, pero no suelta a China • FRANCE 24 Español",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-12-24",
+   "lang": "es"
+  },
+  {
+   "id": "PGLJA186xEo",
+   "title": "How China Runs an Alleged Intelligence Asset Like Alice Huang",
+   "channel": "Bloomberg Television",
+   "date": "2026-12-24",
+   "lang": "en"
+  },
+  {
    "id": "86l3m1In_WM",
    "title": "Trump anuncia la extensión de la tregua comercial entre EE UU y China durante otros seis meses",
    "channel": "EL PAÍS",
@@ -13,13 +55,6 @@
    "channel": "فرانس 24 / FRANCE 24 Arabic",
    "date": "2026-12-24",
    "lang": "ar"
-  },
-  {
-   "id": "SO4s1zm-vRI",
-   "title": "LIVE: Taiwan conducts live-fire military drills",
-   "channel": "Associated Press",
-   "date": "2026-12-24",
-   "lang": "en"
   },
   {
    "id": "00vhw4GBytc",
@@ -1574,6 +1609,20 @@
   }
  ],
  "cuba": [
+  {
+   "id": "TFVqiv9IF3c",
+   "title": "Comando Sur de EE. UU. realiza maniobras militares militares en Puerto Rico",
+   "channel": "DW Español",
+   "date": "2026-12-24",
+   "lang": "es"
+  },
+  {
+   "id": "j1sbYYFwUxU",
+   "title": "\"Cuba is ready\" for potential U.S. operation, U.N. ambassador says",
+   "channel": "CBS News",
+   "date": "2026-12-24",
+   "lang": "en"
+  },
   {
    "id": "7N2BPj3-Zas",
    "title": "Les États-Unis mènent des exercices militaires près de Cuba sur fond de tensions • FRANCE 24",
