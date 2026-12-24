@@ -1,6 +1,76 @@
 {
  "china": [
   {
+   "id": "4MzYvCuDUUQ",
+   "title": "US and China Play Truce or Dare With Chips and Rare Earths",
+   "channel": "Bloomberg Television",
+   "date": "2026-12-24",
+   "lang": "en"
+  },
+  {
+   "id": "tkszehoxCcY",
+   "title": "US-China Trade Truce at Risk From New Tech Curbs",
+   "channel": "Bloomberg Television",
+   "date": "2026-12-24",
+   "lang": "en"
+  },
+  {
+   "id": "BIWfIREkE60",
+   "title": "US Says China Trade Truce Extended for Six Months",
+   "channel": "Bloomberg Television",
+   "date": "2026-12-24",
+   "lang": "en"
+  },
+  {
+   "id": "oaPWjwnd2z8",
+   "title": "US-China Trade Truce, Tech Rally Lift Sentiment",
+   "channel": "Bloomberg Television",
+   "date": "2026-12-24",
+   "lang": "en"
+  },
+  {
+   "id": "h_VE8xNljIU",
+   "title": "Trump sides with China over GOP, SpaceX bombshell & more | CNN Primetime Roundup",
+   "channel": "CNN",
+   "date": "2026-12-24",
+   "lang": "en"
+  },
+  {
+   "id": "l23hZkwXi18",
+   "title": "Trump sides with China over GOP on AI chips bill",
+   "channel": "CNN",
+   "date": "2026-12-24",
+   "lang": "en"
+  },
+  {
+   "id": "ohxzYMZ4VXU",
+   "title": "Trump announces extension of Chinese trade deal",
+   "channel": "NBC News",
+   "date": "2026-12-24",
+   "lang": "en"
+  },
+  {
+   "id": "edaqUr3fd5s",
+   "title": "China: esculturas gigantes de neve e castelos de gelo atraem visitantes a Harbin",
+   "channel": "Euronews em Português",
+   "date": "2026-12-23",
+   "lang": "pt"
+  },
+  {
+   "id": "N-twJrZT2wc",
+   "title": "China Said to Mull Rare Earth Curbs Over US Chip Bill | The Pulse 12/23/2026",
+   "channel": "Bloomberg Television",
+   "date": "2026-12-23",
+   "lang": "en"
+  },
+  {
+   "id": "aAa81Dg8DVQ",
+   "title": "What China Is Doing to Save Its Stock Market",
+   "channel": "Bloomberg Television",
+   "date": "2026-12-23",
+   "lang": "en"
+  },
+  {
    "id": "6VMqIQunueM",
    "title": "U.S. and China extend trade truce",
    "channel": "NBC News",
@@ -787,6 +857,13 @@
  ],
  "india": [
   {
+   "id": "R4wMC-e-dTU",
+   "title": "How the BBC got rare access to report on Punjab's drug crisis | BBC News India",
+   "channel": "BBC News India",
+   "date": "2026-12-23",
+   "lang": "en"
+  },
+  {
    "id": "RBcjiNVRqYw",
    "title": "What is India’s dilemma with AI data centres? | BBC News India",
    "channel": "BBC News India",
@@ -1343,6 +1420,34 @@
   }
  ],
  "cuba": [
+  {
+   "id": "dK9HlocvLwQ",
+   "title": "Trump Cites No “Immediate Situation” in Cuba Unless Weapons Are Built",
+   "channel": "CNN",
+   "date": "2026-12-24",
+   "lang": "en"
+  },
+  {
+   "id": "fwY7ZIOOLfk",
+   "title": "Cuba se prepara ante una posible intervención de EE. UU. en vísperas de Navidad",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-12-24",
+   "lang": "es"
+  },
+  {
+   "id": "H0kn7HVaPnk",
+   "title": "US military exercises near Cuba fuel fears of possible attack",
+   "channel": "CNN",
+   "date": "2026-12-23",
+   "lang": "en"
+  },
+  {
+   "id": "6cLicZNXjqk",
+   "title": "La presión de EE. UU. asfixia la economía cubana",
+   "channel": "DW Español",
+   "date": "2026-12-23",
+   "lang": "es"
+  },
   {
    "id": "-Ug3nyIDEdE",
    "title": "U.S. increasing military activity near Cuba, sources say",

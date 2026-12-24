@@ -435,6 +435,16 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
 china: [
+      { id: "4MzYvCuDUUQ", title: "US and China Play Truce or Dare With Chips and Rare Earths", channel: "Bloomberg Television", date: "2026-12-24" },
+      { id: "tkszehoxCcY", title: "US-China Trade Truce at Risk From New Tech Curbs", channel: "Bloomberg Television", date: "2026-12-24" },
+      { id: "BIWfIREkE60", title: "US Says China Trade Truce Extended for Six Months", channel: "Bloomberg Television", date: "2026-12-24" },
+      { id: "oaPWjwnd2z8", title: "US-China Trade Truce, Tech Rally Lift Sentiment", channel: "Bloomberg Television", date: "2026-12-24" },
+      { id: "h_VE8xNljIU", title: "Trump sides with China over GOP, SpaceX bombshell & more | CNN Primetime Roundup", channel: "CNN", date: "2026-12-24" },
+      { id: "l23hZkwXi18", title: "Trump sides with China over GOP on AI chips bill", channel: "CNN", date: "2026-12-24" },
+      { id: "ohxzYMZ4VXU", title: "Trump announces extension of Chinese trade deal", channel: "NBC News", date: "2026-12-24" },
+      { id: "edaqUr3fd5s", title: "China: esculturas gigantes de neve e castelos de gelo atraem visitantes a Harbin", channel: "Euronews em Português", date: "2026-12-23" },
+      { id: "N-twJrZT2wc", title: "China Said to Mull Rare Earth Curbs Over US Chip Bill | The Pulse 12/23/2026", channel: "Bloomberg Television", date: "2026-12-23" },
+      { id: "aAa81Dg8DVQ", title: "What China Is Doing to Save Its Stock Market", channel: "Bloomberg Television", date: "2026-12-23" },
       { id: "6VMqIQunueM", title: "U.S. and China extend trade truce", channel: "NBC News", date: "2026-12-23" },
       { id: "nk9LHB0bcTc", title: "Trump administration says the US and China have agreed to extend their trade truce for 6 months", channel: "Associated Press", date: "2026-12-23" },
       { id: "zm1AD3S-L4s", title: "Why the US-China Trade Truce Was Extended by Six Months", channel: "Bloomberg Television", date: "2026-12-23" },
@@ -639,6 +649,7 @@ china: [
       { id: "dug8TbVaxKk", title: "EPP suspends Vučić's SNS over ties with Russia and China", channel: "euronews", date: "2026-12-08" }
     ],
 india: [
+      { id: "R4wMC-e-dTU", title: "How the BBC got rare access to report on Punjab's drug crisis | BBC News India", channel: "BBC News India", date: "2026-12-23" },
       { id: "RBcjiNVRqYw", title: "What is India’s dilemma with AI data centres? | BBC News India", channel: "BBC News India", date: "2026-12-22" },
       { id: "aAuXKedp9Q0", title: "How India is betting on its young workforce to gain global influence | DW News", channel: "DW News", date: "2026-12-22" },
       { id: "1e532cD5-_Q", title: "Singapore jails man who punched passenger for reclining seat on flight. #India #Singapore #BBCNews", channel: "BBC News", date: "2026-12-22" },
@@ -759,6 +770,10 @@ morocco: [
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
 cuba: [
+      { id: "dK9HlocvLwQ", title: "Trump Cites No “Immediate Situation” in Cuba Unless Weapons Are Built", channel: "CNN", date: "2026-12-24" },
+      { id: "fwY7ZIOOLfk", title: "Cuba se prepara ante una posible intervención de EE. UU. en vísperas de Navidad", channel: "FRANCE 24 Español", date: "2026-12-24" },
+      { id: "H0kn7HVaPnk", title: "US military exercises near Cuba fuel fears of possible attack", channel: "CNN", date: "2026-12-23" },
+      { id: "6cLicZNXjqk", title: "La presión de EE. UU. asfixia la economía cubana", channel: "DW Español", date: "2026-12-23" },
       { id: "-Ug3nyIDEdE", title: "U.S. increasing military activity near Cuba, sources say", channel: "CBS News", date: "2026-12-23" },
       { id: "gOER179hckI", title: "Trump no descarta una acción militar contra Cuba", channel: "CNN en Español", date: "2026-12-23" },
       { id: "LMTWOfQ_WuU", title: "Why are tensions high between the US and Cuba right now? #BBCNews", channel: "BBC News", date: "2026-12-23" },

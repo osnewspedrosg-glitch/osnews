@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T00:08:17+01:00",
+  "fetched_at": "2026-12-24T08:14:31+01:00",
   "timezone": "Europe/Madrid",
   "method": "x.search_posts_all, official politician (government-verified) and official European/US TV-news accounts; start_time 2026-09-01T00:00:00Z (TV China/India/Morocco/Cuba from 2026-10-01T00:00:00Z); -is:retweet -is:reply; literal text only, country must appear in the post",
   "accounts": {
@@ -290,6 +290,162 @@
   },
   "countries": {
     "china": [
+      {
+        "id": "2135986380912173090",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-24",
+        "time": "07:30",
+        "text": "China launches maritime enforcement east of Taiwan https://t.co/fgz3XmA2YN",
+        "url": "https://x.com/Reuters/status/2135986380912173090",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135976301693407243",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-24",
+        "time": "06:50",
+        "text": "US, China trade truce lends Christmas lift to stocks https://t.co/QLz4ee5ain",
+        "url": "https://x.com/Reuters/status/2135976301693407243",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135968731813626195",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-24",
+        "time": "06:20",
+        "text": "US, China agree to extend trade truce for six months despite chip tensions https://t.co/i2dIgHC3oH",
+        "url": "https://x.com/Reuters/status/2135968731813626195",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135956151887892697",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-24",
+        "time": "05:30",
+        "text": "US rare earth miners rally after Reuters report on China export curbs https://t.co/mCXtxHz3PS",
+        "url": "https://x.com/Reuters/status/2135956151887892697",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135951128470679713",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-24",
+        "time": "05:10",
+        "text": "Fortescue ends China talks, flags stockpile build as H1 sales trail shipments https://t.co/BSvPc4YVHZ",
+        "url": "https://x.com/Reuters/status/2135951128470679713",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135907062278172945",
+        "account": "washingtonpost",
+        "name": "The Washington Post",
+        "date": "2026-12-24",
+        "time": "02:15",
+        "text": "The Trump administration has agreed to a six-month extension of a trade truce between the United States and China, which was set to expire on Jan. 10.\n\nThe deal will now last through July 10, 2027. https://t.co/R3NtsLCAID",
+        "url": "https://x.com/washingtonpost/status/2135907062278172945",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135905852200493338",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-24",
+        "time": "02:10",
+        "text": "US, China to extend trade truce for six months despite chip tensions https://t.co/Dh8lxoLZa9",
+        "url": "https://x.com/Reuters/status/2135905852200493338",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135903405101257131",
+        "account": "FRANCE24",
+        "name": "FRANCE 24",
+        "date": "2026-12-24",
+        "time": "02:00",
+        "text": "US and China extend trade truce by six months, freezing tariffs until July\n➡️ https://t.co/p9FSTHPvIE https://t.co/9E3dU74nEY",
+        "url": "https://x.com/FRANCE24/status/2135903405101257131",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135893278901912026",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-24",
+        "time": "01:20",
+        "text": "US rare earth miners rally after Reuters report on China export curbs https://t.co/WGcjP9iqsJ",
+        "url": "https://x.com/Reuters/status/2135893278901912026",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135888062085210501",
+        "account": "dw_espanol",
+        "name": "DW Español",
+        "date": "2026-12-24",
+        "time": "00:59",
+        "text": "Estados Unidos  y China extienden su tregua arancelaria por seis meses\n\nEl presidente Donald Trump hizo el anuncio una semana después de reunirse con Xi Jinping, al margen de la cumbre del G20 en Miami. (gs).\nhttps://t.co/LihMAaoXr2",
+        "url": "https://x.com/dw_espanol/status/2135888062085210501",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135883648943444420",
+        "account": "BBCWorld",
+        "name": "BBC News (World)",
+        "date": "2026-12-24",
+        "time": "00:41",
+        "text": "US-China trade truce extended by six months, Bessent says https://t.co/YaKAaC0Zj6",
+        "url": "https://x.com/BBCWorld/status/2135883648943444420",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135881390927368539",
+        "account": "CNNEE",
+        "name": "CNN en Español",
+        "date": "2026-12-24",
+        "time": "00:33",
+        "text": "Estados Unidos y China prolongan su tregua comercial por otros seis meses https://t.co/OeG3r64gDQ",
+        "url": "https://x.com/CNNEE/status/2135881390927368539",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135876805504450829",
+        "account": "CNN",
+        "name": "CNN",
+        "date": "2026-12-24",
+        "time": "00:14",
+        "text": "The US and China agreed to a six-month extension of their trade truce, Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer said in a joint statement. https://t.co/z0eR3QPXys",
+        "url": "https://x.com/CNN/status/2135876805504450829",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2135866130975858730",
         "account": "France24_fr",
@@ -18086,6 +18242,78 @@
     ],
     "india": [
       {
+        "id": "2135996531501416539",
+        "account": "PMOIndia",
+        "name": "PMO India",
+        "date": "2026-12-24",
+        "time": "08:10",
+        "text": "India recognises 2.65 lakh startups across 55-plus industries till November 2026\n\nhttps://t.co/PPlK3adPGB\n\nvia NaMo App https://t.co/eoU3NKAlz3",
+        "url": "https://x.com/PMOIndia/status/2135996531501416539",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2135996062397567062",
+        "account": "PMOIndia",
+        "name": "PMO India",
+        "date": "2026-12-24",
+        "time": "08:08",
+        "text": "India’s honey production, exports witness significant growth\n\nhttps://t.co/Fvh9fFdYAS\n\nvia NaMo App https://t.co/UAYmcWwbTC",
+        "url": "https://x.com/PMOIndia/status/2135996062397567062",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2135995663091708276",
+        "account": "PMOIndia",
+        "name": "PMO India",
+        "date": "2026-12-24",
+        "time": "08:07",
+        "text": "India’s millet exports hit USD 61.57 million in 2025-26; shipments cross 100 countries\n\nhttps://t.co/rLAtWgrXJs\n\nvia NaMo App https://t.co/9uSSR2JINH",
+        "url": "https://x.com/PMOIndia/status/2135995663091708276",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2135995092511109520",
+        "account": "PMOIndia",
+        "name": "PMO India",
+        "date": "2026-12-24",
+        "time": "08:04",
+        "text": "India's exports to FTA partners surge nearly 89% over nine years: Commerce Ministry\n\nhttps://t.co/hiJUZu8CfP\n\nvia NaMo App https://t.co/oXfPoZQJcV",
+        "url": "https://x.com/PMOIndia/status/2135995092511109520",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2135990485810635109",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-24",
+        "time": "07:46",
+        "text": "Exclusive: India is considering easing rules on pilot recruitment, international flying and regional route obligations to encourage new airlines, according to sources, as billionaire Gautam Adani weighs entering the airline business https://t.co/a5swY8zJe1",
+        "url": "https://x.com/Reuters/status/2135990485810635109",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135904450829271425",
+        "account": "DrSJaishankar",
+        "name": "Dr. S. Jaishankar",
+        "date": "2026-12-24",
+        "time": "02:04",
+        "text": "Best wishes to Acting FM El Taher Salem Muhammad Al Baour, the Government and people of Libya on their National Day. \n\nIndia is committed to further strengthening our partnership.\n\n🇮🇳 🇱🇾 \n@Mofa_Libya https://t.co/Y8nNzC56hS",
+        "url": "https://x.com/DrSJaishankar/status/2135904450829271425",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
         "id": "2135789986830295054",
         "account": "France24_fr",
         "name": "FRANCE 24 Français",
@@ -34322,6 +34550,18 @@
       }
     ],
     "cuba": [
+      {
+        "id": "2135910947818701235",
+        "account": "France24_es",
+        "name": "FRANCE 24 Español",
+        "date": "2026-12-24",
+        "time": "02:30",
+        "text": "Trump amenaza a Cuba por ser un “Estado fallido”: ¿realmente lo es?\n➡️ https://t.co/6sCqIdI4n3 https://t.co/0KcF72BgTH",
+        "url": "https://x.com/France24_es/status/2135910947818701235",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2135841881946816530",
         "account": "CNNEE",
