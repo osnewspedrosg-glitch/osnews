@@ -1,6 +1,62 @@
 {
  "china": [
   {
+   "id": "86l3m1In_WM",
+   "title": "Trump anuncia la extensión de la tregua comercial entre EE UU y China durante otros seis meses",
+   "channel": "EL PAÍS",
+   "date": "2026-12-24",
+   "lang": "es"
+  },
+  {
+   "id": "cZU9Jkvri6s",
+   "title": "الولايات المتحدة - الصين: تمديد الهدنة التجارية ستة أشهر وسط ترقب لرد بكين على قيود الرقائق",
+   "channel": "فرانس 24 / FRANCE 24 Arabic",
+   "date": "2026-12-24",
+   "lang": "ar"
+  },
+  {
+   "id": "SO4s1zm-vRI",
+   "title": "LIVE: Taiwan conducts live-fire military drills",
+   "channel": "Associated Press",
+   "date": "2026-12-24",
+   "lang": "en"
+  },
+  {
+   "id": "00vhw4GBytc",
+   "title": "China rare earth ban, Ukraine ceasefire, Hezbollah protests | Reuters World News",
+   "channel": "Reuters",
+   "date": "2026-12-24",
+   "lang": "en"
+  },
+  {
+   "id": "k7iA127Rk0M",
+   "title": "S&P 500 Set for Second Weekly Gain; US, China Extend Trade Truce; US Diesel Falls Below $5/Gallon",
+   "channel": "Bloomberg Television",
+   "date": "2026-12-24",
+   "lang": "en"
+  },
+  {
+   "id": "ZviSpbsUqqc",
+   "title": "US & China Agree to Extend Trade Truce, US Diesel Falls Below $5 a Gallon",
+   "channel": "Bloomberg Television",
+   "date": "2026-12-24",
+   "lang": "en"
+  },
+  {
+   "id": "cemXFWre8NQ",
+   "title": "US-China Trade Truce Extended By Six Months | Daybreak Europe 12/24/2026",
+   "channel": "Bloomberg Television",
+   "date": "2026-12-24",
+   "lang": "en"
+  },
+  {
+   "id": "3784m32vyvk",
+   "title": "US and China Extend Trade Truce, UAE Exits Trump-Linked Crypto Investment",
+   "channel": "Bloomberg Television",
+   "date": "2026-12-24",
+   "lang": "en"
+  },
+  {
    "id": "4MzYvCuDUUQ",
    "title": "US and China Play Truce or Dare With Chips and Rare Earths",
    "channel": "Bloomberg Television",
@@ -857,6 +913,104 @@
  ],
  "india": [
   {
+   "id": "VlAwIHmgmsk",
+   "title": "India's Bank Reforms Hinge on Investor Confidence",
+   "channel": "Bloomberg Television",
+   "date": "2026-12-24",
+   "lang": "en"
+  },
+  {
+   "id": "7jezPwCJ3p8",
+   "title": "Fewer airlines, expensive flights: Why is air travel getting harder? | Explained | BBC News India",
+   "channel": "BBC News India",
+   "date": "2026-12-24",
+   "lang": "en"
+  },
+  {
+   "id": "XjjXoraUE-I",
+   "title": "Sheikh Hasina wants to return to Bangladesh despite death penalty- why? | BBC News India",
+   "channel": "BBC News India",
+   "date": "2026-12-23",
+   "lang": "en"
+  },
+  {
+   "id": "Sn5NLntBBVk",
+   "title": "This Ladakh film is dreaming of winning the Oscar | BBC News India",
+   "channel": "BBC News India",
+   "date": "2026-12-22",
+   "lang": "en"
+  },
+  {
+   "id": "pfH9dY-pD8Q",
+   "title": "From 9/11 to Asansol mines: The man behind the world's toughest rescues | BBC News India",
+   "channel": "BBC News India",
+   "date": "2026-12-20",
+   "lang": "en"
+  },
+  {
+   "id": "-KIJB6y5MhE",
+   "title": "'I haven't put them in boxes': Karan Johar on raising his children | BBC News India",
+   "channel": "BBC News India",
+   "date": "2026-12-18",
+   "lang": "en"
+  },
+  {
+   "id": "YkFZRhsdInw",
+   "title": "Kolkata's Chinese breakfast | BBC News India",
+   "channel": "BBC News India",
+   "date": "2026-12-17",
+   "lang": "en"
+  },
+  {
+   "id": "Up6wAUWiHto",
+   "title": "\"It's tough being a bride during GTA VI launch\" | Meet India's biggest GTA fans | Behind the craze",
+   "channel": "BBC News India",
+   "date": "2026-12-16",
+   "lang": "en"
+  },
+  {
+   "id": "fq77nx-1N80",
+   "title": "'One last cup of coffee': Karan Johar on ending his chat show | BBC News India",
+   "channel": "BBC News India",
+   "date": "2026-12-16",
+   "lang": "en"
+  },
+  {
+   "id": "RO9pGlgn0LU",
+   "title": "The sweet message behind kolkata's 'sandesh' | BBC News India",
+   "channel": "BBC News India",
+   "date": "2026-12-16",
+   "lang": "en"
+  },
+  {
+   "id": "PLXGHP096fs",
+   "title": "More than 50 workers remain trapped after Bengal mine collapse | BBC News India",
+   "channel": "BBC News India",
+   "date": "2026-12-15",
+   "lang": "en"
+  },
+  {
+   "id": "TegaM1Y5LSo",
+   "title": "The story of the potato in Kolkata biryani | BBC News India",
+   "channel": "BBC News India",
+   "date": "2026-12-15",
+   "lang": "en"
+  },
+  {
+   "id": "wrB0Xy1eMC0",
+   "title": "'Actors are not candid anymore': Karan Johar on ending 'Koffee With Karan' | BBC News India",
+   "channel": "BBC News India",
+   "date": "2026-12-14",
+   "lang": "en"
+  },
+  {
+   "id": "_UEC8eL8WFI",
+   "title": "Passengers frustrated after IndiGo flight cancellations | BBC News India",
+   "channel": "BBC News India",
+   "date": "2026-12-14",
+   "lang": "en"
+  },
+  {
    "id": "R4wMC-e-dTU",
    "title": "How the BBC got rare access to report on Punjab's drug crisis | BBC News India",
    "channel": "BBC News India",
@@ -1420,6 +1574,13 @@
   }
  ],
  "cuba": [
+  {
+   "id": "7N2BPj3-Zas",
+   "title": "Les États-Unis mènent des exercices militaires près de Cuba sur fond de tensions • FRANCE 24",
+   "channel": "FRANCE 24",
+   "date": "2026-12-24",
+   "lang": "fr"
+  },
   {
    "id": "dK9HlocvLwQ",
    "title": "Trump Cites No “Immediate Situation” in Cuba Unless Weapons Are Built",
