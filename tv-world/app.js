@@ -435,6 +435,12 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
 china: [
+      { id: "UcK86khtALM", title: "Estados Unidos y China prorrogan su tregua arancelaria hasta julio de 2027", channel: "FRANCE 24 Español", date: "2026-12-24" },
+      { id: "_uxkXe05C20", title: "Christmas Eve: U.S.-China Trade Truce & Ukraine Ceasefire", channel: "Bloomberg Television", date: "2026-12-24" },
+      { id: "_T8ApARogXk", title: "Trump administration says the US and China have agreed to extend their trade truce for 6 months", channel: "Associated Press", date: "2026-12-24" },
+      { id: "gv04_aSCzGs", title: "Stocks edge higher following US-China trade truce extension", channel: "Bloomberg Television", date: "2026-12-24" },
+      { id: "USYQzvKAVXM", title: "América Latina gira a la derecha, pero no suelta a China • FRANCE 24 Español", channel: "FRANCE 24 Español", date: "2026-12-24" },
+      { id: "PGLJA186xEo", title: "How China Runs an Alleged Intelligence Asset Like Alice Huang", channel: "Bloomberg Television", date: "2026-12-24" },
       { id: "4MzYvCuDUUQ", title: "US and China Play Truce or Dare With Chips and Rare Earths", channel: "Bloomberg Television", date: "2026-12-24" },
       { id: "tkszehoxCcY", title: "US-China Trade Truce at Risk From New Tech Curbs", channel: "Bloomberg Television", date: "2026-12-24" },
       { id: "BIWfIREkE60", title: "US Says China Trade Truce Extended for Six Months", channel: "Bloomberg Television", date: "2026-12-24" },
@@ -444,7 +450,6 @@ china: [
       { id: "ohxzYMZ4VXU", title: "Trump announces extension of Chinese trade deal", channel: "NBC News", date: "2026-12-24" },
       { id: "86l3m1In_WM", title: "Trump anuncia la extensión de la tregua comercial entre EE UU y China durante otros seis meses", channel: "EL PAÍS", date: "2026-12-24" },
       { id: "cZU9Jkvri6s", title: "الولايات المتحدة - الصين: تمديد الهدنة التجارية ستة أشهر وسط ترقب لرد بكين على قيود الرقائق", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2026-12-24" },
-      { id: "SO4s1zm-vRI", title: "LIVE: Taiwan conducts live-fire military drills", channel: "Associated Press", date: "2026-12-24" },
       { id: "00vhw4GBytc", title: "China rare earth ban, Ukraine ceasefire, Hezbollah protests | Reuters World News", channel: "Reuters", date: "2026-12-24" },
       { id: "k7iA127Rk0M", title: "S&P 500 Set for Second Weekly Gain; US, China Extend Trade Truce; US Diesel Falls Below $5/Gallon", channel: "Bloomberg Television", date: "2026-12-24" },
       { id: "ZviSpbsUqqc", title: "US & China Agree to Extend Trade Truce, US Diesel Falls Below $5 a Gallon", channel: "Bloomberg Television", date: "2026-12-24" },
@@ -792,6 +797,8 @@ morocco: [
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
 cuba: [
+      { id: "TFVqiv9IF3c", title: "Comando Sur de EE. UU. realiza maniobras militares militares en Puerto Rico", channel: "DW Español", date: "2026-12-24" },
+      { id: "j1sbYYFwUxU", title: "\"Cuba is ready\" for potential U.S. operation, U.N. ambassador says", channel: "CBS News", date: "2026-12-24" },
       { id: "dK9HlocvLwQ", title: "Trump Cites No “Immediate Situation” in Cuba Unless Weapons Are Built", channel: "CNN", date: "2026-12-24" },
       { id: "fwY7ZIOOLfk", title: "Cuba se prepara ante una posible intervención de EE. UU. en vísperas de Navidad", channel: "FRANCE 24 Español", date: "2026-12-24" },
       { id: "7N2BPj3-Zas", title: "Les États-Unis mènent des exercices militaires près de Cuba sur fond de tensions • FRANCE 24", channel: "FRANCE 24", date: "2026-12-24" },
