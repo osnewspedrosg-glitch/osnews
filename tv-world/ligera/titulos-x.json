@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T16:05:09+01:00",
+  "fetched_at": "2026-12-25T23:59:12+01:00",
   "timezone": "Europe/Madrid",
   "method": "x.search_posts_all, cuentas oficiales, desde 2026-10-01T00:00:00Z, -is:retweet -is:reply",
   "accounts": [
@@ -45,6 +45,42 @@
   ],
   "countries": {
     "china": [
+      {
+        "id": "2136522834948280324",
+        "account": "euronewses",
+        "name": "euronews español",
+        "date": "2026-12-25",
+        "time": "19:01",
+        "text": "La creciente actividad militar de China cerca del suroeste de Japón y en el Pacífico ha alarmado a los responsables de defensa japoneses y ha provocado llamamientos a reforzar la Defensa. https://t.co/GRAzOLQSEY",
+        "url": "https://x.com/euronewses/status/2136522834948280324",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136521706336354342",
+        "account": "euronews",
+        "name": "euronews",
+        "date": "2026-12-25",
+        "time": "18:57",
+        "text": "The bill also stops US allies such as the Netherlands from selling advanced chipmaking equipment to China. Beijing has threatened countermeasures. https://t.co/79HFIUYDk5",
+        "url": "https://x.com/euronews/status/2136521706336354342",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136509645946765426",
+        "account": "France24_es",
+        "name": "FRANCE 24 Español",
+        "date": "2026-12-25",
+        "time": "18:09",
+        "text": "China advierte a Trump que ponga fin a sus “amenazas” contra el Gobierno de Cuba\n➡️ https://t.co/wyljMJFp6o https://t.co/LorQMOfo15",
+        "url": "https://x.com/France24_es/status/2136509645946765426",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2136446285041295493",
         "account": "BBCNews",
@@ -15897,6 +15933,18 @@
     ],
     "india": [
       {
+        "id": "2136590326101897411",
+        "account": "CNN",
+        "name": "CNN",
+        "date": "2026-12-25",
+        "time": "23:30",
+        "text": "Ousted Bangladeshi Prime Minister Sheikh Hasina plans to return home on Monday through a land border crossing with India, her party said, more than two years after she fled a popular uprising and despite facing a death sentence. https://t.co/ElRdQDIcYN https://t.co/02Ijx6KaSc",
+        "url": "https://x.com/CNN/status/2136590326101897411",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
         "id": "2136469093880602655",
         "account": "France24_es",
         "name": "FRANCE 24 Español",
@@ -27657,6 +27705,102 @@
       }
     ],
     "cuba": [
+      {
+        "id": "2136540267490455675",
+        "account": "CNNEE",
+        "name": "CNN en Español",
+        "date": "2026-12-25",
+        "time": "20:11",
+        "text": "“Cuba es una nación fallida”: Trump aborda las tensiones con la isla https://t.co/adxWiP1vCh",
+        "url": "https://x.com/CNNEE/status/2136540267490455675",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136522426972254268",
+        "account": "washingtonpost",
+        "name": "The Washington Post",
+        "date": "2026-12-25",
+        "time": "19:00",
+        "text": "The Trump administration is ramping up pressure on Cuba but has yet to decide what it wants for a new government there.\n\nForeign leaders say he has expressed the desire for Cuban regime change to be part of his legacy. https://t.co/Mw7yaLlYFY",
+        "url": "https://x.com/washingtonpost/status/2136522426972254268",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136509645946765426",
+        "account": "France24_es",
+        "name": "FRANCE 24 Español",
+        "date": "2026-12-25",
+        "time": "18:09",
+        "text": "China advierte a Trump que ponga fin a sus “amenazas” contra el Gobierno de Cuba\n➡️ https://t.co/wyljMJFp6o https://t.co/LorQMOfo15",
+        "url": "https://x.com/France24_es/status/2136509645946765426",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136507321723330927",
+        "account": "CNNEE",
+        "name": "CNN en Español",
+        "date": "2026-12-25",
+        "time": "18:00",
+        "text": "¿Qué hay detrás de las versiones sobre un operativo de EE.UU. en Cuba? https://t.co/AyTOlC8vkM",
+        "url": "https://x.com/CNNEE/status/2136507321723330927",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136503717411336611",
+        "account": "DiazCanelB",
+        "name": "Miguel Díaz-Canel Bermúdez",
+        "date": "2026-12-25",
+        "time": "17:45",
+        "text": "Pedro Chávez, legendario pelotero y director de Industriales, murió a los 90 años. Fue pionero de las Series Nacionales, evento donde llegó a ser MVP y campeón de bateo, después como timonel llevó a Industriales y a #Cuba a lo más alto.\n\n1/2 https://t.co/fimh99CI91",
+        "url": "https://x.com/DiazCanelB/status/2136503717411336611",
+        "lang": "es",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2136492169947222273",
+        "account": "el_pais",
+        "name": "EL PAÍS",
+        "date": "2026-12-25",
+        "time": "17:00",
+        "text": "📹 | Trump asegura que decidirá en las próximas semanas si es necesaria una acción militar de Estados Unidos en Cuba https://t.co/4lEUDphixA https://t.co/Py92ciZpne",
+        "url": "https://x.com/el_pais/status/2136492169947222273",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136491901905780815",
+        "account": "CNNEE",
+        "name": "CNN en Español",
+        "date": "2026-12-25",
+        "time": "16:58",
+        "text": "Trinidad y Tobago retirará a sus diplomáticos de La Habana y Cuba acusa “total sumisión hacia la política estadounidense”\nhttps://t.co/g0uszfe54x",
+        "url": "https://x.com/CNNEE/status/2136491901905780815",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136480535283208231",
+        "account": "BrunoRguezP",
+        "name": "Bruno Rodríguez P",
+        "date": "2026-12-25",
+        "time": "16:13",
+        "text": "Presidente @DiazCanelB:\n\n“Sobre Cuba en particular se ciernen las más serias amenazas registradas en casi 70 años de Revolución, solo comparables con periodos tan críticos como la Crisis de Octubre o la invasión por Playa Girón.\n\nEn las últimas semanas es visible el despliegue de https://t.co/GQdXK16Yb6",
+        "url": "https://x.com/BrunoRguezP/status/2136480535283208231",
+        "lang": "es",
+        "role": "politician",
+        "scope": "country"
+      },
       {
         "id": "2136452812762673251",
         "account": "France24_es",

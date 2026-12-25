@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T16:05:09+01:00",
-  "x_fetched_at": "2026-12-25T16:05:09+01:00",
+  "generated_at": "2026-12-25T23:59:14+01:00",
+  "x_fetched_at": "2026-12-25T23:59:12+01:00",
   "errors": [],
   "counts": {
     "es": {
@@ -10,7 +10,7 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 108,
-        "decl_tv_all": 1171,
+        "decl_tv_all": 1174,
         "local": 243
       },
       "india": {
@@ -19,7 +19,7 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 65,
-        "decl_tv_all": 538,
+        "decl_tv_all": 539,
         "local": 572
       },
       "morocco": {
@@ -37,8 +37,8 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 39,
-        "decl_tv_all": 220,
-        "local": 330
+        "decl_tv_all": 226,
+        "local": 332
       }
     },
     "en": {
@@ -48,7 +48,7 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 108,
-        "decl_tv_all": 1171,
+        "decl_tv_all": 1174,
         "local": 243
       },
       "india": {
@@ -57,7 +57,7 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 65,
-        "decl_tv_all": 538,
+        "decl_tv_all": 539,
         "local": 572
       },
       "morocco": {
@@ -75,8 +75,8 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 39,
-        "decl_tv_all": 220,
-        "local": 330
+        "decl_tv_all": 226,
+        "local": 332
       }
     },
     "fr": {
@@ -86,7 +86,7 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 108,
-        "decl_tv_all": 1171,
+        "decl_tv_all": 1174,
         "local": 243
       },
       "india": {
@@ -95,7 +95,7 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 65,
-        "decl_tv_all": 538,
+        "decl_tv_all": 539,
         "local": 572
       },
       "morocco": {
@@ -113,8 +113,8 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 39,
-        "decl_tv_all": 220,
-        "local": 330
+        "decl_tv_all": 226,
+        "local": 332
       }
     },
     "de": {
@@ -124,7 +124,7 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 108,
-        "decl_tv_all": 1171,
+        "decl_tv_all": 1174,
         "local": 243
       },
       "india": {
@@ -133,7 +133,7 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 65,
-        "decl_tv_all": 538,
+        "decl_tv_all": 539,
         "local": 572
       },
       "morocco": {
@@ -151,8 +151,8 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 39,
-        "decl_tv_all": 220,
-        "local": 330
+        "decl_tv_all": 226,
+        "local": 332
       }
     },
     "pt": {
@@ -162,7 +162,7 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 108,
-        "decl_tv_all": 1171,
+        "decl_tv_all": 1174,
         "local": 243
       },
       "india": {
@@ -171,7 +171,7 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 65,
-        "decl_tv_all": 538,
+        "decl_tv_all": 539,
         "local": 572
       },
       "morocco": {
@@ -189,8 +189,8 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 39,
-        "decl_tv_all": 220,
-        "local": 330
+        "decl_tv_all": 226,
+        "local": 332
       }
     },
     "it": {
@@ -200,7 +200,7 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 108,
-        "decl_tv_all": 1171,
+        "decl_tv_all": 1174,
         "local": 243
       },
       "india": {
@@ -209,7 +209,7 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 65,
-        "decl_tv_all": 538,
+        "decl_tv_all": 539,
         "local": 572
       },
       "morocco": {
@@ -227,8 +227,8 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 39,
-        "decl_tv_all": 220,
-        "local": 330
+        "decl_tv_all": 226,
+        "local": 332
       }
     },
     "ar": {
@@ -238,7 +238,7 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 108,
-        "decl_tv_all": 1171,
+        "decl_tv_all": 1174,
         "local": 243
       },
       "india": {
@@ -247,7 +247,7 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 65,
-        "decl_tv_all": 538,
+        "decl_tv_all": 539,
         "local": 572
       },
       "morocco": {
@@ -265,8 +265,8 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 39,
-        "decl_tv_all": 220,
-        "local": 330
+        "decl_tv_all": 226,
+        "local": 332
       }
     },
     "zh": {
@@ -276,7 +276,7 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 108,
-        "decl_tv_all": 1171,
+        "decl_tv_all": 1174,
         "local": 243
       },
       "india": {
@@ -285,7 +285,7 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 65,
-        "decl_tv_all": 538,
+        "decl_tv_all": 539,
         "local": 572
       },
       "morocco": {
@@ -303,8 +303,8 @@
         "decl_pol": 6,
         "decl_tv": 6,
         "decl_pol_all": 39,
-        "decl_tv_all": 220,
-        "local": 330
+        "decl_tv_all": 226,
+        "local": 332
       }
     }
   }
