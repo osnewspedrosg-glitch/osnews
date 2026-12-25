@@ -435,6 +435,7 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
 china: [
+      { id: "LjW0WJYkAOw", title: "Trump says he will sign chip-export bill into law", channel: "Reuters", date: "2026-12-25" },
       { id: "UcK86khtALM", title: "Estados Unidos y China prorrogan su tregua arancelaria hasta julio de 2027", channel: "FRANCE 24 Español", date: "2026-12-24" },
       { id: "_uxkXe05C20", title: "Christmas Eve: U.S.-China Trade Truce & Ukraine Ceasefire", channel: "Bloomberg Television", date: "2026-12-24" },
       { id: "_T8ApARogXk", title: "Trump administration says the US and China have agreed to extend their trade truce for 6 months", channel: "Associated Press", date: "2026-12-24" },
@@ -662,6 +663,7 @@ china: [
       { id: "dug8TbVaxKk", title: "EPP suspends Vučić's SNS over ties with Russia and China", channel: "euronews", date: "2026-12-08" }
     ],
 india: [
+      { id: "c8oarupR1Zs", title: "This Surat bakery opens just one month a year for Christmas | BBC News India", channel: "BBC News India", date: "2026-12-25" },
       { id: "VlAwIHmgmsk", title: "India's Bank Reforms Hinge on Investor Confidence", channel: "Bloomberg Television", date: "2026-12-24" },
       { id: "7jezPwCJ3p8", title: "Fewer airlines, expensive flights: Why is air travel getting harder? | Explained | BBC News India", channel: "BBC News India", date: "2026-12-24" },
       { id: "R4wMC-e-dTU", title: "How the BBC got rare access to report on Punjab's drug crisis | BBC News India", channel: "BBC News India", date: "2026-12-23" },
@@ -797,6 +799,11 @@ morocco: [
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
 cuba: [
+      { id: "SHZ2rs-y7gc", title: "Cuba's crisis: How one farmer survives without tourists | DW News", channel: "DW News", date: "2026-12-25" },
+      { id: "EmjOQFSdy9Y", title: "Trump says Marco Rubio has been speaking with Cuba 'a lot'", channel: "Reuters", date: "2026-12-25" },
+      { id: "8lIexqZN5VA", title: "Análisis | Cuba “tiene costas bellas”, pero “no petróleo”: la presión de Trump sobre la isla", channel: "CNN en Español", date: "2026-12-25" },
+      { id: "h8lsxCVQe0k", title: "\"Veremos qué pasa con CUBA\": DONALD TRUMP #shorts", channel: "EL PAÍS", date: "2026-12-25" },
+      { id: "r99CMzKadck", title: "Watch: Trump talks to kids about Santa, takes questions from reporters on Cuba, Nvidia and more", channel: "CBS News", date: "2026-12-24" },
       { id: "TFVqiv9IF3c", title: "Comando Sur de EE. UU. realiza maniobras militares militares en Puerto Rico", channel: "DW Español", date: "2026-12-24" },
       { id: "j1sbYYFwUxU", title: "\"Cuba is ready\" for potential U.S. operation, U.N. ambassador says", channel: "CBS News", date: "2026-12-24" },
       { id: "dK9HlocvLwQ", title: "Trump Cites No “Immediate Situation” in Cuba Unless Weapons Are Built", channel: "CNN", date: "2026-12-24" },
