@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T00:07:41+01:00",
+  "fetched_at": "2026-12-25T08:16:32+01:00",
   "timezone": "Europe/Madrid",
   "method": "x.search_posts_all, official politician (government-verified) and official European/US TV-news accounts; start_time 2026-09-01T00:00:00Z (TV China/India/Morocco/Cuba from 2026-10-01T00:00:00Z); -is:retweet -is:reply; literal text only, country must appear in the post",
   "accounts": {
@@ -290,6 +290,30 @@
   },
   "countries": {
     "china": [
+      {
+        "id": "2136242100022714671",
+        "account": "nytimes",
+        "name": "The New York Times",
+        "date": "2026-12-25",
+        "time": "00:26",
+        "text": "President Trump said on Thursday that he would sign legislation aimed at tightening controls on semiconductor exports, despite his reservations about its potential impact on the chip industry and U.S.-China relations. https://t.co/ekvQ5Pfyql",
+        "url": "https://x.com/nytimes/status/2136242100022714671",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136238007480893520",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-25",
+        "time": "00:10",
+        "text": "Trump to sign bill restricting China's access to AI chips; Beijing warns of countermeasures https://t.co/lmcuMUSMCh",
+        "url": "https://x.com/Reuters/status/2136238007480893520",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2136215338005999637",
         "account": "Reuters",
@@ -18602,6 +18626,66 @@
     ],
     "india": [
       {
+        "id": "2136336849555636685",
+        "account": "France24_fr",
+        "name": "FRANCE 24 Français",
+        "date": "2026-12-25",
+        "time": "06:42",
+        "text": "En images : Inde, Mexique, Russie... Les pères Noël à travers le monde\n➡️ https://t.co/PPoOY0xc0d https://t.co/MFgU51uS0V",
+        "url": "https://x.com/France24_fr/status/2136336849555636685",
+        "lang": "fr",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136297025109127446",
+        "account": "DrSJaishankar",
+        "name": "Dr. S. Jaishankar",
+        "date": "2026-12-25",
+        "time": "04:04",
+        "text": "Tributes to Bharat Ratna Shri Atal Bihari Vajpayee ji on his Jayanti. \n\nHis statesmanship and contributions to India's nation-building, security and infrastructure have left an enduring mark on our country’s history.\n\n#GoodGovernanceDay",
+        "url": "https://x.com/DrSJaishankar/status/2136297025109127446",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2136285802413818124",
+        "account": "narendramodi",
+        "name": "Narendra Modi",
+        "date": "2026-12-25",
+        "time": "03:20",
+        "text": "पूर्व प्रधानमंत्री, भारत रत्न श्रद्धेय अटल बिहारी वाजपेयी जी को उनकी जयंती पर शत-शत नमन। \n\nउन्होंने अपने प्रखर विचारों और दृढ़ राजनीतिक इच्छाशक्ति से भारतीय लोकतंत्र को नई ऊंचाइयां प्रदान कीं। \n\nराजनीति को उन्होंने सदैव सेवा, सुशासन और राष्ट्र निर्माण का माध्यम माना। \n\nउनका ओजस्वी व्यक्तित्व और दूरदर्शी नेतृत्व भारतीय इतिहास में हमेशा स्वर्णाक्षरों में अंकित रहेगा।",
+        "url": "https://x.com/narendramodi/status/2136285802413818124",
+        "lang": "hi",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2136283364995051645",
+        "account": "narendramodi",
+        "name": "Narendra Modi",
+        "date": "2026-12-25",
+        "time": "03:10",
+        "text": "भारत रत्न महामना पंडित मदन मोहन मालवीय जी को उनकी जयंती पर मेरा सादर नमन। \n\nउन्होंने अपना संपूर्ण जीवन भारतीय शिक्षा, संस्कृति और राष्ट्रवाद को समर्पित कर दिया। \n\nउनके आदर्श एवं दूरदर्शी विचार देशवासियों को राष्ट्रसेवा और विकसित भारत के निर्माण के लिए सदैव प्रेरित करते रहेंगे।",
+        "url": "https://x.com/narendramodi/status/2136283364995051645",
+        "lang": "hi",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2136243059213934939",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-25",
+        "time": "00:30",
+        "text": "KFC, Pizza Hut India operator Devyani's finance chief resigns https://t.co/lNWJPu9hZ6",
+        "url": "https://x.com/Reuters/status/2136243059213934939",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
         "id": "2136232971992449424",
         "account": "Reuters",
         "name": "Reuters",
@@ -35150,6 +35234,114 @@
       }
     ],
     "cuba": [
+      {
+        "id": "2136323569181229283",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-25",
+        "time": "05:50",
+        "text": "Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state' https://t.co/dPVAF1oRxa",
+        "url": "https://x.com/Reuters/status/2136323569181229283",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136299675468607641",
+        "account": "dw_espanol",
+        "name": "DW Español",
+        "date": "2026-12-25",
+        "time": "04:15",
+        "text": "Trinidad y Tobago rompe relaciones diplomáticas con Cuba\n\nLa Habana calificó la decisión de \"infame e injustificada\", y dijo que responde \"a la total sumisión\" a Estados Unidos. (gs)\nhttps://t.co/tRjHb6KTMs",
+        "url": "https://x.com/dw_espanol/status/2136299675468607641",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136292591205269516",
+        "account": "BrunoRguezP",
+        "name": "Bruno Rodríguez P",
+        "date": "2026-12-25",
+        "time": "03:46",
+        "text": "#Cuba rejects the unwarranted and dishonorable decision by the government of Trinidad and Tobago to break diplomatic relations. This government has joined the campaign of lies and aggressions against our people in an act of submission to the US policy.\n\nThis action ignores the historical  bonds maintained  between Trinidad and Tobago and Cuba as well as the efforts carried out by Cuba that allowed for the graduation of tens of students of Trinidad and Tobago from Cuban universities and the continued presence in that country of our medical brigade, which has continued to work there until today.\n\nThis action also betrays the ideals of integration and unity which inspired Erick Williams  and other Caribbean leaders to establish relations with Cuba in 1972, the 54th anniversary of which we  commemorated hardly two weeks ago.\n\nThis completely unilateral decision will not be able to break the bonds that exist between our peoples. Solidarity will always prevail over threats and slanders.\n\nCommuniqué of @CubaMINREX: https://t.co/ifwszlL9Fx",
+        "url": "https://x.com/BrunoRguezP/status/2136292591205269516",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2136267609368830385",
+        "account": "DiazCanelB",
+        "name": "Miguel Díaz-Canel Bermúdez",
+        "date": "2026-12-25",
+        "time": "02:07",
+        "text": "El gobierno de Trinidad y Tobago se suma a la política criminal de agresión y aislamiento contra #Cuba, aplicada por el gobierno de Estados Unidos.\n\n1/5",
+        "url": "https://x.com/DiazCanelB/status/2136267609368830385",
+        "lang": "es",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2136266782822236258",
+        "account": "France24_es",
+        "name": "FRANCE 24 Español",
+        "date": "2026-12-25",
+        "time": "02:04",
+        "text": "🇨🇺 El presidente cubano, #MiguelDíazCanel,  ordenó este 24 de diciembre reforzar la preparación de la defensa de la isla con el fin de \"evitar cualquier tipo de sorpresa\". El mandatario ha advertido que se desatará \"un verdadero infierno\" si atacan al país, en medio de la elevada tensión con el Gobierno de Donald Trump ➡️ https://t.co/Z1h4XBqiH3",
+        "url": "https://x.com/France24_es/status/2136266782822236258",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136266770562285866",
+        "account": "BrunoRguezP",
+        "name": "Bruno Rodríguez P",
+        "date": "2026-12-25",
+        "time": "02:04",
+        "text": "#Cuba rechaza la decisión infundada y deshonrosa del gobierno de Trinidad y Tobago de romper relaciones diplomáticas. Este gobierno se suma a la campaña de mentiras y agresiones contra nuestro pueblo en un acto de sumisión a la política de Estados Unidos. \n\nEsta acción desconoce los históricos vínculos mantenidos entre Trinidad y Tobago y Cuba, así como los esfuerzos desarrollados por Cuba que han permitido la graduación de decenas de estudiantes de Trinidad y Tobago en universidades cubanas y la presencia sostenida en este país de nuestra brigada médica, que aún hoy permanece laborando. \n\nEste acto traiciona además los ideales de integración y unidad que guiaron a Erick Williams, junto a otros líderes caribeños, a establecer relaciones con Cuba en 1972, cuyo aniversario 54 celebramos hace apenas dos semanas. \n\nEsta decisión completamente unilateral no podrá romper los lazos entre nuestros pueblos. La solidaridad siempre prevalecerá por encima de las amenazas y las calumnias.\n\nComunicado de @CubaMINREX: https://t.co/FZt1Bdg8Jv",
+        "url": "https://x.com/BrunoRguezP/status/2136266770562285866",
+        "lang": "es",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2136261895044878610",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-25",
+        "time": "01:45",
+        "text": "Secretary of State Marco Rubio has been speaking to Cuba, President Trump told reporters, adding that Cuba was in a ‘weakened state’ and warning that it ‘can't have anything that's even potentially offensive’ https://t.co/2Zpj34oBNf https://t.co/IxPvWWF4af",
+        "url": "https://x.com/Reuters/status/2136261895044878610",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136256547130945929",
+        "account": "CNNEE",
+        "name": "CNN en Español",
+        "date": "2026-12-25",
+        "time": "01:23",
+        "text": "Trump evita aclarar si tomará acciones militares contra Cuba: \"Veremos qué pasa\"\nhttps://t.co/IH9nNb4a20",
+        "url": "https://x.com/CNNEE/status/2136256547130945929",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136249551963193347",
+        "account": "France24_es",
+        "name": "FRANCE 24 Español",
+        "date": "2026-12-25",
+        "time": "00:55",
+        "text": "Ante la presión de Trump, el presidente de Cuba dice que permanecen \"activados\" para evitar una \"sorpresa\"\n➡️ https://t.co/3Iy54qeg9V https://t.co/YVZXJ3M9Tu",
+        "url": "https://x.com/France24_es/status/2136249551963193347",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2136229342854471684",
         "account": "dw_espanol",
