@@ -435,6 +435,7 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
 china: [
+      { id: "7ETNTaxfc0M", title: "China chips bill, LeBron's Nike deal, GLP-1 Christmas | Reuters World News", channel: "Reuters", date: "2026-12-25" },
       { id: "LjW0WJYkAOw", title: "Trump says he will sign chip-export bill into law", channel: "Reuters", date: "2026-12-25" },
       { id: "UcK86khtALM", title: "Estados Unidos y China prorrogan su tregua arancelaria hasta julio de 2027", channel: "FRANCE 24 Español", date: "2026-12-24" },
       { id: "_uxkXe05C20", title: "Christmas Eve: U.S.-China Trade Truce & Ukraine Ceasefire", channel: "Bloomberg Television", date: "2026-12-24" },
@@ -663,6 +664,10 @@ china: [
       { id: "dug8TbVaxKk", title: "EPP suspends Vučić's SNS over ties with Russia and China", channel: "euronews", date: "2026-12-08" }
     ],
 india: [
+      { id: "bcmHTwq93lY", title: "How a Flash Jam turned strangers into a choir in Kolkata | BBC News India", channel: "BBC News India", date: "2026-12-25" },
+      { id: "vlY0vz1fPfo", title: "بنغلاديش: الشيخة حسينة من رئاسة الحكومة إلى حكم بالإعدام غيابيًا", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2026-12-25" },
+      { id: "fJRJ9QrwWPs", title: "Hasina's Awami League members eye return despite security fears", channel: "Reuters", date: "2026-12-25" },
+      { id: "yUwYSjoF1lU", title: "Bangladesh: Sheikh Hasina planea volver del exilio pese a estar condenada a muerte • FRANCE 24", channel: "FRANCE 24 Español", date: "2026-12-25" },
       { id: "c8oarupR1Zs", title: "This Surat bakery opens just one month a year for Christmas | BBC News India", channel: "BBC News India", date: "2026-12-25" },
       { id: "VlAwIHmgmsk", title: "India's Bank Reforms Hinge on Investor Confidence", channel: "Bloomberg Television", date: "2026-12-24" },
       { id: "7jezPwCJ3p8", title: "Fewer airlines, expensive flights: Why is air travel getting harder? | Explained | BBC News India", channel: "BBC News India", date: "2026-12-24" },
@@ -799,6 +804,9 @@ morocco: [
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
 cuba: [
+      { id: "gm3jFixg2j8", title: "كوبا: هافانا تعزز استعداداتها الدفاعية وسط مخاوف من تدخّل عسكري أمريكي", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2026-12-25" },
+      { id: "zSb8jcFEX5A", title: "Trump refuses to rule out military action against Cuba • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-12-25" },
+      { id: "B4htzGNMqNA", title: "Why are tensions high between the US and Cuba right now? #BBCNews", channel: "BBC News", date: "2026-12-25" },
       { id: "SHZ2rs-y7gc", title: "Cuba's crisis: How one farmer survives without tourists | DW News", channel: "DW News", date: "2026-12-25" },
       { id: "EmjOQFSdy9Y", title: "Trump says Marco Rubio has been speaking with Cuba 'a lot'", channel: "Reuters", date: "2026-12-25" },
       { id: "8lIexqZN5VA", title: "Análisis | Cuba “tiene costas bellas”, pero “no petróleo”: la presión de Trump sobre la isla", channel: "CNN en Español", date: "2026-12-25" },
