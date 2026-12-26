@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T16:11:42+01:00",
+  "fetched_at": "2026-12-27T00:07:53+01:00",
   "timezone": "Europe/Madrid",
   "method": "x.search_posts_all, cuentas oficiales, desde 2026-10-01T00:00:00Z, -is:retweet -is:reply",
   "accounts": [
@@ -45,6 +45,18 @@
   ],
   "countries": {
     "china": [
+      {
+        "id": "2136935344537014300",
+        "account": "dw_espanol",
+        "name": "DW Español",
+        "date": "2026-12-26",
+        "time": "22:21",
+        "text": "Corea del Norte inaugura centro turístico de esquí\n\nLa nueva estación de ocio y deporte en la ciudad Samjiyon, cerca de la frontera con China y es arte de los esfuerzos del país por generar alternativas de ingresos en una economía lastrada por las sanciones y el aislamiento https://t.co/TJvjTPksQ4",
+        "url": "https://x.com/dw_espanol/status/2136935344537014300",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2136797931202097439",
         "account": "CNNEE",
@@ -16065,6 +16077,18 @@
     ],
     "india": [
       {
+        "id": "2136845251637579993",
+        "account": "CNNEE",
+        "name": "CNN en Español",
+        "date": "2026-12-26",
+        "time": "16:23",
+        "text": "Mueren siete personas por las nevadas fuertes en la Cachemira india\nhttps://t.co/PVyERKpCJb",
+        "url": "https://x.com/CNNEE/status/2136845251637579993",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
         "id": "2136838118405709850",
         "account": "CNN",
         "name": "CNN",
@@ -27933,6 +27957,162 @@
       }
     ],
     "cuba": [
+      {
+        "id": "2136955213294760367",
+        "account": "el_pais",
+        "name": "EL PAÍS",
+        "date": "2026-12-26",
+        "time": "23:40",
+        "text": "Heidy Sánchez, detenida por el ICE cuando su hija aún tomaba pecho, vive ahora sola en Cuba, temiendo que una acción militar de Estados Unidos aleje aún más el reencuentro mientras su marido cría a la niña https://t.co/vPI4obA3QR",
+        "url": "https://x.com/el_pais/status/2136955213294760367",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136953042847072499",
+        "account": "France24_es",
+        "name": "FRANCE 24 Español",
+        "date": "2026-12-26",
+        "time": "23:31",
+        "text": "#EspecialF24 | ¿Es el 2026 el peor año para #Cuba? Lo analizamos en El Debate de France 24 https://t.co/DZuT6Rxqri",
+        "url": "https://x.com/France24_es/status/2136953042847072499",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136952713896169919",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-26",
+        "time": "23:30",
+        "text": "🔊 US warship spotted off the coast of Cuba as fears of military strikes mount. For more watch Reuters World News https://t.co/kmAvE5Wnc5 https://t.co/HZgma3zsre",
+        "url": "https://x.com/Reuters/status/2136952713896169919",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136952710209372266",
+        "account": "washingtonpost",
+        "name": "The Washington Post",
+        "date": "2026-12-26",
+        "time": "23:30",
+        "text": "A growing number of lawmakers are warning the Trump administration against launching military action against Cuba, as military movement sparked speculation that the president could follow through on his threat that Havana would be “next” after Iran. https://t.co/GauOs6Yt4K",
+        "url": "https://x.com/washingtonpost/status/2136952710209372266",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136950194902061367",
+        "account": "bbcmundo",
+        "name": "BBC News Mundo",
+        "date": "2026-12-26",
+        "time": "23:20",
+        "text": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones y mensajes de Trump sobre el gobierno comunista de la isla https://t.co/RpK9M1NCsT",
+        "url": "https://x.com/bbcmundo/status/2136950194902061367",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136945649010520517",
+        "account": "CNNEE",
+        "name": "CNN en Español",
+        "date": "2026-12-26",
+        "time": "23:01",
+        "text": "EE.UU. exhibe su poder militar mientras Trump evalúa un posible ataque contra Cuba\nhttps://t.co/AAdfwFmYoR",
+        "url": "https://x.com/CNNEE/status/2136945649010520517",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136925305809858629",
+        "account": "France24_es",
+        "name": "FRANCE 24 Español",
+        "date": "2026-12-26",
+        "time": "21:41",
+        "text": "🇨🇺 El embajador #MikeWaltz aseguró este sábado que el Gobierno cubano \"se tambalea\" y está \"más aislado diplomáticamente que nunca\", en medio de los rumores sobre una posible intervención militar de Washington contra la isla ➡️ https://t.co/0218uRM7HN https://t.co/pdQjyzWzyb",
+        "url": "https://x.com/France24_es/status/2136925305809858629",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136921264895963142",
+        "account": "DiazCanelB",
+        "name": "Miguel Díaz-Canel Bermúdez",
+        "date": "2026-12-26",
+        "time": "21:25",
+        "text": "Agradecemos al Comité Ejecutivo Nacional del @PartidoMorenaMx su firme rechazo al recrudecimiento del bloqueo y al cerco energético, así como su tradicional solidaridad hacia el pueblo cubano. \n\n#CubaNoEstáSola https://t.co/cOlH0xrKCm",
+        "url": "https://x.com/DiazCanelB/status/2136921264895963142",
+        "lang": "es",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2136918770044076093",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-26",
+        "time": "21:15",
+        "text": "🔊 A Christmas ceasefire ends in Ukraine. A US warship appears off Cuba. And Russian couriers battle -45°C temperatures. The world in 10 minutes on Reuters World News https://t.co/xxWscvJgVJ https://t.co/I53tpDNj5i",
+        "url": "https://x.com/Reuters/status/2136918770044076093",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136909934574911681",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-26",
+        "time": "20:40",
+        "text": "PODCAST: Ukraine truce ends, US warship off Cuba and couriers in Russia’s coldest city https://t.co/1j0MIlstwK",
+        "url": "https://x.com/Reuters/status/2136909934574911681",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136892313829830991",
+        "account": "washingtonpost",
+        "name": "The Washington Post",
+        "date": "2026-12-26",
+        "time": "19:30",
+        "text": "Senior members of the Trump administration are ramping up criticism of Cuba and its leadership, as some lawmakers warn against the idea of a preemptive American attack on the nation amid the presence of a U.S. naval warship off its coast. https://t.co/dgKi2PQz3E",
+        "url": "https://x.com/washingtonpost/status/2136892313829830991",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136873811957993665",
+        "account": "BrunoRguezP",
+        "name": "Bruno Rodríguez P",
+        "date": "2026-12-26",
+        "time": "18:16",
+        "text": "Presidente @DiazCanelB en @AsambleaCuba:\n\n“Cuba no desea la confrontación con Estados Unidos, como ha manifestado durante casi siete décadas. Ha habido en este año comunicación directa con el Gobierno de Estados Unidos, con nuestra disposición real de intentar encontrar, por la vía del diálogo serio y responsable, solución a algunas de nuestras diferencias.\nHemos visto, sin embargo, cómo ha continuado el empeño agresivo; la imposición de nuevas medidas coercitivas con alta frecuencia, y la reiterada amenaza de agresión, además de las expresiones abiertas de ambición hegemónica sobre Cuba.\nEstamos convencidos de que es posible llegar a un entendimiento sobre la base del diálogo, y que muchos temas de interés para ambos pueblos y países podrían encontrar acuerdos, pero sin la ilusa e indigna expectativa de que Cuba vaya a renunciar a sus prerrogativas soberanas, a la Revolución y al socialismo”.\n\n#CubaRevoluciónViva\n#CubaNoEsUnaAmenaza El Bloqueo Sí",
+        "url": "https://x.com/BrunoRguezP/status/2136873811957993665",
+        "lang": "es",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2136848282018038034",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-26",
+        "time": "16:35",
+        "text": "PODCAST: Ukraine truce ends, US warship off Cuba and couriers in Russia’s coldest city https://t.co/l93HeT3UHG",
+        "url": "https://x.com/Reuters/status/2136848282018038034",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2136838338019471454",
         "account": "DiazCanelB",
