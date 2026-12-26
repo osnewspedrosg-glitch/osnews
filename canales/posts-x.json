@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T08:12:28+01:00",
+  "fetched_at": "2026-12-26T16:11:42+01:00",
   "timezone": "Europe/Madrid",
   "method": "x.search_posts_all, official politician (government-verified) and official European/US TV-news accounts; start_time 2026-09-01T00:00:00Z (TV China/India/Morocco/Cuba from 2026-10-01T00:00:00Z); -is:retweet -is:reply; literal text only, country must appear in the post",
   "accounts": {
@@ -290,6 +290,54 @@
   },
   "countries": {
     "china": [
+      {
+        "id": "2136797931202097439",
+        "account": "CNNEE",
+        "name": "CNN en Español",
+        "date": "2026-12-26",
+        "time": "13:15",
+        "text": "Si temes que la IA acabe con las carreras de humanidades, odiarás lo que sucede en China\nhttps://t.co/W4nDiMVSEn",
+        "url": "https://x.com/CNNEE/status/2136797931202097439",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136789795187626399",
+        "account": "euronewses",
+        "name": "euronews español",
+        "date": "2026-12-26",
+        "time": "12:42",
+        "text": "El proyecto pretende mejorar los vínculos comerciales entre China y Europa y reducir las distancias de tránsito de carga hasta los puertos del mar Caspio. https://t.co/F623kC3bIG",
+        "url": "https://x.com/euronewses/status/2136789795187626399",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136788155449946483",
+        "account": "euronews",
+        "name": "euronews",
+        "date": "2026-12-26",
+        "time": "12:36",
+        "text": "The project intends to improve trade links between China and Europe and reduce freight transit distances to the Caspian Sea ports. https://t.co/PFzgysFXol",
+        "url": "https://x.com/euronews/status/2136788155449946483",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136728858179362961",
+        "account": "euronewses",
+        "name": "euronews español",
+        "date": "2026-12-26",
+        "time": "08:40",
+        "text": "La UE quiere ser líder mundial en tecnología cuántica para 2030. Pero, con inversiones por detrás de EE. UU. y China, ¿podrá convertir su fuerza científica en un motor tecnológico? https://t.co/i2Wrjzdx0k",
+        "url": "https://x.com/euronewses/status/2136728858179362961",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2136711126993776966",
         "account": "Reuters",
@@ -18866,6 +18914,66 @@
     ],
     "india": [
       {
+        "id": "2136838118405709850",
+        "account": "CNN",
+        "name": "CNN",
+        "date": "2026-12-26",
+        "time": "15:54",
+        "text": "An avalanche killed at least three people in Indian Kashmir on Saturday, while a falling boulder struck a vehicle and killed four others, as heavy snowfall disrupted highway and airport operations in the region. https://t.co/n8qIk1Oiod",
+        "url": "https://x.com/CNN/status/2136838118405709850",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136834417871999437",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-26",
+        "time": "15:40",
+        "text": "At least five workers were killed and several others were feared trapped after an explosion at an illegal coal mine ‌in the state of Meghalaya, Indian media reported https://t.co/pkaPkG7Y48 https://t.co/Cp4InlF60b",
+        "url": "https://x.com/Reuters/status/2136834417871999437",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136802975368487093",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-26",
+        "time": "13:35",
+        "text": "Avalanche, falling boulder kill seven in Indian Kashmir after heavy snowfall https://t.co/2hbnQQk4bK",
+        "url": "https://x.com/Reuters/status/2136802975368487093",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136785042278121490",
+        "account": "narendramodi",
+        "name": "Narendra Modi",
+        "date": "2026-12-26",
+        "time": "12:23",
+        "text": "Thank you, Chandigarh!\n\nThe people of this great city have given an important message…the BJP’s development agenda strikes a chord with them.\n\nAnd when Chandigarh speaks, the impact travels far and wide.\n\nProud of our BJP Karyakartas for their hard work.\n\n@BJP4Chandigarh",
+        "url": "https://x.com/narendramodi/status/2136785042278121490",
+        "lang": "",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2136741353845313956",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-26",
+        "time": "09:30",
+        "text": "Avalanche, falling boulder kill seven in Indian Kashmir after heavy snowfall https://t.co/1eRRmIwhaQ",
+        "url": "https://x.com/Reuters/status/2136741353845313956",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
         "id": "2136716711818908129",
         "account": "MEAIndia",
         "name": "Randhir Jaiswal",
@@ -35630,6 +35738,150 @@
       }
     ],
     "cuba": [
+      {
+        "id": "2136838338019471454",
+        "account": "DiazCanelB",
+        "name": "Miguel Díaz-Canel Bermúdez",
+        "date": "2026-12-26",
+        "time": "15:55",
+        "text": "Participamos en la XXXII sesión de la Asamblea del Poder Popular de Santa Clara. Analizamos el Plan y Presupuesto de 2027 y la implementación de las transformaciones, conscientes de que el futuro del país será el que seamos capaces de lograr, ganando también la batalla económica. https://t.co/VJhjlh1iPN",
+        "url": "https://x.com/DiazCanelB/status/2136838338019471454",
+        "lang": "",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2136837664552927670",
+        "account": "France24_es",
+        "name": "FRANCE 24 Español",
+        "date": "2026-12-26",
+        "time": "15:52",
+        "text": "🇨🇺🇺🇸 El buque de guerra de la Armada estadounidense Hershel \"Woody\" Williams fue avistado durante las vacaciones de Navidad frente a la costa de #Cuba por pasajeros de un crucero ➡️ https://t.co/cLUJBkgqnu https://t.co/vVdhwqYYc6",
+        "url": "https://x.com/France24_es/status/2136837664552927670",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136832228114215410",
+        "account": "France24_es",
+        "name": "FRANCE 24 Español",
+        "date": "2026-12-26",
+        "time": "15:31",
+        "text": "Un buque de guerra de EE. UU. es avistado frente a las costas de Cuba en medio de la presión de Washington\n➡️ https://t.co/dQ060eDqSf https://t.co/LINBywvf0h",
+        "url": "https://x.com/France24_es/status/2136832228114215410",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136831687246127119",
+        "account": "DiazCanelB",
+        "name": "Miguel Díaz-Canel Bermúdez",
+        "date": "2026-12-26",
+        "time": "15:29",
+        "text": "Visitamos el Comando 26 del Cuerpo de Bomberos, una brigada de la Gran Unidad de Tanques Rescate de Sanguily y la Empresa Militar Industrial-Transporte Occidente. Mi reconocimiento a los combatientes de las FAR y el MININT por su labor heroica en la protección de nuestro pueblo. https://t.co/0OalZUY8na",
+        "url": "https://x.com/DiazCanelB/status/2136831687246127119",
+        "lang": "",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2136831416839086526",
+        "account": "BrunoRguezP",
+        "name": "Bruno Rodríguez P",
+        "date": "2026-12-26",
+        "time": "15:28",
+        "text": "El novedoso medicamento NeuralCIM ha conseguido el Registro Sanitario Definitivo por parte de la agencia regulatoria cubana CECMED. \n\nEllo abre la posibilidad de utilizar este innovador e importante fármaco en pacientes cubanos y del exterior con la enfermedad de Alzheimer.\n\nEl NeuralCIM ha demostrado efectividad para detener esa enfermedad e incluso mejorar la condición de los pacientes que la padecen.\n\nConstituye un nuevo logro de la biotecnología cubana, de las mujeres y hombres de ciencias de #Cuba, y del empeño de nuestro Partido y Gobierno en invertir y desarrollar un sector fundamental para el bienestar del pueblo.",
+        "url": "https://x.com/BrunoRguezP/status/2136831416839086526",
+        "lang": "",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2136826868095451205",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-26",
+        "time": "15:10",
+        "text": "In a video shared on social media, the US warship Hershel ‘Woody’ Williams was spotted over the Christmas holiday off the coast of Cuba by passengers on a cruise ship as fears of a possible US military strike grip the island https://t.co/UUyv5V3QKu https://t.co/Gvi0txzbNG",
+        "url": "https://x.com/Reuters/status/2136826868095451205",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136809267663347995",
+        "account": "USAmbUN",
+        "name": "Ambassador Mike Waltz",
+        "date": "2026-12-26",
+        "time": "14:00",
+        "text": "Ten years ago, an American president sat alongside Raúl Castro at a baseball game in Havana.\n\nToday, Castro stands indicted, and 63 countries have declined to support Havana’s annual UN resolution.\n\nUnder President Trump, the regime is more diplomatically isolated than ever and its decades-old narrative is crumbling.",
+        "url": "https://x.com/USAmbUN/status/2136809267663347995",
+        "lang": "en",
+        "role": "politician",
+        "scope": "us_eu"
+      },
+      {
+        "id": "2136794174523412686",
+        "account": "el_pais",
+        "name": "EL PAÍS",
+        "date": "2026-12-26",
+        "time": "13:00",
+        "text": "Trump  alimenta con su retórica la posibilidad de una intervención en medio de maniobras militares cerca de Cuba, mientras aplica un cerco energético que agudiza la miseria en la que vive la población https://t.co/ANYd7ZTFpF",
+        "url": "https://x.com/el_pais/status/2136794174523412686",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136785847190196411",
+        "account": "FRANCE24",
+        "name": "FRANCE 24",
+        "date": "2026-12-26",
+        "time": "12:27",
+        "text": "US warship spotted off the coast of Cuba amid mounting tensions\n➡️ https://t.co/yGFPEwY6JQ https://t.co/TVeTuwCtrP",
+        "url": "https://x.com/FRANCE24/status/2136785847190196411",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136781946667598159",
+        "account": "France24_fr",
+        "name": "FRANCE 24 Français",
+        "date": "2026-12-26",
+        "time": "12:11",
+        "text": "Le navire de guerre américain USS Hershel \"Woody\" Williams repéré au large de Cuba\n➡️ https://t.co/lXbSicgANj https://t.co/RFudi21OBK",
+        "url": "https://x.com/France24_fr/status/2136781946667598159",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136748868117389626",
+        "account": "el_pais",
+        "name": "EL PAÍS",
+        "date": "2026-12-26",
+        "time": "10:00",
+        "text": "📹 | Los pasajeros de un crucero avistan un buque de guerra de Estados Unidos frente a la costa de Cuba\nhttps://t.co/y5LrZKTtaE https://t.co/5RB8xr0A89",
+        "url": "https://x.com/el_pais/status/2136748868117389626",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136747329919005044",
+        "account": "euronewses",
+        "name": "euronews español",
+        "date": "2026-12-26",
+        "time": "09:53",
+        "text": "Aumenta la presión sobre Cuba. Un buque de guerra estadounidense se encuentra a pocos kilómetros de la isla. El barco avistado es el USS Hershel \"Woody\" Williams según los testigos que lo han visto. https://t.co/HGnqqcJU8w",
+        "url": "https://x.com/euronewses/status/2136747329919005044",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2136696026710843672",
         "account": "Reuters",
