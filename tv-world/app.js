@@ -435,6 +435,8 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
 china: [
+      { id: "zXQs1Qo6xU4", title: "China's lab-grown diamond boom shakes global industry", channel: "Reuters", date: "2026-12-26" },
+      { id: "7ETNTaxfc0M", title: "China chips bill, LeBron's Nike deal, GLP-1 Christmas | Reuters World News", channel: "Reuters", date: "2026-12-25" },
       { id: "LjW0WJYkAOw", title: "Trump says he will sign chip-export bill into law", channel: "Reuters", date: "2026-12-25" },
       { id: "UcK86khtALM", title: "Estados Unidos y China prorrogan su tregua arancelaria hasta julio de 2027", channel: "FRANCE 24 Español", date: "2026-12-24" },
       { id: "_uxkXe05C20", title: "Christmas Eve: U.S.-China Trade Truce & Ukraine Ceasefire", channel: "Bloomberg Television", date: "2026-12-24" },
@@ -456,6 +458,7 @@ china: [
       { id: "ZviSpbsUqqc", title: "US & China Agree to Extend Trade Truce, US Diesel Falls Below $5 a Gallon", channel: "Bloomberg Television", date: "2026-12-24" },
       { id: "cemXFWre8NQ", title: "US-China Trade Truce Extended By Six Months | Daybreak Europe 12/24/2026", channel: "Bloomberg Television", date: "2026-12-24" },
       { id: "3784m32vyvk", title: "US and China Extend Trade Truce, UAE Exits Trump-Linked Crypto Investment", channel: "Bloomberg Television", date: "2026-12-24" },
+      { id: "cydK8ZqpG2Y", title: "US and China agree six-month extension of Busan trade pact", channel: "Reuters", date: "2026-12-24" },
       { id: "edaqUr3fd5s", title: "China: esculturas gigantes de neve e castelos de gelo atraem visitantes a Harbin", channel: "Euronews em Português", date: "2026-12-23" },
       { id: "N-twJrZT2wc", title: "China Said to Mull Rare Earth Curbs Over US Chip Bill | The Pulse 12/23/2026", channel: "Bloomberg Television", date: "2026-12-23" },
       { id: "aAa81Dg8DVQ", title: "What China Is Doing to Save Its Stock Market", channel: "Bloomberg Television", date: "2026-12-23" },
@@ -663,7 +666,14 @@ china: [
       { id: "dug8TbVaxKk", title: "EPP suspends Vučić's SNS over ties with Russia and China", channel: "euronews", date: "2026-12-08" }
     ],
 india: [
+      { id: "tSH0OgFHBPM", title: "Bangladesh guards patrol Indian border as ousted leader Hasina plans to end exile and return home", channel: "Associated Press", date: "2026-12-25" },
+      { id: "bcmHTwq93lY", title: "How a Flash Jam turned strangers into a choir in Kolkata | BBC News India", channel: "BBC News India", date: "2026-12-25" },
+      { id: "vlY0vz1fPfo", title: "بنغلاديش: الشيخة حسينة من رئاسة الحكومة إلى حكم بالإعدام غيابيًا", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2026-12-25" },
+      { id: "fJRJ9QrwWPs", title: "Hasina's Awami League members eye return despite security fears", channel: "Reuters", date: "2026-12-25" },
+      { id: "yUwYSjoF1lU", title: "Bangladesh: Sheikh Hasina planea volver del exilio pese a estar condenada a muerte • FRANCE 24", channel: "FRANCE 24 Español", date: "2026-12-25" },
       { id: "c8oarupR1Zs", title: "This Surat bakery opens just one month a year for Christmas | BBC News India", channel: "BBC News India", date: "2026-12-25" },
+      { id: "oJXZlGyjmBI", title: "BBC goes inside a data centre | BBC News India", channel: "BBC News India", date: "2026-12-25" },
+      { id: "JRHVSJvhJeg", title: "'Hollywood will have to come to me': Shah Rukh Khan in 1997 | BBC News India", channel: "BBC News India", date: "2026-12-25" },
       { id: "VlAwIHmgmsk", title: "India's Bank Reforms Hinge on Investor Confidence", channel: "Bloomberg Television", date: "2026-12-24" },
       { id: "7jezPwCJ3p8", title: "Fewer airlines, expensive flights: Why is air travel getting harder? | Explained | BBC News India", channel: "BBC News India", date: "2026-12-24" },
       { id: "R4wMC-e-dTU", title: "How the BBC got rare access to report on Punjab's drug crisis | BBC News India", channel: "BBC News India", date: "2026-12-23" },
@@ -799,16 +809,24 @@ morocco: [
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
 cuba: [
+      { id: "QIiOfvqlpwM", title: "“Cuba es una nación fallida”: Trump aborda las tensiones con la isla", channel: "CNN en Español", date: "2026-12-25" },
+      { id: "gm3jFixg2j8", title: "كوبا: هافانا تعزز استعداداتها الدفاعية وسط مخاوف من تدخّل عسكري أمريكي", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2026-12-25" },
+      { id: "zSb8jcFEX5A", title: "Trump refuses to rule out military action against Cuba • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-12-25" },
+      { id: "B4htzGNMqNA", title: "Why are tensions high between the US and Cuba right now? #BBCNews", channel: "BBC News", date: "2026-12-25" },
       { id: "SHZ2rs-y7gc", title: "Cuba's crisis: How one farmer survives without tourists | DW News", channel: "DW News", date: "2026-12-25" },
       { id: "EmjOQFSdy9Y", title: "Trump says Marco Rubio has been speaking with Cuba 'a lot'", channel: "Reuters", date: "2026-12-25" },
       { id: "8lIexqZN5VA", title: "Análisis | Cuba “tiene costas bellas”, pero “no petróleo”: la presión de Trump sobre la isla", channel: "CNN en Español", date: "2026-12-25" },
       { id: "h8lsxCVQe0k", title: "\"Veremos qué pasa con CUBA\": DONALD TRUMP #shorts", channel: "EL PAÍS", date: "2026-12-25" },
+      { id: "k1zmkK62ZUM", title: "Un buque de guerra estadounidense fue visto frente a las costas de Cuba #shorts", channel: "EL PAÍS", date: "2026-12-25" },
+      { id: "vmWm3EGQudY", title: "Cubans face anxious Christmas amid US pressure", channel: "CNN", date: "2026-12-25" },
+      { id: "3Ltd1pTGl2s", title: "حصاد 2026: أمريكا اللاتينية بين التدخّل الأمريكي وصعود اليمين", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2026-12-25" },
       { id: "r99CMzKadck", title: "Watch: Trump talks to kids about Santa, takes questions from reporters on Cuba, Nvidia and more", channel: "CBS News", date: "2026-12-24" },
       { id: "TFVqiv9IF3c", title: "Comando Sur de EE. UU. realiza maniobras militares militares en Puerto Rico", channel: "DW Español", date: "2026-12-24" },
       { id: "j1sbYYFwUxU", title: "\"Cuba is ready\" for potential U.S. operation, U.N. ambassador says", channel: "CBS News", date: "2026-12-24" },
       { id: "dK9HlocvLwQ", title: "Trump Cites No “Immediate Situation” in Cuba Unless Weapons Are Built", channel: "CNN", date: "2026-12-24" },
       { id: "fwY7ZIOOLfk", title: "Cuba se prepara ante una posible intervención de EE. UU. en vísperas de Navidad", channel: "FRANCE 24 Español", date: "2026-12-24" },
       { id: "7N2BPj3-Zas", title: "Les États-Unis mènent des exercices militaires près de Cuba sur fond de tensions • FRANCE 24", channel: "FRANCE 24", date: "2026-12-24" },
+      { id: "OoHgJJtVZsQ", title: "Cubans on edge amid concerns of potential US military operation", channel: "Reuters", date: "2026-12-24" },
       { id: "H0kn7HVaPnk", title: "US military exercises near Cuba fuel fears of possible attack", channel: "CNN", date: "2026-12-23" },
       { id: "6cLicZNXjqk", title: "La presión de EE. UU. asfixia la economía cubana", channel: "DW Español", date: "2026-12-23" },
       { id: "-Ug3nyIDEdE", title: "U.S. increasing military activity near Cuba, sources say", channel: "CBS News", date: "2026-12-23" },

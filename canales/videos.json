@@ -1,6 +1,20 @@
 {
  "china": [
   {
+   "id": "zXQs1Qo6xU4",
+   "title": "China's lab-grown diamond boom shakes global industry",
+   "channel": "Reuters",
+   "date": "2026-12-26",
+   "lang": "en"
+  },
+  {
+   "id": "7ETNTaxfc0M",
+   "title": "China chips bill, LeBron's Nike deal, GLP-1 Christmas | Reuters World News",
+   "channel": "Reuters",
+   "date": "2026-12-25",
+   "lang": "en"
+  },
+  {
    "id": "LjW0WJYkAOw",
    "title": "Trump says he will sign chip-export bill into law",
    "channel": "Reuters",
@@ -144,6 +158,13 @@
    "id": "ohxzYMZ4VXU",
    "title": "Trump announces extension of Chinese trade deal",
    "channel": "NBC News",
+   "date": "2026-12-24",
+   "lang": "en"
+  },
+  {
+   "id": "cydK8ZqpG2Y",
+   "title": "US and China agree six-month extension of Busan trade pact",
+   "channel": "Reuters",
    "date": "2026-12-24",
    "lang": "en"
   },
@@ -955,8 +976,57 @@
  ],
  "india": [
   {
+   "id": "tSH0OgFHBPM",
+   "title": "Bangladesh guards patrol Indian border as ousted leader Hasina plans to end exile and return home",
+   "channel": "Associated Press",
+   "date": "2026-12-25",
+   "lang": "en"
+  },
+  {
+   "id": "bcmHTwq93lY",
+   "title": "How a Flash Jam turned strangers into a choir in Kolkata | BBC News India",
+   "channel": "BBC News India",
+   "date": "2026-12-25",
+   "lang": "en"
+  },
+  {
+   "id": "vlY0vz1fPfo",
+   "title": "بنغلاديش: الشيخة حسينة من رئاسة الحكومة إلى حكم بالإعدام غيابيًا",
+   "channel": "فرانس 24 / FRANCE 24 Arabic",
+   "date": "2026-12-25",
+   "lang": "ar"
+  },
+  {
+   "id": "fJRJ9QrwWPs",
+   "title": "Hasina's Awami League members eye return despite security fears",
+   "channel": "Reuters",
+   "date": "2026-12-25",
+   "lang": "en"
+  },
+  {
+   "id": "yUwYSjoF1lU",
+   "title": "Bangladesh: Sheikh Hasina planea volver del exilio pese a estar condenada a muerte • FRANCE 24",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-12-25",
+   "lang": "es"
+  },
+  {
    "id": "c8oarupR1Zs",
    "title": "This Surat bakery opens just one month a year for Christmas | BBC News India",
+   "channel": "BBC News India",
+   "date": "2026-12-25",
+   "lang": "en"
+  },
+  {
+   "id": "oJXZlGyjmBI",
+   "title": "BBC goes inside a data centre | BBC News India",
+   "channel": "BBC News India",
+   "date": "2026-12-25",
+   "lang": "en"
+  },
+  {
+   "id": "JRHVSJvhJeg",
+   "title": "'Hollywood will have to come to me': Shah Rukh Khan in 1997 | BBC News India",
    "channel": "BBC News India",
    "date": "2026-12-25",
    "lang": "en"
@@ -1624,6 +1694,34 @@
  ],
  "cuba": [
   {
+   "id": "QIiOfvqlpwM",
+   "title": "“Cuba es una nación fallida”: Trump aborda las tensiones con la isla",
+   "channel": "CNN en Español",
+   "date": "2026-12-25",
+   "lang": "es"
+  },
+  {
+   "id": "gm3jFixg2j8",
+   "title": "كوبا: هافانا تعزز استعداداتها الدفاعية وسط مخاوف من تدخّل عسكري أمريكي",
+   "channel": "فرانس 24 / FRANCE 24 Arabic",
+   "date": "2026-12-25",
+   "lang": "ar"
+  },
+  {
+   "id": "zSb8jcFEX5A",
+   "title": "Trump refuses to rule out military action against Cuba • FRANCE 24 English",
+   "channel": "FRANCE 24 English",
+   "date": "2026-12-25",
+   "lang": "en"
+  },
+  {
+   "id": "B4htzGNMqNA",
+   "title": "Why are tensions high between the US and Cuba right now? #BBCNews",
+   "channel": "BBC News",
+   "date": "2026-12-25",
+   "lang": "en"
+  },
+  {
    "id": "SHZ2rs-y7gc",
    "title": "Cuba's crisis: How one farmer survives without tourists | DW News",
    "channel": "DW News",
@@ -1650,6 +1748,27 @@
    "channel": "EL PAÍS",
    "date": "2026-12-25",
    "lang": "es"
+  },
+  {
+   "id": "k1zmkK62ZUM",
+   "title": "Un buque de guerra estadounidense fue visto frente a las costas de Cuba #shorts",
+   "channel": "EL PAÍS",
+   "date": "2026-12-25",
+   "lang": "es"
+  },
+  {
+   "id": "vmWm3EGQudY",
+   "title": "Cubans face anxious Christmas amid US pressure",
+   "channel": "CNN",
+   "date": "2026-12-25",
+   "lang": "en"
+  },
+  {
+   "id": "3Ltd1pTGl2s",
+   "title": "حصاد 2026: أمريكا اللاتينية بين التدخّل الأمريكي وصعود اليمين",
+   "channel": "فرانس 24 / FRANCE 24 Arabic",
+   "date": "2026-12-25",
+   "lang": "ar"
   },
   {
    "id": "r99CMzKadck",
@@ -1692,6 +1811,13 @@
    "channel": "FRANCE 24 Español",
    "date": "2026-12-24",
    "lang": "es"
+  },
+  {
+   "id": "OoHgJJtVZsQ",
+   "title": "Cubans on edge amid concerns of potential US military operation",
+   "channel": "Reuters",
+   "date": "2026-12-24",
+   "lang": "en"
   },
   {
    "id": "H0kn7HVaPnk",
