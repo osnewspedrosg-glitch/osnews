@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T23:59:12+01:00",
+  "fetched_at": "2026-12-26T08:12:28+01:00",
   "timezone": "Europe/Madrid",
   "method": "x.search_posts_all, cuentas oficiales, desde 2026-10-01T00:00:00Z, -is:retweet -is:reply",
   "accounts": [
@@ -45,6 +45,90 @@
   ],
   "countries": {
     "china": [
+      {
+        "id": "2136711126993776966",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-26",
+        "time": "07:30",
+        "text": "Myanmar's military-backed leader to visit China ahead of peace conference https://t.co/PnNLjYKXno",
+        "url": "https://x.com/Reuters/status/2136711126993776966",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136703045564023172",
+        "account": "dw_espanol",
+        "name": "DW Español",
+        "date": "2026-12-26",
+        "time": "06:57",
+        "text": "El líder militar de #Birmania visitará #China  en busca de legitimación\n\nLa visita de Min Aung Hlaing se produjce luego del fallo de la CIJ que condenó al Estado de Birmania por genocidio contra la comunidad rohinyá. (mg)\n\nLea el artículo completo haciendo clic en la imagen.",
+        "url": "https://x.com/dw_espanol/status/2136703045564023172",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136676358109446378",
+        "account": "dw_espanol",
+        "name": "DW Español",
+        "date": "2026-12-26",
+        "time": "05:11",
+        "text": "#China  prevé \"caos\" si #Trump  firma la ley de restricción de chips\n\nEl ministerio chino de Comercio advirtió que adoptará sin duda “contramedidas firmes” y “defenderá con determinación sus intereses de desarrollo”. (mg)\n\nLea el artículo completo haciendo clic en la imagen.",
+        "url": "https://x.com/dw_espanol/status/2136676358109446378",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136658270391877994",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-26",
+        "time": "04:00",
+        "text": "For your year-end reading: Volkswagen spent five years trying to develop a flying car in the Chinese market. Its China CEO killed the project in 2024 — before a single passenger ever flew. https://t.co/UVbZYWeG5W https://t.co/ubw6r6mWXx",
+        "url": "https://x.com/Reuters/status/2136658270391877994",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136649565377843352",
+        "account": "bbcmundo",
+        "name": "BBC News Mundo",
+        "date": "2026-12-26",
+        "time": "03:25",
+        "text": "China advierte de un caos económico mundial por la ley estadounidense sobre chips https://t.co/anCL0r3yIQ",
+        "url": "https://x.com/bbcmundo/status/2136649565377843352",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136648226937704954",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-26",
+        "time": "03:20",
+        "text": "Myanmar's military-backed leader to visit China ahead of peace conference https://t.co/sOXDBzclAA",
+        "url": "https://x.com/Reuters/status/2136648226937704954",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136639382639517846",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-26",
+        "time": "02:45",
+        "text": "China is reshaping the global diamond industry, flooding the market with cheaper lab-grown stones as demand for natural diamonds weakens. The shift is putting pressure on an industry long built on rarity and luxury https://t.co/PyrDvdNVaL https://t.co/ffSfbSg7uo",
+        "url": "https://x.com/Reuters/status/2136639382639517846",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2136522834948280324",
         "account": "euronewses",
@@ -15933,6 +16017,42 @@
     ],
     "india": [
       {
+        "id": "2136716711818908129",
+        "account": "MEAIndia",
+        "name": "Randhir Jaiswal",
+        "date": "2026-12-26",
+        "time": "07:52",
+        "text": "Shoutout to our global family!\n\nWe invite our Indian diaspora and overseas community to be part of the 19th edition of Pravasi Bharatiya Divas.\n\n📍Kolkata, West Bengal\n🗓️ 07 to 09 January, 2027\n\n#PravasiBhartiyaDivas\n#PBD2027 https://t.co/F76DmEg93j",
+        "url": "https://x.com/MEAIndia/status/2136716711818908129",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2136655805206159774",
+        "account": "BBCWorld",
+        "name": "BBC News (World)",
+        "date": "2026-12-26",
+        "time": "03:50",
+        "text": "Cockroaches, memes and cricket: What got India talking in 2026 https://t.co/TFMODkGG4k",
+        "url": "https://x.com/BBCWorld/status/2136655805206159774",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136648714777501799",
+        "account": "narendramodi",
+        "name": "Narendra Modi",
+        "date": "2026-12-26",
+        "time": "03:22",
+        "text": "On Veer Baal Diwas, we bow to the brave Sahibzades and Mata Gujri Ji. \n\nThe respected Sahibzades showed the world what it means to stand firm in one’s beliefs. No amount of might or threats could shake their faith and resolve. \n\nTheir extraordinary courage and supreme sacrifice",
+        "url": "https://x.com/narendramodi/status/2136648714777501799",
+        "lang": "",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
         "id": "2136590326101897411",
         "account": "CNN",
         "name": "CNN",
@@ -27705,6 +27825,90 @@
       }
     ],
     "cuba": [
+      {
+        "id": "2136696026710843672",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-26",
+        "time": "06:30",
+        "text": "US warship spotted off Cuba as fears of military strike mount https://t.co/GHY31ukSAY",
+        "url": "https://x.com/Reuters/status/2136696026710843672",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136662575639351653",
+        "account": "France24_es",
+        "name": "FRANCE 24 Español",
+        "date": "2026-12-26",
+        "time": "04:17",
+        "text": "Un buque de guerra de EE. UU. fue visto frente a las costas de Cuba en medio del temor a un ataque militar\n➡️ https://t.co/nSiGLcH1O6 https://t.co/tpl3YRV91N",
+        "url": "https://x.com/France24_es/status/2136662575639351653",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136658681567543319",
+        "account": "DiazCanelB",
+        "name": "Miguel Díaz-Canel Bermúdez",
+        "date": "2026-12-26",
+        "time": "04:01",
+        "text": "El @cubacecmed otorgó el Registro Sanitario Definitivo a #NeuralCIM, del Centro de Inmunología Molecular: un medicamento cubano para enfermedades neurodegenerativas como el Alzhéimer. \n\nLo logró un equipo que no se rindió, ni siquiera en el año más difícil.\n\n1/3 https://t.co/spAt6jbTgx",
+        "url": "https://x.com/DiazCanelB/status/2136658681567543319",
+        "lang": "es",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2136655092711297247",
+        "account": "PresidenciaCuba",
+        "name": "Presidencia Cuba 🇨🇺",
+        "date": "2026-12-26",
+        "time": "03:47",
+        "text": "🇨🇺| Presidente @DiazCanelB: \"En el Cuerpo de Bomberos tenemos una fuerza que es un baluarte de los que hacen invencible a nuestra Revolución”.\n\nEl mandatario recorrió este viernes instituciones de @MinfarC  y del @minint_cuba.\n\n🔗| Detalles en el enlace:\n\nhttps://t.co/3U0Qp03T63 https://t.co/E7WZM6AiAt",
+        "url": "https://x.com/PresidenciaCuba/status/2136655092711297247",
+        "lang": "",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2136643159157362888",
+        "account": "France24_es",
+        "name": "FRANCE 24 Español",
+        "date": "2026-12-26",
+        "time": "03:00",
+        "text": "🇨🇺🇺🇸 Para #MarcoRubio, #Cuba es mucho más que un asunto de política exterior. Es una cuestión familiar, una causa política que ha marcado su trayectoria y una oportunidad para consolidar su liderazgo dentro del #PartidoRepublicano ➡️ https://t.co/RtPmPugjDN https://t.co/EIx4wLgpaN",
+        "url": "https://x.com/France24_es/status/2136643159157362888",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136633129691419126",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-26",
+        "time": "02:20",
+        "text": "US warship spotted off Cuba as fears of military strike mount https://t.co/dlSeMjyANK",
+        "url": "https://x.com/Reuters/status/2136633129691419126",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136603600503570454",
+        "account": "France24_es",
+        "name": "FRANCE 24 Español",
+        "date": "2026-12-26",
+        "time": "00:22",
+        "text": "Marco Rubio y Cuba: una obsesión personal que puede definir sus aspiraciones a la Casa Blanca\n➡️ https://t.co/kzV2uEvKAv https://t.co/YUTvfE13LR",
+        "url": "https://x.com/France24_es/status/2136603600503570454",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2136540267490455675",
         "account": "CNNEE",
