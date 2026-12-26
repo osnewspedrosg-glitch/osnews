@@ -435,6 +435,9 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
 china: [
+      { id: "N-nR-BxTpmE", title: "Passengers film train derailment in Taiwan", channel: "CNN", date: "2026-12-26" },
+      { id: "Vvf02Fu_f14", title: "Trump to limit China's AI chip access; Pentagon pressures Cuba", channel: "CBS News", date: "2026-12-26" },
+      { id: "MoV0w6LynXM", title: "China threatens retaliation if Trump signs AI chip bill", channel: "PBS NewsHour", date: "2026-12-26" },
       { id: "zXQs1Qo6xU4", title: "China's lab-grown diamond boom shakes global industry", channel: "Reuters", date: "2026-12-26" },
       { id: "7ETNTaxfc0M", title: "China chips bill, LeBron's Nike deal, GLP-1 Christmas | Reuters World News", channel: "Reuters", date: "2026-12-25" },
       { id: "LjW0WJYkAOw", title: "Trump says he will sign chip-export bill into law", channel: "Reuters", date: "2026-12-25" },
@@ -459,7 +462,6 @@ china: [
       { id: "cemXFWre8NQ", title: "US-China Trade Truce Extended By Six Months | Daybreak Europe 12/24/2026", channel: "Bloomberg Television", date: "2026-12-24" },
       { id: "3784m32vyvk", title: "US and China Extend Trade Truce, UAE Exits Trump-Linked Crypto Investment", channel: "Bloomberg Television", date: "2026-12-24" },
       { id: "cydK8ZqpG2Y", title: "US and China agree six-month extension of Busan trade pact", channel: "Reuters", date: "2026-12-24" },
-      { id: "cJTceLgZSyU", title: "An American Pope, Global Chip Race with China, |  Bloomberg This Weekend: Dec 26, 2026", channel: "Bloomberg Television", date: "2026-12-24" },
       { id: "edaqUr3fd5s", title: "China: esculturas gigantes de neve e castelos de gelo atraem visitantes a Harbin", channel: "Euronews em Português", date: "2026-12-23" },
       { id: "N-twJrZT2wc", title: "China Said to Mull Rare Earth Curbs Over US Chip Bill | The Pulse 12/23/2026", channel: "Bloomberg Television", date: "2026-12-23" },
       { id: "aAa81Dg8DVQ", title: "What China Is Doing to Save Its Stock Market", channel: "Bloomberg Television", date: "2026-12-23" },
@@ -667,6 +669,9 @@ china: [
       { id: "dug8TbVaxKk", title: "EPP suspends Vučić's SNS over ties with Russia and China", channel: "euronews", date: "2026-12-08" }
     ],
 india: [
+      { id: "StT4UoA2_LA", title: "Bangladesh unrest grows ahead of Sheikh Hasina's planned return | DW News", channel: "DW News", date: "2026-12-26" },
+      { id: "OGPQTW_06t4", title: "Tensions flare in Bangladesh ahead of Sheikh Hasina’s planned return | DW News", channel: "DW News", date: "2026-12-26" },
+      { id: "B-xo5H3-WE0", title: "Tensión en Bangladesh por el posible regreso de Sheikh Hasina • FRANCE 24 Español", channel: "FRANCE 24 Español", date: "2026-12-26" },
       { id: "Bg5xognDhBY", title: "بنغلادش: احتمال عودة الشيخة حسينة يثير التوتر وعائلات الضحايا تطالب بالعدالة", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2026-12-26" },
       { id: "V_PPTpEctRU", title: "Blast at Indian mine kills at least five | DW News", channel: "DW News", date: "2026-12-26" },
       { id: "npxDTX68YII", title: "Violences au Bangladesh avant l'hypothétique retour de Hasina • FRANCE 24", channel: "FRANCE 24", date: "2026-12-26" },
@@ -796,6 +801,7 @@ india: [
       { id: "1MQ0WnDAKls", title: "Indian man jailed for over 19 years for failed plot to kill Sikh leader | DW News", channel: "DW News", date: "2026-11-21" }
     ],
 morocco: [
+      { id: "awcXXUTm3iQ", title: "The last chapter of colonialism? | DW News", channel: "DW News", date: "2026-12-26" },
       { id: "8BKpVvx78eE", title: "El jardín de Marrakech cobra vida con el arte", channel: "euronews (en español)", date: "2026-12-23" },
       { id: "drOf8n4uS_o", title: "إسرائيل تسمي أول سفير لها في المغرب بعد خطوة مماثلة قامت بها المملكة", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2026-12-21" },
       { id: "jFDw8tWMbEs", title: "Israël accueille la première ambassadrice du Maroc, une nouvelle étape dans leurs relations", channel: "FRANCE 24", date: "2026-12-15" },
@@ -815,6 +821,13 @@ morocco: [
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
 cuba: [
+      { id: "aJyYIW7frms", title: "Cuba, bajo presión: ¿qué significan los movimientos militares de EE. UU.?", channel: "FRANCE 24 Español", date: "2026-12-26" },
+      { id: "YyK2a6YMGvo", title: "Avistan un buque de guerra de EE. UU. frente a la costas cubanas", channel: "DW Español", date: "2026-12-26" },
+      { id: "Vvf02Fu_f14", title: "Trump to limit China's AI chip access; Pentagon pressures Cuba", channel: "CBS News", date: "2026-12-26" },
+      { id: "6_7qOB_DEyQ", title: "Orlando J. Pérez: \"Los movimientos militares de EE. UU. cerca a cuba hay que tomarlos en serio\"", channel: "FRANCE 24 Español", date: "2026-12-26" },
+      { id: "-o6XqnvVabM", title: "U.S. warship spotted off the coast of Cuba", channel: "ABC News", date: "2026-12-26" },
+      { id: "oXbpaEFgEQE", title: "Avistan buque de guerra de EE.UU. frente a la costa de Cuba", channel: "CNN en Español", date: "2026-12-26" },
+      { id: "sApBflDwXk8", title: "Ukraine truce ends, US warship off Cuba and couriers in Russia’s coldest city", channel: "Reuters", date: "2026-12-26" },
       { id: "cSgj_kgxpw0", title: "US Navy warship spotted off Cuba as tensions rise", channel: "Reuters", date: "2026-12-26" },
       { id: "5pJjip0QCSs", title: "US increasing pressure on Cuba", channel: "ABC News", date: "2026-12-26" },
       { id: "wnljAjGpQK0", title: "U.S. warship spotted near Cuba", channel: "NBC News", date: "2026-12-26" },

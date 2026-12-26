@@ -1,6 +1,27 @@
 {
  "china": [
   {
+   "id": "N-nR-BxTpmE",
+   "title": "Passengers film train derailment in Taiwan",
+   "channel": "CNN",
+   "date": "2026-12-26",
+   "lang": "en"
+  },
+  {
+   "id": "Vvf02Fu_f14",
+   "title": "Trump to limit China's AI chip access; Pentagon pressures Cuba",
+   "channel": "CBS News",
+   "date": "2026-12-26",
+   "lang": "en"
+  },
+  {
+   "id": "MoV0w6LynXM",
+   "title": "China threatens retaliation if Trump signs AI chip bill",
+   "channel": "PBS NewsHour",
+   "date": "2026-12-26",
+   "lang": "en"
+  },
+  {
    "id": "zXQs1Qo6xU4",
    "title": "China's lab-grown diamond boom shakes global industry",
    "channel": "Reuters",
@@ -165,13 +186,6 @@
    "id": "cydK8ZqpG2Y",
    "title": "US and China agree six-month extension of Busan trade pact",
    "channel": "Reuters",
-   "date": "2026-12-24",
-   "lang": "en"
-  },
-  {
-   "id": "cJTceLgZSyU",
-   "title": "An American Pope, Global Chip Race with China, |  Bloomberg This Weekend: Dec 26, 2026",
-   "channel": "Bloomberg Television",
    "date": "2026-12-24",
    "lang": "en"
   },
@@ -983,6 +997,27 @@
  ],
  "india": [
   {
+   "id": "StT4UoA2_LA",
+   "title": "Bangladesh unrest grows ahead of Sheikh Hasina's planned return | DW News",
+   "channel": "DW News",
+   "date": "2026-12-26",
+   "lang": "en"
+  },
+  {
+   "id": "OGPQTW_06t4",
+   "title": "Tensions flare in Bangladesh ahead of Sheikh Hasina’s planned return | DW News",
+   "channel": "DW News",
+   "date": "2026-12-26",
+   "lang": "en"
+  },
+  {
+   "id": "B-xo5H3-WE0",
+   "title": "Tensión en Bangladesh por el posible regreso de Sheikh Hasina • FRANCE 24 Español",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-12-26",
+   "lang": "es"
+  },
+  {
    "id": "Bg5xognDhBY",
    "title": "بنغلادش: احتمال عودة الشيخة حسينة يثير التوتر وعائلات الضحايا تطالب بالعدالة",
    "channel": "فرانس 24 / FRANCE 24 Arabic",
@@ -1615,6 +1650,13 @@
  ],
  "morocco": [
   {
+   "id": "awcXXUTm3iQ",
+   "title": "The last chapter of colonialism? | DW News",
+   "channel": "DW News",
+   "date": "2026-12-26",
+   "lang": "en"
+  },
+  {
    "id": "8BKpVvx78eE",
    "title": "El jardín de Marrakech cobra vida con el arte",
    "channel": "euronews (en español)",
@@ -1735,6 +1777,55 @@
   }
  ],
  "cuba": [
+  {
+   "id": "aJyYIW7frms",
+   "title": "Cuba, bajo presión: ¿qué significan los movimientos militares de EE. UU.?",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-12-26",
+   "lang": "es"
+  },
+  {
+   "id": "YyK2a6YMGvo",
+   "title": "Avistan un buque de guerra de EE. UU. frente a la costas cubanas",
+   "channel": "DW Español",
+   "date": "2026-12-26",
+   "lang": "es"
+  },
+  {
+   "id": "Vvf02Fu_f14",
+   "title": "Trump to limit China's AI chip access; Pentagon pressures Cuba",
+   "channel": "CBS News",
+   "date": "2026-12-26",
+   "lang": "en"
+  },
+  {
+   "id": "6_7qOB_DEyQ",
+   "title": "Orlando J. Pérez: \"Los movimientos militares de EE. UU. cerca a cuba hay que tomarlos en serio\"",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-12-26",
+   "lang": "es"
+  },
+  {
+   "id": "-o6XqnvVabM",
+   "title": "U.S. warship spotted off the coast of Cuba",
+   "channel": "ABC News",
+   "date": "2026-12-26",
+   "lang": "en"
+  },
+  {
+   "id": "oXbpaEFgEQE",
+   "title": "Avistan buque de guerra de EE.UU. frente a la costa de Cuba",
+   "channel": "CNN en Español",
+   "date": "2026-12-26",
+   "lang": "es"
+  },
+  {
+   "id": "sApBflDwXk8",
+   "title": "Ukraine truce ends, US warship off Cuba and couriers in Russia’s coldest city",
+   "channel": "Reuters",
+   "date": "2026-12-26",
+   "lang": "en"
+  },
   {
    "id": "cSgj_kgxpw0",
    "title": "US Navy warship spotted off Cuba as tensions rise",
