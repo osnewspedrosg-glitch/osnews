@@ -459,6 +459,7 @@ china: [
       { id: "cemXFWre8NQ", title: "US-China Trade Truce Extended By Six Months | Daybreak Europe 12/24/2026", channel: "Bloomberg Television", date: "2026-12-24" },
       { id: "3784m32vyvk", title: "US and China Extend Trade Truce, UAE Exits Trump-Linked Crypto Investment", channel: "Bloomberg Television", date: "2026-12-24" },
       { id: "cydK8ZqpG2Y", title: "US and China agree six-month extension of Busan trade pact", channel: "Reuters", date: "2026-12-24" },
+      { id: "cJTceLgZSyU", title: "An American Pope, Global Chip Race with China, |  Bloomberg This Weekend: Dec 26, 2026", channel: "Bloomberg Television", date: "2026-12-24" },
       { id: "edaqUr3fd5s", title: "China: esculturas gigantes de neve e castelos de gelo atraem visitantes a Harbin", channel: "Euronews em Português", date: "2026-12-23" },
       { id: "N-twJrZT2wc", title: "China Said to Mull Rare Earth Curbs Over US Chip Bill | The Pulse 12/23/2026", channel: "Bloomberg Television", date: "2026-12-23" },
       { id: "aAa81Dg8DVQ", title: "What China Is Doing to Save Its Stock Market", channel: "Bloomberg Television", date: "2026-12-23" },
@@ -666,6 +667,11 @@ china: [
       { id: "dug8TbVaxKk", title: "EPP suspends Vučić's SNS over ties with Russia and China", channel: "euronews", date: "2026-12-08" }
     ],
 india: [
+      { id: "Bg5xognDhBY", title: "بنغلادش: احتمال عودة الشيخة حسينة يثير التوتر وعائلات الضحايا تطالب بالعدالة", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2026-12-26" },
+      { id: "V_PPTpEctRU", title: "Blast at Indian mine kills at least five | DW News", channel: "DW News", date: "2026-12-26" },
+      { id: "npxDTX68YII", title: "Violences au Bangladesh avant l'hypothétique retour de Hasina • FRANCE 24", channel: "FRANCE 24", date: "2026-12-26" },
+      { id: "IG1R9lsYsC8", title: "Ex PM Hasina to return to Bangladesh on Monday • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-12-26" },
+      { id: "d13BIXHOBEc", title: "What do Bangladeshis think about Sheikh Hasina's proposed return? | BBC News India", channel: "BBC News India", date: "2026-12-26" },
       { id: "tSH0OgFHBPM", title: "Bangladesh guards patrol Indian border as ousted leader Hasina plans to end exile and return home", channel: "Associated Press", date: "2026-12-25" },
       { id: "bcmHTwq93lY", title: "How a Flash Jam turned strangers into a choir in Kolkata | BBC News India", channel: "BBC News India", date: "2026-12-25" },
       { id: "vlY0vz1fPfo", title: "بنغلاديش: الشيخة حسينة من رئاسة الحكومة إلى حكم بالإعدام غيابيًا", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2026-12-25" },
@@ -809,6 +815,13 @@ morocco: [
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
 cuba: [
+      { id: "cSgj_kgxpw0", title: "US Navy warship spotted off Cuba as tensions rise", channel: "Reuters", date: "2026-12-26" },
+      { id: "5pJjip0QCSs", title: "US increasing pressure on Cuba", channel: "ABC News", date: "2026-12-26" },
+      { id: "wnljAjGpQK0", title: "U.S. warship spotted near Cuba", channel: "NBC News", date: "2026-12-26" },
+      { id: "PDdBbV4S21g", title: "CUBA  Los pasajeros de un crucero avistan un buque de guerra de EE UU frente a la costa cubana", channel: "EL PAÍS", date: "2026-12-26" },
+      { id: "sn0umWKgWFU", title: "US warship spotted off Cuban coast • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-12-26" },
+      { id: "HdjKx4Syg5w", title: "Eyewitnesses spot US warship off Cuba | DW News", channel: "DW News", date: "2026-12-26" },
+      { id: "75LCsRxur9E", title: "US warship off Cuba as fears of military strike mount", channel: "CNN", date: "2026-12-26" },
       { id: "QIiOfvqlpwM", title: "“Cuba es una nación fallida”: Trump aborda las tensiones con la isla", channel: "CNN en Español", date: "2026-12-25" },
       { id: "gm3jFixg2j8", title: "كوبا: هافانا تعزز استعداداتها الدفاعية وسط مخاوف من تدخّل عسكري أمريكي", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2026-12-25" },
       { id: "zSb8jcFEX5A", title: "Trump refuses to rule out military action against Cuba • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-12-25" },
