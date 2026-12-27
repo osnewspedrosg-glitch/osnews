@@ -669,6 +669,8 @@ china: [
       { id: "dug8TbVaxKk", title: "EPP suspends Vučić's SNS over ties with Russia and China", channel: "euronews", date: "2026-12-08" }
     ],
 india: [
+      { id: "rnp_3fKbPu4", title: "The billion-year-old landscape that looks like a giant maze | Jharkhand | BBC News India", channel: "BBC News India", date: "2026-12-27" },
+      { id: "8aL0OZzMJ_E", title: "India: Young innovators take on microplastics | DW News", channel: "DW News", date: "2026-12-27" },
       { id: "StT4UoA2_LA", title: "Bangladesh unrest grows ahead of Sheikh Hasina's planned return | DW News", channel: "DW News", date: "2026-12-26" },
       { id: "OGPQTW_06t4", title: "Tensions flare in Bangladesh ahead of Sheikh Hasina’s planned return | DW News", channel: "DW News", date: "2026-12-26" },
       { id: "B-xo5H3-WE0", title: "Tensión en Bangladesh por el posible regreso de Sheikh Hasina • FRANCE 24 Español", channel: "FRANCE 24 Español", date: "2026-12-26" },
@@ -801,6 +803,7 @@ india: [
       { id: "1MQ0WnDAKls", title: "Indian man jailed for over 19 years for failed plot to kill Sikh leader | DW News", channel: "DW News", date: "2026-11-21" }
     ],
 morocco: [
+      { id: "PGJ-q_xfyoE", title: "بعد اتهام باريس.. هل يغيّر المغرب تحالفاته الصناعية؟ | نيوز زووم", channel: "DW عربية", date: "2026-12-26" },
       { id: "awcXXUTm3iQ", title: "The last chapter of colonialism? | DW News", channel: "DW News", date: "2026-12-26" },
       { id: "8BKpVvx78eE", title: "El jardín de Marrakech cobra vida con el arte", channel: "euronews (en español)", date: "2026-12-23" },
       { id: "drOf8n4uS_o", title: "إسرائيل تسمي أول سفير لها في المغرب بعد خطوة مماثلة قامت بها المملكة", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2026-12-21" },
@@ -821,6 +824,10 @@ morocco: [
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
 cuba: [
+      { id: "QWjzdjGaOrk", title: "Cuban Americans in Little Havana express renewed hope for a free Cuba", channel: "CBS Miami", date: "2026-12-27" },
+      { id: "dkK0Xkp3Dbk", title: "Cubans on edge after U.S. warships spotted", channel: "NBC News", date: "2026-12-27" },
+      { id: "a0Xbbx65ReQ", title: "Tensions between U.S., Cuba continue to rise", channel: "CBS Evening News", date: "2026-12-27" },
+      { id: "XDfwp_rXbRI", title: "U.S. warship spotted near Cuba as Trump weighs military action", channel: "NBC News", date: "2026-12-27" },
       { id: "aJyYIW7frms", title: "Cuba, bajo presión: ¿qué significan los movimientos militares de EE. UU.?", channel: "FRANCE 24 Español", date: "2026-12-26" },
       { id: "YyK2a6YMGvo", title: "Avistan un buque de guerra de EE. UU. frente a la costas cubanas", channel: "DW Español", date: "2026-12-26" },
       { id: "Vvf02Fu_f14", title: "Trump to limit China's AI chip access; Pentagon pressures Cuba", channel: "CBS News", date: "2026-12-26" },
