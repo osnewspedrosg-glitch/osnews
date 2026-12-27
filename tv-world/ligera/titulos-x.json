@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T00:07:53+01:00",
+  "fetched_at": "2026-12-27T08:29:24+01:00",
   "timezone": "Europe/Madrid",
   "method": "x.search_posts_all, cuentas oficiales, desde 2026-10-01T00:00:00Z, -is:retweet -is:reply",
   "accounts": [
@@ -45,6 +45,18 @@
   ],
   "countries": {
     "china": [
+      {
+        "id": "2137068488267104450",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-27",
+        "time": "07:10",
+        "text": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports https://t.co/OjNc1J3s2e",
+        "url": "https://x.com/Reuters/status/2137068488267104450",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2136935344537014300",
         "account": "dw_espanol",
@@ -1414,18 +1426,6 @@
         "scope": "tv"
       },
       {
-        "id": "2135334534942019933",
-        "account": "el_pais",
-        "name": "EL PAÍS",
-        "date": "2026-12-22",
-        "time": "12:20",
-        "text": "La Cámara de Representantes de Estados Unidos ha aprobado por unanimidad este lunes el paquete de medidas impulsado la víspera desde el Senado para restringir la venta de chips avanzados de inteligencia artificial a China https://t.co/OJqrYNG4sP",
-        "url": "https://x.com/el_pais/status/2135334534942019933",
-        "lang": "",
-        "role": "tv",
-        "scope": "tv"
-      },
-      {
         "id": "2135334555187871820",
         "account": "Reuters",
         "name": "Reuters",
@@ -1433,6 +1433,18 @@
         "time": "12:20",
         "text": "Chinese satellite weapon test marks ‘Sputnik moment’ in new space race https://t.co/V4j3k0017m",
         "url": "https://x.com/Reuters/status/2135334555187871820",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2135334534942019933",
+        "account": "el_pais",
+        "name": "EL PAÍS",
+        "date": "2026-12-22",
+        "time": "12:20",
+        "text": "La Cámara de Representantes de Estados Unidos ha aprobado por unanimidad este lunes el paquete de medidas impulsado la víspera desde el Senado para restringir la venta de chips avanzados de inteligencia artificial a China https://t.co/OJqrYNG4sP",
+        "url": "https://x.com/el_pais/status/2135334534942019933",
         "lang": "",
         "role": "tv",
         "scope": "tv"
@@ -3550,18 +3562,6 @@
         "scope": "tv"
       },
       {
-        "id": "2133543988208550030",
-        "account": "Reuters",
-        "name": "Reuters",
-        "date": "2026-12-17",
-        "time": "13:45",
-        "text": "🔊 Commerce Secretary Howard Lutnick is on Capitol Hill today, facing questions over Nvidia chip smuggling to China and 'whether the Commerce Department, which oversees export controls, is doing enough to keep them from getting to China.’ @alexalper on Reuters World News https://t.co/a6nqDmGDeU",
-        "url": "https://x.com/Reuters/status/2133543988208550030",
-        "lang": "en",
-        "role": "tv",
-        "scope": "tv"
-      },
-      {
         "id": "2133544023415488727",
         "account": "Reuters",
         "name": "Reuters",
@@ -3569,6 +3569,18 @@
         "time": "13:45",
         "text": "Nvidia's H200 is most advanced chip US will sell to China but limit will rise, Bessent says https://t.co/ALoqy02IXE",
         "url": "https://x.com/Reuters/status/2133544023415488727",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2133543988208550030",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-17",
+        "time": "13:45",
+        "text": "🔊 Commerce Secretary Howard Lutnick is on Capitol Hill today, facing questions over Nvidia chip smuggling to China and 'whether the Commerce Department, which oversees export controls, is doing enough to keep them from getting to China.’ @alexalper on Reuters World News https://t.co/a6nqDmGDeU",
+        "url": "https://x.com/Reuters/status/2133543988208550030",
         "lang": "en",
         "role": "tv",
         "scope": "tv"
@@ -16077,6 +16089,198 @@
     ],
     "india": [
       {
+        "id": "2137067732843835508",
+        "account": "PMOIndia",
+        "name": "PMO India",
+        "date": "2026-12-27",
+        "time": "07:07",
+        "text": "ಕರ್ನಾಟಕದ ಬೆಂಗಳೂರು ದಕ್ಷಿಣ ಜಿಲ್ಲೆಯಲ್ಲಿ ಸಂಭವಿಸಿದ ಅಪಘಾತದಲ್ಲಿ ಜೀವಹಾನಿಯಾಗಿರುವುದು ತೀವ್ರ ದುಃಖ ತಂದಿದೆ. ಈ ದುಃಖದ ಸಮಯದಲ್ಲಿ ದುಃಖತಪ್ತ ಕುಟುಂಬಗಳಿಗೆ ನನ್ನ ಸಂತಾಪಗಳು. ಗಾಯಗೊಂಡವರೆಲ್ಲರೂ ಶೀಘ್ರವಾಗಿ ಚೇತರಿಸಿಕೊಳ್ಳಲಿ ಎಂದು ಪ್ರಾರ್ಥಿಸುತ್ತೇನೆ.\n\nಮೃತಪಟ್ಟ ಪ್ರತಿಯೊಬ್ಬರ ಹತ್ತಿರದ ಸಂಬಂಧಿಕರಿಗೆ ಪ್ರಧಾನಮಂತ್ರಿ ರಾಷ್ಟ್ರೀಯ ಪರಿಹಾರ ನಿಧಿಯಿಂದ (ಪಿ ಎಂ ಎನ್ ಆರ್ ಎಫ್) ತಲಾ 2 ಲಕ್ಷ ರೂ. ಪರಿಹಾರ ನೀಡಲಾಗುವುದು. ಗಾಯಗೊಂಡವರಿಗೆ 50,000 ರೂ. ನೀಡಲಾಗುವುದು: ಪ್ರಧಾನಮಂತ್ರಿ ಶ್ರೀ @narendramodi",
+        "url": "https://x.com/PMOIndia/status/2137067732843835508",
+        "lang": "kn",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2137066193848787365",
+        "account": "PMOIndia",
+        "name": "PMO India",
+        "date": "2026-12-27",
+        "time": "07:01",
+        "text": "Haridwar Kumbh and Gangasagar Mela set the stage for two major celebrations of faith. #MannKiBaat https://t.co/o1Gb1Qw6Ng",
+        "url": "https://x.com/PMOIndia/status/2137066193848787365",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2137065160275870114",
+        "account": "PMOIndia",
+        "name": "PMO India",
+        "date": "2026-12-27",
+        "time": "06:56",
+        "text": "Nagaland’s Hornbill Festival sets an example in waste management. #MannKiBaat https://t.co/4OXarGe0nA",
+        "url": "https://x.com/PMOIndia/status/2137065160275870114",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2137064872844370305",
+        "account": "PMOIndia",
+        "name": "PMO India",
+        "date": "2026-12-27",
+        "time": "06:55",
+        "text": "Kashi Tamil Sangamam brings Kashi and Tamil Nadu closer through their shared culture, traditions and heritage. #MannKiBaat https://t.co/chnwEm48hS",
+        "url": "https://x.com/PMOIndia/status/2137064872844370305",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2137064268889833598",
+        "account": "PMOIndia",
+        "name": "PMO India",
+        "date": "2026-12-27",
+        "time": "06:53",
+        "text": "Indian-Americans receive a special recognition in the US! #MannKiBaat https://t.co/YZDQmU6Yiw",
+        "url": "https://x.com/PMOIndia/status/2137064268889833598",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2137063499578867740",
+        "account": "PMOIndia",
+        "name": "PMO India",
+        "date": "2026-12-27",
+        "time": "06:50",
+        "text": "India Biennale is a must-visit! #MannKiBaat https://t.co/66Ym2Uq6S2",
+        "url": "https://x.com/PMOIndia/status/2137063499578867740",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2137063228337426670",
+        "account": "PMOIndia",
+        "name": "PMO India",
+        "date": "2026-12-27",
+        "time": "06:49",
+        "text": "India's chillies are adding a homegrown twist to hot sauces and opening new opportunities for farmers and entrepreneurs. #MannKiBaat https://t.co/2bLcUFAml3",
+        "url": "https://x.com/PMOIndia/status/2137063228337426670",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2137062228167913683",
+        "account": "PMOIndia",
+        "name": "PMO India",
+        "date": "2026-12-27",
+        "time": "06:45",
+        "text": "Making learning and communicating easier and more inclusive. #MannKiBaat https://t.co/paVq0B8iBJ",
+        "url": "https://x.com/PMOIndia/status/2137062228167913683",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2137061508060459483",
+        "account": "PMOIndia",
+        "name": "PMO India",
+        "date": "2026-12-27",
+        "time": "06:42",
+        "text": "Security forces in several countries are turning to Yoga! #MannKiBaat https://t.co/TmoNvpS3H3",
+        "url": "https://x.com/PMOIndia/status/2137061508060459483",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2137060806969967063",
+        "account": "PMOIndia",
+        "name": "PMO India",
+        "date": "2026-12-27",
+        "time": "06:39",
+        "text": "Uttarakhand's border villages are transforming! #MannKiBaat https://t.co/9QOYTlYr8p",
+        "url": "https://x.com/PMOIndia/status/2137060806969967063",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2137060250754994654",
+        "account": "PMOIndia",
+        "name": "PMO India",
+        "date": "2026-12-27",
+        "time": "06:37",
+        "text": "2026 was full of achievements for India! #MannKiBaat https://t.co/bSRhCXINtV",
+        "url": "https://x.com/PMOIndia/status/2137060250754994654",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2137058361908863109",
+        "account": "PMOIndia",
+        "name": "PMO India",
+        "date": "2026-12-27",
+        "time": "06:29",
+        "text": "From across India, stories of people who are quietly making a difference. Hear these stories and a lot more in today's #MannKiBaat. https://t.co/vDZlHuPF8m",
+        "url": "https://x.com/PMOIndia/status/2137058361908863109",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2137058331017826508",
+        "account": "PMOIndia",
+        "name": "PMO India",
+        "date": "2026-12-27",
+        "time": "06:29",
+        "text": "Deeply saddened by the loss of lives in the tragic mishap in Bengaluru South district of Karnataka. My condolences to the bereaved families in this hour of grief. I pray for the swift recovery of all those injured.\n\nAn ex-gratia of Rs. 2 lakh from PMNRF would be given to the next of kin of each of those who lost their lives. The injured would be given Rs. 50,000: PM @narendramodi",
+        "url": "https://x.com/PMOIndia/status/2137058331017826508",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2137032218665251037",
+        "account": "PMOIndia",
+        "name": "PMO India",
+        "date": "2026-12-27",
+        "time": "04:45",
+        "text": "#MannKiBaat at 11 AM today. Do tune in! https://t.co/DRwsNaXKgh",
+        "url": "https://x.com/PMOIndia/status/2137032218665251037",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2137018997254357336",
+        "account": "DrSJaishankar",
+        "name": "Dr. S. Jaishankar",
+        "date": "2026-12-27",
+        "time": "03:53",
+        "text": "Birthday greetings to my ministerial colleague Shri Jayant Chaudhary ji. @jayantrld \n\nPray for his wellbeing, long life, and success in all his endeavours.",
+        "url": "https://x.com/DrSJaishankar/status/2137018997254357336",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2136997995958915242",
+        "account": "el_pais",
+        "name": "EL PAÍS",
+        "date": "2026-12-27",
+        "time": "02:30",
+        "text": "El 75% de los países con varios idiomas reconocidos permiten que se utilicen en sus parlamentos nacionales. En la Cámara baja de la India se traducen simultáneamente 22 idiomas, y en Nueva Zelanda se utilizan el inglés y el maorí https://t.co/jgqRvevPYM",
+        "url": "https://x.com/el_pais/status/2136997995958915242",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
         "id": "2136845251637579993",
         "account": "CNNEE",
         "name": "CNN en Español",
@@ -18897,18 +19101,6 @@
         "scope": "country"
       },
       {
-        "id": "2133118713003929728",
-        "account": "Reuters",
-        "name": "Reuters",
-        "date": "2026-12-16",
-        "time": "09:35",
-        "text": "India coal mine blast death toll rises to 18, survivors unlikely https://t.co/EgzDhJSkdS",
-        "url": "https://x.com/Reuters/status/2133118713003929728",
-        "lang": "",
-        "role": "tv",
-        "scope": "tv"
-      },
-      {
         "id": "2133118857439015203",
         "account": "MEAIndia",
         "name": "Randhir Jaiswal",
@@ -18919,6 +19111,18 @@
         "lang": "en",
         "role": "politician",
         "scope": "country"
+      },
+      {
+        "id": "2133118713003929728",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-16",
+        "time": "09:35",
+        "text": "India coal mine blast death toll rises to 18, survivors unlikely https://t.co/EgzDhJSkdS",
+        "url": "https://x.com/Reuters/status/2133118713003929728",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
       },
       {
         "id": "2133109569908019564",
@@ -27957,6 +28161,90 @@
       }
     ],
     "cuba": [
+      {
+        "id": "2137001751236555193",
+        "account": "France24_es",
+        "name": "FRANCE 24 Español",
+        "date": "2026-12-27",
+        "time": "02:44",
+        "text": "¿Retórica, mayor presión o intervención?: Las opciones de Trump frente a Cuba\n➡️ https://t.co/EFDsTGwNDl https://t.co/LQieOXJPjW",
+        "url": "https://x.com/France24_es/status/2137001751236555193",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136998333889851489",
+        "account": "DiazCanelB",
+        "name": "Miguel Díaz-Canel Bermúdez",
+        "date": "2026-12-27",
+        "time": "02:31",
+        "text": "Mi agradecimiento por tu permanente solidaridad y defensa de la soberanía de #Cuba ante el recrudecimiento del bloqueo, el cerco energético y las amenazas de agresión militar de EE.UU. \n\n#CubaNoEstáSola https://t.co/paVv3IomtE",
+        "url": "https://x.com/DiazCanelB/status/2136998333889851489",
+        "lang": "es",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2136994221357965609",
+        "account": "France24_es",
+        "name": "FRANCE 24 Español",
+        "date": "2026-12-27",
+        "time": "02:15",
+        "text": "🇨🇺🇺🇸 #DonaldTrump asegura que #Cuba es “un Estado absolutamente fallido” y advierte que algo “dramático y positivo” ocurrirá en la isla, apuntando a un cambio de régimen. 🤔 Más allá de las declaraciones, ¿es o no Cuba un Estado fallido? ➡️ https://t.co/nLQJ3AmExE https://t.co/gVle4usR40",
+        "url": "https://x.com/France24_es/status/2136994221357965609",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136984011331215834",
+        "account": "dw_espanol",
+        "name": "DW Español",
+        "date": "2026-12-27",
+        "time": "01:34",
+        "text": "#EEUU reposiciona aviones militares en Florida, cerca de #Cuba \n\nUna veintena de aeronaves fueron movilizadas en medio de especulaciones sobre una posible operación armada en la isla. (gs)\nhttps://t.co/q8gzH9SIL1",
+        "url": "https://x.com/dw_espanol/status/2136984011331215834",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136980887472599353",
+        "account": "France24_es",
+        "name": "FRANCE 24 Español",
+        "date": "2026-12-27",
+        "time": "01:22",
+        "text": "🇨🇺 El presidente de Cuba, #MiguelDíazCanel, aseguró este sábado que en su país son conscientes del \"peligro latente de agresión\" por parte de Estados Unidos, pero sostuvo que no habrá \"rendición, ni sorpresas\" ➡️ https://t.co/0218uRMFxl https://t.co/mGK2jSBmLc",
+        "url": "https://x.com/France24_es/status/2136980887472599353",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136972179870753085",
+        "account": "France24_es",
+        "name": "FRANCE 24 Español",
+        "date": "2026-12-27",
+        "time": "00:47",
+        "text": "🇨🇺🇺🇸 Entre ejercicios militares con equipos envejecidos y una profunda crisis económica en #Cuba, tres especialistas consultados por France 24 analizan el alcance real de la capacidad disuasiva de La Habana y los riesgos de una eventual intervención ➡️ https://t.co/qP2Y6yULBY https://t.co/nwns3O5bVB",
+        "url": "https://x.com/France24_es/status/2136972179870753085",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2136967833657413812",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-27",
+        "time": "00:30",
+        "text": "🔊Cruise ship passengers spot US warship off Cuban coast. Watch Reuters World News for more https://t.co/Tty2398wcd https://t.co/frkEhz6ULp",
+        "url": "https://x.com/Reuters/status/2136967833657413812",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2136955213294760367",
         "account": "el_pais",
