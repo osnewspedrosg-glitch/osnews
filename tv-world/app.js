@@ -435,6 +435,7 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
 china: [
+      { id: "6e1Z19FNTs8", title: "Snoopy, McDull take over Hong Kong in giant-balloon parade", channel: "Reuters", date: "2026-12-27" },
       { id: "r9UPEugTSBc", title: "China attempts to exert control in waters east of Taiwan", channel: "CNN", date: "2026-12-27" },
       { id: "fy0JJH9fdYw", title: "En Chine, un monumental village de glace érigé pour le festival de Harbin • FRANCE 24", channel: "FRANCE 24", date: "2026-12-27" },
       { id: "NcUIuhY4lwg", title: "Can Europe become a superpower? EU vs. US and China | DW News", channel: "DW News", date: "2026-12-27" },
@@ -807,6 +808,7 @@ india: [
       { id: "1MQ0WnDAKls", title: "Indian man jailed for over 19 years for failed plot to kill Sikh leader | DW News", channel: "DW News", date: "2026-11-21" }
     ],
 morocco: [
+      { id: "ig0X4e1KmcI", title: "الأندلس تلغي برنامج تعليم العربية.. هل تتجه العلاقات بين المغرب وإسبانيا نحو أزمة جديدة؟", channel: "DW عربية", date: "2026-12-27" },
       { id: "PGJ-q_xfyoE", title: "بعد اتهام باريس.. هل يغيّر المغرب تحالفاته الصناعية؟ | نيوز زووم", channel: "DW عربية", date: "2026-12-26" },
       { id: "awcXXUTm3iQ", title: "The last chapter of colonialism? | DW News", channel: "DW News", date: "2026-12-26" },
       { id: "8BKpVvx78eE", title: "El jardín de Marrakech cobra vida con el arte", channel: "euronews (en español)", date: "2026-12-23" },
@@ -828,6 +830,12 @@ morocco: [
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
 cuba: [
+      { id: "X_55TCif_kk", title: "EE. UU. despliega al menos 22 aviones cisterna en Florida en medio de las tensiones con Cuba", channel: "DW Español", date: "2026-12-27" },
+      { id: "_GMGbofkkbE", title: "Will the US try in Cuba what it did in Venezuela? | DW News", channel: "DW News", date: "2026-12-27" },
+      { id: "PCucjb2l_0Y", title: "Democrats tell Trump not to take military action against Cuba", channel: "NBC News", date: "2026-12-27" },
+      { id: "W_iXYmgZa_8", title: "US military buildup near Cuba fuels fears of intervention | DW News", channel: "DW News", date: "2026-12-27" },
+      { id: "1rUECTtCm4Y", title: "U.S. ramps up military activity near Cuba", channel: "ABC News", date: "2026-12-27" },
+      { id: "cqp13fyfRfg", title: "Why has the US stepped up pressure on Cuba and what could happen next? | BBC News", channel: "BBC News", date: "2026-12-27" },
       { id: "26mPAYflWUo", title: "US ramps up military activity near Cuba", channel: "ABC News", date: "2026-12-27" },
       { id: "2ayQkHjOkCA", title: "كوبا: هافانا تتعهّد بمواجهة الضغوط الأمريكية وسط مخاوف من تدخّل عسكري", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2026-12-27" },
       { id: "t3ZSTOTHihY", title: "US ambassador says Cuba's regime is 'shaky' as military activity draws attention. #BBCNews", channel: "BBC News", date: "2026-12-27" },
