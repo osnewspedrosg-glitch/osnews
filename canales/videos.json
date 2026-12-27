@@ -1,6 +1,13 @@
 {
  "china": [
   {
+   "id": "6e1Z19FNTs8",
+   "title": "Snoopy, McDull take over Hong Kong in giant-balloon parade",
+   "channel": "Reuters",
+   "date": "2026-12-27",
+   "lang": "en"
+  },
+  {
    "id": "r9UPEugTSBc",
    "title": "China attempts to exert control in waters east of Taiwan",
    "channel": "CNN",
@@ -1692,6 +1699,13 @@
  ],
  "morocco": [
   {
+   "id": "ig0X4e1KmcI",
+   "title": "الأندلس تلغي برنامج تعليم العربية.. هل تتجه العلاقات بين المغرب وإسبانيا نحو أزمة جديدة؟",
+   "channel": "DW عربية",
+   "date": "2026-12-27",
+   "lang": "ar"
+  },
+  {
    "id": "PGJ-q_xfyoE",
    "title": "بعد اتهام باريس.. هل يغيّر المغرب تحالفاته الصناعية؟ | نيوز زووم",
    "channel": "DW عربية",
@@ -1826,6 +1840,48 @@
   }
  ],
  "cuba": [
+  {
+   "id": "X_55TCif_kk",
+   "title": "EE. UU. despliega al menos 22 aviones cisterna en Florida en medio de las tensiones con Cuba",
+   "channel": "DW Español",
+   "date": "2026-12-27",
+   "lang": "es"
+  },
+  {
+   "id": "_GMGbofkkbE",
+   "title": "Will the US try in Cuba what it did in Venezuela? | DW News",
+   "channel": "DW News",
+   "date": "2026-12-27",
+   "lang": "en"
+  },
+  {
+   "id": "PCucjb2l_0Y",
+   "title": "Democrats tell Trump not to take military action against Cuba",
+   "channel": "NBC News",
+   "date": "2026-12-27",
+   "lang": "en"
+  },
+  {
+   "id": "W_iXYmgZa_8",
+   "title": "US military buildup near Cuba fuels fears of intervention | DW News",
+   "channel": "DW News",
+   "date": "2026-12-27",
+   "lang": "en"
+  },
+  {
+   "id": "1rUECTtCm4Y",
+   "title": "U.S. ramps up military activity near Cuba",
+   "channel": "ABC News",
+   "date": "2026-12-27",
+   "lang": "en"
+  },
+  {
+   "id": "cqp13fyfRfg",
+   "title": "Why has the US stepped up pressure on Cuba and what could happen next? | BBC News",
+   "channel": "BBC News",
+   "date": "2026-12-27",
+   "lang": "en"
+  },
   {
    "id": "26mPAYflWUo",
    "title": "US ramps up military activity near Cuba",
