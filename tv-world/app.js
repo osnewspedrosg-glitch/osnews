@@ -435,6 +435,9 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
 china: [
+      { id: "r9UPEugTSBc", title: "China attempts to exert control in waters east of Taiwan", channel: "CNN", date: "2026-12-27" },
+      { id: "fy0JJH9fdYw", title: "En Chine, un monumental village de glace érigé pour le festival de Harbin • FRANCE 24", channel: "FRANCE 24", date: "2026-12-27" },
+      { id: "NcUIuhY4lwg", title: "Can Europe become a superpower? EU vs. US and China | DW News", channel: "DW News", date: "2026-12-27" },
       { id: "N-nR-BxTpmE", title: "Passengers film train derailment in Taiwan", channel: "CNN", date: "2026-12-26" },
       { id: "Vvf02Fu_f14", title: "Trump to limit China's AI chip access; Pentagon pressures Cuba", channel: "CBS News", date: "2026-12-26" },
       { id: "MoV0w6LynXM", title: "China threatens retaliation if Trump signs AI chip bill", channel: "PBS NewsHour", date: "2026-12-26" },
@@ -669,6 +672,7 @@ china: [
       { id: "dug8TbVaxKk", title: "EPP suspends Vučić's SNS over ties with Russia and China", channel: "euronews", date: "2026-12-08" }
     ],
 india: [
+      { id: "7FUSJS1AhaE", title: "'There is a difference between art and circus': Javed Akhtar in 2006 | BBC News India", channel: "BBC News India", date: "2026-12-27" },
       { id: "rnp_3fKbPu4", title: "The billion-year-old landscape that looks like a giant maze | Jharkhand | BBC News India", channel: "BBC News India", date: "2026-12-27" },
       { id: "8aL0OZzMJ_E", title: "India: Young innovators take on microplastics | DW News", channel: "DW News", date: "2026-12-27" },
       { id: "StT4UoA2_LA", title: "Bangladesh unrest grows ahead of Sheikh Hasina's planned return | DW News", channel: "DW News", date: "2026-12-26" },
@@ -824,6 +828,12 @@ morocco: [
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
 cuba: [
+      { id: "26mPAYflWUo", title: "US ramps up military activity near Cuba", channel: "ABC News", date: "2026-12-27" },
+      { id: "2ayQkHjOkCA", title: "كوبا: هافانا تتعهّد بمواجهة الضغوط الأمريكية وسط مخاوف من تدخّل عسكري", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2026-12-27" },
+      { id: "t3ZSTOTHihY", title: "US ambassador says Cuba's regime is 'shaky' as military activity draws attention. #BBCNews", channel: "BBC News", date: "2026-12-27" },
+      { id: "xd8IHL0HGro", title: "US warship spotted off Cuba, Cuban president promeses he will not surrender • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-12-27" },
+      { id: "m_qItLgvP2A", title: "Cuba : un navire de guerre américain repéré au large de l'île • FRANCE 24", channel: "FRANCE 24", date: "2026-12-27" },
+      { id: "m5G9COhOrRI", title: "Signs of US military buildup near Cuba stoke speculation of attack preparations | DW News", channel: "DW News", date: "2026-12-27" },
       { id: "QWjzdjGaOrk", title: "Cuban Americans in Little Havana express renewed hope for a free Cuba", channel: "CBS Miami", date: "2026-12-27" },
       { id: "dkK0Xkp3Dbk", title: "Cubans on edge after U.S. warships spotted", channel: "NBC News", date: "2026-12-27" },
       { id: "a0Xbbx65ReQ", title: "Tensions between U.S., Cuba continue to rise", channel: "CBS Evening News", date: "2026-12-27" },
