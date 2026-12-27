@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T08:29:24+01:00",
+  "fetched_at": "2026-12-27T16:12:46+01:00",
   "timezone": "Europe/Madrid",
   "method": "x.search_posts_all, cuentas oficiales, desde 2026-10-01T00:00:00Z, -is:retweet -is:reply",
   "accounts": [
@@ -45,6 +45,42 @@
   ],
   "countries": {
     "china": [
+      {
+        "id": "2137196824083488869",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-27",
+        "time": "15:40",
+        "text": "China completes US trade barrier probes, holds back findings https://t.co/zCV36BvP0H",
+        "url": "https://x.com/Reuters/status/2137196824083488869",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2137135168817185168",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-27",
+        "time": "11:35",
+        "text": "China completes US trade barrier probes, holds back findings https://t.co/Ubkq39YRWH",
+        "url": "https://x.com/Reuters/status/2137135168817185168",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2137131390407684457",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-27",
+        "time": "11:20",
+        "text": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports https://t.co/SetiH773sH",
+        "url": "https://x.com/Reuters/status/2137131390407684457",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2137068488267104450",
         "account": "Reuters",
@@ -16089,6 +16125,78 @@
     ],
     "india": [
       {
+        "id": "2137176701863948578",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-27",
+        "time": "14:20",
+        "text": "Indian state promises security for Sheikh Hasina's planned Bangladesh return https://t.co/Iftsp4x4wI",
+        "url": "https://x.com/Reuters/status/2137176701863948578",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2137154189356896314",
+        "account": "narendramodi",
+        "name": "Narendra Modi",
+        "date": "2026-12-27",
+        "time": "12:50",
+        "text": "Today’s #MannKiBaat covered various fascinating subjects:\n\n🇮🇳 India’s memorable achievements in 2026.\n\n🏔️ Uttarakhand’s winter tourism, revival of border villages and Telangana’s sporting success.\n\n🧘 How armed forces in foreign nations are embracing Yoga.\n\n📚 How Braille and Indian Sign Language are transforming lives.\n\n🌶️ Why the world’s largest exporter of dried chillies should also become a hot sauce powerhouse.\n\n🎨 India Biennale and why it is a must visit. \n\n🌎 Recognition of the Indian diaspora and the exciting Bharat Verse App.\n\n📖 Kashi Tamil Sangamam and the timeless wisdom of Thirukkural, now in 83 languages.\n\n♻️ How Nagaland’s Hornbill Festival is setting an example in sustainable celebrations.\n\n🙏 The upcoming Haridwar Kumbh and Gangasagar Melas.",
+        "url": "https://x.com/narendramodi/status/2137154189356896314",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2137119397030608985",
+        "account": "MEAIndia",
+        "name": "Randhir Jaiswal",
+        "date": "2026-12-27",
+        "time": "10:32",
+        "text": "From India to the world, the power of Yoga transcends boundaries!\n\nIn today's edition of #MannKiBaat, PM @narendramodi spoke on how the world is embracing the power of yoga as it is being adopted by military personnel worldwide to promote holistic fitness, physical endurance, mental resilience and inner strength.",
+        "url": "https://x.com/MEAIndia/status/2137119397030608985",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2137118128601497658",
+        "account": "MEAIndia",
+        "name": "Randhir Jaiswal",
+        "date": "2026-12-27",
+        "time": "10:27",
+        "text": "A proud moment for the Indian diaspora in the United States!\n\nIn the final edition of 2026's #MannKiBaat, PM @narendramodi expressed appreciation for passing of resolution in the US Congress regarding observance of July as Indian American Heritage Month.\n\nThe event will celebrate the cultural roots, accomplishments and enduring contributions of Indian community in the USA, highlighting the strong bonds between 🇮🇳 and 🇺🇸.",
+        "url": "https://x.com/MEAIndia/status/2137118128601497658",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2137117348893262248",
+        "account": "MEAIndia",
+        "name": "Randhir Jaiswal",
+        "date": "2026-12-27",
+        "time": "10:24",
+        "text": "Discovering the many facets of India 🇮🇳! \n\nIn #MannKiBaat, PM @narendramodi encouraged people to download Bharat Verse App and participate in quizzes and games to sharpen their knowledge of India.\n\nPlay now at https://t.co/mrziiXwxzS or on the BharatVerse app.\n\n#BharatKoJaniye https://t.co/DPTTXr7E1J",
+        "url": "https://x.com/MEAIndia/status/2137117348893262248",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2137093543722385510",
+        "account": "DrSJaishankar",
+        "name": "Dr. S. Jaishankar",
+        "date": "2026-12-27",
+        "time": "08:49",
+        "text": "In the final #MannKiBaat of 2026, PM @narendramodi looked back at 2026, highlighting the many occasions when the nation celebrated together:\n\n⭐️ Amidst global challenges, India's economy has grown at nearly 8%. Over the past decade, agriculture has also recorded its highest post-Independence growth, accompanied by a remarkable increase in agricultural exports.\n\n⭐️ Free Trade Agreements signed with several countries this year have opened new opportunities for Indian farmers, artisans and exporters.\n\n⭐️ Major international events hosted by India this year, including the AI Impact Summit and the BRICS Summit, have further enhanced India's stature on the global stage.\n\n⭐️ A World Bank report released this year highlighted that nearly 50 crore people have emerged from poverty in India over the past 10–12 years, marking one of the country's greatest achievements since Independence.\n\n⭐️Kashi Tamil Sangamam has further strengthened the centuries-old bond between Kashi and Tamil Nadu and the spirit of Ek Bharat Shreshtha Bharat. Translations of the Tirukkural into 50 additional languages were released, while 50 teachers from Tamil Nadu introduced its teachings to over 1.25 lakh schoolchildren in Varanasi, Prayagraj and Ayodhya.\n\n⭐️ India has been freed from the scourge of Naxalism and Maoist terror, transforming lives in affected regions and opening new opportunities for children and future generations.\n\n⭐️ India is the world's largest exporter of dried chillies, accounting for nearly 44% of global exports in 2024. Young startups such as Mumbai-based Naagin and Chilzo are innovating with indigenous varieties like Hathei (Manipur), Lakhori (Uttarakhand) and Dalle Khursani (Sikkim) to create distinctive chilli-based sauces.\n\n⭐️ Seven new Ramsar sites have been added this year, taking India's total to 103. The country's tiger and cheetah populations have also registered growth in recent years.\n\n⭐️ India's cultural heritage has gained further global recognition with the inclusion of Dholavira (Gujarat), the Moidams (Assam), Sarnath and historic Maratha forts in the UNESCO World Heritage List, taking India's total to 45 sites.\n\n⭐️ The US Congress passed a resolution in December 2026, with bipartisan support, commending the contributions of people of Indian origin to the United States. July has also been designated as Indian American Heritage Month.\n\n⭐️ The Bharat ko Jaaniye Quiz has evolved into a new interactive platform, the Bharat-Verse App, featuring engaging information, quizzes and games about India. All are requested to download this app and help take the initiative forward.\n\n⭐️ India won the T20 World Cup, while our daughters secured gold in hockey at the Asian Games. Our para-athletes won 114 medals, and India now has 100 Grandmasters in chess.\n\n⭐️ Vibrant Villages along the China border in Uttarakhand are witnessing positive transformation, with the development of homestay facilities creating new opportunities for tourism and local communities.\n\n⭐️ Yoga continues to expand its global footprint. World leaders and their families practise it regularly, while armed forces and security agencies in nearly 25 countries, including Canada, Singapore, Australia, the UK, Gambia, Ecuador, Sri Lanka, Japan and Germany, have also embraced Yoga.\n\n⭐️ The India Biennale is being hosted across more than 20 locations in Delhi, featuring over 100 exhibitions and providing young artists with a platform to showcase their creativity.\n\n⭐️ The Hornbill Festival witnessed participation from across India and abroad, showcasing Nagaland's rich culture and traditions. Sustainable waste-management measures, including segregation of wet and dry waste and recycling of plastic and glass bottles, helped keep the festival premises clean.\n\nDo listen: https://t.co/gtwBZnOG6e",
+        "url": "https://x.com/DrSJaishankar/status/2137093543722385510",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
         "id": "2137067732843835508",
         "account": "PMOIndia",
         "name": "PMO India",
@@ -26495,6 +26603,18 @@
     ],
     "morocco": [
       {
+        "id": "2137091108673028416",
+        "account": "el_pais",
+        "name": "EL PAÍS",
+        "date": "2026-12-27",
+        "time": "08:40",
+        "text": "De Gaza a Ucrania, pasando por el funambulismo diplomático con Marruecos y las arremetidas de Donald Trump: Feijóo aterriza en un 2027 repleto de incendios geopolíticos https://t.co/0wSgqeGcKV",
+        "url": "https://x.com/el_pais/status/2137091108673028416",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
         "id": "2135782064142291117",
         "account": "euronewses",
         "name": "euronews español",
@@ -28161,6 +28281,78 @@
       }
     ],
     "cuba": [
+      {
+        "id": "2137199291173064724",
+        "account": "France24_es",
+        "name": "FRANCE 24 Español",
+        "date": "2026-12-27",
+        "time": "15:49",
+        "text": "EE. UU. despliega una veintena de aviones cisterna en Florida en medio de la tensión con Cuba\n➡️ https://t.co/uOIG0vjNAL https://t.co/oIBTOHwbUp",
+        "url": "https://x.com/France24_es/status/2137199291173064724",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2137190850161484107",
+        "account": "BrunoRguezP",
+        "name": "Bruno Rodríguez P",
+        "date": "2026-12-27",
+        "time": "15:16",
+        "text": "Conversé telefónicamente con el estimado Canciller de #Irán @araghchi.\n\nIntercambiamos sobre el actual contexto internacional y la situación en nuestros países, provocada por la política agresiva, ilegal e imperialista del gobierno de EEUU.\n\nAgradecí la solidaridad con #Cuba del gobierno y pueblo iraníes y reiteré nuestro respaldo a la hermana nación persa.",
+        "url": "https://x.com/BrunoRguezP/status/2137190850161484107",
+        "lang": "es",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2137118137611137232",
+        "account": "euronewses",
+        "name": "euronews español",
+        "date": "2026-12-27",
+        "time": "10:27",
+        "text": "Díaz-Canel asegura que Cuba no se rendirá ante una agresión de EE.UU.\n➡️ https://t.co/gF3fHkm7JX https://t.co/RrWA05euDF",
+        "url": "https://x.com/euronewses/status/2137118137611137232",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2137104995241910349",
+        "account": "France24_fr",
+        "name": "FRANCE 24 Français",
+        "date": "2026-12-27",
+        "time": "09:35",
+        "text": "Les États-Unis déploient des avions près de Cuba, accentuant la menace d'une intervention militaire\n➡️ https://t.co/5kYOZuw61f https://t.co/ttNjdR4bHP",
+        "url": "https://x.com/France24_fr/status/2137104995241910349",
+        "lang": "fr",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2137102960937062664",
+        "account": "France24_fr",
+        "name": "FRANCE 24 Français",
+        "date": "2026-12-27",
+        "time": "09:27",
+        "text": "Les États-Unis déploient des avions près de Cuba, dont le président avertit qu'elle ne se rendra pas\n➡️ https://t.co/zUObkGt0lW https://t.co/IeO3Zwhd9M",
+        "url": "https://x.com/France24_fr/status/2137102960937062664",
+        "lang": "fr",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2137089177460093167",
+        "account": "France24_es",
+        "name": "FRANCE 24 Español",
+        "date": "2026-12-27",
+        "time": "08:32",
+        "text": "Cuba sigue en la mira de la región y del mundo ante la creciente incertidumbre por movimientos y declaraciones que apuntan a una eventual operación militar de Estados Unidos contra la isla y sus líderes. ¿Qué significan los despliegues por mar y aire? Lo analizamos con Alex Crowther, analista militar y experto en defensa\nhttps://t.co/BL1ROCo4SD",
+        "url": "https://x.com/France24_es/status/2137089177460093167",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2137001751236555193",
         "account": "France24_es",

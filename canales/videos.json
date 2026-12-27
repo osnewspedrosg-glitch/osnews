@@ -1,6 +1,27 @@
 {
  "china": [
   {
+   "id": "r9UPEugTSBc",
+   "title": "China attempts to exert control in waters east of Taiwan",
+   "channel": "CNN",
+   "date": "2026-12-27",
+   "lang": "en"
+  },
+  {
+   "id": "fy0JJH9fdYw",
+   "title": "En Chine, un monumental village de glace érigé pour le festival de Harbin • FRANCE 24",
+   "channel": "FRANCE 24",
+   "date": "2026-12-27",
+   "lang": "fr"
+  },
+  {
+   "id": "NcUIuhY4lwg",
+   "title": "Can Europe become a superpower? EU vs. US and China | DW News",
+   "channel": "DW News",
+   "date": "2026-12-27",
+   "lang": "en"
+  },
+  {
    "id": "N-nR-BxTpmE",
    "title": "Passengers film train derailment in Taiwan",
    "channel": "CNN",
@@ -997,6 +1018,13 @@
  ],
  "india": [
   {
+   "id": "7FUSJS1AhaE",
+   "title": "'There is a difference between art and circus': Javed Akhtar in 2006 | BBC News India",
+   "channel": "BBC News India",
+   "date": "2026-12-27",
+   "lang": "en"
+  },
+  {
    "id": "rnp_3fKbPu4",
    "title": "The billion-year-old landscape that looks like a giant maze | Jharkhand | BBC News India",
    "channel": "BBC News India",
@@ -1798,6 +1826,48 @@
   }
  ],
  "cuba": [
+  {
+   "id": "26mPAYflWUo",
+   "title": "US ramps up military activity near Cuba",
+   "channel": "ABC News",
+   "date": "2026-12-27",
+   "lang": "en"
+  },
+  {
+   "id": "2ayQkHjOkCA",
+   "title": "كوبا: هافانا تتعهّد بمواجهة الضغوط الأمريكية وسط مخاوف من تدخّل عسكري",
+   "channel": "فرانس 24 / FRANCE 24 Arabic",
+   "date": "2026-12-27",
+   "lang": "ar"
+  },
+  {
+   "id": "t3ZSTOTHihY",
+   "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention. #BBCNews",
+   "channel": "BBC News",
+   "date": "2026-12-27",
+   "lang": "en"
+  },
+  {
+   "id": "xd8IHL0HGro",
+   "title": "US warship spotted off Cuba, Cuban president promeses he will not surrender • FRANCE 24 English",
+   "channel": "FRANCE 24 English",
+   "date": "2026-12-27",
+   "lang": "en"
+  },
+  {
+   "id": "m_qItLgvP2A",
+   "title": "Cuba : un navire de guerre américain repéré au large de l'île • FRANCE 24",
+   "channel": "FRANCE 24",
+   "date": "2026-12-27",
+   "lang": "fr"
+  },
+  {
+   "id": "m5G9COhOrRI",
+   "title": "Signs of US military buildup near Cuba stoke speculation of attack preparations | DW News",
+   "channel": "DW News",
+   "date": "2026-12-27",
+   "lang": "en"
+  },
   {
    "id": "QWjzdjGaOrk",
    "title": "Cuban Americans in Little Havana express renewed hope for a free Cuba",
