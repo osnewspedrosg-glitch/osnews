@@ -673,6 +673,9 @@ china: [
       { id: "dug8TbVaxKk", title: "EPP suspends Vučić's SNS over ties with Russia and China", channel: "euronews", date: "2026-12-08" }
     ],
 india: [
+      { id: "L-18MYPyFxc", title: "First glimpse of Sheikh Hasina as she arrives at India-Bangladesh border | BBC News India", channel: "BBC News India", date: "2026-12-28" },
+      { id: "6GWSvkOhwnU", title: "India promises security for Sheikh Hasina's return, Bangladesh vows arrest", channel: "Reuters", date: "2026-12-28" },
+      { id: "_gUlQ7iKL-8", title: "Intensa nevada en la Cachemira india deja muertos, desaparecidos y zonas sin electricidad", channel: "FRANCE 24 Español", date: "2026-12-28" },
       { id: "7FUSJS1AhaE", title: "'There is a difference between art and circus': Javed Akhtar in 2006 | BBC News India", channel: "BBC News India", date: "2026-12-27" },
       { id: "rnp_3fKbPu4", title: "The billion-year-old landscape that looks like a giant maze | Jharkhand | BBC News India", channel: "BBC News India", date: "2026-12-27" },
       { id: "8aL0OZzMJ_E", title: "India: Young innovators take on microplastics | DW News", channel: "DW News", date: "2026-12-27" },
@@ -830,6 +833,11 @@ morocco: [
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
 cuba: [
+      { id: "1anhzMvgQaU", title: "Cubans uncertain as US and Cuba tensions rise near Havana’s shoreline", channel: "CNN", date: "2026-12-28" },
+      { id: "4hD38cbC5ro", title: "🔴 DW Noticias 27 de diciembre: Trump aumenta la presión militar sobre Cuba", channel: "DW Español", date: "2026-12-28" },
+      { id: "RhTYT2LDNls", title: "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle", channel: "NBC News", date: "2026-12-28" },
+      { id: "590LrZ2RMLk", title: "Bipartisan concern over U.S. military moves near Cuba: \"Can we not start a new war, please?\"", channel: "CBS News", date: "2026-12-28" },
+      { id: "aidjrifZFe0", title: "¿Sería legal un ataque militar de Estados Unidos contra Cuba?", channel: "FRANCE 24 Español", date: "2026-12-28" },
       { id: "X_55TCif_kk", title: "EE. UU. despliega al menos 22 aviones cisterna en Florida en medio de las tensiones con Cuba", channel: "DW Español", date: "2026-12-27" },
       { id: "_GMGbofkkbE", title: "Will the US try in Cuba what it did in Venezuela? | DW News", channel: "DW News", date: "2026-12-27" },
       { id: "PCucjb2l_0Y", title: "Democrats tell Trump not to take military action against Cuba", channel: "NBC News", date: "2026-12-27" },
