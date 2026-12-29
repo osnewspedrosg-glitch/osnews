@@ -1,6 +1,34 @@
 {
  "china": [
   {
+   "id": "FcEK7LEZcZg",
+   "title": "China condemns US action against Cuba",
+   "channel": "CNN",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "lnC9-0qILU0",
+   "title": "China's foreign minister opposes US strike on Cuba",
+   "channel": "Reuters",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "LSZ6N3aYXP8",
+   "title": "Trump to Let China Chip Curbs Become Law, Risking Trade Truce",
+   "channel": "Bloomberg Television",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "7KH-hbKDNuk",
+   "title": "🎈Snoopy and McDull take over Hong Kong waterfront",
+   "channel": "Reuters",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
    "id": "Y90XFJAHpWo",
    "title": "عُمان تراهن على الصين... هل تولد قوة اقتصادية جديدة؟  | في عمق الخبر",
    "channel": "DW عربية",
@@ -1046,6 +1074,13 @@
  ],
  "india": [
   {
+   "id": "wxdsL7J8itU",
+   "title": "Ousted Bangladesh Prime Minister Sheikh Hasina arrives at India-Bangladesh border",
+   "channel": "Reuters",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
    "id": "QqfXXQ0LA2Y",
    "title": "Fuerte nevada en Srinagar, Cachemira administrada por India, causa daños y trastorna los viajes",
    "channel": "euronews (en español)",
@@ -1270,87 +1305,17 @@
    "lang": "en"
   },
   {
-   "id": "Sn5NLntBBVk",
-   "title": "This Ladakh film is dreaming of winning the Oscar | BBC News India",
-   "channel": "BBC News India",
-   "date": "2026-12-22",
-   "lang": "en"
-  },
-  {
-   "id": "pfH9dY-pD8Q",
-   "title": "From 9/11 to Asansol mines: The man behind the world's toughest rescues | BBC News India",
-   "channel": "BBC News India",
-   "date": "2026-12-20",
-   "lang": "en"
-  },
-  {
-   "id": "-KIJB6y5MhE",
-   "title": "'I haven't put them in boxes': Karan Johar on raising his children | BBC News India",
-   "channel": "BBC News India",
-   "date": "2026-12-18",
-   "lang": "en"
-  },
-  {
-   "id": "YkFZRhsdInw",
-   "title": "Kolkata's Chinese breakfast | BBC News India",
-   "channel": "BBC News India",
-   "date": "2026-12-17",
-   "lang": "en"
-  },
-  {
-   "id": "Up6wAUWiHto",
-   "title": "\"It's tough being a bride during GTA VI launch\" | Meet India's biggest GTA fans | Behind the craze",
-   "channel": "BBC News India",
-   "date": "2026-12-16",
-   "lang": "en"
-  },
-  {
-   "id": "fq77nx-1N80",
-   "title": "'One last cup of coffee': Karan Johar on ending his chat show | BBC News India",
-   "channel": "BBC News India",
-   "date": "2026-12-16",
-   "lang": "en"
-  },
-  {
-   "id": "RO9pGlgn0LU",
-   "title": "The sweet message behind kolkata's 'sandesh' | BBC News India",
-   "channel": "BBC News India",
-   "date": "2026-12-16",
-   "lang": "en"
-  },
-  {
-   "id": "PLXGHP096fs",
-   "title": "More than 50 workers remain trapped after Bengal mine collapse | BBC News India",
-   "channel": "BBC News India",
-   "date": "2026-12-15",
-   "lang": "en"
-  },
-  {
-   "id": "TegaM1Y5LSo",
-   "title": "The story of the potato in Kolkata biryani | BBC News India",
-   "channel": "BBC News India",
-   "date": "2026-12-15",
-   "lang": "en"
-  },
-  {
-   "id": "wrB0Xy1eMC0",
-   "title": "'Actors are not candid anymore': Karan Johar on ending 'Koffee With Karan' | BBC News India",
-   "channel": "BBC News India",
-   "date": "2026-12-14",
-   "lang": "en"
-  },
-  {
-   "id": "_UEC8eL8WFI",
-   "title": "Passengers frustrated after IndiGo flight cancellations | BBC News India",
-   "channel": "BBC News India",
-   "date": "2026-12-14",
-   "lang": "en"
-  },
-  {
    "id": "R4wMC-e-dTU",
    "title": "How the BBC got rare access to report on Punjab's drug crisis | BBC News India",
    "channel": "BBC News India",
    "date": "2026-12-23",
+   "lang": "en"
+  },
+  {
+   "id": "Sn5NLntBBVk",
+   "title": "This Ladakh film is dreaming of winning the Oscar | BBC News India",
+   "channel": "BBC News India",
+   "date": "2026-12-22",
    "lang": "en"
   },
   {
@@ -1417,6 +1382,13 @@
    "lang": "en"
   },
   {
+   "id": "pfH9dY-pD8Q",
+   "title": "From 9/11 to Asansol mines: The man behind the world's toughest rescues | BBC News India",
+   "channel": "BBC News India",
+   "date": "2026-12-20",
+   "lang": "en"
+  },
+  {
    "id": "eVS4hAynvqk",
    "title": "How India became a chess superpower",
    "channel": "CNN",
@@ -1452,6 +1424,13 @@
    "lang": "en"
   },
   {
+   "id": "-KIJB6y5MhE",
+   "title": "'I haven't put them in boxes': Karan Johar on raising his children | BBC News India",
+   "channel": "BBC News India",
+   "date": "2026-12-18",
+   "lang": "en"
+  },
+  {
    "id": "uzj5hxUVa3M",
    "title": "How the US and China pushed Europe towards India | Berlin Briefing Podcast",
    "channel": "DW News",
@@ -1477,6 +1456,13 @@
    "title": "The Week in Numbers: US-India trade bonanza, TikTok's EU trouble",
    "channel": "Reuters",
    "date": "2026-12-18",
+   "lang": "en"
+  },
+  {
+   "id": "YkFZRhsdInw",
+   "title": "Kolkata's Chinese breakfast | BBC News India",
+   "channel": "BBC News India",
+   "date": "2026-12-17",
    "lang": "en"
   },
   {
@@ -1529,6 +1515,27 @@
    "lang": "en"
   },
   {
+   "id": "Up6wAUWiHto",
+   "title": "\"It's tough being a bride during GTA VI launch\" | Meet India's biggest GTA fans | Behind the craze",
+   "channel": "BBC News India",
+   "date": "2026-12-16",
+   "lang": "en"
+  },
+  {
+   "id": "fq77nx-1N80",
+   "title": "'One last cup of coffee': Karan Johar on ending his chat show | BBC News India",
+   "channel": "BBC News India",
+   "date": "2026-12-16",
+   "lang": "en"
+  },
+  {
+   "id": "RO9pGlgn0LU",
+   "title": "The sweet message behind kolkata's 'sandesh' | BBC News India",
+   "channel": "BBC News India",
+   "date": "2026-12-16",
+   "lang": "en"
+  },
+  {
    "id": "_I1Hdf83Ryo",
    "title": "EU and India seal historic trade deal covering nearly 2 billion people | DW News",
    "channel": "DW News",
@@ -1561,6 +1568,34 @@
    "title": "LIVE: Modi attends the EU-India summit in Brussels",
    "channel": "Associated Press",
    "date": "2026-12-16",
+   "lang": "en"
+  },
+  {
+   "id": "PLXGHP096fs",
+   "title": "More than 50 workers remain trapped after Bengal mine collapse | BBC News India",
+   "channel": "BBC News India",
+   "date": "2026-12-15",
+   "lang": "en"
+  },
+  {
+   "id": "TegaM1Y5LSo",
+   "title": "The story of the potato in Kolkata biryani | BBC News India",
+   "channel": "BBC News India",
+   "date": "2026-12-15",
+   "lang": "en"
+  },
+  {
+   "id": "wrB0Xy1eMC0",
+   "title": "'Actors are not candid anymore': Karan Johar on ending 'Koffee With Karan' | BBC News India",
+   "channel": "BBC News India",
+   "date": "2026-12-14",
+   "lang": "en"
+  },
+  {
+   "id": "_UEC8eL8WFI",
+   "title": "Passengers frustrated after IndiGo flight cancellations | BBC News India",
+   "channel": "BBC News India",
+   "date": "2026-12-14",
    "lang": "en"
   },
   {
@@ -1931,6 +1966,1770 @@
   }
  ],
  "cuba": [
+  {
+   "id": "f_3asHf_LHs",
+   "title": "US-Demokraten wollen Trumps Kuba-Politik schnell stoppen",
+   "channel": "euronews (deutsch)",
+   "date": "2026-12-29",
+   "lang": "de"
+  },
+  {
+   "id": "HCGo2rfr9rA",
+   "title": "US-Demokraten wollen Trumps Kuba-Politik schnell stoppen",
+   "channel": "euronews (deutsch)",
+   "date": "2026-12-29",
+   "lang": "de"
+  },
+  {
+   "id": "9EIRvgDT-dc",
+   "title": "Cuba, i democratici promettono battaglia a Trump in Congresso mentre l'UE invita alla \"moderazione\"",
+   "channel": "euronews (in Italiano)",
+   "date": "2026-12-29",
+   "lang": "it"
+  },
+  {
+   "id": "MrfxPDM3Os0",
+   "title": "Cuba, i democratici promettono battaglia a Trump in Congresso mentre l'UE invita alla \"moderazione\"",
+   "channel": "euronews (in Italiano)",
+   "date": "2026-12-29",
+   "lang": "it"
+  },
+  {
+   "id": "p7XDeVoHFyU",
+   "title": "MTG: Trump’s Cuba strikes will keep GOP from winning in 2028",
+   "channel": "CNN",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "h8cRzDp_0r4",
+   "title": "WATCH LIVE: United Nations Security Council holds emergency meeting on U.S. strike in Cuba",
+   "channel": "PBS NewsHour",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "s21gu9FM9Q0",
+   "title": "EURONEWS HOY | Las noticias del 29 de diciembre de 2026: Trump amenaza con ir hasta el final en Cuba",
+   "channel": "euronews (en español)",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "J-QV_BG5XA0",
+   "title": "Trump's attack on Cuba: What can Europe do beyond condemning the US? | DW News",
+   "channel": "DW News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "Q3bP75qv7xs",
+   "title": "'Not drones that would have threatened Florida' says analyst on Cuba drones. #BBCNews",
+   "channel": "BBC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "M5SzDMMwoJg",
+   "title": "EN VIVO | La ONU se reúne para tratar el tema de CUBA y Estados Unidos | ELPAÍS",
+   "channel": "EL PAÍS",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "QoQQokar5Qs",
+   "title": "New details on US strike on Cuba & other top stories | Dec. 29",
+   "channel": "ABC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "PPRWFjyrpxk",
+   "title": "Leaders call for US-Cuba de-escalation",
+   "channel": "Reuters",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "CpKEnwO2WfU",
+   "title": "EN VIVIO |  Vista de la HABANA en medio de la tensión con Estados Unidos | EL PAÍS",
+   "channel": "EL PAÍS",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "GvOqqic1i2w",
+   "title": "Live: UN Security Council meets on Cuba situation",
+   "channel": "CNN",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "m87HjciT0ww",
+   "title": "Airspace restriction over Cuba extended by FAA until at least Tuesday afternoon",
+   "channel": "CBS Miami",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "kKU5Fl9m8Ck",
+   "title": "Frappes à Cuba : \"Les Cubains ont toujours eu ce fantôme derrière eux\" • FRANCE 24",
+   "channel": "FRANCE 24",
+   "date": "2026-12-29",
+   "lang": "fr"
+  },
+  {
+   "id": "iDxEW3SbUCg",
+   "title": "Cuba rompe relaciones con EE. UU. y aumenta la vigilancia sobre sus ciudadanos",
+   "channel": "DW Español",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "_nX4yVkQKao",
+   "title": "Frappes des États-Unis à Cuba : le jour d'après • FRANCE 24",
+   "channel": "FRANCE 24",
+   "date": "2026-12-29",
+   "lang": "fr"
+  },
+  {
+   "id": "YVNc1kSFIFM",
+   "title": "Cuban president denies seeking talks with the U.S.",
+   "channel": "NBC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "Tq0rdFwoiyI",
+   "title": "Cuba president denies talks with US at rally. #Cuba #Havana #US #BBCNews",
+   "channel": "BBC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "wncs2kCQRqg",
+   "title": "US-Angriff auf Kuba: Experte erklärt Trumps \"Anakonda-Strategie\" gegen Havanna",
+   "channel": "euronews (deutsch)",
+   "date": "2026-12-29",
+   "lang": "de"
+  },
+  {
+   "id": "2P_wxRvPqQg",
+   "title": "Visual analysis appears to contradict Trump’s claim of Cuba threat",
+   "channel": "CNN",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "VspL2uqttME",
+   "title": "Cuba : une vraie menace pour les États-Unis ? • FRANCE 24",
+   "channel": "FRANCE 24",
+   "date": "2026-12-29",
+   "lang": "fr"
+  },
+  {
+   "id": "9_Hwtm_8Mh8",
+   "title": "What happens next after the United States conducted airstrikes on Cuba?",
+   "channel": "CBS Miami",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "FcEK7LEZcZg",
+   "title": "China condemns US action against Cuba",
+   "channel": "CNN",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "FZy65cujGXc",
+   "title": "كوبا - الولايات المتحدة.. هل يتكرر \"السيناريو الفنزويلي\" في هافانا؟",
+   "channel": "فرانس 24 / FRANCE 24 Arabic",
+   "date": "2026-12-29",
+   "lang": "ar"
+  },
+  {
+   "id": "QwBwXG9gkGU",
+   "title": "How military action impacts the relationship between the United States and Cuba",
+   "channel": "CBS Miami",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "MySk_7lEab4",
+   "title": "Trump faces mounting questions over Cuba strikes | Reuters World News",
+   "channel": "Reuters",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "2RRMRkBxkik",
+   "title": "موارد كوبا الطبيعية في قلب الحسابات الأمريكية",
+   "channel": "فرانس 24 / FRANCE 24 Arabic",
+   "date": "2026-12-29",
+   "lang": "ar"
+  },
+  {
+   "id": "dpaPmFoGfHw",
+   "title": "Cuba : des rassemblements de soutien partout dans le monde • FRANCE 24",
+   "channel": "FRANCE 24",
+   "date": "2026-12-29",
+   "lang": "fr"
+  },
+  {
+   "id": "0pu5HYqYz8k",
+   "title": "Cubans celebrate in Miami’s Little Havana after US strikes. #US #Cuba #BBCNews",
+   "channel": "BBC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "cdSvYxZGlKY",
+   "title": "Cuba: democratas no Congresso dos EUA prometem travar ataques de Trump",
+   "channel": "Euronews em Português",
+   "date": "2026-12-29",
+   "lang": "pt"
+  },
+  {
+   "id": "DezjkitVbLI",
+   "title": "US strikes Cuba: The most significant military escalation since the 1960s? • FRANCE 24 English",
+   "channel": "FRANCE 24 English",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "2y7pOfTKsFE",
+   "title": "بين مؤيد ومعارض.. الضربات الأمريكية على كوبا تعمّق الانقسام في أمريكا اللاتينية",
+   "channel": "فرانس 24 / FRANCE 24 Arabic",
+   "date": "2026-12-29",
+   "lang": "ar"
+  },
+  {
+   "id": "KOZDZuKNZDg",
+   "title": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
+   "channel": "FRANCE 24 English",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "wWQ-OEdN7xQ",
+   "title": "26 países de la UE piden calma por Cuba",
+   "channel": "euronews (en español)",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "B2kFHOcU5kA",
+   "title": "غضب في الشوارع الأوروبية تنديدا بالضربات الأمريكية على كوبا",
+   "channel": "فرانس 24 / FRANCE 24 Arabic",
+   "date": "2026-12-29",
+   "lang": "ar"
+  },
+  {
+   "id": "2ZmvC3i0z_Y",
+   "title": "Protestas en todo el mundo por el ataque de EE. UU contra Cuba",
+   "channel": "DW Español",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "OZ06l_ERHb0",
+   "title": "Incendios y daños en instalaciones militares cubanas tras ataques de EE.UU.",
+   "channel": "CNN en Español",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "XfvNwymIxAY",
+   "title": "Kein Wort vom Rechtsbruch: EU-Erklärung zu Kuba bleibt vorsichtig",
+   "channel": "euronews (deutsch)",
+   "date": "2026-12-29",
+   "lang": "de"
+  },
+  {
+   "id": "LnmQbhgphZY",
+   "title": "كوبا تتحدى التهديدات الأمريكية.. والرئيس يتعهد بعدم الاستسلام",
+   "channel": "فرانس 24 / FRANCE 24 Arabic",
+   "date": "2026-12-29",
+   "lang": "ar"
+  },
+  {
+   "id": "A4mBDh-h7GI",
+   "title": "Trump Admin Told Lawmakers Cuba Posed No Imminent Threat. What You Need To Know - December 29",
+   "channel": "ABC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "mmrhy4L-u-I",
+   "title": "The legality of attacking Cuba: Legal experts say US strikes may be unconstitutional • FRANCE 24",
+   "channel": "FRANCE 24 English",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "7mUtzIWiPb8",
+   "title": "Is the US attack on Cuba legal? Trump faces mounting questions • FRANCE 24 English",
+   "channel": "FRANCE 24 English",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "0Pj1kJxi-8E",
+   "title": "Cuban diaspora in Miami celebrates US strikes on Havana • FRANCE 24 English",
+   "channel": "FRANCE 24 English",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "lle65L1DMDk",
+   "title": "Thousands protest worldwide against US strikes on Cuba • FRANCE 24 English",
+   "channel": "FRANCE 24 English",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "lGKxEUJlsFE",
+   "title": "Democrats vow to restrain Trump on Cuba once they take control of Congress in January",
+   "channel": "euronews",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "d3WUlzdzr4k",
+   "title": "Miguel Díaz-Canel niega que se mantengan conversaciones con EE.UU. tras ataques",
+   "channel": "CNN en Español",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "aZpLd5U27gc",
+   "title": "Democrats vow to restrain Trump on Cuba once they take control of Congress in January",
+   "channel": "euronews",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "TN9tXtCS7PA",
+   "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress • FRANCE 24",
+   "channel": "FRANCE 24 English",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "UB8aB7RCDuQ",
+   "title": "US strikes on Cuba divide Latin America • FRANCE 24 English",
+   "channel": "FRANCE 24 English",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "tbtiAZDiKug",
+   "title": "\"Ici, personne ne se rend, merde !\" : le message de Cuba aux États-Unis après les frappes",
+   "channel": "FRANCE 24",
+   "date": "2026-12-29",
+   "lang": "fr"
+  },
+  {
+   "id": "CKk4CoUgX3w",
+   "title": "ترامب يقصف كوبا.. ضربة محدودة أم بداية إسقاط النظام؟ | نيوز زووم",
+   "channel": "DW عربية",
+   "date": "2026-12-29",
+   "lang": "ar"
+  },
+  {
+   "id": "_pqcJlfdTkk",
+   "title": "Eslovaquia bloquea la respuesta común de la UE al ataque contra Cuba",
+   "channel": "euronews (en español)",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "4YgfKF9QxNk",
+   "title": "Experts question Trump's claims about Cuba's weapons",
+   "channel": "Reuters",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "XOcVeOwiA9w",
+   "title": "US bombing of Havana seen as Anaconda Plan to force Cuba into deal, analyst says",
+   "channel": "euronews",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "_-3gdkDPtXY",
+   "title": "US bombing of Havana seen as Anaconda Plan to force Cuba into deal, analyst says",
+   "channel": "euronews",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "WBJ-I-B4mbo",
+   "title": "UK 'can't support' US strikes on Cuba, says foreign secretary | BBC News",
+   "channel": "BBC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "faczcm_u-S4",
+   "title": "Airlines cancel flights to Cuba in wake of U.S. airstrikes",
+   "channel": "CBS Miami",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "goxxhxBenG4",
+   "title": "Cuban American community in South Florida hopeful, nervous in wake of U.S. airstrikes on Cuba",
+   "channel": "CBS Miami",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "ej4HK_nksBE",
+   "title": "'Nobody here surrenders': Cuban president reacts to US strikes • FRANCE 24 English",
+   "channel": "FRANCE 24 English",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "ITe96P4g0dM",
+   "title": "Trump sends a stern warning to Cuba after US airstrikes",
+   "channel": "ABC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "cfs50xkTVCk",
+   "title": "Oleada de protestas contra los ataques de EE.UU: \"Manos fuera de Cuba\"",
+   "channel": "euronews (en español)",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "-1SpSrw1D0c",
+   "title": "President Donald Trump, federal officials explain U.S. strikes on Cuba",
+   "channel": "CBS Miami",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "t_Zvyn98BOk",
+   "title": "South Florida celebrates U.S. airstrikes on Cuba as nation waits to see what's next",
+   "channel": "CBS Miami",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "t5bAw3jrhn8",
+   "title": "Cuba, UE chiede moderazione: Slovacchia non approva, dichiarazione a 26",
+   "channel": "euronews (in Italiano)",
+   "date": "2026-12-29",
+   "lang": "it"
+  },
+  {
+   "id": "0c9gHT4EMsA",
+   "title": "\"Tirem as mãos de Cuba\": manifestantes por toda a Europa protestam contra ataques dos EUA a Havana",
+   "channel": "Euronews em Português",
+   "date": "2026-12-29",
+   "lang": "pt"
+  },
+  {
+   "id": "Q_KA17561uI",
+   "title": "\"Tirem as mãos de Cuba\": manifestantes por toda a Europa protestam contra ataques dos EUA a Havana",
+   "channel": "Euronews em Português",
+   "date": "2026-12-29",
+   "lang": "pt"
+  },
+  {
+   "id": "Bl_qflQ8OAw",
+   "title": "UK hasn't seen evidence to justify US strikes on Cuba says Ed Miliband",
+   "channel": "Guardian News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "Wxuph9Lz2ns",
+   "title": "كوبا.. إلى أي مدى يمكن أن يصل التدخل الأمريكي؟ • فرانس 24",
+   "channel": "فرانس 24 / FRANCE 24 Arabic",
+   "date": "2026-12-29",
+   "lang": "ar"
+  },
+  {
+   "id": "f7Bf66Vt9mw",
+   "title": "Havana residents recall night of US strikes",
+   "channel": "Reuters",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "irBs8fO1fEk",
+   "title": "Cuban president denies holding talks with US after strikes",
+   "channel": "CNN",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "Qzo7ulP3jfg",
+   "title": "Protestas en EE. UU. contra el ataque a Cuba",
+   "channel": "euronews (en español)",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "bk1LdIHky6g",
+   "title": "Europa in piazza contro i raid USA su L'Avana e in difesa di Cuba",
+   "channel": "euronews (in Italiano)",
+   "date": "2026-12-29",
+   "lang": "it"
+  },
+  {
+   "id": "My9oN8QFJUY",
+   "title": "Eslováquia bloqueia declaração conjunta da UE de apelo à contenção em Cuba",
+   "channel": "Euronews em Português",
+   "date": "2026-12-29",
+   "lang": "pt"
+  },
+  {
+   "id": "kOtDbaPD5QE",
+   "title": "Europa in piazza contro i raid USA su L'Avana e in difesa di Cuba",
+   "channel": "euronews (in Italiano)",
+   "date": "2026-12-29",
+   "lang": "it"
+  },
+  {
+   "id": "i5Nz0AfRe8o",
+   "title": "Frappes à Cuba : que dit le droit international ? • FRANCE 24",
+   "channel": "FRANCE 24",
+   "date": "2026-12-29",
+   "lang": "fr"
+  },
+  {
+   "id": "QlmGjG98DgY",
+   "title": "Alina Fernández, hija de Fidel Castro, analiza el ataque de EE.UU. a Cuba: ¿qué sigue ahora?",
+   "channel": "CNN en Español",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "ua9Dr_s2mSY",
+   "title": "Fire and damage seen at Cuban military facility after US strikes",
+   "channel": "CNN",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "2NkIBkkdY4k",
+   "title": "CUBA | Una cámara de seguridad capta el momento de los ataques estadounidenses contra Cuba | EL PAÍS",
+   "channel": "EL PAÍS",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "yja2cLdbEDA",
+   "title": "CCTV captures moment of US strikes on Cuban shipyard",
+   "channel": "Guardian News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "njXyyEsFsbU",
+   "title": "UN security council holds stakeout on Cuba strikes ahead of emergency meeting - watch live",
+   "channel": "Guardian News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "x_mPNghLQ_0",
+   "title": "Estados Unidos bombardeia Cuba para pressionar cúpula a pacto negociado",
+   "channel": "Euronews em Português",
+   "date": "2026-12-29",
+   "lang": "pt"
+  },
+  {
+   "id": "f3550ZC-K0s",
+   "title": "Ex-US admiral doubts Cuban drones posed imminent threat",
+   "channel": "CNN",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "3BOhYvwDJ6Y",
+   "title": "UK can't support US strikes on Cuba and is focusing on diplomacy, prime minister says | BBC News",
+   "channel": "BBC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "WkXSwz7r8cU",
+   "title": "Protesters rally in American cities against attack on Cuba",
+   "channel": "Reuters",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "rYIKebKIiyo",
+   "title": "Protests across South America over US strikes in Cuba",
+   "channel": "Reuters",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "0ZKw_D4nb5A",
+   "title": "Protests across South America over US strikes in Cuba",
+   "channel": "Reuters",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "lnC9-0qILU0",
+   "title": "China's foreign minister opposes US strike on Cuba",
+   "channel": "Reuters",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "E9gpffzMPmg",
+   "title": "À New York et à Washington, des manifestants dénoncent les frappes de Trump à Cuba",
+   "channel": "euronews (en français)",
+   "date": "2026-12-29",
+   "lang": "fr"
+  },
+  {
+   "id": "JPI7e46OEkg",
+   "title": "Cuba : \"la stratégie de l’anaconda\", ou comment Trump veut étrangler le régime sans débarquer",
+   "channel": "euronews (en français)",
+   "date": "2026-12-29",
+   "lang": "fr"
+  },
+  {
+   "id": "KKQndl_KtC0",
+   "title": "Demonstranten in New York und Washington protestieren gegen Trumps Militärschläge auf Kuba",
+   "channel": "euronews (deutsch)",
+   "date": "2026-12-29",
+   "lang": "de"
+  },
+  {
+   "id": "Hj59t6oxv-c",
+   "title": "Cuba : \"la stratégie de l’anaconda\", ou comment Trump veut étrangler le régime sans débarquer",
+   "channel": "euronews (en français)",
+   "date": "2026-12-29",
+   "lang": "fr"
+  },
+  {
+   "id": "hIPt76Ou-zI",
+   "title": "Mexico's Sheinbaum demands 'unconditional respect for Cuba's sovereignty' after US strikes",
+   "channel": "FRANCE 24 English",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "nfpGlnIdGYc",
+   "title": "Trump attaque Cuba : les condamnations internationales se multiplient, l'UE garde le silence",
+   "channel": "euronews (en français)",
+   "date": "2026-12-29",
+   "lang": "fr"
+  },
+  {
+   "id": "zhBTkCjGvQM",
+   "title": "US lawmakers react to Cuba strikes",
+   "channel": "ABC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "xF8hawgzERY",
+   "title": "Trump Says US Launched ‘Precision Strike’ Against Cuba",
+   "channel": "Bloomberg Television",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "wRzsoY6WETQ",
+   "title": "Díaz-Canel, tras el ataque de EE.UU. en Cuba: \"Un genocidio contra el pueblo cubano\"",
+   "channel": "BBC News Mundo",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "v0BZkQzrmDI",
+   "title": "Así reacciona América Latina al ataque de Estados Unidos contra Cuba",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "u89tqhsK_2k",
+   "title": "Protests erupt across Europe following US strikes on Cuba",
+   "channel": "Reuters",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "twcNno1tzp0",
+   "title": "Miami archbishop prays for change in Cuba",
+   "channel": "CBS Miami",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "sZFt553pHSE",
+   "title": "Cámaras de seguridad de un gimnasio en La Habana captan el momento de los ataques",
+   "channel": "EL PAÍS",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "rmZ4EIilf84",
+   "title": "Trump says Cuban drones posed national security threat",
+   "channel": "NBC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "qpMRNcy4Kgk",
+   "title": "Family in South Florida says former political prisoner was rearrested in Cuba amid celebrations",
+   "channel": "CBS Miami",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "qRGjOfnf4jc",
+   "title": "CNN Live in Havana After Strikes",
+   "channel": "CNN",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "prf-ZFJeZNo",
+   "title": "U.S. strikes on Cuba: Trump's justification, the military operation and Cuban reaction",
+   "channel": "CBS Evening News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "ppynkHYd1mE",
+   "title": "1962: President Kennedy addresses nation during Cuban Missile Crisis",
+   "channel": "NBC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "pgMR1US9DmI",
+   "title": "Celebridades expresan su postura sobre los ataques de EE.UU. en Cuba",
+   "channel": "CNN en Español",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "pYo_AbDQTu0",
+   "title": "'Hands off Cuba': Demonstrators gather across Europe to protest US strikes on Havana",
+   "channel": "euronews",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "nEIU53lVb9Q",
+   "title": "Cuba Calls US Attack an Unjustified Act of Aggression",
+   "channel": "Bloomberg Television",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "l6GVfySTfNw",
+   "title": "FIU professor doubts Cuba will retaliate amid U.S. military airstrikes",
+   "channel": "CBS Miami",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "l5I_6Ls1cLE",
+   "title": "LIVE: U.S. launched \"precision strike\" against Cuba",
+   "channel": "ABC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "kn67-UUgZqw",
+   "title": "Protesters across U.S. rally against airstrikes in Cuba",
+   "channel": "NBC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "j99GaMgOQQM",
+   "title": "Cuba TV shows man injured in U.S. strike",
+   "channel": "CBS Miami",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "j0KIV4YwaVg",
+   "title": "David Muir reports on the U.S. attack targeting Cuba's missile and drone program",
+   "channel": "ABC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "iZzChcc9Gsk",
+   "title": "Dancing couple who went viral share why they are celebrating US strikes on Cuba",
+   "channel": "CNN",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "hy_nhaU4igs",
+   "title": "Así fue el momento de los ataques de EE.UU. en Cuba",
+   "channel": "CNN en Español",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "hkbE3tRX6sA",
+   "title": "Donald Trump praises 'precision strikes' against targets in Cuba | DW News",
+   "channel": "DW News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "hDueK3IgsBk",
+   "title": "Cuban president says country won’t be intimidated into talks with US",
+   "channel": "Guardian News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "gu3ZqQ0IaPM",
+   "title": "Trump dice que Cuba ha creado una \"amenaza mortal\" que Estados Unidos no podía tolerar",
+   "channel": "DW Español",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "gXm8R2PH2WQ",
+   "title": "Why are some Cubans celebrating US strikes on Havana? | BBC News",
+   "channel": "BBC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "eggdG2xCMPM",
+   "title": "Cubans protest against US military strike in Havana",
+   "channel": "CNN",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "eEJDfkgPqWk",
+   "title": "U.S. Launches Strikes on Cuba",
+   "channel": "CNN",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "dzNwtNYJotA",
+   "title": "Trump faces bipartisan backlash over strikes on Cuba",
+   "channel": "NBC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "ctoIcVKMAeo",
+   "title": "Miguel Díaz-Canel, el hijo de la revolución que llegó a la cima de Cuba",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "cKlaDYFXBpY",
+   "title": "Cuba y EE. UU.: 75 años de tensiones al borde del conflicto",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "cCQyyMBaZ_E",
+   "title": "MTG: Trump's Cuba strikes will keep GOP from winning in 2028",
+   "channel": "CNN",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "bdExrTos0Bc",
+   "title": "Díaz-Canel reacciona al ataque de EE UU",
+   "channel": "EL PAÍS",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "bLgTwbpBm-I",
+   "title": "Cuban community celebrates strikes",
+   "channel": "CBS Miami",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "bIQI9HffuPo",
+   "title": "What we know so far about the drones targeted in Cuba",
+   "channel": "ABC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "armHcVCaoCA",
+   "title": "Leader of Brothers to the Rescue reacts to U.S. airstrikes in Cuba",
+   "channel": "CBS Miami",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "_m0jjbV7e9g",
+   "title": "El sonido de explosiones alarma a los habitantes de La Habana #shorts",
+   "channel": "EL PAÍS",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "ZH_WNKE_tRk",
+   "title": "Tom Llamas reflects on Cuba’s latest chapter",
+   "channel": "NBC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "Xo34hSx9QYM",
+   "title": "The world reacts to US strikes on Cuba",
+   "channel": "Guardian News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "Xb8BprGZWuE",
+   "title": "Protests against US strikes on Cuba flare up around the world",
+   "channel": "CNN",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "XLBD0yj-Cx0",
+   "title": "🔴 DW Noticias 28 de diciembre: Trump amenaza a Cuba con un ataque \"devastador\" si toma represalias.",
+   "channel": "DW Español",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "X4M5JfUkY4I",
+   "title": "Tensions between US and Cuba escalate & other top stories | Dec. 28",
+   "channel": "ABC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "VidhkR2U8EA",
+   "title": "Pedro Velázquez: \"EE. UU. hizo una jugada para demostrar que tiene poder sobre Cuba\" • FRANCE 24",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "VOdaNFUczT8",
+   "title": "Camilo González: \"Cuba esperaba al 3 de enero para rebajar las tensiones con Trump\" • FRANCE 24",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "Tvwim1yjP6M",
+   "title": "U.S. launches “precision strike” on Cuba",
+   "channel": "NBC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "SyVt7IsL9sA",
+   "title": "Trump defends Cuba strikes, but critics question evidence of weapons threat",
+   "channel": "PBS NewsHour",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "SvRGXMWEk1A",
+   "title": "Protestas, apoyos, reacciones y declaraciones tras el ataque de EE.UU. contra Cuba",
+   "channel": "CNN en Español",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "RmRxTK6dE8M",
+   "title": "Protests erupt worldwide after US strikes on Cuba | DW News",
+   "channel": "DW News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "Rl1YV-Giyqo",
+   "title": "CCTV footage shows moment of US strike on Cuba. #BBCNews",
+   "channel": "BBC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "RJYRuGnxi3Y",
+   "title": "'El fin de la revolución no garantiza una Cuba libre, puede ser controlada por EE. UU.': Ted Henken",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "Owwtf25avx4",
+   "title": "What's next after US strikes on Cuba? #Cuba #BBCNews",
+   "channel": "BBC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "OhHMdoxN9MM",
+   "title": "¿Cómo han cambiado las relaciones diplomáticas entre Estados Unidos y Cuba?",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "OIf9fMdOoLE",
+   "title": "Cubanos en Miami celebran el ataque de Estados Unidos contra Cuba • FRANCE 24 Español",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "O-MCYt6wOyU",
+   "title": "Escalation of pressure on Cuba as Trump warns airstrike is just 'phase one'",
+   "channel": "ABC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "NzLVw8U5-54",
+   "title": "Cuba, l'esperto sulla strategia Usa per piegare L’Avana: pressione militare, negoziati e...",
+   "channel": "euronews (in Italiano)",
+   "date": "2026-12-29",
+   "lang": "it"
+  },
+  {
+   "id": "NTqTtAEk1r8",
+   "title": "US strikes Cuba, bipartisan backlash grows & more | CNN Primetime Roundup",
+   "channel": "CNN",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "MJfkRUmGGjM",
+   "title": "U.S. lawmakers react to Cuba strikes",
+   "channel": "ABC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "MHlA7z2RaEA",
+   "title": "Protesters and politicians label the US attacks on Cuba as violation of international law | DW News",
+   "channel": "DW News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "LP_KQAKz-aE",
+   "title": "Así protestaron en distintas ciudades del mundo contra los ataques de Estados Unidos en Cuba",
+   "channel": "CNN en Español",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "KFEyWVIZjtM",
+   "title": "Videos show U.S. strikes on Cuba and pictures reveal aftermath",
+   "channel": "CBS News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "KF7Jz_fcQWw",
+   "title": "El papel de Marco Rubio en los ataques de EE.UU. contra Cuba",
+   "channel": "CNN en Español",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "JxNkUavnvkI",
+   "title": "Tom Llamas reflects on Cuba’s latest chapter",
+   "channel": "NBC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "JHVni4u_Tns",
+   "title": "Tamara Keith and Amy Walter on Cuba strikes and Trump's foreign policy focus",
+   "channel": "PBS NewsHour",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "IwkqMjP1XDI",
+   "title": "Trump attaque Cuba : les condamnations internationales se multiplient, l'UE garde le silence",
+   "channel": "euronews (en français)",
+   "date": "2026-12-29",
+   "lang": "fr"
+  },
+  {
+   "id": "IUoruMTOJ-s",
+   "title": "Imágenes satelitales muestran los daños en La Habana #shorts",
+   "channel": "EL PAÍS",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "HDXr1CB85po",
+   "title": "Informe desde Rock Hill: así reacciona el Congreso de Estados Unidos al ataque contra Cuba",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "H6xSAhszuDM",
+   "title": "US strikes Cuba: What happens next? | DW News",
+   "channel": "DW News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "H1aNGcLuVNg",
+   "title": "Trump warns Cuba the US \"may go all the way” after launching airstrikes | BBC News",
+   "channel": "BBC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "GzvseWUmb44",
+   "title": "What does Donald Trump want from Cuba after US attack?",
+   "channel": "Guardian News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "GKDI5e3U1lA",
+   "title": "Cuba rompe relaciones con EE. UU. tras ataque contra La Habana",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "FwoFVfNwgLA",
+   "title": "Did US strikes on Cuba violate international law? | DW News",
+   "channel": "DW News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "ErIwV1BhDmk",
+   "title": "Video shows moment of US strikes on Cuba",
+   "channel": "CNN",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "Dv3eOdEzWJM",
+   "title": "Simpatizantes del gobierno cubano repudian el ataque de EE.UU. en las calles",
+   "channel": "BBC News Mundo",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "B0jphAhz_X4",
+   "title": "See the moment that US strikes Cuba in new video",
+   "channel": "CNN",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "B-5XW-4XqAY",
+   "title": "Protests against US strikes on Cuba spread across the world. #Cuba #BBCNews",
+   "channel": "BBC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "A79N0y0jwsU",
+   "title": "Cuba denies talks as U.S. warns against retaliation",
+   "channel": "CBS Miami",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "9kC1te5zZfU",
+   "title": "South Florida's Cuban community celebrate the U.S. airstrikes in the island",
+   "channel": "CBS Miami",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "8YCrKUahcSM",
+   "title": "Experto analiza la relación entre México y EE.UU. en el marco del ataque militar en Cuba",
+   "channel": "CNN en Español",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "7M3c9GgMCc4",
+   "title": "Why Did Trump Strike Cuba? | Great Question",
+   "channel": "CBS Evening News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "6bG77RScFBU",
+   "title": "🔴 En directo | \"Ataque de precisión\" de EE. UU. contra Cuba: ¿qué viene después?",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "6SdqE1ciXy8",
+   "title": "Cuba experts weigh in on U.S. strikes and island's future",
+   "channel": "PBS NewsHour",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "6BcsKM5LiCA",
+   "title": "Attaque américaine contre Cuba : simple avertissement ou prélude à une nouvelle offensive ?",
+   "channel": "FRANCE 24",
+   "date": "2026-12-29",
+   "lang": "fr"
+  },
+  {
+   "id": "69LBvwnrSOQ",
+   "title": "Trump Strikes Cuba, Targeting Naval Shipyard",
+   "channel": "Bloomberg Television",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "46OatY5Wmuo",
+   "title": "‘No justification’: Bipartisan frustration grows over strikes on Cuba",
+   "channel": "CNN",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "3umZTK4d8BY",
+   "title": "Residentes de La Habana relatan cómo vivieron la noche de los ataques | EL PAÍS",
+   "channel": "EL PAÍS",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "2dvo51bDFVA",
+   "title": "Trump dice que EE.UU. podría llegar “hasta el final” con Cuba",
+   "channel": "CNN en Español",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "1j5ot_TwdXU",
+   "title": "House Democrats seek to block further military action in Cuba",
+   "channel": "Reuters",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "1I9eRbBALLI",
+   "title": "Anna Ayuso: 'EE. UU. quiere forzar a Cuba a negociar un cambio de régimen'",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "17Q0so7jErE",
+   "title": "EE. UU. justifica ataque contra Cuba como una medida de \"seguridad nacional\"",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-12-29",
+   "lang": "es"
+  },
+  {
+   "id": "0bZjiybIY7c",
+   "title": "CNN reports from the attack site in Cuba",
+   "channel": "CNN",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "-NzMNOIGEZY",
+   "title": "Timeline leading to U.S. strikes on Cuba",
+   "channel": "CBS Evening News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "-5WpkfQ9tSE",
+   "title": "Cuba rejects US pressure as Trump threatens further action | DW News",
+   "channel": "DW News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "kZ9l7INMGSY",
+   "title": "Exiled Cuban dissident says his heart is still in Cuba after US strikes",
+   "channel": "CNN",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "IsXVY9pJG8k",
+   "title": "'Totally unsatisfying': Sen. Warner reacts to briefing about US strikes on Cuba",
+   "channel": "CNN",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "iAlNnXcu63o",
+   "title": "Trump says US may 'go all the way' on Cuba",
+   "channel": "CNN",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "2uVggQcDXFI",
+   "title": "How Marco Rubio engineered the administration’s policy on Cuba",
+   "channel": "CNN",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "aD0la-SKIvQ",
+   "title": "Thousands of Cubans march in Havana to oppose US attack",
+   "channel": "Reuters",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "CNOkOq_QBvc",
+   "title": "Trump says threat from drones reason for Cuba strike",
+   "channel": "NBC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "xiujm6FITcw",
+   "title": "Inside America’s decades-long conflict with Cuba",
+   "channel": "NBC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "6sByXPLnmHA",
+   "title": "Trump faces bipartisan backlash over Cuba strikes",
+   "channel": "NBC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "RJEFfqgXKKU",
+   "title": "Suspicious bets from 61 Polymarket accounts were placed right before the Cuba strikes",
+   "channel": "NBC News",
+   "date": "2026-12-29",
+   "lang": "en"
+  },
+  {
+   "id": "wGfnmjwksQk",
+   "title": "ATAQUE CUBA | Las imágenes que difunde EE UU sobre los supuestos drones de Cuba #shorts",
+   "channel": "EL PAÍS",
+   "date": "2026-12-28",
+   "lang": "es"
+  },
+  {
+   "id": "o7ubM09o2_Y",
+   "title": "Discurso de DONALD TRUMP tras el ataque a CUBA | EL PAÍS",
+   "channel": "EL PAÍS",
+   "date": "2026-12-28",
+   "lang": "es"
+  },
+  {
+   "id": "hzK6qUpi0Lw",
+   "title": "EN VIVO | Vista de LA HABANA tras el ATAQUE de ESTADOS UNIDOS | EL PAÍS",
+   "channel": "EL PAÍS",
+   "date": "2026-12-28",
+   "lang": "es"
+  },
+  {
+   "id": "gc_gAviRHqY",
+   "title": "Varios aviones cisterna de EE UU vuelan cerca de Cuba durante el ataque, según Flightradar24",
+   "channel": "EL PAÍS",
+   "date": "2026-12-28",
+   "lang": "es"
+  },
+  {
+   "id": "YwKCoynRZRw",
+   "title": "El Kremlin califica el ataque estadounidense contra Cuba de \"agresión no provocada\" #shorts",
+   "channel": "EL PAÍS",
+   "date": "2026-12-28",
+   "lang": "es"
+  },
+  {
+   "id": "YmhMjX7hWZc",
+   "title": "El trayecto de vuelo de varios aviones cisterna volando cerca de Cuba #shorts",
+   "channel": "EL PAÍS",
+   "date": "2026-12-28",
+   "lang": "es"
+  },
+  {
+   "id": "Xm7VBgNJ550",
+   "title": "Reportan explosiones en La Habana tras anuncio de \"ataque de precisión\" de EE. UU. • FRANCE 24",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-12-28",
+   "lang": "es"
+  },
+  {
+   "id": "Vq7Qg3ATrhM",
+   "title": "Irán condena el ataque estadounidense contra Cuba #shorts",
+   "channel": "EL PAÍS",
+   "date": "2026-12-28",
+   "lang": "es"
+  },
+  {
+   "id": "Rpls4zHhRG8",
+   "title": "CUBA: Así reportó la televisión estatal cubana el ATAQUE DE ESTADOS UNIDOS",
+   "channel": "EL PAÍS",
+   "date": "2026-12-28",
+   "lang": "es"
+  },
+  {
+   "id": "QcnxIuD5mNY",
+   "title": "DIRECTO | El ambiente de la Pequeña Habana de Miami tras el ataque de EE UU en Cuba | EL PAÍS",
+   "channel": "EL PAÍS",
+   "date": "2026-12-28",
+   "lang": "es"
+  },
+  {
+   "id": "MLzbRnZxe0U",
+   "title": "Así se ven las instalaciones en Cuba tras los ataques aéreos estadounidenses #shorts",
+   "channel": "EL PAÍS",
+   "date": "2026-12-28",
+   "lang": "es"
+  },
+  {
+   "id": "Iw4PDuHFVLA",
+   "title": "Díaz-Canel marcha a la embajada de EE UU en Cuba para protestar contra ataques",
+   "channel": "DW Español",
+   "date": "2026-12-28",
+   "lang": "es"
+  },
+  {
+   "id": "GqKBcngHhTE",
+   "title": "DONALD TRUMP a CUBA \"Lo más tonto que podrían hacer es tomar represalias\" #shorts",
+   "channel": "EL PAÍS",
+   "date": "2026-12-28",
+   "lang": "es"
+  },
+  {
+   "id": "DcSlOqK5EoI",
+   "title": "Las primeras reacciones al bombardeo estadounidense de Cuba | EL PAÍS",
+   "channel": "EL PAÍS",
+   "date": "2026-12-28",
+   "lang": "es"
+  },
+  {
+   "id": "Dag9gN3yVLo",
+   "title": "La disidencia cubana llama a evitar \"un derramamiento de sangre\"",
+   "channel": "euronews (en español)",
+   "date": "2026-12-28",
+   "lang": "es"
+  },
+  {
+   "id": "CwY78t5-s2I",
+   "title": "Las imágenes que EE UU ha difundido sobre los drones de Cuba | EL PAÍS",
+   "channel": "EL PAÍS",
+   "date": "2026-12-28",
+   "lang": "es"
+  },
+  {
+   "id": "BSupkZwf7z8",
+   "title": "Cuba corta relações diplomáticas com os EUA na sequência de um ataque militar",
+   "channel": "Euronews em Português",
+   "date": "2026-12-28",
+   "lang": "pt"
+  },
+  {
+   "id": "pATZNZVSPIY",
+   "title": "Iran condemns US strikes on Cuba",
+   "channel": "euronews",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "QnocpG6pYOw",
+   "title": "Cuba strikes: ‘Gang of 8’ leaders not briefed in advance: Sources",
+   "channel": "CNN",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "KcDwKs5rr-I",
+   "title": "Marco Rubio says US had an ‘obligation’ to act in Cuba",
+   "channel": "CNN",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "6Mbg0QMqLDw",
+   "title": "Trump warns Cuba against retaliation",
+   "channel": "CNN",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "sC1A6ZsjZdc",
+   "title": "Cuba says it is breaking diplomatic ties with the US",
+   "channel": "CNN",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "bsh7dhwLcNQ",
+   "title": "Trump warns Havana against retaliation after US strikes",
+   "channel": "Reuters",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "JMGipafW59I",
+   "title": "US has no 'plan B' if Cuba does not surrender after strikes, analyst says",
+   "channel": "Reuters",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "WdMk9VZEwP8",
+   "title": "Footage shows damage after US strikes in Cuba",
+   "channel": "CNN",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "F4lNWmkZsqA",
+   "title": "Democratic Rep. Ro Khanna calls for Trump's impeachment after Cuba strike",
+   "channel": "NBC News",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "dLRzDS6B_dc",
+   "title": "Crowds gather in Little Havana to celebrate U.S. strike on Cuba",
+   "channel": "NBC News",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "8npN2iagcMo",
+   "title": "Special Report: Trump holds press conference on U.S. strikes in Cuba",
+   "channel": "NBC News",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "oinpBJOumuw",
+   "title": "Marco Rubio says Cuban people have a chance at a ‘better future’ after U.S. strikes",
+   "channel": "NBC News",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "EA-rvf5Qbpw",
+   "title": "Hegseth says decision to strike Cuba's weapons program was 'common sense'",
+   "channel": "NBC News",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "3jLB30dbsTc",
+   "title": "Trump defends Cuba strike, says weapons program was 'direct threat to our homeland'",
+   "channel": "NBC News",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "MPA1FjlnFu4",
+   "title": "Gen. Caine gives detailed timeline of 'precision strike' in Cuba",
+   "channel": "NBC News",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "SFXsBYpSO9c",
+   "title": "Crowds cheer for ‘end of Castro’ in Little Havana",
+   "channel": "NBC News",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "kwv0JzRGitE",
+   "title": "U.N. Secretary-General condemns U.S. strikes on Cuba",
+   "channel": "NBC News",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "ewixLr8zkqY",
+   "title": "U.S. military details timeline of Cuba strike",
+   "channel": "NBC News",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "WK6NqPXZML4",
+   "title": "Trump warns Cuba against retaliation",
+   "channel": "NBC News",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "EvSpwi1fKqs",
+   "title": "Damage seen at Cuban military facility after U.S. airstrikes",
+   "channel": "NBC News",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "Z6Jc76hdjwU",
+   "title": "Trump says Cuba had sophisticated weapons",
+   "channel": "NBC News",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "aL7VYOvVvrU",
+   "title": "Trump claims Cuba has been building weapons program",
+   "channel": "NBC News",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "eFTfXYbBU8c",
+   "title": "Luggage piles up at Miami airport after Cuba flights canceled",
+   "channel": "NBC News",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "Bs2op4Cs28I",
+   "title": "Trump: Strike against Cuba was ‘complete success’",
+   "channel": "NBC News",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "nyMtHqfnvNQ",
+   "title": "Trump says Congress was told of Cuba strikes",
+   "channel": "NBC News",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "0-ute9YjCyY",
+   "title": "U.S. launches ‘precision’ strike against Cuba",
+   "channel": "NBC News",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "LGQE7KijChc",
+   "title": "Crowds in Little Havana celebrate U.S. strike on Cuba",
+   "channel": "NBC News",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "H35Z07olxMc",
+   "title": "Crowds celebrate in Miami after President Trump announces strikes on Cuba",
+   "channel": "ABC News",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "kLSScr7LNs0",
+   "title": "President Trump says he wants to see a 'free Cuba'",
+   "channel": "ABC News",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "gUxNaS9uaWw",
+   "title": "Cuba operation was executed to 'minimize risk to civilians’: Gen. Dan Caine",
+   "channel": "ABC News",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "0l5PiNgnZUM",
+   "title": "'We're not finished,' President Trump says on Cuba strikes",
+   "channel": "ABC News",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "Tez7zm7xkGg",
+   "title": "Secretary Marco Rubio delivers remarks after U.S. strikes in Cuba",
+   "channel": "ABC News",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "2lwbwxeFpPs",
+   "title": "President Trump says 'highly sophisticated' weapons were delivered to Cuba",
+   "channel": "ABC News",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "B2_L5ayKLHo",
+   "title": "President Trump delivers remarks after US strikes in Cuba",
+   "channel": "ABC News",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "Y_oxrtCkc3M",
+   "title": "Timelapse shows activity decline in Cuban airspace following U.S. strikes",
+   "channel": "ABC News",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "ZJ7o1NQ0uPw",
+   "title": "Secretary Hegseth calls strikes on Cuba 'common sense'",
+   "channel": "ABC News",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "rvHGumzXQEM",
+   "title": "President Trump says weapons in Havana military facility are 'completely destroyed'",
+   "channel": "ABC News",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "_62aWvesx3k",
+   "title": "'We want Cuba to be free for its people,' President Trump says after strikes",
+   "channel": "ABC News",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
+  {
+   "id": "-hJTq7oQ6vM",
+   "title": "Cuban Americans gather in Miami celebrating U.S. strikes",
+   "channel": "NBC News",
+   "date": "2026-12-28",
+   "lang": "en"
+  },
   {
    "id": "-nPs1PcWswo",
    "title": "All MIA flights to Cuba have been cancelled amid U.S. airstrikes in the island",
@@ -4340,13 +6139,6 @@
    "lang": "en"
   },
   {
-   "id": "E1v4D7oC468",
-   "title": "LIVE: Trump gives news conference after US strike on Cuba | BBC News",
-   "channel": "BBC News",
-   "date": "2026-12-28",
-   "lang": "en"
-  },
-  {
    "id": "1anhzMvgQaU",
    "title": "Cubans uncertain as US and Cuba tensions rise near Havana’s shoreline",
    "channel": "CNN",
@@ -4788,17 +6580,17 @@
    "lang": "es"
   },
   {
-   "id": "tCY5CDO6sNo",
-   "title": "Cuba defiant in face of US intervention threats | DW News",
-   "channel": "DW News",
-   "date": "2026-12-21",
-   "lang": "en"
-  },
-  {
    "id": "cBeaH_wQwg4",
    "title": "WATCH: Illinois Rep. Jackson urges Trump administration not to invade Cuba",
    "channel": "PBS NewsHour",
    "date": "2026-12-22",
+   "lang": "en"
+  },
+  {
+   "id": "tCY5CDO6sNo",
+   "title": "Cuba defiant in face of US intervention threats | DW News",
+   "channel": "DW News",
+   "date": "2026-12-21",
    "lang": "en"
   },
   {
