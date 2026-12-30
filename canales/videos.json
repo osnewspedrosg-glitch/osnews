@@ -1,6 +1,90 @@
 {
  "china": [
   {
+   "id": "6nCikb-jYtA",
+   "title": "Chine : le ski, une nouvelle passion nationale ? • FRANCE 24",
+   "channel": "FRANCE 24",
+   "date": "2026-12-30",
+   "lang": "fr"
+  },
+  {
+   "id": "_qMojscRwt8",
+   "title": "This country seeks to strengthen its role as a key Europe-China transit hub",
+   "channel": "euronews",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "EzDBFW0DJRc",
+   "title": "Este país busca afianzarse como enclave estratégico del transporte entre Europa y China",
+   "channel": "euronews (en español)",
+   "date": "2026-12-30",
+   "lang": "es"
+  },
+  {
+   "id": "zW_dwUcSHEU",
+   "title": "Ce pays cherche à renforcer son rôle de plaque tournante majeure entre l'Europe et la Chine",
+   "channel": "euronews (en français)",
+   "date": "2026-12-30",
+   "lang": "fr"
+  },
+  {
+   "id": "ChLun2zO9Bg",
+   "title": "Dieses Land will seine Rolle als wichtiger Transitknotenpunkt zwischen Europa und China stärken",
+   "channel": "euronews (deutsch)",
+   "date": "2026-12-30",
+   "lang": "de"
+  },
+  {
+   "id": "Jo8zlctQqUg",
+   "title": "Questo Paese punta a rafforzare il proprio ruolo di snodo chiave per il transito tra Europa e Cina",
+   "channel": "euronews (in Italiano)",
+   "date": "2026-12-30",
+   "lang": "it"
+  },
+  {
+   "id": "t6KFKE2pDss",
+   "title": "Este país procura reforçar o seu papel como importante centro de trânsito entre a Europa e a China",
+   "channel": "Euronews em Português",
+   "date": "2026-12-30",
+   "lang": "pt"
+  },
+  {
+   "id": "zqHnTifNMRc",
+   "title": "China embraces the skiing boom • FRANCE 24 English",
+   "channel": "FRANCE 24 English",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "dy2CO42gBJ4",
+   "title": "LIVE: Drones light up Hong Kong sky ahead of New Year celebrations",
+   "channel": "Reuters",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "UvY42jqdLOk",
+   "title": "China pide en la ONU que EE UU cese sus ataques contra Cuba #shorts",
+   "channel": "EL PAÍS",
+   "date": "2026-12-30",
+   "lang": "es"
+  },
+  {
+   "id": "KuVGBa0yM-4",
+   "title": "Les championnats nationaux de corde à sauter 2026 en Chine mêlent acrobatie et freestyle",
+   "channel": "euronews (en français)",
+   "date": "2026-12-30",
+   "lang": "fr"
+  },
+  {
+   "id": "IWGz6EtUlgQ",
+   "title": "Cina, campionati nazionali di rope skipping 2026: acrobazie a Shaoxing con corde come nunchaku",
+   "channel": "euronews (in Italiano)",
+   "date": "2026-12-30",
+   "lang": "it"
+  },
+  {
    "id": "EuYKGJZPdMw",
    "title": "Trump vows ‘free Cuba,’ Taiwan fears grow & more | CNN Primetime Roundup",
    "channel": "CNN",
@@ -1137,6 +1221,13 @@
  ],
  "india": [
   {
+   "id": "mhEw0mR759E",
+   "title": "The kite wars of Old Delhi | DW News",
+   "channel": "DW News",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
    "id": "Q-wxa4s6Wi8",
    "title": "Indian protest against US strikes on Cuba | DW News",
    "channel": "DW News",
@@ -2044,6 +2135,440 @@
  ],
  "cuba": [
   {
+   "id": "dnqY6lVgTx4",
+   "title": "El Papa León XIV pide diálogo urgente entre EE.UU. y Cuba y respetar la soberanía cubana",
+   "channel": "euronews (en español)",
+   "date": "2026-12-30",
+   "lang": "es"
+  },
+  {
+   "id": "O8apNYlNmtc",
+   "title": "US defends strike on Cuba amid growing international backlash",
+   "channel": "ABC News",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "G2_cRKSZ_t4",
+   "title": "Cuba : la crainte de nouvelles frappes américaines assombrit le Nouvel An • FRANCE 24",
+   "channel": "FRANCE 24",
+   "date": "2026-12-30",
+   "lang": "fr"
+  },
+  {
+   "id": "lUyfZVVSXuI",
+   "title": "US defends operation in Cuba amid growing international backlash",
+   "channel": "ABC News",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "-4Kt9Ow0_XM",
+   "title": "Una televisión cubana muestra cómo quedó el interior de uno de los edificios atacados por EE UU",
+   "channel": "EL PAÍS",
+   "date": "2026-12-30",
+   "lang": "es"
+  },
+  {
+   "id": "Km-CNN4RxHM",
+   "title": "Tras ataques aéreos, el papa León XIV exige un diálogo “sincero y constructivo” entre EE. UU. y Cuba",
+   "channel": "CNN en Español",
+   "date": "2026-12-30",
+   "lang": "es"
+  },
+  {
+   "id": "3SZcJLiesd8",
+   "title": "Legal experts say US strikes on Cuba may be unconstitutional • FRANCE 24 English",
+   "channel": "FRANCE 24 English",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "pWUb73CODNc",
+   "title": "Pope Leo XIV calls for urgent US-Cuba talks and respect for Cuban sovereignty",
+   "channel": "euronews",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "ykVlxYnR5fc",
+   "title": "Pope Leo XIV calls for urgent US-Cuba talks and respect for Cuban sovereignty",
+   "channel": "euronews",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "Wd0rs5KKsk4",
+   "title": "Military industrial complex damaged after US strikes, Cuban TV shows",
+   "channel": "Reuters",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "5lTvlQAEzqA",
+   "title": "León XIV pide a EE UU y Cuba que inicien un “diálogo constructivo” para evitar una escalada #shorts",
+   "channel": "EL PAÍS",
+   "date": "2026-12-30",
+   "lang": "es"
+  },
+  {
+   "id": "AYbdZ5iJcuU",
+   "title": "EN VIVIO |  Vista de la HABANA en medio de la tensión con Estados Unidos | EL PAÍS",
+   "channel": "EL PAÍS",
+   "date": "2026-12-30",
+   "lang": "es"
+  },
+  {
+   "id": "MRpKmWST2vQ",
+   "title": "Una televisión cubana muestra las instalaciones atacadas por ESTADOS UNIDOS #shorts",
+   "channel": "EL PAÍS",
+   "date": "2026-12-30",
+   "lang": "es"
+  },
+  {
+   "id": "32HoPHJivUU",
+   "title": "Cuban dissidents detained after US strikes, rights groups say",
+   "channel": "CNN",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "2a1xZkJckFg",
+   "title": "Cuba latest: Retired admiral unpacks what’s next, Cuban govt reactions",
+   "channel": "CNN",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "PgMwKjQF2QU",
+   "title": "Fidel Castro's daughter says Cuba's leaders should 'give up'",
+   "channel": "Associated Press",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "dxYHAHjKTfo",
+   "title": "Donald Trump salue des pourparlers \"extrêmement positifs\" avec Cuba",
+   "channel": "euronews (en français)",
+   "date": "2026-12-30",
+   "lang": "fr"
+  },
+  {
+   "id": "iVwyIHli4-U",
+   "title": "USA vs. Kuba: Trump betont \"Kuba stellt sehr mächtige Waffen her\"",
+   "channel": "euronews (deutsch)",
+   "date": "2026-12-30",
+   "lang": "de"
+  },
+  {
+   "id": "XDx5_ufzhM0",
+   "title": "Frappes sur Cuba : les Cubains sont-ils toujours fidèles aux Castro ? • FRANCE 24",
+   "channel": "FRANCE 24",
+   "date": "2026-12-30",
+   "lang": "fr"
+  },
+  {
+   "id": "rAzb5-ig8l8",
+   "title": "Donald Trump salue des pourparlers \"extrêmement positifs\" avec Cuba",
+   "channel": "euronews (en français)",
+   "date": "2026-12-30",
+   "lang": "fr"
+  },
+  {
+   "id": "THs7EtEMUiE",
+   "title": "USA vs. Kuba: Trump betont \"Kuba stellt sehr mächtige Waffen her\"",
+   "channel": "euronews (deutsch)",
+   "date": "2026-12-30",
+   "lang": "de"
+  },
+  {
+   "id": "QdjYG3tOfgM",
+   "title": "How does Cuba strike fit into Trump's strategy? | DW News",
+   "channel": "DW News",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "MQbv9z8_Uy4",
+   "title": "Trump celebra unas \"conversaciones extremadamente buenas\" con Cuba tras los ataques de EE.UU.",
+   "channel": "euronews (en español)",
+   "date": "2026-12-30",
+   "lang": "es"
+  },
+  {
+   "id": "R-i6ptXOK3Y",
+   "title": "Trump celebra unas \"conversaciones extremadamente buenas\" con Cuba tras los ataques de EE.UU.",
+   "channel": "euronews (en español)",
+   "date": "2026-12-30",
+   "lang": "es"
+  },
+  {
+   "id": "TNnHmrc6oAg",
+   "title": "ترامب يستقبل قادة تحالف \"درع الأمريكيتين\" وسط انتقادات دولية لقصف كوبا",
+   "channel": "فرانس 24 / FRANCE 24 Arabic",
+   "date": "2026-12-30",
+   "lang": "ar"
+  },
+  {
+   "id": "W_5rmCcWGvA",
+   "title": "Rubio sugiere que la democracia es el objetivo final en Cuba",
+   "channel": "CNN en Español",
+   "date": "2026-12-30",
+   "lang": "es"
+  },
+  {
+   "id": "zz0k7O5-BzA",
+   "title": "Trump, au côté d'alliés d'Amérique latine, promet de \"libérer\" Cuba • FRANCE 24",
+   "channel": "FRANCE 24",
+   "date": "2026-12-30",
+   "lang": "fr"
+  },
+  {
+   "id": "Npa0cvt4Bfo",
+   "title": "Cuba fallout, Google’s stolen AI code and a holy Chow | Reuters World News",
+   "channel": "Reuters",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "UcIg1VUO040",
+   "title": "Trump parla di \"colloqui estremamente positivi\" con Cuba, ma non esclude nuovi attacchi",
+   "channel": "euronews (in Italiano)",
+   "date": "2026-12-30",
+   "lang": "it"
+  },
+  {
+   "id": "measmTPOVKY",
+   "title": "Trump hails 'extremely good talks' with Cuba at Mar-a-Lago dinner • FRANCE 24 English",
+   "channel": "FRANCE 24 English",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "WhwKgoxYQQ0",
+   "title": "Trump elogia conversações \"muito boas\" com Cuba e sugere que Irão poderá ter fornecido...",
+   "channel": "Euronews em Português",
+   "date": "2026-12-30",
+   "lang": "pt"
+  },
+  {
+   "id": "hYzA8be6Vok",
+   "title": "President Trump And Marco Rubio Deliver \"Terms\" To Cuba. What You Need To Know - December 30",
+   "channel": "ABC News",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "FlP3DwJKqAM",
+   "title": "Trump elogia conversações \"muito boas\" com Cuba e sugere que Irão poderá ter fornecido...",
+   "channel": "Euronews em Português",
+   "date": "2026-12-30",
+   "lang": "pt"
+  },
+  {
+   "id": "fHhH3WIVulk",
+   "title": "Trump’s Cuba strike: Growing doubts over weapons claims • FRANCE 24 English",
+   "channel": "FRANCE 24 English",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "fpvl8MKA0N8",
+   "title": "Cuba: Trump defends strikes and hails \"extremely good\" talks • FRANCE 24 English",
+   "channel": "FRANCE 24 English",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "z3C-wSL-qhQ",
+   "title": "US president hails \"extremely good\" talks, vows \"free Cuba\" • FRANCE 24 English",
+   "channel": "FRANCE 24 English",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "uVp5a11XEdI",
+   "title": "'Cuba poses no threat to US', says Cuban ambassador to UK. #Cuba #US #BBCNews",
+   "channel": "BBC News",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "USCDz9lqnzQ",
+   "title": "Frappes sur Cuba : les alliés de Donald Trump font front commun • FRANCE 24",
+   "channel": "FRANCE 24",
+   "date": "2026-12-30",
+   "lang": "fr"
+  },
+  {
+   "id": "FtKjdXmkCkU",
+   "title": "Zelenski acusa a Rusia de cinismo por defender a Cuba #shorts",
+   "channel": "EL PAÍS",
+   "date": "2026-12-30",
+   "lang": "es"
+  },
+  {
+   "id": "gCo443osaPo",
+   "title": "Rusia niega en la ONU que Cuba suponga una amenaza para EE UU #shorts",
+   "channel": "EL PAÍS",
+   "date": "2026-12-30",
+   "lang": "es"
+  },
+  {
+   "id": "yttgebLmP_w",
+   "title": "Why has JD Vance not said anything about the Cuba strikes?",
+   "channel": "CNN",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "UvY42jqdLOk",
+   "title": "China pide en la ONU que EE UU cese sus ataques contra Cuba #shorts",
+   "channel": "EL PAÍS",
+   "date": "2026-12-30",
+   "lang": "es"
+  },
+  {
+   "id": "eImUURamURY",
+   "title": "Cuba arresta a un disidente horas después del ataque de EE UU en La Habana | EL PAÍS",
+   "channel": "EL PAÍS",
+   "date": "2026-12-30",
+   "lang": "es"
+  },
+  {
+   "id": "-ORKqQ8ODYk",
+   "title": "Trump hails 'extremely good' Cuba talks, suggests Iran could have supplied some weaponry",
+   "channel": "euronews",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "DYdEPIVPcmw",
+   "title": "Cuba : à l'ONU, les États-Unis exhortés à s'abstenir de toute nouvelle attaque • FRANCE 24",
+   "channel": "FRANCE 24",
+   "date": "2026-12-30",
+   "lang": "fr"
+  },
+  {
+   "id": "ZLjAN2oJnAo",
+   "title": "Kim Jong-un condena a EE UU por los ataques a Cuba y habla de fortalecer sus armas nucleares",
+   "channel": "EL PAÍS",
+   "date": "2026-12-30",
+   "lang": "es"
+  },
+  {
+   "id": "xSjnBbeaZaA",
+   "title": "Cuba arresta a un disidente horas después del ataque de EE UU en La Habana #shorts",
+   "channel": "EL PAÍS",
+   "date": "2026-12-30",
+   "lang": "es"
+  },
+  {
+   "id": "NbIfu0QZV2E",
+   "title": "Trump defiende el ataque a Cuba al lado de sus aliados Milei y Bukele #shorts",
+   "channel": "EL PAÍS",
+   "date": "2026-12-30",
+   "lang": "es"
+  },
+  {
+   "id": "LdwMf3Ud4kY",
+   "title": "Donald Trump defends Cuba strikes at Summit • FRANCE 24 English",
+   "channel": "FRANCE 24 English",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "ZIihUIGf6DU",
+   "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC. #BBCNews",
+   "channel": "BBC News",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "OxmMHmN9fuw",
+   "title": "'Who can believe Cuba is a threat?': Protesters in Argentina and Brazil condemn US airstrikes",
+   "channel": "Associated Press",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "9HB0dgpQ-Ks",
+   "title": "Cubans voice fear, defiance after US airstrikes hit Havana",
+   "channel": "Reuters",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "bPmIWWB7K4w",
+   "title": "Bay of Pigs veteran expresses renewed hope in a free Cuba after U.S. military strikes on the island",
+   "channel": "CBS Miami",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "gvmKYaiIasc",
+   "title": "Americans tourists in Cuba say they're stuck with no way home despite FAA easing restrictions",
+   "channel": "CBS Miami",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "90z3rP8RC2M",
+   "title": "Cuba condemns US strikes as illegal aggression over ‘false pretext’ at UN security council",
+   "channel": "Guardian News",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "1denS4knMvM",
+   "title": "Bay of Pigs veteran reacts to U.S. strikes on Cuba",
+   "channel": "CBS Miami",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "d0ENqhKCUfc",
+   "title": "American tourists report being stuck in Cuba with no flights in or out of the island",
+   "channel": "CBS Miami",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "UVysUHLhKqE",
+   "title": "South Florida woman behind transition plan for change in Cuban regime",
+   "channel": "CBS Miami",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "OBTPFLj-Yqc",
+   "title": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
+   "channel": "CBS Evening News",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "eXauHCfVoz0",
+   "title": "Waltz goes head-to-head with Cuba's ambassador at U.N. meeting",
+   "channel": "CBS Evening News",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "rf5wAvHmV3A",
+   "title": "U.S. defends itself on Cuba strikes against world leaders at the U.N.",
+   "channel": "CBS Miami",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "oVgiYYvaI8U",
+   "title": "'Trump did his duty' by ordering strike on Cuba, says US ambassador to the UN",
+   "channel": "Guardian News",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
    "id": "EuYKGJZPdMw",
    "title": "Trump vows ‘free Cuba,’ Taiwan fears grow & more | CNN Primetime Roundup",
    "channel": "CNN",
@@ -2384,6 +2909,13 @@
    "title": "‘Imperialism will not pass’: Global protests condemn U.S. attacks on Cuba",
    "channel": "Washington Post",
    "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "EvaANx7ok1w",
+   "title": "LIVE: View from Havana after US strikes on Cuba",
+   "channel": "Associated Press",
+   "date": "2026-12-29",
    "lang": "en"
   },
   {
