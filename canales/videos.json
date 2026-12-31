@@ -1,6 +1,41 @@
 {
  "china": [
   {
+   "id": "YWV-qL9Y074",
+   "title": "New details about China spy probe",
+   "channel": "NBC News",
+   "date": "2026-12-31",
+   "lang": "en"
+  },
+  {
+   "id": "EISJPNno0eo",
+   "title": "Drones light up Hong Kong’s skyline in record display",
+   "channel": "ABC News",
+   "date": "2026-12-31",
+   "lang": "en"
+  },
+  {
+   "id": "DftTF2vaPpI",
+   "title": "Trump's Taiwan remarks stoke fears China could invade",
+   "channel": "CNN",
+   "date": "2026-12-31",
+   "lang": "en"
+  },
+  {
+   "id": "PW-rnsndpx4",
+   "title": "Hong Kong holds largest-ever drone show",
+   "channel": "NBC News",
+   "date": "2026-12-31",
+   "lang": "en"
+  },
+  {
+   "id": "ivDFtQIDhVU",
+   "title": "Has American opinion shifted on China's economic power?",
+   "channel": "NPR",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
    "id": "SEFAZGKTJvc",
    "title": "China, el dilema diplomático de Lituania ante su Presidencia europea",
    "channel": "euronews (en español)",
@@ -1256,6 +1291,13 @@
  ],
  "india": [
   {
+   "id": "DOjqCqtwKt0",
+   "title": "Sheikh Hasina: Is India interfering in Bangladesh? | DW News",
+   "channel": "DW News",
+   "date": "2026-12-31",
+   "lang": "en"
+  },
+  {
    "id": "R4DMFa2qU0I",
    "title": "How young innovators are taking on Delhi's toxic air | DW News",
    "channel": "DW News",
@@ -2190,6 +2232,293 @@
   }
  ],
  "cuba": [
+  {
+   "id": "Qhx25tgPZyo",
+   "title": "Security camera footage shows the moment US missiles struck the Cuba shipyard",
+   "channel": "Associated Press",
+   "date": "2026-12-31",
+   "lang": "en"
+  },
+  {
+   "id": "Rg4soQAGU0s",
+   "title": "Lula acusa a Estados Unidos de \"Inventar historias\" para atacar Cuba #shorts",
+   "channel": "EL PAÍS",
+   "date": "2026-12-31",
+   "lang": "es"
+  },
+  {
+   "id": "8__Ml5yV-yw",
+   "title": "The battle for control of Cuba’s economy",
+   "channel": "DW News",
+   "date": "2026-12-31",
+   "lang": "en"
+  },
+  {
+   "id": "a1u9ai_ii2M",
+   "title": "Cuba 'in limbo' - BBC reports from island after US strikes. #Cuba #BBCNews",
+   "channel": "BBC News",
+   "date": "2026-12-31",
+   "lang": "en"
+  },
+  {
+   "id": "n-zruLTt9fE",
+   "title": "Cuban president vows no surrender to US pressure | BBC News",
+   "channel": "BBC News",
+   "date": "2026-12-31",
+   "lang": "en"
+  },
+  {
+   "id": "zBG38UH-jrE",
+   "title": "Amnistía Internacional denuncia posibles detenciones arbitrarias en Cuba tras el ataque de EE.UU.",
+   "channel": "CNN en Español",
+   "date": "2026-12-31",
+   "lang": "es"
+  },
+  {
+   "id": "7tOi1fBURQ0",
+   "title": "Ataques en Cuba: Celebraciones, denuncias y preguntas sobre el derecho internacional",
+   "channel": "CNN en Español",
+   "date": "2026-12-31",
+   "lang": "es"
+  },
+  {
+   "id": "JDE5L8Cx0uQ",
+   "title": "American couple stuck in Cuba after U.S. strikes",
+   "channel": "NBC News",
+   "date": "2026-12-31",
+   "lang": "en"
+  },
+  {
+   "id": "jbpEBqwfWEY",
+   "title": "Así describe Díaz-Canel el impacto del ataque de EE.UU. en Cuba",
+   "channel": "CNN en Español",
+   "date": "2026-12-31",
+   "lang": "es"
+  },
+  {
+   "id": "U4sGf7MTzEI",
+   "title": "Pasajeros esperan a que se reanuden vuelos en el aeropuerto de La Habana",
+   "channel": "CNN en Español",
+   "date": "2026-12-31",
+   "lang": "es"
+  },
+  {
+   "id": "t07FzB1f-6k",
+   "title": "CIA’s Cuba report contradicts Trump, Huang tried to protect spy & more | CNN Primetime Roundup",
+   "channel": "CNN",
+   "date": "2026-12-31",
+   "lang": "en"
+  },
+  {
+   "id": "DcPyPkllZ-c",
+   "title": "El mundo reacciona al ATAQUE de ESTADOS UNIDOS contra CUBA: líderes y protestas | EL PAÍS",
+   "channel": "EL PAÍS",
+   "date": "2026-12-31",
+   "lang": "es"
+  },
+  {
+   "id": "UgtFAMKtP5Y",
+   "title": "New video shows aftermath of U.S. strike on Cuba as Trump defends attack",
+   "channel": "ABC News",
+   "date": "2026-12-31",
+   "lang": "en"
+  },
+  {
+   "id": "k4HQcW-B384",
+   "title": "‘Sorry, I don’t buy it’: Newsmax host slams Trump’s Cuba strikes",
+   "channel": "CNN",
+   "date": "2026-12-31",
+   "lang": "en"
+  },
+  {
+   "id": "JEx4TPkCt7A",
+   "title": "Tensión entre Cuba y EE. UU.: Díaz-Canel advierte que no se rendirán ante Trump • FRANCE 24",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-12-31",
+   "lang": "es"
+  },
+  {
+   "id": "Muj8ntHnUaY",
+   "title": "State Department issues warning to Americans in Cuba",
+   "channel": "NBC News",
+   "date": "2026-12-31",
+   "lang": "en"
+  },
+  {
+   "id": "qKnv5VATtwQ",
+   "title": "New video shows aftermath of U.S. strike on Cuba as Trump defends attack",
+   "channel": "ABC News",
+   "date": "2026-12-31",
+   "lang": "en"
+  },
+  {
+   "id": "l0YPtW6aC2g",
+   "title": "Cuba mantiene vuelos internacionales tras el ataque de Estados Unidos #shorts",
+   "channel": "EL PAÍS",
+   "date": "2026-12-31",
+   "lang": "es"
+  },
+  {
+   "id": "d0JKAtc5LWs",
+   "title": "Cuban president says US attack left ‘psychological scars’ on citizens",
+   "channel": "CNN",
+   "date": "2026-12-31",
+   "lang": "en"
+  },
+  {
+   "id": "IBx8wpeXZhY",
+   "title": "Premiers pas vers une réouverture des vols entre les États-Unis et Cuba • FRANCE 24",
+   "channel": "FRANCE 24",
+   "date": "2026-12-31",
+   "lang": "fr"
+  },
+  {
+   "id": "QZPq_4QURuE",
+   "title": "Trump meets with advisers on war with Iran's future, days after attacking Cuba",
+   "channel": "CBS Evening News",
+   "date": "2026-12-31",
+   "lang": "en"
+  },
+  {
+   "id": "XERfB6T-JhM",
+   "title": "Tensions high in Cuba with some Americans unsure when they’ll get home",
+   "channel": "NBC News",
+   "date": "2026-12-31",
+   "lang": "en"
+  },
+  {
+   "id": "ErGPpF8HtK8",
+   "title": "Los líderes del Escudo de las Américas reconocen \"preocupaciones de seguridad\" que suscita Cuba",
+   "channel": "DW Español",
+   "date": "2026-12-31",
+   "lang": "es"
+  },
+  {
+   "id": "DT-IjBSflTs",
+   "title": "Escudo de las Américas: aliados de Trump piden a Cuba evitar “escalar” la violencia",
+   "channel": "CNN en Español",
+   "date": "2026-12-31",
+   "lang": "es"
+  },
+  {
+   "id": "lPxCq1_chIo",
+   "title": "Cuba’s president delivers defiant message following US military strikes",
+   "channel": "ABC News",
+   "date": "2026-12-31",
+   "lang": "en"
+  },
+  {
+   "id": "sFNFMHnZwfQ",
+   "title": "Rubio calls ‘Raulito’ as Cuban government entrenches American efforts",
+   "channel": "CNN",
+   "date": "2026-12-31",
+   "lang": "en"
+  },
+  {
+   "id": "LOL5Irh9cYY",
+   "title": "Flights to and from Cuba continue to be impacted 2 days after U.S. strikes",
+   "channel": "CBS Miami",
+   "date": "2026-12-31",
+   "lang": "en"
+  },
+  {
+   "id": "Coa2PvbDJQ8",
+   "title": "South Florida's Global Empowerment Mission prepares to ship aid to Cuba if government approves",
+   "channel": "CBS Miami",
+   "date": "2026-12-31",
+   "lang": "en"
+  },
+  {
+   "id": "Guza6poxCs0",
+   "title": "Inside Cuba, reporter describes reaction to U.S. strikes",
+   "channel": "PBS NewsHour",
+   "date": "2026-12-31",
+   "lang": "en"
+  },
+  {
+   "id": "h7RumZU_mFg",
+   "title": "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision",
+   "channel": "PBS NewsHour",
+   "date": "2026-12-31",
+   "lang": "en"
+  },
+  {
+   "id": "EtS5tBrEcdg",
+   "title": "Fidel Castro's daughter says US strikes should make Cuba’s leaders feel 'not invincible'",
+   "channel": "Associated Press",
+   "date": "2026-12-31",
+   "lang": "en"
+  },
+  {
+   "id": "fOEcd-ZIBt0",
+   "title": "Papa Leão XIV apela a diálogo urgente entre os EUA e Cuba e ao respeito pela soberania cubana",
+   "channel": "Euronews em Português",
+   "date": "2026-12-30",
+   "lang": "pt"
+  },
+  {
+   "id": "4toZLeVFLwo",
+   "title": "Cuban Americans concerned as Trump defends military operation against Cuba",
+   "channel": "ABC News",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "oMIf7WnKx_I",
+   "title": "Trump habla con los mandatarios del Escudo de las Américas sobre la situación en Cuba",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-12-30",
+   "lang": "es"
+  },
+  {
+   "id": "KIhYiwaS8VU",
+   "title": "Las conclusiones de la reunión de emergencia de la ONU tras ataque estadounidense contra Cuba",
+   "channel": "FRANCE 24 Español",
+   "date": "2026-12-30",
+   "lang": "es"
+  },
+  {
+   "id": "nEXuhdqWm6A",
+   "title": "دعوات دولية بمجلس الأمن لوقف الهجمات على كوبا وواشنطن تصرّ على أنها \"تهديد عسكري\"",
+   "channel": "فرانس 24 / FRANCE 24 Arabic",
+   "date": "2026-12-30",
+   "lang": "ar"
+  },
+  {
+   "id": "hOCJGIBz-Z0",
+   "title": "Trump says US targeted 'very powerful' weapons in Cuba strikes",
+   "channel": "euronews",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "zMYxzZiBy7M",
+   "title": "Cuban diaspora reacts to strikes • FRANCE 24 English",
+   "channel": "FRANCE 24 English",
+   "date": "2026-12-30",
+   "lang": "en"
+  },
+  {
+   "id": "NdJsruRjhtU",
+   "title": "TRUMP | El vídeo que comparte EE UU junto a MILEI y BUKELE tras el ataque de Cuba",
+   "channel": "EL PAÍS",
+   "date": "2026-12-30",
+   "lang": "es"
+  },
+  {
+   "id": "U2x3AlumM5c",
+   "title": "Videoanálisis | CUBA: ¿por qué la intervención de Estados Unidos divide a cubanoamericanos?",
+   "channel": "EL PAÍS",
+   "date": "2026-12-30",
+   "lang": "es"
+  },
+  {
+   "id": "PZ4iFj9fiJg",
+   "title": "Cuba, l'esperto sulla strategia Usa per piegare L’Avana: pressione militare, negoziati e...",
+   "channel": "euronews (in Italiano)",
+   "date": "2026-12-29",
+   "lang": "it"
+  },
   {
    "id": "owkDZjXf4mA",
    "title": "Sen. Mark Warner skeptical U.S. is engaged ‘active negotiations’ with Cuba to resolve crisis",
