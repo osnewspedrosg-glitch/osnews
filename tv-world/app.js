@@ -435,6 +435,12 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
 china: [
+      { id: "hsBwBdxA5Fo", title: "Hong Kong New Year 2027: LIVE countdown and fireworks at Victoria Harbour", channel: "Associated Press", date: "2026-12-31" },
+      { id: "oKeBMyZlF8I", title: "'Dune: Part Three' premieres in China after controversy over Dalai Lama inspiration", channel: "Associated Press", date: "2026-12-31" },
+      { id: "vEiLAtHHDuU", title: "5,000 drones light up Hong Kong’s skyline | DW News", channel: "DW News", date: "2026-12-31" },
+      { id: "bME-AaPdfGE", title: "Watch Live: New Year's Eve celebrations at Victoria Harbour in Hong Kong", channel: "euronews", date: "2026-12-31" },
+      { id: "OEJSHBA27YE", title: "Trump's Taiwan remarks: An opening for China? | DW News", channel: "DW News", date: "2026-12-31" },
+      { id: "b49nURsjNsE", title: "Trump signs legislation to ban Chinese cars through at least 2042", channel: "Reuters", date: "2026-12-31" },
       { id: "YWV-qL9Y074", title: "New details about China spy probe", channel: "NBC News", date: "2026-12-31" },
       { id: "EISJPNno0eo", title: "Drones light up Hong Kong’s skyline in record display", channel: "ABC News", date: "2026-12-31" },
       { id: "DftTF2vaPpI", title: "Trump's Taiwan remarks stoke fears China could invade", channel: "CNN", date: "2026-12-31" },
@@ -713,6 +719,9 @@ china: [
       { id: "dug8TbVaxKk", title: "EPP suspends Vučić's SNS over ties with Russia and China", channel: "euronews", date: "2026-12-08" }
     ],
 india: [
+      { id: "4EKuZt8mO7g", title: "At least 65 killed after avalanche buries remote village in Indian-controlled Kashmir", channel: "Associated Press", date: "2026-12-31" },
+      { id: "9HAA9pCK42E", title: "60 feared dead after avalanche in Indian Kashmir", channel: "NBC News", date: "2026-12-31" },
+      { id: "v_7KU_MO91g", title: "Buried under snow: Rescuers search for missing in Kashmir avalanche", channel: "Reuters", date: "2026-12-31" },
       { id: "DOjqCqtwKt0", title: "Sheikh Hasina: Is India interfering in Bangladesh? | DW News", channel: "DW News", date: "2026-12-31" },
 
       { id: "R4DMFa2qU0I", title: "How young innovators are taking on Delhi's toxic air | DW News", channel: "DW News", date: "2026-12-30" },
@@ -889,6 +898,22 @@ morocco: [
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
 cuba: [
+      { id: "-62gj7AUB3g", title: "US intelligence contradicts Trump's justification for Cuba strikes • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-12-31" },
+      { id: "Iwc0i29NSt4", title: "Cuba strikes: Trump's military action faces backlash at home • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-12-31" },
+      { id: "G-BaY2cOBps", title: "Cuba : après les frappes, les inquiétudes des habitants • FRANCE 24", channel: "FRANCE 24", date: "2026-12-31" },
+      { id: "P0aUmM-cYHk", title: "La CIA descubre que drones cubanos no pueden llegar a territorio de EE.UU.", channel: "CNN en Español", date: "2026-12-31" },
+      { id: "vjMi5IlkPE4", title: "EE UU ataca Cuba | ¿En qué consiste la 'Doctrina Donroe'?", channel: "EL PAÍS", date: "2026-12-31" },
+      { id: "GwQauaft6Yc", title: "500 personas se manifiestan en Lisboa contra el ataque de EE.UU. a Cuba", channel: "euronews (en español)", date: "2026-12-31" },
+      { id: "OCR3JhgYZ9o", title: "500 personas se manifiestan en Lisboa contra el ataque de EE.UU. a Cuba", channel: "euronews (en español)", date: "2026-12-31" },
+      { id: "VyRTkLT3Ats", title: "Centenas de pessoas manifestam-se em Lisboa contra ataque dos EUA a Cuba", channel: "Euronews em Português", date: "2026-12-31" },
+      { id: "7WTxLDUFcWE", title: "Centenas de pessoas manifestam-se em Lisboa contra ataque dos EUA a Cuba", channel: "Euronews em Português", date: "2026-12-31" },
+      { id: "vSymTTSg1ss", title: "US strikes on Cuba: Trump sets his sights on regime change • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-12-31" },
+      { id: "nPODKmLArr0", title: "'I escaped': Americans arrive in Miami on charter flights from Cuba • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-12-31" },
+      { id: "TSwzyCegPRc", title: "DIRECTO | Vista de la HABANA en medio de la tensión con Estados Unidos | EL PAÍS", channel: "EL PAÍS", date: "2026-12-31" },
+      { id: "EK7uqqbbKJQ", title: "Cuba vows never to 'kneel' before US in wake of airstrike • FRANCE 24 English", channel: "FRANCE 24 English", date: "2026-12-31" },
+      { id: "BYv_zqjk8eE", title: "Madrid, la sinistra si divide in piazza a sostegno del popolo cubano", channel: "euronews (in Italiano)", date: "2026-12-31" },
+      { id: "KETP0eoy6Bs", title: "Díaz-Canel recusa ajoelhar-se e Trump saúda as negociações: Madrid dividida sai à rua", channel: "Euronews em Português", date: "2026-12-31" },
+      { id: "1JOQEAyZKB8", title: "CIA found Cuban drones could not reach continental US", channel: "CNN", date: "2026-12-31" },
       { id: "Qhx25tgPZyo", title: "Security camera footage shows the moment US missiles struck the Cuba shipyard", channel: "Associated Press", date: "2026-12-31" },
       { id: "Rg4soQAGU0s", title: "Lula acusa a Estados Unidos de \"Inventar historias\" para atacar Cuba #shorts", channel: "EL PAÍS", date: "2026-12-31" },
       { id: "8__Ml5yV-yw", title: "The battle for control of Cuba’s economy", channel: "DW News", date: "2026-12-31" },
