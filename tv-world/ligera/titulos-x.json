@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T00:13:55+01:00",
+  "fetched_at": "2026-12-31T08:07:56+01:00",
   "timezone": "Europe/Madrid",
   "method": "x.search_posts_all, cuentas oficiales, desde 2026-10-01T00:00:00Z, -is:retweet -is:reply",
   "accounts": [
@@ -45,6 +45,66 @@
   ],
   "countries": {
     "china": [
+      {
+        "id": "2138518040257970324",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-31",
+        "time": "07:10",
+        "text": "Chinese optical equipment maker Laser X seeks $307 million in Shanghai IPO https://t.co/K3AMaaDGEE",
+        "url": "https://x.com/Reuters/status/2138518040257970324",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138510488606531736",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-31",
+        "time": "06:40",
+        "text": "EXCLUSIVE: China reliant on foreign chipmaking gear as US curbs loom, records show https://t.co/Utt7cy2ZEx",
+        "url": "https://x.com/Reuters/status/2138510488606531736",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138494146302079175",
+        "account": "BBCWorld",
+        "name": "BBC News (World)",
+        "date": "2026-12-31",
+        "time": "05:35",
+        "text": "Trump signs legislation to ban Chinese cars from US market https://t.co/1YTysvLxUl",
+        "url": "https://x.com/BBCWorld/status/2138494146302079175",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138476250511396873",
+        "account": "dw_espanol",
+        "name": "DW Español",
+        "date": "2026-12-31",
+        "time": "04:24",
+        "text": "Xi dice a Putin que quiere mantener \"intercambios cercanos\" en 2027\n\nSegún el mandatario chino, las relaciones entre su país y Rusia han tenido \"progresos nuevos e importantes\". (gs)\nhttps://t.co/EiA8yciTsc",
+        "url": "https://x.com/dw_espanol/status/2138476250511396873",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138468198278422549",
+        "account": "Chinamission2un",
+        "name": "Chinese Mission to UN",
+        "date": "2026-12-31",
+        "time": "03:52",
+        "text": "Arrive in China with an empty suitcase, leave with it full of Chinese brands! From cutting-edge tech to everyday favorites, Chinese products are winning over more international travelers. What's making them so popular?\n#ChinaTravel #ChinaHaul https://t.co/qJWdiFhzC3",
+        "url": "https://x.com/Chinamission2un/status/2138468198278422549",
+        "lang": "",
+        "role": "politician",
+        "scope": "country"
+      },
       {
         "id": "2138410418292863176",
         "account": "CNNEE",
@@ -17373,6 +17433,42 @@
     ],
     "india": [
       {
+        "id": "2138477566226989076",
+        "account": "DrSJaishankar",
+        "name": "Dr. S. Jaishankar",
+        "date": "2026-12-31",
+        "time": "04:29",
+        "text": "Relationship Reboot: India &amp; Canada\n🇮🇳 🇨🇦 \n \n🔅 Concluded negotiations on CEPA\n🔅 Joint Security Task Force\n🔅 Defence Cooperation Arrangement\n🔅 General Security of Information Agreement\n🔅 MOU on Skill Development\n🔅 Migration &amp; Mobility Arrangement\n🔅 Space Cooperation\n🔅 https://t.co/iGRZdn2t30",
+        "url": "https://x.com/DrSJaishankar/status/2138477566226989076",
+        "lang": "",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2138427435037184423",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-31",
+        "time": "01:10",
+        "text": "Heaviest snowfall in decades kills 25 in Indian Kashmir, authorities say https://t.co/JzRDLP14nj",
+        "url": "https://x.com/Reuters/status/2138427435037184423",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138414832441348366",
+        "account": "BBCWorld",
+        "name": "BBC News (World)",
+        "date": "2026-12-31",
+        "time": "00:20",
+        "text": "The 'quiet' Indian films that made a mark in 2026 https://t.co/QvEwCffmxv",
+        "url": "https://x.com/BBCWorld/status/2138414832441348366",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
         "id": "2138364753894371471",
         "account": "Reuters",
         "name": "Reuters",
@@ -30273,6 +30369,150 @@
       }
     ],
     "cuba": [
+      {
+        "id": "2138525579762602454",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-31",
+        "time": "07:40",
+        "text": "Trump aides meet on Iran next steps, possibly Cuba, sources say https://t.co/4D7XTitHzV",
+        "url": "https://x.com/Reuters/status/2138525579762602454",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138500832047907228",
+        "account": "dw_espanol",
+        "name": "DW Español",
+        "date": "2026-12-31",
+        "time": "06:01",
+        "text": "Estados Unidos recomienda a sus ciudadanos que abandonen Cuba\n\n\"La situación de seguridad en Cuba es compleja y puede cambiar rápidamente\", advirtió la embajada de E.UU en La Habana en una nota de alerta. (gs)\nhttps://t.co/xEDxivfP9v",
+        "url": "https://x.com/dw_espanol/status/2138500832047907228",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138464470519206277",
+        "account": "dw_espanol",
+        "name": "DW Español",
+        "date": "2026-12-31",
+        "time": "03:37",
+        "text": "Trump notifica al Congreso sobre el ataque del pasado lunes a Cuba\n\nEl mandatario alegó que los ataques \"fueron limitados, medidos, planificados y ejecutados de manera que se minimizara el número de víctimas civiles\". (gs)\nhttps://t.co/ACzpdPGy9w",
+        "url": "https://x.com/dw_espanol/status/2138464470519206277",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138464434322342302",
+        "account": "CNNEE",
+        "name": "CNN en Español",
+        "date": "2026-12-31",
+        "time": "03:37",
+        "text": "Tras el ataque contra Cuba, Trump reúne a funcionarios de su gabinete mientras considera nuevos ataques contra Irán https://t.co/LWR8HWJ02Z",
+        "url": "https://x.com/CNNEE/status/2138464434322342302",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138462752989421984",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-31",
+        "time": "03:30",
+        "text": "Trump aides meet on Iran next steps, possibly Cuba, sources say https://t.co/pA3IdLb9p1",
+        "url": "https://x.com/Reuters/status/2138462752989421984",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138447575883694092",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-31",
+        "time": "02:30",
+        "text": "Behind President Trump's warnings of a sophisticated Cuban weapons program lies a military reliant on aging Soviet hardware, crude drones and dwindling resources https://t.co/hALMkX5LRp https://t.co/wjkFkckXaj",
+        "url": "https://x.com/Reuters/status/2138447575883694092",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138443777068929282",
+        "account": "washingtonpost",
+        "name": "The Washington Post",
+        "date": "2026-12-31",
+        "time": "02:15",
+        "text": "Secretary of State Marco Rubio is getting a shot at his dream of a regime change in Cuba after steering President Trump toward military action against Havana in what was the most aggressive U.S. assault on the island in more than 60 years. https://t.co/PpAA4ftBwO",
+        "url": "https://x.com/washingtonpost/status/2138443777068929282",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138434989918228705",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-31",
+        "time": "01:40",
+        "text": "Some cargo, charter flights return to Havana after US military strikes https://t.co/ENu7d3toE8",
+        "url": "https://x.com/Reuters/status/2138434989918228705",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138429954752671914",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-31",
+        "time": "01:20",
+        "text": "The US says Cuba's weapons are a ‘deadly’ threat. Here is what Cuba has. https://t.co/tlRAPSGh0E",
+        "url": "https://x.com/Reuters/status/2138429954752671914",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138427703128731889",
+        "account": "dw_espanol",
+        "name": "DW Español",
+        "date": "2026-12-31",
+        "time": "01:11",
+        "text": "#Cuba  asegura que en estos momentos no hay una negociación con #EstadosUnidos \n\nTampoco existe un \"proceso de diálogo estructurado\" con Washington, aseguró el vicecanciller cubano Carlos Fernández de Cosío. (gs)\nhttps://t.co/HjyQFHrIvv",
+        "url": "https://x.com/dw_espanol/status/2138427703128731889",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138424367411343765",
+        "account": "dw_espanol",
+        "name": "DW Español",
+        "date": "2026-12-31",
+        "time": "00:57",
+        "text": "Los líderes del Escudo de las Américas reconocen \"preocupaciones de seguridad\" que suscita Cuba\n\nLos jefes de Estado y de gobierno de los países participantes en la reunión del Escudo de las Américas reconocieron este miércoles en una declaración conjunta las \"preocupaciones de https://t.co/9bM7R1Da9O",
+        "url": "https://x.com/dw_espanol/status/2138424367411343765",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138422401205506514",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2026-12-31",
+        "time": "00:50",
+        "text": "Airlines suspend flights to Cuba following US military strikes https://t.co/R5KRgUFalA",
+        "url": "https://x.com/Reuters/status/2138422401205506514",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2138411400007471338",
         "account": "CNNEE",
