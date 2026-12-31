@@ -18,6 +18,7 @@ $('#social').innerHTML = social.map(([n, u, d, l]) =>
 
 // Apps publicadas verificadas (HTTP 200) + acceso a awy de X como Mis redes.
 const apps = [
+  ['Portal OSNews', 'Música, libros, apps y debates', '../portal/'],
   ['Mis redes · awy de X', 'Tus redes y panel base de awy', '../awy-redes/'],
   ['MAY OS · Cuidado personal', 'Secretaria, salud, apoyo y compras', '../may-cuidado/'],
   ['Habla con MAY', 'Tu asistente personal', '../app/'],

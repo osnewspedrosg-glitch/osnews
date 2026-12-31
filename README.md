@@ -58,6 +58,9 @@ Biblioteca de libros en [osnews-book/](osnews-book/): portada, índice y lectura
 
 *La llave de la Luna*, secuela de ese libro, se lee capítulo a capítulo en la app (`#/libro/la-llave-de-la-luna`) y en una página pública con todo el texto en HTML, sin imágenes, sin PDF y sin JavaScript: [libros/la-llave-de-la-luna/](libros/la-llave-de-la-luna/). Su edición inglesa, *The Key to the Moon*, se lee en la sección English de la app (`#/book/the-key-to-the-moon`) y en [libros/the-key-to-the-moon/](libros/the-key-to-the-moon/).
 
+## Portal OSNews
+Página que reúne todo OSNews, en [portal/](portal/): música de AwyRock, libros, apps y debates. En español, pensada para el móvil, sin anuncios. URL al publicarse: [https://osnewspedrosg-glitch.github.io/osnews/portal/](https://osnewspedrosg-glitch.github.io/osnews/portal/).
+
 ## Chat del debate
 Página pública del debate en [chat-debate/](chat-debate/): vídeo de YouTube, votación pública (A, B o C) y chat. MAY modera sin opinar. Norma visible: «Todo vale sin violencia ni ataques personales». Ayuda: 016 · 112 · ANAR 116 111. El chat y el recuento compartido usan giscus (GitHub Discussions, gratuito); hasta que Discussions esté activo, la página remite a los comentarios de YouTube. Contador anónimo de visitas y de uso (GoatCounter). Autores: Pedro Sánchez Gómez (Mar Menor) y su bot de Grok.
 

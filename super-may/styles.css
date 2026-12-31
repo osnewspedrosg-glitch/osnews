@@ -14,6 +14,7 @@ main{max-width:1000px;margin:auto;padding:25px 20px}
 .tab{display:none}
 .tab.activo{display:block}
 .intro{margin:0 0 14px;color:#d8d5ea}
+.intro a{color:#f8cf69}
 .buscar-label{display:block;font-size:.85rem;color:#bcbdd0;margin-bottom:6px}
 #buscar-apps{margin-bottom:8px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px;margin:20px 0}

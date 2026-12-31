@@ -46,7 +46,7 @@ ok(html.includes('En algunos países el uso de VPN está restringido o es ilegal
 ok(html.includes('OSNews no recibe nada por estos enlaces'), 'no affiliate');
 ok(html.includes('releases/download/anibal-v2.0/Anibal-OSNews-v2.0.apk'), 'apk 2.0');
 ok(html.includes('src="v2.js"') && html.includes('id="anibal-2"'), 'anibal 2.0 section');
-for (const id of ['t-debates', 't-cocina', 't-eva', 't-girlai', 't-uni', 't-oley', 't-chip']) ok(html.includes('id="' + id + '"'), 'tile ' + id);
+for (const id of ['t-portal', 't-debates', 't-cocina', 't-eva', 't-girlai', 't-uni', 't-oley', 't-chip']) ok(html.includes('id="' + id + '"'), 'tile ' + id);
 ok(html.includes('osnews-may.goatcounter.com'), 'goatcounter osnews-may');
 ok(html.includes('preload="none"'), 'videos do not preload');
 ok(js.includes("videos: 'Vídeos OSNews'"), 'i18n videos');

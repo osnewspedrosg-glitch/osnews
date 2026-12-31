@@ -1,0 +1,34 @@
+# Refresh the OSNews portal music and debate lists from the public YouTube RSS feeds.
+# No secrets and no paid services. If a feed cannot be read, the previous JSON stays.
+name: Update OSNews portal video lists
+
+on:
+  schedule:
+    - cron: "20 7 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    if: github.repository == 'osnewspedrosg-glitch/osnews'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Fetch YouTube RSS and rebuild portal lists
+        run: python3 scripts/actualizar-portal-videos.py
+
+      - name: Commit if the lists changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add portal/videos.json
+          if git diff --cached --quiet; then
+            echo "No video list changes."
+          else
+            git commit -m "Update OSNews portal music and debate lists from YouTube RSS"
+            git push
+          fi
