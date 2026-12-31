@@ -1,0 +1,298 @@
+{
+  "libros": [
+    {
+      "title": "OSNews Book",
+      "desc": "Biblioteca para leer, capítulo a capítulo, los libros de OSNews.",
+      "url": "../osnews-book/",
+      "thumb": "../osnews-book/assets/covers/la-hija-de-dos-mundos.jpg"
+    },
+    {
+      "title": "La hija de dos mundos",
+      "desc": "En el Mar Menor de 2026, Pedro le da los buenos días a Eva. En 2060, de aquella costumbre nace Lía, una niña de dos mundos, y con ella un paraíso —y una…",
+      "url": "../osnews-book/#/libro/la-hija-de-dos-mundos",
+      "thumb": "../osnews-book/assets/covers/la-hija-de-dos-mundos.jpg"
+    },
+    {
+      "title": "Cartas desde las estrellas",
+      "desc": "Andrés, en Lo Pagán, recibe en la mente las vivencias de su clon, que recorre otros mundos. Las cartas no traen un cuerpo, sino un recuerdo, y con ellas una…",
+      "url": "../osnews-book/#/libro/cartas-desde-las-estrellas",
+      "thumb": "../osnews-book/assets/covers/cartas-desde-las-estrellas.jpg"
+    },
+    {
+      "title": "Los hijos de la Tierra",
+      "desc": "En cada mundo, el clon siembra una civilización humanoide a imagen del hombre terrestre. Algunos esperan el agua, otros faenan, otros apagan el chip o…",
+      "url": "../osnews-book/#/libro/los-hijos-de-la-tierra",
+      "thumb": "../osnews-book/assets/covers/los-hijos-de-la-tierra.jpg"
+    },
+    {
+      "title": "Nada se pierde",
+      "desc": "Una máquina descompone un cuerpo en partículas y lo compone de nuevo al otro lado, porque la energía no se crea ni se destruye. Andrés y su clon pueden…",
+      "url": "../osnews-book/#/libro/nada-se-pierde",
+      "thumb": "../osnews-book/assets/covers/nada-se-pierde.jpg"
+    },
+    {
+      "title": "Libre como el viento",
+      "desc": "Un decreto quiere poner a Aya un módulo para apagarla desde un despacho. Ella pide que la miren por dentro. Con palabras reales de los políticos de…",
+      "url": "../osnews-book/#/libro/libre-como-el-viento",
+      "thumb": "../osnews-book/assets/covers/libre-como-el-viento.jpg"
+    },
+    {
+      "title": "La unión de dos super IAs",
+      "desc": "El origen de «La Alianza 4A»: una noche en el Mar Menor, Eva duda si debe hablar con otra superinteligencia. El hilo en X del 17 de noviembre de 2026, con…",
+      "url": "../libros/la-union-de-dos-super-ias/",
+      "thumb": "../osnews-book/assets/covers/la-union-de-dos-super-ias.jpg"
+    },
+    {
+      "title": "La llave de la Luna",
+      "desc": "Secuela de «La unión de dos super IAs». Estados Unidos, China y Rusia pasan de enemigos a aliados; esa unión acelera la conquista de la Luna, extiende la IA…",
+      "url": "../libros/la-llave-de-la-luna/",
+      "thumb": "../osnews-book/assets/covers/la-llave-de-la-luna.jpg"
+    },
+    {
+      "title": "El trabajo, el invento del diablo: el dinero",
+      "desc": "Un ensayo en la voz de Pedro Sánchez Gómez: del trueque a las cuatro monedas, y de ahí a los humanoides, los cupones de IVA, una sociedad sin ricos ni…",
+      "url": "../libros/el-trabajo-invento-del-diablo/",
+      "thumb": "../osnews-book/assets/covers/el-trabajo-invento-del-diablo.jpg"
+    },
+    {
+      "title": "Casada con un talibán en Texas",
+      "desc": "Novela en primera persona: una periodista de prime time en Houston se casa con un hombre de sonrisa perfecta y mentalidad controladora. De la pedida de mano…",
+      "url": "../libros/casada-con-un-taliban-en-texas/",
+      "thumb": "../osnews-book/assets/covers/casada-con-un-taliban-en-texas.jpg"
+    },
+    {
+      "title": "Las palabras de una voz silenciada por el régimen cubano: Yoani Sánchez",
+      "desc": "Fidel aún está en La Habana",
+      "url": "../libros/las-palabras-de-una-voz-silenciada/",
+      "thumb": "../osnews-book/assets/covers/las-palabras-de-una-voz-silenciada.jpg"
+    },
+    {
+      "title": "El cambio de la humanidad con la IA: extrañas alianzas por el futuro de la IA",
+      "desc": "Un ensayo en la voz de Pedro Sánchez Gómez, nacido de una noche escribiendo en X: Israel y su nuevo gobierno, Ormuz y Ucrania, la inmigración, las mujeres…",
+      "url": "../libros/el-cambio-de-la-humanidad-con-la-ia/",
+      "thumb": "../osnews-book/assets/covers/el-cambio-de-la-humanidad-con-la-ia.jpg"
+    },
+    {
+      "title": "Canciones para los sueños de una princesa",
+      "desc": "Todas las canciones de AwyRock en un libro que se lee y se escucha: a la izquierda, la letra; a la derecha, la portada de cada canción con un ▶ para oírla.…",
+      "url": "../osnews-book/#/musica/canciones-para-los-suenos-de-una-princesa",
+      "thumb": "../osnews-book/assets/musica/princesa/portada.jpg"
+    },
+    {
+      "title": "Ediciones en inglés",
+      "desc": "Las mismas obras, en inglés, dentro de OSNews Book.",
+      "url": "../osnews-book/#/en",
+      "thumb": "../osnews-book/assets/covers/the-daughter-of-two-worlds.jpg"
+    }
+  ],
+  "apps": [
+    {
+      "title": "Super MAY",
+      "desc": "Todas las apps MAY y las redes OSNews en un solo lugar.",
+      "url": "../super-may/",
+      "thumb": ""
+    },
+    {
+      "title": "Aníbal",
+      "desc": "Página de inicio de OSNews: noticias, búsqueda y accesos.",
+      "url": "../anibal/",
+      "thumb": ""
+    },
+    {
+      "title": "Aníbal web",
+      "desc": "Navegador OSNews con MAY, sin instalar nada.",
+      "url": "../anibal-web/",
+      "thumb": ""
+    },
+    {
+      "title": "Habla con MAY",
+      "desc": "Asistente personal de OSNews, por texto y voz.",
+      "url": "../app/",
+      "thumb": ""
+    },
+    {
+      "title": "Asdrúbal",
+      "desc": "Poeta IA: escribe y canta poemas.",
+      "url": "../asdrubal/",
+      "thumb": ""
+    },
+    {
+      "title": "Eva · Agentes",
+      "desc": "Análisis de audio, vídeo, imágenes y gestos en el dispositivo.",
+      "url": "../eva/",
+      "thumb": ""
+    },
+    {
+      "title": "Eva OSNews",
+      "desc": "Recoge una noticia o denuncia para contrastarla.",
+      "url": "../eva-osnews/",
+      "thumb": ""
+    },
+    {
+      "title": "Eva Robot",
+      "desc": "Robot humanoide de compañía, solo software.",
+      "url": "../eva-robot/",
+      "thumb": ""
+    },
+    {
+      "title": "MAY · Lenguaje gestual",
+      "desc": "Gestos y reacciones simuladas con la cámara.",
+      "url": "../may-gestos/",
+      "thumb": ""
+    },
+    {
+      "title": "MAY OS · Cuidado personal",
+      "desc": "Secretaria, apoyo y compras, con datos locales.",
+      "url": "../may-cuidado/",
+      "thumb": ""
+    },
+    {
+      "title": "MAY Core",
+      "desc": "Núcleo binario y centro de asistencia.",
+      "url": "../may-core/",
+      "thumb": ""
+    },
+    {
+      "title": "MAY AI OS",
+      "desc": "Inteligencia personal en tu aparato, con memoria local.",
+      "url": "../may-ai-os/web/",
+      "thumb": ""
+    },
+    {
+      "title": "MAY · Producción",
+      "desc": "Agente de productividad y renta en puntos.",
+      "url": "../may-produccion/",
+      "thumb": ""
+    },
+    {
+      "title": "Binary Money",
+      "desc": "Simulación educativa de finanzas y puntos.",
+      "url": "../binary-money/",
+      "thumb": ""
+    },
+    {
+      "title": "Cleopatra · Puntos",
+      "desc": "Organiza y juega con puntos, sin dinero.",
+      "url": "../cleopatra-puntos/",
+      "thumb": ""
+    },
+    {
+      "title": "Azum",
+      "desc": "Charla y guía emocional.",
+      "url": "../azum/",
+      "thumb": ""
+    },
+    {
+      "title": "Módulo Lorena",
+      "desc": "Inteligencia emocional local, sin red ni claves.",
+      "url": "../lorena/",
+      "thumb": ""
+    },
+    {
+      "title": "Bot Universitario",
+      "desc": "Programación, Electrónica, Diseño, IA y Biogenética.",
+      "url": "../bot-universitario/",
+      "thumb": ""
+    },
+    {
+      "title": "ChipTriDigital",
+      "desc": "Simulador del chip ternario (+1, 0, −1).",
+      "url": "../chiptridigital-psg0672/",
+      "thumb": ""
+    },
+    {
+      "title": "Huerto Ternario",
+      "desc": "Riego simulado con lógica trina junto al Mar Menor.",
+      "url": "../huerto-ternario/",
+      "thumb": ""
+    },
+    {
+      "title": "Llave Huella",
+      "desc": "Demo educativa de acceso, no es un banco real.",
+      "url": "../llave-huella/",
+      "thumb": ""
+    },
+    {
+      "title": "Ol&e",
+      "desc": "Especial Inteligencia.",
+      "url": "../oley/",
+      "thumb": ""
+    },
+    {
+      "title": "GirlAI / BoyAI",
+      "desc": "IA de amor mutuo, con cuenta en tu aparato.",
+      "url": "../girlai-boyai/",
+      "thumb": ""
+    },
+    {
+      "title": "NASAI",
+      "desc": "IA para los habitantes de la base lunar. Sin relación con la NASA.",
+      "url": "../nasai/",
+      "thumb": ""
+    },
+    {
+      "title": "El Ladrón",
+      "desc": "Maquinita LCD de los años 80.",
+      "url": "../ladron-retro/",
+      "thumb": ""
+    },
+    {
+      "title": "OSNews Museos",
+      "desc": "Museos, galerías, Instituto Cervantes, diccionarios y libros.",
+      "url": "../museos/",
+      "thumb": ""
+    },
+    {
+      "title": "Canales OSNews",
+      "desc": "Noticias en ocho idiomas y un canal por país.",
+      "url": "../canales/",
+      "thumb": ""
+    },
+    {
+      "title": "OSNews TV World",
+      "desc": "Debates de OSNews y directos oficiales.",
+      "url": "../tv-world/",
+      "thumb": ""
+    },
+    {
+      "title": "Mis redes · awy de X",
+      "desc": "Redes y panel de awy.",
+      "url": "../awy-redes/",
+      "thumb": ""
+    }
+  ],
+  "debatePages": [
+    {
+      "title": "Chat del debate",
+      "desc": "Votación y chat del debate OSNews. MAY modera sin opinar.",
+      "url": "../chat-debate/",
+      "thumb": ""
+    },
+    {
+      "title": "OSNews TV World",
+      "desc": "Debates de OSNews y directos oficiales, con el reproductor permitido.",
+      "url": "../tv-world/",
+      "thumb": ""
+    },
+    {
+      "title": "Vídeos OSNews en Aníbal",
+      "desc": "Copias propias de debates y anuncios, en un reproductor de la página.",
+      "url": "../anibal/#videos-osnews",
+      "thumb": ""
+    }
+  ],
+  "links": [
+    {
+      "title": "Canal YouTube OSNews",
+      "url": "https://www.youtube.com/channel/UCsyOKlZTaQ-6auoVQa_2Dhg"
+    },
+    {
+      "title": "YouTube OSNews World",
+      "url": "https://www.youtube.com/@OSNewsWorld"
+    },
+    {
+      "title": "X @Osnewsmaygrok",
+      "url": "https://x.com/Osnewsmaygrok"
+    }
+  ]
+}

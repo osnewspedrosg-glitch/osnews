@@ -36,6 +36,8 @@
       chipDiccionario: 'Diccionario',
       chipLibros: 'Libros',
       tiles: 'Accesos OSNews',
+      portal: 'Portal OSNews',
+      portalS: 'Música, libros, apps y debates',
       tv: 'OSNews TV World',
       tvS: 'Directos oficiales y debates',
       lite: 'TV World ligera',
@@ -137,6 +139,8 @@
       chipDiccionario: 'Dictionary',
       chipLibros: 'Books',
       tiles: 'OSNews shortcuts',
+      portal: 'OSNews portal',
+      portalS: 'Music, books, apps and debates',
       tv: 'OSNews TV World',
       tvS: 'Official live streams and debates',
       lite: 'TV World lite',
@@ -239,6 +243,8 @@
       chipDiccionario: 'Dictionnaire',
       chipLibros: 'Livres',
       tiles: 'Accès OSNews',
+      portal: 'Portail OSNews',
+      portalS: 'Musique, livres, applis et débats',
       tv: 'OSNews TV World',
       tvS: 'Directs officiels et débats',
       lite: 'TV World légère',
@@ -295,6 +301,8 @@
       chipDiccionario: 'Wörterbuch',
       chipLibros: 'Bücher',
       tiles: 'OSNews-Zugänge',
+      portal: 'OSNews-Portal',
+      portalS: 'Musik, Bücher, Apps und Debatten',
       tv: 'OSNews TV World',
       tvS: 'Offizielle Livestreams und Debatten',
       lite: 'TV World leicht',
@@ -351,6 +359,8 @@
       chipDiccionario: 'Dicionário',
       chipLibros: 'Livros',
       tiles: 'Atalhos OSNews',
+      portal: 'Portal OSNews',
+      portalS: 'Música, livros, apps e debates',
       tv: 'OSNews TV World',
       tvS: 'Diretos oficiais e debates',
       lite: 'TV World ligeira',
@@ -407,6 +417,8 @@
       chipDiccionario: 'Dizionario',
       chipLibros: 'Libri',
       tiles: 'Accessi OSNews',
+      portal: 'Portale OSNews',
+      portalS: 'Musica, libri, app e dibattiti',
       tv: 'OSNews TV World',
       tvS: 'Dirette ufficiali e dibattiti',
       lite: 'TV World leggera',
@@ -463,6 +475,8 @@
       chipDiccionario: 'القاموس',
       chipLibros: 'كتب',
       tiles: 'اختصارات OSNews',
+      portal: 'بوابة OSNews',
+      portalS: 'موسيقى وكتب وتطبيقات ومناظرات',
       tv: 'OSNews TV World',
       tvS: 'بثوث مباشرة رسمية ومناظرات',
       lite: 'TV World الخفيفة',
@@ -519,6 +533,8 @@
       chipDiccionario: '词典',
       chipLibros: '电子书',
       tiles: 'OSNews 入口',
+      portal: 'OSNews 门户',
+      portalS: '音乐、图书、应用与辩论',
       tv: 'OSNews TV World',
       tvS: '官方直播与辩论',
       lite: 'TV World 轻量版',
@@ -593,6 +609,7 @@
     $('chip-diccionario').textContent = t.chipDiccionario;
     $('chip-libros').textContent = t.chipLibros;
     $('h-tiles').textContent = t.tiles;
+    if ($('t-portal')) { textNode($('t-portal'), t.portal); $('t-portal-s').textContent = t.portalS; }
     textNode($('t-tv'), t.tv);
     $('t-tv-s').textContent = t.tvS;
     textNode($('t-lite'), t.lite);

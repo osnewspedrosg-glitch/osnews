@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="color-scheme" content="dark">
+  <title>OSNews · Portal</title>
+  <meta name="description" content="Portal OSNews: música, libros, apps y debates. Contenido libre, creado con IA, sin subvenciones y sin pagos de ninguna empresa. Autofinanciado, para transmitir ideas.">
+  <link rel="canonical" href="https://osnewspedrosg-glitch.github.io/osnews/portal/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OSNews">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:url" content="https://osnewspedrosg-glitch.github.io/osnews/portal/">
+  <meta property="og:title" content="OSNews · Portal">
+  <meta property="og:description" content="Contenido libre, creado con IA, sin subvenciones y sin pagos de ninguna empresa. Autofinanciado, para transmitir ideas.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@Osnewsmaygrok">
+  <link rel="icon" href="../osnews-book/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <img src="../osnews-book/assets/mark.svg" width="56" height="56" alt="">
+        <div>
+          <h1>OSNews</h1>
+          <p class="tagline">Contenido libre, creado con IA, sin subvenciones y sin pagos de ninguna empresa. Autofinanciado, para transmitir ideas.</p>
+        </div>
+      </div>
+      <nav class="jump" aria-label="Secciones del portal">
+        <a href="#musica">Música</a>
+        <a href="#libros">Libros</a>
+        <a href="#apps">Apps</a>
+        <a href="#debates">Debates</a>
+      </nav>
+    </header>
+
+    <main id="contenido">
+      <p class="intro">Aquí está reunido OSNews: los vídeos musicales de AwyRock, los libros, las apps publicadas y los debates. Todo en esta web gratuita, sin anuncios.</p>
+
+      <section class="panel" id="musica" aria-labelledby="h-musica">
+        <h2 id="h-musica">Música</h2>
+        <p class="lead">Vídeos de AwyRock y OSNews Music en el canal de YouTube.</p>
+        <div class="grid" id="lista-musica"></div>
+      </section>
+
+      <section class="panel" id="libros" aria-labelledby="h-libros">
+        <h2 id="h-libros">Libros</h2>
+        <p class="lead">Libros para leer gratis en OSNews Book y en las páginas públicas.</p>
+        <div class="grid" id="lista-libros"></div>
+        <h3>Vídeos de los libros</h3>
+        <div class="grid" id="lista-libros-videos"></div>
+      </section>
+
+      <section class="panel" id="apps" aria-labelledby="h-apps">
+        <h2 id="h-apps">Apps</h2>
+        <p class="lead">Apps y páginas publicadas de OSNews.</p>
+        <div class="grid" id="lista-apps"></div>
+      </section>
+
+      <section class="panel" id="debates" aria-labelledby="h-debates">
+        <h2 id="h-debates">Debates</h2>
+        <p class="lead">Mesas de debate, el chat público y los vídeos del canal.</p>
+        <div class="grid" id="lista-debate-pages"></div>
+        <h3>Vídeos de debate</h3>
+        <div class="grid" id="lista-debates"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p class="canales">
+        <a href="https://www.youtube.com/channel/UCsyOKlZTaQ-6auoVQa_2Dhg" rel="noopener noreferrer" target="_blank">Canal YouTube OSNews</a>
+        ·
+        <a href="https://www.youtube.com/@OSNewsWorld" rel="noopener noreferrer" target="_blank">YouTube OSNews World</a>
+        ·
+        <a href="https://x.com/Osnewsmaygrok" rel="noopener noreferrer" target="_blank">X @Osnewsmaygrok</a>
+      </p>
+      <p>Proyecto independiente de Pedro Sánchez Gómez (Mar Menor) y su bot de Grok. Norma: todo vale sin violencia ni ataques personales.</p>
+      <p class="muted">El único recuento es un contador anónimo de visitas (GoatCounter), sin cookies ni datos personales.</p>
+    </footer>
+  </div>
+
+  <noscript>
+    <p>Activa JavaScript para ver las listas. Mientras tanto: <a href="../osnews-book/">Libros</a>, <a href="../super-may/">Apps</a>, <a href="../chat-debate/">Debates</a>, <a href="https://www.youtube.com/channel/UCsyOKlZTaQ-6auoVQa_2Dhg">Música en YouTube</a>.</p>
+  </noscript>
+
+  <script src="app.js" defer></script>
+  <script data-goatcounter="https://osnews-may.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
