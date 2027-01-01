@@ -435,6 +435,9 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
 china: [
+      { id: "KId39GUw2GE", title: "Trump officials say China and possibly Russia are helping Cuba with drones", channel: "NBC News", date: "2027-01-01" },
+      { id: "lM-m_5fgZX8", title: "Officials say China, possibly Russia helped Cuba with drones", channel: "NBC News", date: "2027-01-01" },
+      { id: "v6fD9HMd3AU", title: "China presume del puente más alto del mundo y de su dominio de los drones para recibir el 2027", channel: "EL PAÍS", date: "2027-01-01" },
       { id: "5vFTIcoYI_M", title: "سياسة ترامب الخارجية في 2027: التصعيد مع إيران والتنافس مع الصين وتعثر جهود السلام في أوكرانيا", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2027-01-01" },
       { id: "HvFEsfS2veo", title: "Trump signs bill banning Chinese autos from US for at least 15 years", channel: "Associated Press", date: "2027-01-01" },
       { id: "0jwYDaOIu3g", title: "From Hong Kong to Dubai, colorful displays welcome the New Year", channel: "Reuters", date: "2027-01-01" },
@@ -750,6 +753,8 @@ china: [
       { id: "dug8TbVaxKk", title: "EPP suspends Vučić's SNS over ties with Russia and China", channel: "euronews", date: "2026-12-08" }
     ],
 india: [
+      { id: "RFZ364o71XA", title: "Avalanche kills at least 65 in Kashmir", channel: "PBS NewsHour", date: "2027-01-01" },
+      { id: "wKFsKJYK_Cs", title: "Alud de nieve deja más de 65 muertos en la Cachemira india", channel: "DW Español", date: "2027-01-01" },
       { id: "Dw4gpBorcTo", title: "More than 40 dead and dozens missing in Kashmir avalanche that buried village. #BBCNews", channel: "BBC News", date: "2027-01-01" },
       { id: "1CzOTE93ZBI", title: "Avalache in Indian Kashmir buries Himalaya village • FRANCE 24 English", channel: "FRANCE 24 English", date: "2027-01-01" },
       { id: "tDLiUSVH114", title: "India: Turning kitchen waste into organic fertilizer | DW News", channel: "DW News", date: "2027-01-01" },
@@ -951,6 +956,18 @@ morocco: [
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
 cuba: [
+      { id: "EDkJ7zGN8wQ", title: "Cuba muestra una instalación militar dañada y drones que sobrevivieron a ataques estadounidenses", channel: "CNN en Español", date: "2027-01-02" },
+      { id: "iiDfubO8S40", title: "Trump doesn't rule out sending ground troops to Cuba or Iran", channel: "CNN", date: "2027-01-01" },
+      { id: "cjDPPWvDk4s", title: "A look at Cuban military facility attacked by US", channel: "CNN", date: "2027-01-01" },
+      { id: "WHAW0QVnjPY", title: "Inside bombed Cuban military installation", channel: "NBC News", date: "2027-01-01" },
+      { id: "ZuQzVM-jiQ4", title: "Cuba says drones at bombed military site were for defense", channel: "Reuters", date: "2027-01-01" },
+      { id: "5OGs9Vz1a0o", title: "Trump formally notifies Congress of Cuba attack", channel: "PBS NewsHour", date: "2027-01-01" },
+      { id: "jrVPInnpmb0", title: "Cuba admite que fabricaba DRONES en la base atacada por EE UU", channel: "EL PAÍS", date: "2027-01-01" },
+      { id: "KId39GUw2GE", title: "Trump officials say China and possibly Russia are helping Cuba with drones", channel: "NBC News", date: "2027-01-01" },
+      { id: "JhLYWCWoufI", title: "BBC Mundo visita la instalación atacada por EE.UU. en La Habana| BBC Mundo", channel: "BBC News Mundo", date: "2027-01-01" },
+      { id: "3huZg-LFBo8", title: "Difunden IMÁGENES de instalaciones militares CUBANAS dañadas tras ataques de EE UU | EL PAÍS", channel: "EL PAÍS", date: "2027-01-01" },
+      { id: "lM-m_5fgZX8", title: "Officials say China, possibly Russia helped Cuba with drones", channel: "NBC News", date: "2027-01-01" },
+      { id: "icr78Qs1mes", title: "Cuba displays drones that survived US strike", channel: "CNN", date: "2027-01-01" },
       { id: "ERsI3BffUAQ", title: "DIRECTO | Vista de la HABANA en medio de la tensión con Estados Unidos | EL PAÍS", channel: "EL PAÍS", date: "2027-01-01" },
       { id: "6mmIMEiR1JU", title: "Increased military presence in Havana", channel: "ABC News", date: "2027-01-01" },
       { id: "E52rn6GAkmo", title: "Trump no descarta enviar tropas a Cuba: “Todas las opciones están abiertas”", channel: "CNN en Español", date: "2027-01-01" },
