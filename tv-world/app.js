@@ -435,6 +435,12 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
 china: [
+      { id: "0jwYDaOIu3g", title: "From Hong Kong to Dubai, colorful displays welcome the New Year", channel: "Reuters", date: "2027-01-01" },
+      { id: "ZCJ19yWB05M", title: "Chinese lawyer publicly denies being a spy", channel: "NBC News", date: "2027-01-01" },
+      { id: "UbwQIYEiF6w", title: "DOJ probing another alleged Chinese spy scheme", channel: "CBS Evening News", date: "2027-01-01" },
+      { id: "tzXKWh-9_7c", title: "Lawyer suspected in Chinese spy scheme asserts innocence", channel: "NBC News", date: "2027-01-01" },
+      { id: "K7O_9wGDjT8", title: "WATCH: South Korea, Japan, Hong Kong and China ring in the 2027 New Year", channel: "Associated Press", date: "2026-12-31" },
+      { id: "q5CGXcn4qIk", title: "Hong Kong rings in the new year with 2027 fireworks display", channel: "ABC News", date: "2026-12-31" },
       { id: "aE-cBZMVbdU", title: "Why Trump is banning Chinese cars from the US until 2042 | DW News", channel: "DW News", date: "2026-12-31" },
       { id: "VE3VGHmoWyo", title: "Hong Kong saluta il 2027 con il più grande spettacolo di fuochi d'artificio di sempre", channel: "euronews (in Italiano)", date: "2026-12-31" },
       { id: "LGo-k9oW1ts", title: "Hong Kong saluta il 2027 con il più grande spettacolo di fuochi d'artificio di sempre", channel: "euronews (in Italiano)", date: "2026-12-31" },
@@ -742,6 +748,8 @@ china: [
       { id: "dug8TbVaxKk", title: "EPP suspends Vučić's SNS over ties with Russia and China", channel: "euronews", date: "2026-12-08" }
     ],
 india: [
+      { id: "zMnly2b2v88", title: "At least 60 dead after avalanche buries Kashmir village | BBC News India", channel: "BBC News India", date: "2027-01-01" },
+      { id: "baBvLaygI98", title: "Protesters in Bangladesh rally against alleged Indian interference", channel: "Associated Press", date: "2026-12-31" },
       { id: "WjxXGl8b-LA", title: "Avalancha sepulta una aldea en Cachemira y deja decenas de muertos", channel: "CNN en Español", date: "2026-12-31" },
       { id: "O26kPgFLiSU", title: "India New Year 2027: LIVE countdown and celebrations in Mumbai", channel: "Associated Press", date: "2026-12-31" },
       { id: "NzTln1ov6-M", title: "Massive Kashmir avalanche | DW News", channel: "DW News", date: "2026-12-31" },
@@ -936,6 +944,18 @@ morocco: [
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
 cuba: [
+      { id: "E5FkyU56Ci8", title: "Trump says Iran 'misbehaving', comments on Cuba and Canada tariffs", channel: "Associated Press", date: "2027-01-01" },
+      { id: "S4MBkdGFaus", title: "Cuba’s deputy foreign minister says talks remain possible despite US strikes", channel: "Associated Press", date: "2027-01-01" },
+      { id: "qiay4Q2tujc", title: "¿Es posible un diálogo entre Cuba y EE. UU.? Díaz-Canel abre la puerta a negociar • FRANCE 24", channel: "FRANCE 24 Español", date: "2027-01-01" },
+      { id: "yovTP6pqBV0", title: "Trump weighs next steps in Iran, Cuba", channel: "ABC News", date: "2027-01-01" },
+      { id: "4AveDyO07rA", title: "Homan advierte que cubanos indocumentados serán deportados a terceros países", channel: "CNN en Español", date: "2027-01-01" },
+      { id: "Pkc76B0-uHo", title: "Trump tells NBC News he was briefed that Cuban drones could target Mar-a-Lago", channel: "NBC News", date: "2027-01-01" },
+      { id: "tuUJDMb10-Q", title: "Cuban American families in South Florida fear loved ones could be deported to new country", channel: "CBS Miami", date: "2027-01-01" },
+      { id: "WGaA1CYmQkc", title: "Days after U.S. strikes Havana, Cubans enter 2027 with trepidation", channel: "CBS Evening News", date: "2027-01-01" },
+      { id: "bCYIE_4UKR4", title: "Tough talk from Iran and Cuba in defiance of potential escalation from Trump", channel: "CBS Evening News", date: "2027-01-01" },
+      { id: "IFZzmP-HGzg", title: "Exiliados cubanos en Miami manifiestan incertidumbre tras ataques de EE. UU. • FRANCE 24 Español", channel: "FRANCE 24 Español", date: "2027-01-01" },
+      { id: "tplQgI91jko", title: "Trump says he was briefed on threat of Cuban drones potentially targeting Mar-a-Lago", channel: "NBC News", date: "2027-01-01" },
+      { id: "W8vk08r6hZM", title: "Cuba recibe 2027 bajo tensión y pide paz tras el ataque de Estados Unidos #shorts", channel: "EL PAÍS", date: "2027-01-01" },
       { id: "HJhmo-a55CM", title: "Cuba gets combat-ready in anticipation of any further US strikes", channel: "CNN", date: "2026-12-31" },
       { id: "bcMMh_cxDGs", title: "WATCH LIVE: Rep. Green holds briefing on articles of impeachment against Trump over Cuba strikes", channel: "PBS NewsHour", date: "2026-12-31" },
       { id: "aLC7NsFzeek", title: "¿Qué le espera a Cuba en 2027 ante la política de máxima presión de Donald Trump? • FRANCE 24", channel: "FRANCE 24 Español", date: "2026-12-31" },
@@ -994,6 +1014,7 @@ cuba: [
       { id: "Guza6poxCs0", title: "Inside Cuba, reporter describes reaction to U.S. strikes", channel: "PBS NewsHour", date: "2026-12-31" },
       { id: "h7RumZU_mFg", title: "Global criticism grows after U.S. strikes on Cuba as Trump doubles down on decision", channel: "PBS NewsHour", date: "2026-12-31" },
       { id: "EtS5tBrEcdg", title: "Fidel Castro's daughter says US strikes should make Cuba’s leaders feel 'not invincible'", channel: "Associated Press", date: "2026-12-31" },
+      { id: "8bvQW-vOlfw", title: "Kuba ohne Kommunismus - Trump will es schaffen", channel: "DW Deutsch", date: "2026-12-30" },
       { id: "fOEcd-ZIBt0", title: "Papa Leão XIV apela a diálogo urgente entre os EUA e Cuba e ao respeito pela soberania cubana", channel: "Euronews em Português", date: "2026-12-30" },
       { id: "4toZLeVFLwo", title: "Cuban Americans concerned as Trump defends military operation against Cuba", channel: "ABC News", date: "2026-12-30" },
       { id: "oMIf7WnKx_I", title: "Trump habla con los mandatarios del Escudo de las Américas sobre la situación en Cuba", channel: "FRANCE 24 Español", date: "2026-12-30" },

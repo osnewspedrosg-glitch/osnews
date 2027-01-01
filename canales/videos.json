@@ -1,6 +1,48 @@
 {
  "china": [
   {
+   "id": "0jwYDaOIu3g",
+   "title": "From Hong Kong to Dubai, colorful displays welcome the New Year",
+   "channel": "Reuters",
+   "date": "2027-01-01",
+   "lang": "en"
+  },
+  {
+   "id": "ZCJ19yWB05M",
+   "title": "Chinese lawyer publicly denies being a spy",
+   "channel": "NBC News",
+   "date": "2027-01-01",
+   "lang": "en"
+  },
+  {
+   "id": "UbwQIYEiF6w",
+   "title": "DOJ probing another alleged Chinese spy scheme",
+   "channel": "CBS Evening News",
+   "date": "2027-01-01",
+   "lang": "en"
+  },
+  {
+   "id": "tzXKWh-9_7c",
+   "title": "Lawyer suspected in Chinese spy scheme asserts innocence",
+   "channel": "NBC News",
+   "date": "2027-01-01",
+   "lang": "en"
+  },
+  {
+   "id": "K7O_9wGDjT8",
+   "title": "WATCH: South Korea, Japan, Hong Kong and China ring in the 2027 New Year",
+   "channel": "Associated Press",
+   "date": "2026-12-31",
+   "lang": "en"
+  },
+  {
+   "id": "q5CGXcn4qIk",
+   "title": "Hong Kong rings in the new year with 2027 fireworks display",
+   "channel": "ABC News",
+   "date": "2026-12-31",
+   "lang": "en"
+  },
+  {
    "id": "aE-cBZMVbdU",
    "title": "Why Trump is banning Chinese cars from the US until 2042 | DW News",
    "channel": "DW News",
@@ -1501,6 +1543,20 @@
  ],
  "india": [
   {
+   "id": "zMnly2b2v88",
+   "title": "At least 60 dead after avalanche buries Kashmir village | BBC News India",
+   "channel": "BBC News India",
+   "date": "2027-01-01",
+   "lang": "en"
+  },
+  {
+   "id": "baBvLaygI98",
+   "title": "Protesters in Bangladesh rally against alleged Indian interference",
+   "channel": "Associated Press",
+   "date": "2026-12-31",
+   "lang": "en"
+  },
+  {
    "id": "WjxXGl8b-LA",
    "title": "Avalancha sepulta una aldea en Cachemira y deja decenas de muertos",
    "channel": "CNN en Español",
@@ -2576,6 +2632,90 @@
  ],
  "cuba": [
   {
+   "id": "E5FkyU56Ci8",
+   "title": "Trump says Iran 'misbehaving', comments on Cuba and Canada tariffs",
+   "channel": "Associated Press",
+   "date": "2027-01-01",
+   "lang": "en"
+  },
+  {
+   "id": "S4MBkdGFaus",
+   "title": "Cuba’s deputy foreign minister says talks remain possible despite US strikes",
+   "channel": "Associated Press",
+   "date": "2027-01-01",
+   "lang": "en"
+  },
+  {
+   "id": "qiay4Q2tujc",
+   "title": "¿Es posible un diálogo entre Cuba y EE. UU.? Díaz-Canel abre la puerta a negociar • FRANCE 24",
+   "channel": "FRANCE 24 Español",
+   "date": "2027-01-01",
+   "lang": "es"
+  },
+  {
+   "id": "yovTP6pqBV0",
+   "title": "Trump weighs next steps in Iran, Cuba",
+   "channel": "ABC News",
+   "date": "2027-01-01",
+   "lang": "en"
+  },
+  {
+   "id": "4AveDyO07rA",
+   "title": "Homan advierte que cubanos indocumentados serán deportados a terceros países",
+   "channel": "CNN en Español",
+   "date": "2027-01-01",
+   "lang": "es"
+  },
+  {
+   "id": "Pkc76B0-uHo",
+   "title": "Trump tells NBC News he was briefed that Cuban drones could target Mar-a-Lago",
+   "channel": "NBC News",
+   "date": "2027-01-01",
+   "lang": "en"
+  },
+  {
+   "id": "tuUJDMb10-Q",
+   "title": "Cuban American families in South Florida fear loved ones could be deported to new country",
+   "channel": "CBS Miami",
+   "date": "2027-01-01",
+   "lang": "en"
+  },
+  {
+   "id": "WGaA1CYmQkc",
+   "title": "Days after U.S. strikes Havana, Cubans enter 2027 with trepidation",
+   "channel": "CBS Evening News",
+   "date": "2027-01-01",
+   "lang": "en"
+  },
+  {
+   "id": "bCYIE_4UKR4",
+   "title": "Tough talk from Iran and Cuba in defiance of potential escalation from Trump",
+   "channel": "CBS Evening News",
+   "date": "2027-01-01",
+   "lang": "en"
+  },
+  {
+   "id": "IFZzmP-HGzg",
+   "title": "Exiliados cubanos en Miami manifiestan incertidumbre tras ataques de EE. UU. • FRANCE 24 Español",
+   "channel": "FRANCE 24 Español",
+   "date": "2027-01-01",
+   "lang": "es"
+  },
+  {
+   "id": "tplQgI91jko",
+   "title": "Trump says he was briefed on threat of Cuban drones potentially targeting Mar-a-Lago",
+   "channel": "NBC News",
+   "date": "2027-01-01",
+   "lang": "en"
+  },
+  {
+   "id": "W8vk08r6hZM",
+   "title": "Cuba recibe 2027 bajo tensión y pide paz tras el ataque de Estados Unidos #shorts",
+   "channel": "EL PAÍS",
+   "date": "2027-01-01",
+   "lang": "es"
+  },
+  {
    "id": "HJhmo-a55CM",
    "title": "Cuba gets combat-ready in anticipation of any further US strikes",
    "channel": "CNN",
@@ -2980,6 +3120,13 @@
    "channel": "Associated Press",
    "date": "2026-12-31",
    "lang": "en"
+  },
+  {
+   "id": "8bvQW-vOlfw",
+   "title": "Kuba ohne Kommunismus - Trump will es schaffen",
+   "channel": "DW Deutsch",
+   "date": "2026-12-30",
+   "lang": "de"
   },
   {
    "id": "fOEcd-ZIBt0",
