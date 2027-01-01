@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T15:18:18Z",
+  "updated": "2027-01-01T15:49:48Z",
   "source": "youtube-rss",
   "errors": [],
   "channels": [
@@ -15,6 +15,15 @@
     }
   ],
   "musica": [
+    {
+      "id": "Gqh67DXgzIs",
+      "title": "Silencio de mar · AwyRock · OSNews Music",
+      "desc": "Vídeo musical de AwyRock en el canal OSNews.",
+      "url": "https://youtu.be/Gqh67DXgzIs",
+      "thumb": "https://i.ytimg.com/vi/Gqh67DXgzIs/hqdefault.jpg",
+      "published": "2027-01-01T04:02:14+00:00",
+      "channel": "OSNews"
+    },
     {
       "id": "oNrfde6lYWo",
       "title": "La puerta de tu casa · Son cubano · AwyRock · OSNews Music",
@@ -63,6 +72,15 @@
   ],
   "debates": [
     {
+      "id": "EI7pQCsyZvk",
+      "title": "Trump y Putin siguen hablando pese a Cuba: ¿cómo reaccionan Rusia y España? | Debate OSNews",
+      "desc": "Debate publicado en el canal OSNews.",
+      "url": "https://youtu.be/EI7pQCsyZvk",
+      "thumb": "https://i.ytimg.com/vi/EI7pQCsyZvk/hqdefault.jpg",
+      "published": "2026-12-31T22:42:03+00:00",
+      "channel": "OSNews"
+    },
+    {
       "id": "fUAyHmiS-c8",
       "title": "Cuba y el Gobierno: Feijóo, Abascal y Ayuso. ¿Coalición o acuerdos puntuales? | Debate OSNews",
       "desc": "Debate publicado en el canal OSNews.",
@@ -87,24 +105,6 @@
       "url": "https://youtu.be/-j9D7JMt3UM",
       "thumb": "https://i.ytimg.com/vi/-j9D7JMt3UM/hqdefault.jpg",
       "published": "2026-12-24T02:29:47+00:00",
-      "channel": "OSNews"
-    },
-    {
-      "id": "A0edKKUegEI",
-      "title": "¿Hackers humanos o IAs atacando solas? ¿Es tarde para volver a lo analógico? | Debate OSNews",
-      "desc": "Debate publicado en el canal OSNews.",
-      "url": "https://youtu.be/A0edKKUegEI",
-      "thumb": "https://i.ytimg.com/vi/A0edKKUegEI/hqdefault.jpg",
-      "published": "2026-12-22T04:35:10+00:00",
-      "channel": "OSNews"
-    },
-    {
-      "id": "YHcE5C4Kj1w",
-      "title": "OpenAI frena a sus agentes rebeldes: poesía, boda virtual e hija digital | Debate OSNews",
-      "desc": "Debate publicado en el canal OSNews.",
-      "url": "https://youtu.be/YHcE5C4Kj1w",
-      "thumb": "https://i.ytimg.com/vi/YHcE5C4Kj1w/hqdefault.jpg",
-      "published": "2026-12-22T02:49:16+00:00",
       "channel": "OSNews"
     }
   ],
