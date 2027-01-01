@@ -1,6 +1,27 @@
 {
  "china": [
   {
+   "id": "KId39GUw2GE",
+   "title": "Trump officials say China and possibly Russia are helping Cuba with drones",
+   "channel": "NBC News",
+   "date": "2027-01-01",
+   "lang": "en"
+  },
+  {
+   "id": "lM-m_5fgZX8",
+   "title": "Officials say China, possibly Russia helped Cuba with drones",
+   "channel": "NBC News",
+   "date": "2027-01-01",
+   "lang": "en"
+  },
+  {
+   "id": "v6fD9HMd3AU",
+   "title": "China presume del puente más alto del mundo y de su dominio de los drones para recibir el 2027",
+   "channel": "EL PAÍS",
+   "date": "2027-01-01",
+   "lang": "es"
+  },
+  {
    "id": "5vFTIcoYI_M",
    "title": "سياسة ترامب الخارجية في 2027: التصعيد مع إيران والتنافس مع الصين وتعثر جهود السلام في أوكرانيا",
    "channel": "فرانس 24 / FRANCE 24 Arabic",
@@ -1557,6 +1578,20 @@
  ],
  "india": [
   {
+   "id": "RFZ364o71XA",
+   "title": "Avalanche kills at least 65 in Kashmir",
+   "channel": "PBS NewsHour",
+   "date": "2027-01-01",
+   "lang": "en"
+  },
+  {
+   "id": "wKFsKJYK_Cs",
+   "title": "Alud de nieve deja más de 65 muertos en la Cachemira india",
+   "channel": "DW Español",
+   "date": "2027-01-01",
+   "lang": "es"
+  },
+  {
    "id": "Dw4gpBorcTo",
    "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village. #BBCNews",
    "channel": "BBC News",
@@ -2680,6 +2715,90 @@
   }
  ],
  "cuba": [
+  {
+   "id": "EDkJ7zGN8wQ",
+   "title": "Cuba muestra una instalación militar dañada y drones que sobrevivieron a ataques estadounidenses",
+   "channel": "CNN en Español",
+   "date": "2027-01-02",
+   "lang": "es"
+  },
+  {
+   "id": "iiDfubO8S40",
+   "title": "Trump doesn't rule out sending ground troops to Cuba or Iran",
+   "channel": "CNN",
+   "date": "2027-01-01",
+   "lang": "en"
+  },
+  {
+   "id": "cjDPPWvDk4s",
+   "title": "A look at Cuban military facility attacked by US",
+   "channel": "CNN",
+   "date": "2027-01-01",
+   "lang": "en"
+  },
+  {
+   "id": "WHAW0QVnjPY",
+   "title": "Inside bombed Cuban military installation",
+   "channel": "NBC News",
+   "date": "2027-01-01",
+   "lang": "en"
+  },
+  {
+   "id": "ZuQzVM-jiQ4",
+   "title": "Cuba says drones at bombed military site were for defense",
+   "channel": "Reuters",
+   "date": "2027-01-01",
+   "lang": "en"
+  },
+  {
+   "id": "5OGs9Vz1a0o",
+   "title": "Trump formally notifies Congress of Cuba attack",
+   "channel": "PBS NewsHour",
+   "date": "2027-01-01",
+   "lang": "en"
+  },
+  {
+   "id": "jrVPInnpmb0",
+   "title": "Cuba admite que fabricaba DRONES en la base atacada por EE UU",
+   "channel": "EL PAÍS",
+   "date": "2027-01-01",
+   "lang": "es"
+  },
+  {
+   "id": "KId39GUw2GE",
+   "title": "Trump officials say China and possibly Russia are helping Cuba with drones",
+   "channel": "NBC News",
+   "date": "2027-01-01",
+   "lang": "en"
+  },
+  {
+   "id": "JhLYWCWoufI",
+   "title": "BBC Mundo visita la instalación atacada por EE.UU. en La Habana| BBC Mundo",
+   "channel": "BBC News Mundo",
+   "date": "2027-01-01",
+   "lang": "es"
+  },
+  {
+   "id": "3huZg-LFBo8",
+   "title": "Difunden IMÁGENES de instalaciones militares CUBANAS dañadas tras ataques de EE UU | EL PAÍS",
+   "channel": "EL PAÍS",
+   "date": "2027-01-01",
+   "lang": "es"
+  },
+  {
+   "id": "lM-m_5fgZX8",
+   "title": "Officials say China, possibly Russia helped Cuba with drones",
+   "channel": "NBC News",
+   "date": "2027-01-01",
+   "lang": "en"
+  },
+  {
+   "id": "icr78Qs1mes",
+   "title": "Cuba displays drones that survived US strike",
+   "channel": "CNN",
+   "date": "2027-01-01",
+   "lang": "en"
+  },
   {
    "id": "ERsI3BffUAQ",
    "title": "DIRECTO | Vista de la HABANA en medio de la tensión con Estados Unidos | EL PAÍS",
