@@ -435,6 +435,8 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
 china: [
+      { id: "5vFTIcoYI_M", title: "سياسة ترامب الخارجية في 2027: التصعيد مع إيران والتنافس مع الصين وتعثر جهود السلام في أوكرانيا", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2027-01-01" },
+      { id: "HvFEsfS2veo", title: "Trump signs bill banning Chinese autos from US for at least 15 years", channel: "Associated Press", date: "2027-01-01" },
       { id: "0jwYDaOIu3g", title: "From Hong Kong to Dubai, colorful displays welcome the New Year", channel: "Reuters", date: "2027-01-01" },
       { id: "ZCJ19yWB05M", title: "Chinese lawyer publicly denies being a spy", channel: "NBC News", date: "2027-01-01" },
       { id: "UbwQIYEiF6w", title: "DOJ probing another alleged Chinese spy scheme", channel: "CBS Evening News", date: "2027-01-01" },
@@ -748,7 +750,12 @@ china: [
       { id: "dug8TbVaxKk", title: "EPP suspends Vučić's SNS over ties with Russia and China", channel: "euronews", date: "2026-12-08" }
     ],
 india: [
+      { id: "Dw4gpBorcTo", title: "More than 40 dead and dozens missing in Kashmir avalanche that buried village. #BBCNews", channel: "BBC News", date: "2027-01-01" },
+      { id: "1CzOTE93ZBI", title: "Avalache in Indian Kashmir buries Himalaya village • FRANCE 24 English", channel: "FRANCE 24 English", date: "2027-01-01" },
+      { id: "tDLiUSVH114", title: "India: Turning kitchen waste into organic fertilizer | DW News", channel: "DW News", date: "2027-01-01" },
+      { id: "KY0vZNqOz48", title: "Rescuers search for survivors after an avalanche buries a village in Kashmir, killing at least 65", channel: "Associated Press", date: "2027-01-01" },
       { id: "zMnly2b2v88", title: "At least 60 dead after avalanche buries Kashmir village | BBC News India", channel: "BBC News India", date: "2027-01-01" },
+      { id: "SlfkqeCWv44", title: "This D.C. restaurant will take you on a culinary road trip across India", channel: "Washington Post", date: "2026-12-31" },
       { id: "baBvLaygI98", title: "Protesters in Bangladesh rally against alleged Indian interference", channel: "Associated Press", date: "2026-12-31" },
       { id: "WjxXGl8b-LA", title: "Avalancha sepulta una aldea en Cachemira y deja decenas de muertos", channel: "CNN en Español", date: "2026-12-31" },
       { id: "O26kPgFLiSU", title: "India New Year 2027: LIVE countdown and celebrations in Mumbai", channel: "Associated Press", date: "2026-12-31" },
@@ -944,6 +951,18 @@ morocco: [
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
 cuba: [
+      { id: "ERsI3BffUAQ", title: "DIRECTO | Vista de la HABANA en medio de la tensión con Estados Unidos | EL PAÍS", channel: "EL PAÍS", date: "2027-01-01" },
+      { id: "6mmIMEiR1JU", title: "Increased military presence in Havana", channel: "ABC News", date: "2027-01-01" },
+      { id: "E52rn6GAkmo", title: "Trump no descarta enviar tropas a Cuba: “Todas las opciones están abiertas”", channel: "CNN en Español", date: "2027-01-01" },
+      { id: "6zmEcM13P1M", title: "Raúl Castro says Cuba will 'overcome obstacles' in first comments since US strike | BBC News", channel: "BBC News", date: "2027-01-01" },
+      { id: "b-ZyXwBpfZk", title: "Chamanes peruanos realizan ritual en Lima para recibir 2027 y predicen diálogo EE.UU.-Cuba", channel: "euronews (en español)", date: "2027-01-01" },
+      { id: "y_FW0ZH3O_4", title: "Peruanische Schamanen begrüßen 2027: Ritual mit Trump- und Kuba-Prophezeiungen", channel: "euronews (deutsch)", date: "2027-01-01" },
+      { id: "VgWAn-kYCp8", title: "Sciamani peruviani a Lima salutano il 2027 con un rito e previsioni su Trump e Cuba", channel: "euronews (in Italiano)", date: "2027-01-01" },
+      { id: "NRFKhS-WWu4", title: "Estados Unidos y Cuba: los momentos más tensos de su convulsa relación | BBC Mundo", channel: "BBC News Mundo", date: "2027-01-01" },
+      { id: "U0OJL2GGdHw", title: "TRUMP dice que cree que los Castro abandonarán CUBA #shorts", channel: "EL PAÍS", date: "2027-01-01" },
+      { id: "LCH9eMZ3VX0", title: "Trump raises Castro family on Cuba • FRANCE 24 English", channel: "FRANCE 24 English", date: "2027-01-01" },
+      { id: "ysBLgP64yco", title: "كوبا: سكان هافانا يستقبلون العام الجديد وسط مخاوف من تجدد الضربات الأمريكية", channel: "فرانس 24 / FRANCE 24 Arabic", date: "2027-01-01" },
+      { id: "uRUw5AQBB2s", title: "'We've not seen evidence that justifies the military action in Cuba' says U.K. Treasury chief", channel: "Associated Press", date: "2027-01-01" },
       { id: "E5FkyU56Ci8", title: "Trump says Iran 'misbehaving', comments on Cuba and Canada tariffs", channel: "Associated Press", date: "2027-01-01" },
       { id: "S4MBkdGFaus", title: "Cuba’s deputy foreign minister says talks remain possible despite US strikes", channel: "Associated Press", date: "2027-01-01" },
       { id: "qiay4Q2tujc", title: "¿Es posible un diálogo entre Cuba y EE. UU.? Díaz-Canel abre la puerta a negociar • FRANCE 24", channel: "FRANCE 24 Español", date: "2027-01-01" },
