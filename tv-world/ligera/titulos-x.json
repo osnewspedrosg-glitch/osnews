@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-01T00:04:55+01:00",
+  "fetched_at": "2027-01-01T08:16:41+01:00",
   "timezone": "Europe/Madrid",
   "method": "x.search_posts_all, cuentas oficiales, desde 2026-10-01T00:00:00Z, -is:retweet -is:reply",
   "accounts": [
@@ -45,6 +45,78 @@
   ],
   "countries": {
     "china": [
+      {
+        "id": "2138887993326723170",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2027-01-01",
+        "time": "07:40",
+        "text": "China court declares Evergrande's main property unit bankrupt https://t.co/PX2Zej4LPS",
+        "url": "https://x.com/Reuters/status/2138887993326723170",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138885485657289022",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2027-01-01",
+        "time": "07:30",
+        "text": "Taiwan president says 'Taiwan is Taiwan, China is China' after Trump remark https://t.co/0NRllaVPvi",
+        "url": "https://x.com/Reuters/status/2138885485657289022",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138864696627278283",
+        "account": "euronewses",
+        "name": "euronews español",
+        "date": "2027-01-01",
+        "time": "06:07",
+        "text": "Las presidenciales francesas, cambios importantes en India y China o el pulso por la hegemonía entre Washington y Pekín marcarán un calendario lleno de incógnitas. Estas son las claves a seguir en 2027. https://t.co/EizRhoB4D6",
+        "url": "https://x.com/euronewses/status/2138864696627278283",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138856394417660126",
+        "account": "AP",
+        "name": "The Associated Press",
+        "date": "2027-01-01",
+        "time": "05:34",
+        "text": "Taiwan’s President Lai Ching-te called for peace with China and preservation of the status quo in his annual New Year’s address, a day after China’s President Xi Jinping called for reunification. https://t.co/ofldKURlAf",
+        "url": "https://x.com/AP/status/2138856394417660126",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138793576826065235",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2027-01-01",
+        "time": "01:25",
+        "text": "Xi Jinping called on the people of Taiwan to promote peaceful relations and \"reunification\" with China in his New Year's Eve address, striking a softer tone than in previous years https://t.co/gUbAqWwke4 https://t.co/GiqqQJpjmj",
+        "url": "https://x.com/Reuters/status/2138793576826065235",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138777249461469375",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2027-01-01",
+        "time": "00:20",
+        "text": "China strips Politburo member under investigation of parliamentary post https://t.co/fQf2aeZUbX",
+        "url": "https://x.com/Reuters/status/2138777249461469375",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2138765913205637177",
         "account": "Reuters",
@@ -17853,6 +17925,66 @@
     ],
     "india": [
       {
+        "id": "2138893139607765347",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2027-01-01",
+        "time": "08:00",
+        "text": "Indian shares slip as Middle East worries push oil above $90 https://t.co/XsE8qSNAIL",
+        "url": "https://x.com/Reuters/status/2138893139607765347",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138864696627278283",
+        "account": "euronewses",
+        "name": "euronews español",
+        "date": "2027-01-01",
+        "time": "06:07",
+        "text": "Las presidenciales francesas, cambios importantes en India y China o el pulso por la hegemonía entre Washington y Pekín marcarán un calendario lleno de incógnitas. Estas son las claves a seguir en 2027. https://t.co/EizRhoB4D6",
+        "url": "https://x.com/euronewses/status/2138864696627278283",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138832204767846580",
+        "account": "DrSJaishankar",
+        "name": "Dr. S. Jaishankar",
+        "date": "2027-01-01",
+        "time": "03:58",
+        "text": "Warm greetings to FM Bruno Rodríguez Parrilla, the Government and the people of Cuba on their National Day. \n\nIndia values its longstanding ties with Cuba.\n\n@BrunoRguezP\n🇮🇳 🇨🇺 https://t.co/a6SX4IWiWv",
+        "url": "https://x.com/DrSJaishankar/status/2138832204767846580",
+        "lang": "",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2138814105414721629",
+        "account": "BBCWorld",
+        "name": "BBC News (World)",
+        "date": "2027-01-01",
+        "time": "02:46",
+        "text": "At least 60 dead after avalanche buries Kashmir village https://t.co/2qV36ISRQY",
+        "url": "https://x.com/BBCWorld/status/2138814105414721629",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138813712483881236",
+        "account": "washingtonpost",
+        "name": "The Washington Post",
+        "date": "2027-01-01",
+        "time": "02:45",
+        "text": "At least 60 people died or remain missing after an avalanche hurtled into a village in Indian-administered Kashmir, local officials said. \n\nThe mammoth avalanche enveloped GG Sheikh village in the Gurez Valley after days of heavy snowfall isolated the area.",
+        "url": "https://x.com/washingtonpost/status/2138813712483881236",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
         "id": "2138676444196688261",
         "account": "France24_fr",
         "name": "FRANCE 24 Français",
@@ -31077,6 +31209,150 @@
       }
     ],
     "cuba": [
+      {
+        "id": "2138867832674828772",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2027-01-01",
+        "time": "06:20",
+        "text": "Nigeria recalls UN ambassador over reported remarks on US strikes on Cuba https://t.co/nk9qxBVD2o",
+        "url": "https://x.com/Reuters/status/2138867832674828772",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138850217491415288",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2027-01-01",
+        "time": "05:10",
+        "text": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports https://t.co/OpRzWpnQzX",
+        "url": "https://x.com/Reuters/status/2138850217491415288",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138836369036226745",
+        "account": "washingtonpost",
+        "name": "The Washington Post",
+        "date": "2027-01-01",
+        "time": "04:15",
+        "text": "Cuban President Miguel Díaz-Canel, in a New Year’s Eve message, thanked the Cuban people, “who do not surrender, who do not sell out.” https://t.co/zIUK07i8cX",
+        "url": "https://x.com/washingtonpost/status/2138836369036226745",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138828593861959793",
+        "account": "CNN",
+        "name": "CNN",
+        "date": "2027-01-01",
+        "time": "03:44",
+        "text": "President Donald Trump on Thursday declined to rule out sending ground troops into Cuba, as he seeks to ramp up pressure on the nation's political leaders following strikes that targeted their drone and missile program. https://t.co/l57ZJYtkgZ",
+        "url": "https://x.com/CNN/status/2138828593861959793",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138825077676196014",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2027-01-01",
+        "time": "03:30",
+        "text": "Cuba releases dissident detained shortly after US attack, activist group says https://t.co/euHPDJRYDa",
+        "url": "https://x.com/Reuters/status/2138825077676196014",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138821399359750287",
+        "account": "dw_espanol",
+        "name": "DW Español",
+        "date": "2027-01-01",
+        "time": "03:15",
+        "text": "Raúl Castro se pronuncia por primera vez después del ataque a #Cuba \n\n\"Saldremos adelante y venceremos\", escribió el expresidente cubano en un texto divulgado en la televisión estatal. (mg)\n\nLea el artículo completo haciendo clic en la imagen. \nhttps://t.co/WYONiQQlPd",
+        "url": "https://x.com/dw_espanol/status/2138821399359750287",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138821268031803827",
+        "account": "washingtonpost",
+        "name": "The Washington Post",
+        "date": "2027-01-01",
+        "time": "03:15",
+        "text": "President Trump named EPA Administrator Lee Zeldin the acting ambassador to the United Nations, days after the international body’s leader condemned the U.S. strikes on Cuba. https://t.co/bO00fxN9KU",
+        "url": "https://x.com/washingtonpost/status/2138821268031803827",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138810642714730719",
+        "account": "dw_espanol",
+        "name": "DW Español",
+        "date": "2027-01-01",
+        "time": "02:32",
+        "text": "#Trump  invoca ley para perseguir a simpatizantes del gobierno de #Cuba \n\nLa Ley de Control Comunista fue aprobada en 1954 y sería aplicada a los partidarios del gobierno de Cuba en #EstadosUnidos  . (mg)\n\nLea el artículo completo haciendo clic en la imagen.",
+        "url": "https://x.com/dw_espanol/status/2138810642714730719",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138807091447959561",
+        "account": "CNNEE",
+        "name": "CNN en Español",
+        "date": "2027-01-01",
+        "time": "02:18",
+        "text": "Información de la CIA pone en duda los motivos del ataque a Cuba https://t.co/kz3blNDARJ",
+        "url": "https://x.com/CNNEE/status/2138807091447959561",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138804938817876008",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2027-01-01",
+        "time": "02:10",
+        "text": "Nigeria recalls UN ambassador over reported remarks on US strikes on Cuba https://t.co/AK2Umj12Ma",
+        "url": "https://x.com/Reuters/status/2138804938817876008",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138789388083458383",
+        "account": "France24_es",
+        "name": "FRANCE 24 Español",
+        "date": "2027-01-01",
+        "time": "01:08",
+        "text": "Inteligencia israelí y llamado a la resistencia: en vísperas del aniversario de la Revolución, Cuba sigue revuelta\n➡️ https://t.co/Vrdupkcz7B https://t.co/v8nZjzqI8r",
+        "url": "https://x.com/France24_es/status/2138789388083458383",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2138787490261598290",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2027-01-01",
+        "time": "01:00",
+        "text": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports https://t.co/ze0OO15pHo",
+        "url": "https://x.com/Reuters/status/2138787490261598290",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2138771706349076690",
         "account": "BBCNews",
