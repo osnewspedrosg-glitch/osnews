@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02T08:07:13+01:00",
+  "fetched_at": "2027-01-02T16:14:59+01:00",
   "timezone": "Europe/Madrid",
   "method": "x.search_posts_all, cuentas oficiales, desde 2026-10-01T00:00:00Z, -is:retweet -is:reply",
   "accounts": [
@@ -45,6 +45,18 @@
   ],
   "countries": {
     "china": [
+      {
+        "id": "2139300684793262179",
+        "account": "el_pais",
+        "name": "EL PAÍS",
+        "date": "2027-01-02",
+        "time": "11:00",
+        "text": "El ataque de Estados Unidos a Cuba ha desatado todas las alarmas en una Taipéi que teme que China pueda sentirse tentada a dar un paso similar contra la isla autogobernada democráticamente y que Pekín reclama como parte irrenunciable de su territorio y después de que Trump llamara a Taiwán “China” https://t.co/PFyDUNFITA",
+        "url": "https://x.com/el_pais/status/2139300684793262179",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2139225221231976457",
         "account": "Reuters",
@@ -18153,6 +18165,114 @@
     ],
     "india": [
       {
+        "id": "2139351021549756708",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2027-01-02",
+        "time": "14:20",
+        "text": "Indian federation 'deeply disappointed' by suspension https://t.co/kFBa9843sR",
+        "url": "https://x.com/Reuters/status/2139351021549756708",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2139343468795146398",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2027-01-02",
+        "time": "13:50",
+        "text": "Indonesia's Prabowo plans visit to Reliance refinery in India, Bloomberg News reports https://t.co/QDqlenL6xx",
+        "url": "https://x.com/Reuters/status/2139343468795146398",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2139320820019159155",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2027-01-02",
+        "time": "12:20",
+        "text": "India's Modi urges restraint in the Middle East, warns of risks to energy security, trade https://t.co/iSssyHsfuc",
+        "url": "https://x.com/Reuters/status/2139320820019159155",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2139317867241988342",
+        "account": "narendramodi",
+        "name": "Narendra Modi",
+        "date": "2027-01-02",
+        "time": "12:08",
+        "text": "Chaired a CCS meeting to review the situation in West Asia.\n\nSafety of our citizens, including seafarers, remains our highest priority.\n\nOur Missions are providing round-the-clock assistance.\n\nReviewed preparedness for potential disruptions to energy supplies and maritime trade.\n\nEmphasised the need to further strengthen India’s long-term economic and energy security.\n\nhttps://t.co/Rpm7vNJ85N",
+        "url": "https://x.com/narendramodi/status/2139317867241988342",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2139296763714642160",
+        "account": "DrSJaishankar",
+        "name": "Dr. S. Jaishankar",
+        "date": "2027-01-02",
+        "time": "10:44",
+        "text": "Had a telecon with FM @badralbusaidi of Oman.\n\nExpressed deep concern over the current situation in the region. Appreciate Oman’s support for the safety and well-being of the Indian community.",
+        "url": "https://x.com/DrSJaishankar/status/2139296763714642160",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2139293461153247353",
+        "account": "DrSJaishankar",
+        "name": "Dr. S. Jaishankar",
+        "date": "2027-01-02",
+        "time": "10:31",
+        "text": "Had a telecon with FM @badralbusaidi of Oman.\n\nExpressed concern over the current situation in the region. Appreciate Oman’s support for the safety and well-being of the Indian community.",
+        "url": "https://x.com/DrSJaishankar/status/2139293461153247353",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2139283075045466227",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2027-01-02",
+        "time": "09:50",
+        "text": "Indian federation 'deeply disappointed' by suspension https://t.co/XAOpAkDxDm",
+        "url": "https://x.com/Reuters/status/2139283075045466227",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2139281820675915905",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2027-01-02",
+        "time": "09:45",
+        "text": "Indonesia's Prabowo plans visit to Reliance refinery in India, Bloomberg News reports https://t.co/ZCYVcIQ7UE",
+        "url": "https://x.com/Reuters/status/2139281820675915905",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2139257908705493433",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2027-01-02",
+        "time": "08:10",
+        "text": "India's Modi urges restraint in the Middle East, warns of risks to energy security, trade https://t.co/HkBjPu8zHO",
+        "url": "https://x.com/Reuters/status/2139257908705493433",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
         "id": "2139256548585246867",
         "account": "MEAIndia",
         "name": "Randhir Jaiswal",
@@ -18185,6 +18305,42 @@
         "text": "Deeply concerned at the recent developments in West Asia. The renewed attacks have once again put the peace and stability of the entire region at risk, with wider implications for global energy security and trade.\n\nThe safety and security of our citizens across the region, including our seafarers, remain our highest priority.\n\nI urge all sides to exercise restraint, prevent further escalation and prioritise the protection of civilians.\n \nIndia firmly believes that a lasting resolution of all outstanding issues can only be achieved through dialogue and diplomacy. We stand ready to contribute to all efforts towards an early restoration of peace.",
         "url": "https://x.com/narendramodi/status/2139251773626081482",
         "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2139241764582306102",
+        "account": "PMOIndia",
+        "name": "PMO India",
+        "date": "2027-01-02",
+        "time": "07:05",
+        "text": "पिछले 10-12 वर्षों में करीब 50 करोड़ भारतीय गरीबी से बाहर आए हैं।\n\nये इसलिए संभव हुआ, क्योंकि देश का पैसा जनकल्याण और राष्ट्रनिर्माण में लगा है। \n\nगरीबों तक सुविधाएं पहुंचीं, सीधे उनके खातों में पैसा पहुंचा और रोजगार के नए अवसर बने हैं: PM @narendramodi",
+        "url": "https://x.com/PMOIndia/status/2139241764582306102",
+        "lang": "hi",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2139241479784858025",
+        "account": "PMOIndia",
+        "name": "PMO India",
+        "date": "2027-01-02",
+        "time": "07:04",
+        "text": "बीते 5-6 वर्ष, आज़ाद भारत में सबसे तेज प्रगति के रहे हैं।\n\nइतना ही नहीं, भारत ने साल 2026 में भी करीब-करीब आठ परसेंट की दर से विकास किया है।\n\nहमारा एक्सपोर्ट नई ऊंचाई पर है, हमने खाद्यान्न उत्पादन का नया रिकॉर्ड बनाया है। \n\nदेश की कृषि विकास दर भी, आजादी के बाद के अपने सबसे ऊंचे स्तर पर है: PM @narendramodi",
+        "url": "https://x.com/PMOIndia/status/2139241479784858025",
+        "lang": "hi",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2139241165991858430",
+        "account": "PMOIndia",
+        "name": "PMO India",
+        "date": "2027-01-02",
+        "time": "07:03",
+        "text": "पूरी दुनिया के लिए 21वीं सदी का ये तीसरा दशक चुनौतियों से भरा रहा है।\n\nहमने इस दशक की शुरुआत में कोरोना वैश्विक महामारी का भयानक प्रकोप देखा, फिर रूस-यूक्रेन युद्ध देखा, वेस्ट एशिया का युद्ध देखा, ट्रेड को वेपेनाइज होते देखा, फूड-फर्टिलाइजर-फ्यूएल...सभी का संकट देखा।\n\nलेकिन इन संकटों के बीच इस दशक में भारत ने पूरी दुनिया में अपनी एक अलग लकीर खींच दी है: PM @narendramodi",
+        "url": "https://x.com/PMOIndia/status/2139241165991858430",
+        "lang": "hi",
         "role": "politician",
         "scope": "country"
       },
@@ -31773,6 +31929,102 @@
       }
     ],
     "cuba": [
+      {
+        "id": "2139346215838064961",
+        "account": "DiazCanelB",
+        "name": "Miguel Díaz-Canel Bermúdez",
+        "date": "2027-01-02",
+        "time": "14:00",
+        "text": "Seguimos firmemente construyendo la Comunidad de Futuro Compartido entre #China y #Cuba. \n\nGRACIAS 🇨🇺🇨🇳 https://t.co/0lOd0qDhhZ",
+        "url": "https://x.com/DiazCanelB/status/2139346215838064961",
+        "lang": "es",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2139345972182343913",
+        "account": "el_pais",
+        "name": "EL PAÍS",
+        "date": "2027-01-02",
+        "time": "14:00",
+        "text": "Cuba amplió su programa de drones tras la captura de Maduro, dicen jefes de inteligencia sin dar pruebas de un ataque inminente https://t.co/16rxk4GxgA",
+        "url": "https://x.com/el_pais/status/2139345972182343913",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2139331481906429979",
+        "account": "BrunoRguezP",
+        "name": "Bruno Rodríguez P",
+        "date": "2027-01-02",
+        "time": "13:02",
+        "text": "Agradecemos los mensajes de felicitación y los numerosos gestos de solidaridad y apoyo recibidos de Jefes de Estado y de Gobierno, Cancillerías, amigos y cubanos residentes en el exterior, en el 68 Aniversario del triunfo de la Revolución Cubana.\n\nApreciamos sus llamados a la paz, al fin del bloqueo y el cerco energético contra Cuba, y de rechazo al reciente ataque militar estadounidense contra nuestro país.\n\n#CubaRevoluciónViva",
+        "url": "https://x.com/BrunoRguezP/status/2139331481906429979",
+        "lang": "es",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2139318303239577808",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2027-01-02",
+        "time": "12:10",
+        "text": "With strikes on Cuba and Iran Trump looks past risks to his legacy https://t.co/PljLHECM5s",
+        "url": "https://x.com/Reuters/status/2139318303239577808",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2139306832761860561",
+        "account": "euronews",
+        "name": "euronews",
+        "date": "2027-01-02",
+        "time": "11:24",
+        "text": "Trump has warned that the US \"may go all the way\" in Cuba, suggesting a potential push to topple the island's government. https://t.co/2TT183evGi",
+        "url": "https://x.com/euronews/status/2139306832761860561",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2139300684793262179",
+        "account": "el_pais",
+        "name": "EL PAÍS",
+        "date": "2027-01-02",
+        "time": "11:00",
+        "text": "El ataque de Estados Unidos a Cuba ha desatado todas las alarmas en una Taipéi que teme que China pueda sentirse tentada a dar un paso similar contra la isla autogobernada democráticamente y que Pekín reclama como parte irrenunciable de su territorio y después de que Trump llamara a Taiwán “China” https://t.co/PFyDUNFITA",
+        "url": "https://x.com/el_pais/status/2139300684793262179",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2139285024193101835",
+        "account": "bbcmundo",
+        "name": "BBC News Mundo",
+        "date": "2027-01-02",
+        "time": "09:57",
+        "text": "Por qué Trump vuelve a ordenar un ataque contra Irán y por qué ahora, días después del ataque contra Cuba https://t.co/pxh7bn6PMU",
+        "url": "https://x.com/bbcmundo/status/2139285024193101835",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2139270481924509816",
+        "account": "el_pais",
+        "name": "EL PAÍS",
+        "date": "2027-01-02",
+        "time": "09:00",
+        "text": "En menos de una semana, Donald Trump, ha lanzado ataques contra Cuba y contra Irán. Todo en vísperas de la toma de posesión de un nuevo Congreso que el domingo iniciará con mayoría demócrata y la promesa de ajustar las cuentas al presidente estadounidense https://t.co/q2EMpqk2eT",
+        "url": "https://x.com/el_pais/status/2139270481924509816",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2139255495412036089",
         "account": "Reuters",
