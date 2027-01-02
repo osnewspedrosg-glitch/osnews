@@ -435,6 +435,7 @@
   /* Fechas convertidas a calendario Europe/Madrid a partir de la fecha de publicación de YouTube. */
   const COUNTRY_NEWS = {
 china: [
+      { id: "WWKKVbAfqEE", title: "Taiwan’s president warns against 'force or coercion' in New Year’s address", channel: "Associated Press", date: "2027-01-01" },
       { id: "KId39GUw2GE", title: "Trump officials say China and possibly Russia are helping Cuba with drones", channel: "NBC News", date: "2027-01-01" },
       { id: "lM-m_5fgZX8", title: "Officials say China, possibly Russia helped Cuba with drones", channel: "NBC News", date: "2027-01-01" },
       { id: "v6fD9HMd3AU", title: "China presume del puente más alto del mundo y de su dominio de los drones para recibir el 2027", channel: "EL PAÍS", date: "2027-01-01" },
@@ -753,6 +754,7 @@ china: [
       { id: "dug8TbVaxKk", title: "EPP suspends Vučić's SNS over ties with Russia and China", channel: "euronews", date: "2026-12-08" }
     ],
 india: [
+      { id: "7Rr3NkyFFqU", title: "India Deploys Rescue Helicopters in Kashmir Avalanche", channel: "Bloomberg Television", date: "2027-01-02" },
       { id: "1K-Eo3XoFpE", title: "The tribal community behind a global music festival in Arunachal | BBC News India", channel: "BBC News India", date: "2027-01-02" },
       { id: "RFZ364o71XA", title: "Avalanche kills at least 65 in Kashmir", channel: "PBS NewsHour", date: "2027-01-01" },
       { id: "wKFsKJYK_Cs", title: "Alud de nieve deja más de 65 muertos en la Cachemira india", channel: "DW Español", date: "2027-01-01" },
@@ -957,6 +959,9 @@ morocco: [
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
 cuba: [
+      { id: "9ufZkDkzhgE", title: "Trump refocuses on Iran, calls Cuba a ‘warning shot’ & more | Erin Burnett OutFront this week", channel: "CNN", date: "2027-01-02" },
+      { id: "mJ-YWrMpky8", title: "What I Saw at the Cuban Military Site Bombed by the U.S.", channel: "The New York Times", date: "2027-01-02" },
+      { id: "kK-UCvbISVo", title: "Who’s in Charge in Cuba", channel: "The New York Times", date: "2027-01-01" },
       { id: "HzRXRkvVViY", title: "Rep. Dingell comments on Trump’s possible impeachment over Cuba", channel: "NBC News", date: "2027-01-02" },
       { id: "VvXguHdUOcI", title: "Rep. Dingell comments on Trump’s possible impeachment over Cuba", channel: "NBC News", date: "2027-01-02" },
       { id: "UguRnIb3yx0", title: "Cuba admite que fabrica drones en las instalaciones bombardeadas, pero niega que sean una amenaza", channel: "DW Español", date: "2027-01-02" },

@@ -1,6 +1,13 @@
 {
  "china": [
   {
+   "id": "WWKKVbAfqEE",
+   "title": "Taiwan’s president warns against 'force or coercion' in New Year’s address",
+   "channel": "Associated Press",
+   "date": "2027-01-01",
+   "lang": "en"
+  },
+  {
    "id": "KId39GUw2GE",
    "title": "Trump officials say China and possibly Russia are helping Cuba with drones",
    "channel": "NBC News",
@@ -1578,6 +1585,13 @@
  ],
  "india": [
   {
+   "id": "7Rr3NkyFFqU",
+   "title": "India Deploys Rescue Helicopters in Kashmir Avalanche",
+   "channel": "Bloomberg Television",
+   "date": "2027-01-02",
+   "lang": "en"
+  },
+  {
    "id": "1K-Eo3XoFpE",
    "title": "The tribal community behind a global music festival in Arunachal | BBC News India",
    "channel": "BBC News India",
@@ -2722,6 +2736,27 @@
   }
  ],
  "cuba": [
+  {
+   "id": "9ufZkDkzhgE",
+   "title": "Trump refocuses on Iran, calls Cuba a ‘warning shot’ & more | Erin Burnett OutFront this week",
+   "channel": "CNN",
+   "date": "2027-01-02",
+   "lang": "en"
+  },
+  {
+   "id": "mJ-YWrMpky8",
+   "title": "What I Saw at the Cuban Military Site Bombed by the U.S.",
+   "channel": "The New York Times",
+   "date": "2027-01-02",
+   "lang": "en"
+  },
+  {
+   "id": "kK-UCvbISVo",
+   "title": "Who’s in Charge in Cuba",
+   "channel": "The New York Times",
+   "date": "2027-01-01",
+   "lang": "en"
+  },
   {
    "id": "HzRXRkvVViY",
    "title": "Rep. Dingell comments on Trump’s possible impeachment over Cuba",
