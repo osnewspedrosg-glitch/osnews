@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02T00:12:42+01:00",
+  "fetched_at": "2027-01-02T08:07:13+01:00",
   "timezone": "Europe/Madrid",
   "method": "x.search_posts_all, official politician (government-verified) and official European/US TV-news accounts; start_time 2026-09-01T00:00:00Z (TV China/India/Morocco/Cuba from 2026-10-01T00:00:00Z); -is:retweet -is:reply; literal text only, country must appear in the post",
   "accounts": {
@@ -290,6 +290,54 @@
   },
   "countries": {
     "china": [
+      {
+        "id": "2139225221231976457",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2027-01-02",
+        "time": "06:00",
+        "text": "Ex-WilmerHale lawyer denies spying for China https://t.co/BRYAawQ1sA",
+        "url": "https://x.com/Reuters/status/2139225221231976457",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2139159789611389093",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2027-01-02",
+        "time": "01:40",
+        "text": "Ex-WilmerHale lawyer denies spying for China https://t.co/RuJ63RZ3uM",
+        "url": "https://x.com/Reuters/status/2139159789611389093",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2139156623444586779",
+        "account": "dw_espanol",
+        "name": "DW Español",
+        "date": "2027-01-02",
+        "time": "01:27",
+        "text": "Inteligencia de EE.UU. vincula a Nicaragua con drones armados de Cuba\n\nEn una carta al Congreso, cuatro altos funcionarios de inteligencia aseguraron que Cuba hizo alianzas con \"adversarios, incluidos China, Rusia, Irán y Nicaragua, para mejorar sus capacidades\" militares. (gs)",
+        "url": "https://x.com/dw_espanol/status/2139156623444586779",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2139138403748778413",
+        "account": "washingtonpost",
+        "name": "The Washington Post",
+        "date": "2027-01-02",
+        "time": "00:15",
+        "text": "China is gearing up for the Year of the Fire Goat.\n\nIn traditional Chinese cosmology, the upcoming zodiac year is associated with fire and earth.\n\nFestive goat-themed toys and decorations convey wishes for prosperity and good fortune in 2027. https://t.co/qEhzpBITyZ",
+        "url": "https://x.com/washingtonpost/status/2139138403748778413",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2139094331260555374",
         "account": "Reuters",
@@ -20966,6 +21014,126 @@
     ],
     "india": [
       {
+        "id": "2139256548585246867",
+        "account": "MEAIndia",
+        "name": "Randhir Jaiswal",
+        "date": "2027-01-02",
+        "time": "08:04",
+        "text": "EAM @DrSJaishankar held a review meeting on the developments in West Asia this morning, where senior officers of the Ministry and Indian Ambassadors from the region were present. Ministry is closely monitoring the situation, in particular for the welfare and safety of Indian nationals.",
+        "url": "https://x.com/MEAIndia/status/2139256548585246867",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2139253786866516061",
+        "account": "MEAIndia",
+        "name": "Randhir Jaiswal",
+        "date": "2027-01-02",
+        "time": "07:53",
+        "text": "EAM @DrSJaishankar held a review meeting on the developments in West Asia this morning, where senior officers of the Ministry and Indian Ambassadors from the region were present. Ministry is closely monitoring the situation, in particular for the welfare and safety of Indian nationals.",
+        "url": "https://x.com/MEAIndia/status/2139253786866516061",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2139251773626081482",
+        "account": "narendramodi",
+        "name": "Narendra Modi",
+        "date": "2027-01-02",
+        "time": "07:45",
+        "text": "Deeply concerned at the recent developments in West Asia. The renewed attacks have once again put the peace and stability of the entire region at risk, with wider implications for global energy security and trade.\n\nThe safety and security of our citizens across the region, including our seafarers, remain our highest priority.\n\nI urge all sides to exercise restraint, prevent further escalation and prioritise the protection of civilians.\n \nIndia firmly believes that a lasting resolution of all outstanding issues can only be achieved through dialogue and diplomacy. We stand ready to contribute to all efforts towards an early restoration of peace.",
+        "url": "https://x.com/narendramodi/status/2139251773626081482",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2139242446555070936",
+        "account": "PMOIndia",
+        "name": "PMO India",
+        "date": "2027-01-02",
+        "time": "07:08",
+        "text": "Trade agreements का सीधा अर्थ है...बाजार विदेश में बनेगा, लेकिन रोजगार देश में बनेगा: PM @narendramodi",
+        "url": "https://x.com/PMOIndia/status/2139242446555070936",
+        "lang": "hi",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2139241764582306102",
+        "account": "PMOIndia",
+        "name": "PMO India",
+        "date": "2027-01-02",
+        "time": "07:05",
+        "text": "पिछले 10-12 वर्षों में करीब 50 करोड़ भारतीय गरीबी से बाहर आए हैं।\n\nये इसलिए संभव हुआ, क्योंकि देश का पैसा जनकल्याण और राष्ट्रनिर्माण में लगा है। \n\nगरीबों तक सुविधाएं पहुंचीं, सीधे उनके खातों में पैसा पहुंचा और रोजगार के नए अवसर बने हैं: PM @narendramodi",
+        "url": "https://x.com/PMOIndia/status/2139241764582306102",
+        "lang": "hi",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2139241479784858025",
+        "account": "PMOIndia",
+        "name": "PMO India",
+        "date": "2027-01-02",
+        "time": "07:04",
+        "text": "बीते 5-6 वर्ष, आज़ाद भारत में सबसे तेज प्रगति के रहे हैं।\n\nइतना ही नहीं, भारत ने साल 2026 में भी करीब-करीब आठ परसेंट की दर से विकास किया है।\n\nहमारा एक्सपोर्ट नई ऊंचाई पर है, हमने खाद्यान्न उत्पादन का नया रिकॉर्ड बनाया है। \n\nदेश की कृषि विकास दर भी, आजादी के बाद के अपने सबसे ऊंचे स्तर पर है: PM @narendramodi",
+        "url": "https://x.com/PMOIndia/status/2139241479784858025",
+        "lang": "hi",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2139241165991858430",
+        "account": "PMOIndia",
+        "name": "PMO India",
+        "date": "2027-01-02",
+        "time": "07:03",
+        "text": "पूरी दुनिया के लिए 21वीं सदी का ये तीसरा दशक चुनौतियों से भरा रहा है।\n\nहमने इस दशक की शुरुआत में कोरोना वैश्विक महामारी का भयानक प्रकोप देखा, फिर रूस-यूक्रेन युद्ध देखा, वेस्ट एशिया का युद्ध देखा, ट्रेड को वेपेनाइज होते देखा, फूड-फर्टिलाइजर-फ्यूएल...सभी का संकट देखा।\n\nलेकिन इन संकटों के बीच इस दशक में भारत ने पूरी दुनिया में अपनी एक अलग लकीर खींच दी है: PM @narendramodi",
+        "url": "https://x.com/PMOIndia/status/2139241165991858430",
+        "lang": "hi",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2139238619047219331",
+        "account": "PMOIndia",
+        "name": "PMO India",
+        "date": "2027-01-02",
+        "time": "06:53",
+        "text": "Watch LIVE https://t.co/Savl7imagv",
+        "url": "https://x.com/PMOIndia/status/2139238619047219331",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2139238433969373685",
+        "account": "narendramodi",
+        "name": "Narendra Modi",
+        "date": "2027-01-02",
+        "time": "06:52",
+        "text": "More than 71,000 recruits are receiving appointment letters today under the Rozgar Mela. Congratulations to all! https://t.co/qsk00mSOPK",
+        "url": "https://x.com/narendramodi/status/2139238433969373685",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2139185237125202247",
+        "account": "narendramodi",
+        "name": "Narendra Modi",
+        "date": "2027-01-02",
+        "time": "03:21",
+        "text": "Mannathu Padmanabhan Ji holds a special place in the history of Keralam’s social transformation. \n\nA man of great conviction, he brought people together in the spirit of service. \n\nGenerations have benefited from his contributions to education, healthcare and the empowerment of women. \n\nRemembering him with profound respect on his birth anniversary.\n\nകേരളത്തിന്റെ സാമൂഹിക പരിവർത്തന ചരിത്രത്തിൽ മന്നത്ത് പത്മനാഭൻജിക്ക് സവിശേഷമായ സ്ഥാനമുണ്ട്.\n\nഅടിയുറച്ച നിലപാടുകളുണ്ടായിരുന്ന അദ്ദേഹം സേവനമനോഭാവത്തോടെ ജനങ്ങളെ ഒരുമിപ്പിച്ചു.\n\nവിദ്യാഭ്യാസം, ആരോഗ്യസംരക്ഷണം, സ്ത്രീശാക്തീകരണം എന്നീ മേഖലകളിലെ അദ്ദേഹത്തിന്റെ സംഭാവനകൾ തലമുറകൾക്ക് പ്രയോജനപ്പെട്ടിട്ടുണ്ട്.\n\nഅദ്ദേഹത്തിന്റെ ജന്മവാർഷികത്തിൽ അഗാധമായ ആദരവോടെ സ്മരിക്കുന്നു.",
+        "url": "https://x.com/narendramodi/status/2139185237125202247",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
         "id": "2139096839412670635",
         "account": "France24_es",
         "name": "FRANCE 24 Español",
@@ -40023,6 +40191,78 @@
     ],
     "cuba": [
       {
+        "id": "2139255495412036089",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2027-01-02",
+        "time": "08:00",
+        "text": "With strikes on Cuba and Iran Trump looks past risks to his legacy https://t.co/ltAC98vQrs",
+        "url": "https://x.com/Reuters/status/2139255495412036089",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2139217305741767084",
+        "account": "France24_es",
+        "name": "FRANCE 24 Español",
+        "date": "2027-01-02",
+        "time": "05:28",
+        "text": "¿Quién respalda el programa de drones de Cuba, por el que EE. UU. atacó a la isla?\n➡️ https://t.co/5Z0cBtQe0p https://t.co/bqkpoYrftA",
+        "url": "https://x.com/France24_es/status/2139217305741767084",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2139162045064810885",
+        "account": "CNNEE",
+        "name": "CNN en Español",
+        "date": "2027-01-02",
+        "time": "01:49",
+        "text": "Inteligencia de EE.UU. no ve el programa de drones de Cuba como una amenaza directa https://t.co/4cXJ9HDcsO",
+        "url": "https://x.com/CNNEE/status/2139162045064810885",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2139156623444586779",
+        "account": "dw_espanol",
+        "name": "DW Español",
+        "date": "2027-01-02",
+        "time": "01:27",
+        "text": "Inteligencia de EE.UU. vincula a Nicaragua con drones armados de Cuba\n\nEn una carta al Congreso, cuatro altos funcionarios de inteligencia aseguraron que Cuba hizo alianzas con \"adversarios, incluidos China, Rusia, Irán y Nicaragua, para mejorar sus capacidades\" militares. (gs)\nhttps://t.co/IDA8yIzxJx",
+        "url": "https://x.com/dw_espanol/status/2139156623444586779",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2139149294913404970",
+        "account": "dw_espanol",
+        "name": "DW Español",
+        "date": "2027-01-02",
+        "time": "00:58",
+        "text": "Cuba admite que fabrica drones en las instalaciones bombardeadas, pero niega que sean una amenaza\n\nCuba reconoció este viernes que fabricaba drones militares en las instalaciones bombardeadas por Estados Unidos, pero negó que representaran alguna amenaza para Washington, en medio de la incertidumbre de un nuevo ataque.\n\nEl reconocimiento cubano llega después de que un informe de inteligencia estadounidense advirtiera sobre el desarrollo de drones armados en la isla, sumida en una grave crisis agudizada por el embargo petrolero impuesto por Donald Trump a inicios de 2026.",
+        "url": "https://x.com/dw_espanol/status/2139149294913404970",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2139144673268531391",
+        "account": "bbcmundo",
+        "name": "BBC News Mundo",
+        "date": "2027-01-02",
+        "time": "00:40",
+        "text": "El bombardeo de EE.UU. a una instalación militar y un astillero en Cuba es el último episodio de una historia de tensiones entre ambos países ¿Cómo llegaron Estados Unidos y Cuba a la crisis actual? https://t.co/z1GFKVsxiG https://t.co/QIIvSBOJKT",
+        "url": "https://x.com/bbcmundo/status/2139144673268531391",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
         "id": "2139131573739892868",
         "account": "CNNEE",
         "name": "CNN en Español",
@@ -40597,6 +40837,18 @@
         "lang": "",
         "role": "tv",
         "scope": "tv"
+      },
+      {
+        "id": "2138786838642913289",
+        "account": "WhiteHouse",
+        "name": "The White House",
+        "date": "2027-01-01",
+        "time": "00:58",
+        "text": "\"Today I proudly signed an Order implementing the Communist Control Act, Bipartisan Legislation enacted under President Eisenhower, to prevent extremist or seditious organizations operating inside the United States, including those of foreign origin, from illegally conspiring with the Communist Regime in Cuba or, from illegally seeking to overthrow the U.S. system of Government with Communism.\" - President DONALD J. TRUMP",
+        "url": "https://x.com/WhiteHouse/status/2138786838642913289",
+        "lang": "en",
+        "role": "politician",
+        "scope": "us_eu"
       },
       {
         "id": "2138771706349076690",

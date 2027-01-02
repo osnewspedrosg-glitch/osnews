@@ -753,6 +753,7 @@ china: [
       { id: "dug8TbVaxKk", title: "EPP suspends Vučić's SNS over ties with Russia and China", channel: "euronews", date: "2026-12-08" }
     ],
 india: [
+      { id: "1K-Eo3XoFpE", title: "The tribal community behind a global music festival in Arunachal | BBC News India", channel: "BBC News India", date: "2027-01-02" },
       { id: "RFZ364o71XA", title: "Avalanche kills at least 65 in Kashmir", channel: "PBS NewsHour", date: "2027-01-01" },
       { id: "wKFsKJYK_Cs", title: "Alud de nieve deja más de 65 muertos en la Cachemira india", channel: "DW Español", date: "2027-01-01" },
       { id: "Dw4gpBorcTo", title: "More than 40 dead and dozens missing in Kashmir avalanche that buried village. #BBCNews", channel: "BBC News", date: "2027-01-01" },
@@ -956,7 +957,14 @@ morocco: [
       { id: "YxPLEdnbLDU", title: "Au Maroc, un artiste français transforme ses souvenirs en sculptures géantes", channel: "euronews (en français)", date: "2026-11-22" }
     ],
 cuba: [
+      { id: "HzRXRkvVViY", title: "Rep. Dingell comments on Trump’s possible impeachment over Cuba", channel: "NBC News", date: "2027-01-02" },
+      { id: "VvXguHdUOcI", title: "Rep. Dingell comments on Trump’s possible impeachment over Cuba", channel: "NBC News", date: "2027-01-02" },
+      { id: "UguRnIb3yx0", title: "Cuba admite que fabrica drones en las instalaciones bombardeadas, pero niega que sean una amenaza", channel: "DW Español", date: "2027-01-02" },
+      { id: "YTTzbTej3Xk", title: "Brooks and Capehart on U.S. strikes on Cuba and new attacks on Iran", channel: "PBS NewsHour", date: "2027-01-02" },
+      { id: "8AxpQVIIvtI", title: "Cuba reveals the warehouses that were bombed by the US", channel: "Associated Press", date: "2027-01-02" },
+      { id: "o49m9s0q77A", title: "Cuba muestra la fábrica bombardeada por EE. UU. y rechaza las acusaciones de Trump", channel: "DW Español", date: "2027-01-02" },
       { id: "EDkJ7zGN8wQ", title: "Cuba muestra una instalación militar dañada y drones que sobrevivieron a ataques estadounidenses", channel: "CNN en Español", date: "2027-01-02" },
+      { id: "fm3uBbL3FGc", title: "‘Can’t take impeachment off the table,’ says House Democrat after Trump’s Cuba strikes", channel: "NBC News", date: "2027-01-01" },
       { id: "iiDfubO8S40", title: "Trump doesn't rule out sending ground troops to Cuba or Iran", channel: "CNN", date: "2027-01-01" },
       { id: "cjDPPWvDk4s", title: "A look at Cuban military facility attacked by US", channel: "CNN", date: "2027-01-01" },
       { id: "WHAW0QVnjPY", title: "Inside bombed Cuban military installation", channel: "NBC News", date: "2027-01-01" },
