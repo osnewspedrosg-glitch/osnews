@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02T00:12:42+01:00",
+  "fetched_at": "2027-01-02T08:07:13+01:00",
   "timezone": "Europe/Madrid",
   "method": "x.search_posts_all, cuentas oficiales, desde 2026-10-01T00:00:00Z, -is:retweet -is:reply",
   "accounts": [
@@ -45,6 +45,54 @@
   ],
   "countries": {
     "china": [
+      {
+        "id": "2139225221231976457",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2027-01-02",
+        "time": "06:00",
+        "text": "Ex-WilmerHale lawyer denies spying for China https://t.co/BRYAawQ1sA",
+        "url": "https://x.com/Reuters/status/2139225221231976457",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2139159789611389093",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2027-01-02",
+        "time": "01:40",
+        "text": "Ex-WilmerHale lawyer denies spying for China https://t.co/RuJ63RZ3uM",
+        "url": "https://x.com/Reuters/status/2139159789611389093",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2139156623444586779",
+        "account": "dw_espanol",
+        "name": "DW Español",
+        "date": "2027-01-02",
+        "time": "01:27",
+        "text": "Inteligencia de EE.UU. vincula a Nicaragua con drones armados de Cuba\n\nEn una carta al Congreso, cuatro altos funcionarios de inteligencia aseguraron que Cuba hizo alianzas con \"adversarios, incluidos China, Rusia, Irán y Nicaragua, para mejorar sus capacidades\" militares. (gs)",
+        "url": "https://x.com/dw_espanol/status/2139156623444586779",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2139138403748778413",
+        "account": "washingtonpost",
+        "name": "The Washington Post",
+        "date": "2027-01-02",
+        "time": "00:15",
+        "text": "China is gearing up for the Year of the Fire Goat.\n\nIn traditional Chinese cosmology, the upcoming zodiac year is associated with fire and earth.\n\nFestive goat-themed toys and decorations convey wishes for prosperity and good fortune in 2027. https://t.co/qEhzpBITyZ",
+        "url": "https://x.com/washingtonpost/status/2139138403748778413",
+        "lang": "",
+        "role": "tv",
+        "scope": "tv"
+      },
       {
         "id": "2139094331260555374",
         "account": "Reuters",
@@ -18105,6 +18153,42 @@
     ],
     "india": [
       {
+        "id": "2139256548585246867",
+        "account": "MEAIndia",
+        "name": "Randhir Jaiswal",
+        "date": "2027-01-02",
+        "time": "08:04",
+        "text": "EAM @DrSJaishankar held a review meeting on the developments in West Asia this morning, where senior officers of the Ministry and Indian Ambassadors from the region were present. Ministry is closely monitoring the situation, in particular for the welfare and safety of Indian nationals.",
+        "url": "https://x.com/MEAIndia/status/2139256548585246867",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2139253786866516061",
+        "account": "MEAIndia",
+        "name": "Randhir Jaiswal",
+        "date": "2027-01-02",
+        "time": "07:53",
+        "text": "EAM @DrSJaishankar held a review meeting on the developments in West Asia this morning, where senior officers of the Ministry and Indian Ambassadors from the region were present. Ministry is closely monitoring the situation, in particular for the welfare and safety of Indian nationals.",
+        "url": "https://x.com/MEAIndia/status/2139253786866516061",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
+        "id": "2139251773626081482",
+        "account": "narendramodi",
+        "name": "Narendra Modi",
+        "date": "2027-01-02",
+        "time": "07:45",
+        "text": "Deeply concerned at the recent developments in West Asia. The renewed attacks have once again put the peace and stability of the entire region at risk, with wider implications for global energy security and trade.\n\nThe safety and security of our citizens across the region, including our seafarers, remain our highest priority.\n\nI urge all sides to exercise restraint, prevent further escalation and prioritise the protection of civilians.\n \nIndia firmly believes that a lasting resolution of all outstanding issues can only be achieved through dialogue and diplomacy. We stand ready to contribute to all efforts towards an early restoration of peace.",
+        "url": "https://x.com/narendramodi/status/2139251773626081482",
+        "lang": "en",
+        "role": "politician",
+        "scope": "country"
+      },
+      {
         "id": "2139096839412670635",
         "account": "France24_es",
         "name": "FRANCE 24 Español",
@@ -31690,6 +31774,78 @@
     ],
     "cuba": [
       {
+        "id": "2139255495412036089",
+        "account": "Reuters",
+        "name": "Reuters",
+        "date": "2027-01-02",
+        "time": "08:00",
+        "text": "With strikes on Cuba and Iran Trump looks past risks to his legacy https://t.co/ltAC98vQrs",
+        "url": "https://x.com/Reuters/status/2139255495412036089",
+        "lang": "en",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2139217305741767084",
+        "account": "France24_es",
+        "name": "FRANCE 24 Español",
+        "date": "2027-01-02",
+        "time": "05:28",
+        "text": "¿Quién respalda el programa de drones de Cuba, por el que EE. UU. atacó a la isla?\n➡️ https://t.co/5Z0cBtQe0p https://t.co/bqkpoYrftA",
+        "url": "https://x.com/France24_es/status/2139217305741767084",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2139162045064810885",
+        "account": "CNNEE",
+        "name": "CNN en Español",
+        "date": "2027-01-02",
+        "time": "01:49",
+        "text": "Inteligencia de EE.UU. no ve el programa de drones de Cuba como una amenaza directa https://t.co/4cXJ9HDcsO",
+        "url": "https://x.com/CNNEE/status/2139162045064810885",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2139156623444586779",
+        "account": "dw_espanol",
+        "name": "DW Español",
+        "date": "2027-01-02",
+        "time": "01:27",
+        "text": "Inteligencia de EE.UU. vincula a Nicaragua con drones armados de Cuba\n\nEn una carta al Congreso, cuatro altos funcionarios de inteligencia aseguraron que Cuba hizo alianzas con \"adversarios, incluidos China, Rusia, Irán y Nicaragua, para mejorar sus capacidades\" militares. (gs)\nhttps://t.co/IDA8yIzxJx",
+        "url": "https://x.com/dw_espanol/status/2139156623444586779",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2139149294913404970",
+        "account": "dw_espanol",
+        "name": "DW Español",
+        "date": "2027-01-02",
+        "time": "00:58",
+        "text": "Cuba admite que fabrica drones en las instalaciones bombardeadas, pero niega que sean una amenaza\n\nCuba reconoció este viernes que fabricaba drones militares en las instalaciones bombardeadas por Estados Unidos, pero negó que representaran alguna amenaza para Washington, en medio de la incertidumbre de un nuevo ataque.\n\nEl reconocimiento cubano llega después de que un informe de inteligencia estadounidense advirtiera sobre el desarrollo de drones armados en la isla, sumida en una grave crisis agudizada por el embargo petrolero impuesto por Donald Trump a inicios de 2026.",
+        "url": "https://x.com/dw_espanol/status/2139149294913404970",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
+        "id": "2139144673268531391",
+        "account": "bbcmundo",
+        "name": "BBC News Mundo",
+        "date": "2027-01-02",
+        "time": "00:40",
+        "text": "El bombardeo de EE.UU. a una instalación militar y un astillero en Cuba es el último episodio de una historia de tensiones entre ambos países ¿Cómo llegaron Estados Unidos y Cuba a la crisis actual? https://t.co/z1GFKVsxiG https://t.co/QIIvSBOJKT",
+        "url": "https://x.com/bbcmundo/status/2139144673268531391",
+        "lang": "es",
+        "role": "tv",
+        "scope": "tv"
+      },
+      {
         "id": "2139131573739892868",
         "account": "CNNEE",
         "name": "CNN en Español",
@@ -32228,6 +32384,18 @@
         "lang": "",
         "role": "tv",
         "scope": "tv"
+      },
+      {
+        "id": "2138786838642913289",
+        "account": "WhiteHouse",
+        "name": "The White House",
+        "date": "2027-01-01",
+        "time": "00:58",
+        "text": "\"Today I proudly signed an Order implementing the Communist Control Act, Bipartisan Legislation enacted under President Eisenhower, to prevent extremist or seditious organizations operating inside the United States, including those of foreign origin, from illegally conspiring with the Communist Regime in Cuba or, from illegally seeking to overthrow the U.S. system of Government with Communism.\" - President DONALD J. TRUMP",
+        "url": "https://x.com/WhiteHouse/status/2138786838642913289",
+        "lang": "en",
+        "role": "politician",
+        "scope": "us_eu"
       },
       {
         "id": "2138771706349076690",
